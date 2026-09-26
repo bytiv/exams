@@ -1,0 +1,17 @@
+node_modules
+dist
+*.local
+.vercel
+
+# local-only (never committed, never pushed)
+content/subjects/*/material/
+trash/
+.cache/
+example/
+.claude/settings.local.json
+
+# editor / os
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store

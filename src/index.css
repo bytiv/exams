@@ -1,0 +1,86 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+@theme inline {
+  --font-sans: 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, sans-serif;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+}
+
+:root {
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --sunken: #eef0f4;
+  --line: #e1e4ea;
+  --ink: #171a21;
+  --muted: #677084;
+  --accent: #6366f1;
+  --good: #14a150;
+  --bad: #e5484d;
+  --warn: #d98206;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg: #0e1015;
+  --surface: #161920;
+  --sunken: #1d2129;
+  --line: #2a2f3a;
+  --ink: #e9ebf0;
+  --muted: #99a1b2;
+  --good: #3ecf8e;
+  --bad: #ff6b70;
+  --warn: #f5a524;
+  color-scheme: dark;
+}
+
+/* Derived colors. Any element that sets its own --accent also gets .accent-scope so these follow it. */
+:root,
+.accent-scope {
+  --accent-soft: color-mix(in oklab, var(--accent) 14%, var(--surface));
+  --accent-ink: color-mix(in oklab, var(--accent) 78%, var(--ink));
+}
+:root {
+  --good-soft: color-mix(in oklab, var(--good) 13%, var(--surface));
+  --bad-soft: color-mix(in oklab, var(--bad) 12%, var(--surface));
+  --warn-soft: color-mix(in oklab, var(--warn) 14%, var(--surface));
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  min-height: 100dvh;
+}
+
+button:not(:disabled),
+[role='button'] {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+dialog::backdrop {
+  background: rgb(0 0 0 / 0.45);
+}

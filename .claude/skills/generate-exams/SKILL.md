@@ -1,0 +1,67 @@
+---
+name: generate-exams
+description: Generate exams for the exams app from course material (or copy a real exam from photos), and fix questions flagged in the app. Use for /generate-exams, "generate the exams", "process the requests", or when requests are pending in content/subjects/*/requests/.
+argument-hint: "[subject/requestId]"
+---
+
+# Generate exams
+
+The app (local mode) writes requests. You turn them into exam files, which the app shows right away.
+Before writing anything, read `format.md` (file formats) and `rules.md` (how to write questions) in this folder.
+
+## 1. Find the work
+
+- Requests: `content/subjects/*/requests/*.json` with `"status": "pending"`. If you were given `<subject>/<requestId>` (arguments: $ARGUMENTS), do only that request.
+- Flagged questions: questions with a `"flag"` field in `content/subjects/*/exams/*.json` (search for `"flag"`).
+- If there's nothing to do, say so and stop.
+
+For each request, read `content/subjects/<subject>/subject.json` and the request file.
+
+## 2. Read the material
+
+Only the batch folders listed in `material`: `content/subjects/<subject>/material/<batch>/` (including subfolders). A batch may have a hidden `.title` file: that's the user's name for the material (e.g. "Lecture 5"). Use it as context, e.g. in exam titles.
+
+- Images: read each one. Photos of screens, projector slides and handwriting are normal. Skip anything you can't read with confidence.
+- PDFs: read them. Arabic PDFs exported from Word often have a broken text layer (`عمى` for `على`, `ىو` for `هو`). If the text looks garbled, render the pages and read the images instead:
+  `mkdir -p .cache/pages && pdftoppm -r 100 -png "<file>" .cache/pages/<short-name>`
+- `.pptx` / `.docx`: `node scripts/extract-text.mjs "<file>"`
+- `.zip`: `unzip -o -q "<file>" -d .cache/unzip/<short-name>`, then read what's inside.
+- `.md` / `.txt`: read directly.
+- Skip duplicates, such as a zip of files that are already extracted next to it, or a PDF print of a `.md` you already read.
+
+Some files are the professor's exercise sheets or past exams. They show what kind of questions to expect, so mirror that style.
+
+## 3. Generate mode (`"mode": "generate"`)
+
+1. List the main topics in the material, weighted by how much material covers each.
+2. Plan the exams:
+   - `scope: "split"`: each exam gets its own topics, balanced in size. Name each exam after its topics.
+   - `scope: "full"`: every exam covers all topics, with different questions.
+   - Repeats: run `node scripts/existing-questions.mjs <subject> <requestId>`. It prints the questions of the exams the user chose not to repeat (`avoidExams`). Don't ask any of them again, even reworded. Testing the same idea from a clearly different angle is fine.
+3. Difficulty: `easy`, `medium` or `hard` means every question is that level. `mixed` means a random mix of all three, roughly a third each, varied between exams.
+4. Types: use only those in `types`. When several are allowed, make most questions multiple choice unless the notes say otherwise.
+5. Write one file per exam (see format.md): exactly `questionsPerExam` questions each, in `language`, with explanations in `explanationLanguage` (`same` means the exam's language). Follow rules.md and the request's `notes`.
+
+## 3b. Copy mode (`"mode": "copy"`)
+
+The material is photos or screenshots of a real exam (for example last year's midterm).
+
+- Copy it exactly: same questions, order, wording and options. Don't improve, rebalance or add questions. Write one exam file per source exam, set `"kind": "copied"`, and title it like "Midterm 2025 (copied)".
+- Types: multiple choice becomes `mcq`, true/false becomes `tf`, complete/fill-in becomes `fill`, and define/explain/essay becomes `written`. If `copyFormat` is `"mcq"`, turn non-MCQ questions into `mcq` and write the wrong options following rules.md.
+- Answers: if the paper shows the answer (marked, circled, an answer key), use it. Otherwise solve the question from the material (or from your knowledge of the subject if the material doesn't cover it) and set `"answerBy": "claude"` on that question.
+- Give every question a short explanation.
+
+## 4. Checks
+
+A hook checks each exam file as you write it. It reports only real problems: broken format, answers you could guess from option length, and "all of the above"-style options. Fix exactly what it reports and don't rewrite other questions. If it says a file isn't improving, stop and mention the remaining issue in the request's result notes.
+To check by hand: `node --no-warnings scripts/validate.ts <file>`
+
+## 5. Flagged questions
+
+Rewrite each flagged question to fix what its `flag.reason` says. Keep its `id`, then delete the `flag` field.
+
+## 6. Finish
+
+- Update each request you handled: `"status": "done"`, `"completedAt"`, and `"result": { "exams": [<exam ids>], "notes": "<anything the user should know>" }`. Omit `notes` when there's nothing to say. If a request can't be done, set `"status": "failed"` and give the reason in `result.notes`.
+- Get timestamps with `date -Iseconds` and dates with `date +%F`.
+- Reply with a short summary: each exam's title and question count, plus anything you skipped.

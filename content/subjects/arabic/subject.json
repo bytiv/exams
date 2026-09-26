@@ -1,0 +1,12 @@
+{
+  "name": "اللغة العربية",
+  "icon": "📖",
+  "color": "emerald",
+  "lang": "ar",
+  "sections": [
+    "Regular",
+    "Midterm",
+    "Final"
+  ],
+  "createdAt": "2026-07-21T09:00:00+03:00"
+}

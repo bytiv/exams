@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(content/**)",
+      "Edit(.cache/**)",
+      "Bash(node --no-warnings scripts/validate.ts:*)",
+      "Bash(npm run validate:*)",
+      "Bash(node scripts/existing-questions.mjs:*)",
+      "Bash(node scripts/extract-text.mjs:*)",
+      "Bash(pdftoppm:*)",
+      "Bash(pdfinfo:*)",
+      "Bash(pdftotext:*)",
+      "Bash(unzip:*)",
+      "Bash(mkdir -p .cache:*)",
+      "Bash(date:*)",
+      "Bash(ls:*)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node --no-warnings \"$CLAUDE_PROJECT_DIR/scripts/validate.ts\" --hook",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

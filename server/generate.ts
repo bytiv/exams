@@ -1,0 +1,101 @@
+// Runs Claude Code headless (`claude -p /generate-exams`) for the Generate button and keeps a readable log.
+import { spawn, type ChildProcess } from 'node:child_process'
+import path from 'node:path'
+import { HttpError, P } from './paths.ts'
+
+type Run = {
+  proc: ChildProcess
+  target?: string
+  log: string[]
+  startedAt: string
+  endedAt?: string
+  exitCode?: number | null
+}
+
+let run: Run | null = null
+
+export function generateStatus() {
+  if (!run) return { running: false, log: [] as string[] }
+  const { target, log, startedAt, endedAt, exitCode } = run
+  return { running: !endedAt, target, startedAt, endedAt, exitCode, log: log.slice(-400) }
+}
+
+export const EFFORTS = ['low', 'medium', 'high', 'xhigh', 'max']
+
+/** target: "<subject>/<requestId>" to run one request; omit to run everything pending. Always Opus. */
+export function startGenerate(target?: string, effort = 'high') {
+  if (run && !run.endedAt) throw new HttpError(409, 'Generation is already running')
+  if (!EFFORTS.includes(effort)) throw new HttpError(400, `Unknown effort "${effort}"`)
+  const prompt = target ? `/generate-exams ${target}` : '/generate-exams'
+  const proc = spawn(
+    'claude',
+    ['-p', prompt, '--model', 'opus', '--effort', effort, '--permission-mode', 'acceptEdits', '--output-format', 'stream-json', '--verbose'],
+    { cwd: P.root, env: process.env, stdio: ['ignore', 'pipe', 'pipe'] },
+  )
+  const current: Run = { proc, target, log: [`$ claude -p "${prompt}" --model opus --effort ${effort}`], startedAt: new Date().toISOString() }
+  run = current
+  const push = (line: string) => line && current.log.push(line)
+  const end = (code: number | null) => {
+    if (current.endedAt) return
+    current.endedAt = new Date().toISOString()
+    current.exitCode = code
+    push(code === 0 ? '✓ Finished' : `✗ Claude Code exited with code ${code}`)
+  }
+
+  let buffer = ''
+  proc.stdout?.on('data', (chunk) => {
+    buffer += chunk
+    let i
+    while ((i = buffer.indexOf('\n')) >= 0) {
+      handleEvent(buffer.slice(0, i), push)
+      buffer = buffer.slice(i + 1)
+    }
+  })
+  proc.stderr?.on('data', (chunk) => push(String(chunk).trim()))
+  proc.on('error', (e) => {
+    push(`Could not start Claude Code: ${e.message}. Is "claude" on your PATH?`)
+    end(-1)
+  })
+  proc.on('close', (code) => end(code))
+}
+
+export function stopGenerate() {
+  if (run && !run.endedAt) run.proc.kill('SIGTERM')
+}
+
+function handleEvent(line: string, push: (s: string) => void) {
+  if (!line.trim()) return
+  let ev
+  try {
+    ev = JSON.parse(line)
+  } catch {
+    return push(line)
+  }
+  if (ev.type === 'system' && ev.subtype === 'init') push(`Claude Code started (${ev.model ?? 'model'})`)
+  else if (ev.type === 'assistant') {
+    for (const block of ev.message?.content ?? []) {
+      if (block.type === 'text' && block.text?.trim()) push(block.text.trim())
+      else if (block.type === 'tool_use') push(`→ ${describeTool(block.name, block.input ?? {})}`)
+    }
+  } else if (ev.type === 'user') {
+    for (const block of ev.message?.content ?? [])
+      if (block.type === 'tool_result' && block.is_error) {
+        const text = typeof block.content === 'string' ? block.content : JSON.stringify(block.content)
+        push(`  ⚠ ${text.slice(0, 400)}`)
+      }
+  } else if (ev.type === 'result') {
+    const secs = Math.round((ev.duration_ms ?? 0) / 1000)
+    const cost = typeof ev.total_cost_usd === 'number' ? ` · ≈ $${ev.total_cost_usd.toFixed(2)} at API rates` : ''
+    push(`Done in ${Math.floor(secs / 60)}m ${secs % 60}s · ${ev.num_turns ?? '?'} turns${cost}`)
+  }
+}
+
+function describeTool(name: string, input: Record<string, unknown>) {
+  const rel = (p: unknown) => (typeof p === 'string' ? path.relative(P.root, p) || p : '')
+  if (input.file_path) return `${name} ${rel(input.file_path)}`
+  if (typeof input.command === 'string') return `${name}: ${input.command.slice(0, 160)}`
+  if (input.pattern) return `${name} ${String(input.pattern)}`
+  if (input.skill) return `${name} ${String(input.skill)}`
+  if (input.description) return `${name}: ${String(input.description)}`
+  return name
+}

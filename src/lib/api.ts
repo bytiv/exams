@@ -1,0 +1,105 @@
+// Client for the local API in server/api.ts. Only available under `npm run dev`.
+import type { ExamRequest, Lang, Subject } from './schema.ts'
+
+/** Local-only UI (create, delete, generate, publish). Never in the published page, which carries its exams inline. */
+export const isLocal = import.meta.env.DEV && !document.getElementById('exams-data')
+
+/** Claude Code effort for generation runs (the model is always Opus). Remembered in this browser. */
+export const EFFORTS = [
+  { value: 'low', label: 'Low' },
+  { value: 'medium', label: 'Medium' },
+  { value: 'high', label: 'High' },
+  { value: 'xhigh', label: 'Extra high' },
+  { value: 'max', label: 'Max' },
+] as const
+export type Effort = (typeof EFFORTS)[number]['value']
+export function getEffort(): Effort {
+  try {
+    const v = localStorage.getItem('exams:effort')
+    return EFFORTS.some((e) => e.value === v) ? (v as Effort) : 'high'
+  } catch {
+    return 'high'
+  }
+}
+export function saveEffort(effort: Effort) {
+  try {
+    localStorage.setItem('exams:effort', effort)
+  } catch {
+    // ignore
+  }
+}
+
+export type Batch = { name: string; title?: string; used: boolean; files: { path: string; size: number }[] }
+export type RequestItem = ExamRequest & { id: string }
+export type NewRequest = Omit<ExamRequest, 'status' | 'createdAt' | 'completedAt' | 'result'>
+export type TrashItem = {
+  id: string
+  kind: 'subject' | 'exam' | 'batch' | 'file' | 'request'
+  label: string
+  subject: string
+  originalPath: string
+  deletedAt: string
+}
+export type GenerateStatus = {
+  running: boolean
+  target?: string
+  startedAt?: string
+  endedAt?: string
+  exitCode?: number | null
+  log: string[]
+}
+export type NewSubject = { name: string; slug: string; icon: string; color: string; lang: Lang; sections: string[] }
+export type SubjectUpdate = Partial<Subject> & { renames?: [string, string][] }
+
+async function call<T = unknown>(method: string, url: string, body?: unknown): Promise<T> {
+  const res = await fetch(url, {
+    method,
+    headers: body === undefined ? undefined : { 'Content-Type': 'application/json' },
+    body: body === undefined ? undefined : JSON.stringify(body),
+  })
+  const data = await res.json().catch(() => ({}))
+  if (!res.ok) throw new Error(data.error ?? `Request failed (${res.status})`)
+  return data as T
+}
+
+const e = encodeURIComponent
+const subj = (s: string) => `/api/subjects/${e(s)}`
+
+export const api = {
+  createSubject: (body: NewSubject) => call<{ slug: string }>('POST', '/api/subjects', body),
+  updateSubject: (s: string, body: SubjectUpdate) => call('PATCH', subj(s), body),
+  deleteSubject: (s: string) => call<TrashItem>('DELETE', subj(s)),
+
+  material: (s: string) => call<Batch[]>('GET', `${subj(s)}/material`),
+  createBatch: (s: string, title: string) => call<{ name: string }>('POST', `${subj(s)}/material`, { title }),
+  renameBatch: (s: string, batch: string, title: string) => call('PATCH', `${subj(s)}/material/${e(batch)}`, { title }),
+  upload: async (s: string, batch: string, file: File) => {
+    const res = await fetch(`${subj(s)}/material/${e(batch)}/upload?name=${e(file.name)}`, { method: 'PUT', body: file })
+    if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error ?? `Upload failed (${res.status})`)
+  },
+  deleteBatch: (s: string, batch: string) => call<TrashItem>('DELETE', `${subj(s)}/material/${e(batch)}`),
+  deleteFile: (s: string, batch: string, path: string) =>
+    call<TrashItem>('DELETE', `${subj(s)}/material/${e(batch)}/file?path=${e(path)}`),
+  open: (s: string, batch?: string) => call('POST', '/api/open', { subject: s, batch }),
+
+  requests: (s: string) => call<RequestItem[]>('GET', `${subj(s)}/requests`),
+  createRequest: (s: string, body: NewRequest) => call<{ id: string }>('POST', `${subj(s)}/requests`, body),
+  deleteRequest: (s: string, id: string) => call<TrashItem>('DELETE', `${subj(s)}/requests/${e(id)}`),
+  retryRequest: (s: string, id: string) => call('POST', `${subj(s)}/requests/${e(id)}/retry`),
+
+  updateExam: (s: string, id: string, body: { title?: string; section?: string }) =>
+    call('PATCH', `${subj(s)}/exams/${e(id)}`, body),
+  deleteExam: (s: string, id: string) => call<TrashItem>('DELETE', `${subj(s)}/exams/${e(id)}`),
+  flag: (s: string, id: string, questionId: string, reason: string) =>
+    call('POST', `${subj(s)}/exams/${e(id)}/flag`, { questionId, reason }),
+
+  trash: () => call<TrashItem[]>('GET', '/api/trash'),
+  restore: (id: string) => call<{ restored: string }>('POST', `/api/trash/${e(id)}/restore`),
+  purge: (id: string) => call('DELETE', `/api/trash/${e(id)}`),
+
+  publish: () => call<{ url?: string }>('POST', '/api/publish'),
+
+  generateStatus: () => call<GenerateStatus>('GET', '/api/generate'),
+  generate: (target?: string, effort: Effort = getEffort()) => call<GenerateStatus>('POST', '/api/generate', { target, effort }),
+  stopGenerate: () => call('DELETE', '/api/generate'),
+}

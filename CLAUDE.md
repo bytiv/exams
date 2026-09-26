@@ -1,0 +1,29 @@
+# Exams app
+
+A personal exam-prep app. Locally (`npm run dev`) it creates subjects, stores course material, saves generation requests, runs Claude Code (Opus, with the effort picked in the app), and lets you take, delete and restore exams. Publishing builds one self-contained `index.html` with every exam and pushes it to GitHub Pages (`gh-pages` branch) for phone use.
+
+## Layout
+
+- `content/subjects/<slug>/subject.json`: name, icon, color, lang, sections
+- `content/subjects/<slug>/material/<batch>/`: source files (never published)
+- `content/subjects/<slug>/requests/<id>.json`: generation requests saved from the app
+- `content/subjects/<slug>/exams/<id>.json`: the exams (published)
+- `trash/`: deleted items (local only, gitignored). The app manages it; don't edit it by hand.
+- `src/lib/schema.ts`: the data format, the single source of truth. `src/lib/checks.ts`: the exam checks.
+- `server/`: a Vite plugin that serves `/data/*` and the local `/api/*` in dev, and embeds all exams into the single-file build
+- `scripts/validate.ts`: the exam checker, also used as the PostToolUse hook in `.claude/settings.json`
+
+## Generating exams
+
+Use the `generate-exams` skill (`/generate-exams`). Its formats and rules are in `.claude/skills/generate-exams/`.
+
+## Commands
+
+- `npm run dev`: the local app at http://localhost:5173
+- `npm run validate [files]`: check exams
+- `npm run build`: type-check and build `dist/index.html`, one file with every exam (fails on invalid content)
+- `npm run publish`: build and push that file to the `gh-pages` branch (`-- --dry` to skip the push)
+
+## Conventions
+
+- Exam ids (file names) are lowercase Latin slugs. Saved progress is keyed by them, so don't rename existing exam files.

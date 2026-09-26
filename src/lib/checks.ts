@@ -1,0 +1,101 @@
+// Checks on a parsed exam. Structure checks run everywhere (the build fails on them);
+// quality checks run in scripts/validate.ts after Claude writes an exam.
+// Quality checks are deliberately light: they only catch answers you could guess from the options.
+import type { Exam } from './schema.ts'
+import { visible, visibleLength } from './text.ts'
+
+export type Issue = { level: 'error' | 'warning'; where: string; message: string }
+
+export const BLANK = /_{3,}/g
+export const countBlanks = (s: string) => (s.match(BLANK) ?? []).length
+
+export const LIMITS = {
+  /** A correct option this many times longer than every wrong one (and BLATANT_CHARS longer) is a giveaway. */
+  blatantRatio: 1.5,
+  blatantChars: 10,
+  /** The correct option may be the longest in at most this share of an exam's MCQs (chance is 25%). */
+  longestShare: 0.4,
+  minQuestionsForShare: 8,
+}
+
+export function structureIssues(exam: Exam): Issue[] {
+  const issues: Issue[] = []
+  const ids = new Set<string>()
+  for (const q of exam.questions) {
+    const where = `q ${q.id}`
+    if (ids.has(q.id)) issues.push({ level: 'error', where, message: 'duplicate question id' })
+    ids.add(q.id)
+    if (q.type === 'mcq') {
+      if (q.correctAnswer >= q.options.length)
+        issues.push({ level: 'error', where, message: `correctAnswer ${q.correctAnswer} is out of range (${q.options.length} options)` })
+      // Raw text, not `visible`: Arabic grammar options can differ only in their diacritics.
+      const seen = q.options.map((o) => o.replace(/\s+/g, ' ').trim().toLowerCase())
+      if (new Set(seen).size !== seen.length) issues.push({ level: 'error', where, message: 'two options are identical' })
+    }
+    if (q.type === 'fill') {
+      const n = countBlanks(q.question)
+      if (n === 0) issues.push({ level: 'error', where, message: 'fill question has no ___ blank' })
+      else if (n !== q.answers.length)
+        issues.push({ level: 'error', where, message: `${n} blank(s) but ${q.answers.length} answer(s)` })
+    }
+  }
+  return issues
+}
+
+const POSITIONAL =
+  /\b(all|none|both) of (the )?(above|these|them)\b|\bboth [a-d] and [a-d]\b|جميع ما سبق|كل ما سبق|لا شيء مما سبق|جميع ما ذكر|كل ما ذكر|لا شيء مما ذكر|كلا الإجابتين/i
+const ABSOLUTE = /\b(only|always|never)\b|فقط|دائما|أبدا|مطلقا/i
+
+export function qualityIssues(exam: Exam): Issue[] {
+  const issues: Issue[] = []
+  const mcqs = exam.questions.filter((q) => q.type === 'mcq')
+
+  for (const q of mcqs) {
+    if (q.options.some((o) => POSITIONAL.test(visible(o))))
+      issues.push({ level: 'error', where: `q ${q.id}`, message: 'uses an "all/none of the above"-style option; options are shuffled, so replace it' })
+  }
+
+  // Copied exams are the professor's wording and imported ones are old data: leave their lengths alone.
+  if (exam.kind === 'copied' || exam.kind === 'imported') return issues
+
+  const longest: { id: string; margin: number }[] = []
+  for (const q of mcqs) {
+    const lens = q.options.map(visibleLength)
+    const correct = lens[q.correctAnswer]
+    const maxWrong = Math.max(...lens.filter((_, i) => i !== q.correctAnswer))
+    if (correct <= maxWrong) continue
+    longest.push({ id: q.id, margin: correct - maxWrong })
+    if (correct >= maxWrong * LIMITS.blatantRatio && correct - maxWrong >= LIMITS.blatantChars)
+      issues.push({
+        level: 'error',
+        where: `q ${q.id}`,
+        message: `correct option is much longer than the others (${correct} vs at most ${maxWrong} characters); shorten it or make a wrong option longer`,
+      })
+  }
+  if (mcqs.length >= LIMITS.minQuestionsForShare) {
+    const allowed = Math.floor(mcqs.length * LIMITS.longestShare)
+    if (longest.length > allowed) {
+      const need = longest.length - allowed
+      const candidates = [...longest].sort((a, b) => b.margin - a.margin).slice(0, need + 2).map((x) => x.id)
+      issues.push({
+        level: 'error',
+        where: 'exam',
+        message: `correct option is the longest in ${longest.length}/${mcqs.length} questions (max ${allowed}); rebalance at least ${need} of: ${candidates.join(', ')}`,
+      })
+    }
+  }
+
+  let absWrong = 0
+  let absRight = 0
+  for (const q of mcqs)
+    q.options.forEach((o, i) => {
+      if (ABSOLUTE.test(visible(o))) i === q.correctAnswer ? absRight++ : absWrong++
+    })
+  if (absWrong >= 3 && absRight === 0)
+    issues.push({ level: 'warning', where: 'exam', message: `"only/always/never/فقط" appear in ${absWrong} wrong options and no correct one` })
+
+  for (const q of exam.questions)
+    if (!q.explanation?.trim()) issues.push({ level: 'warning', where: `q ${q.id}`, message: 'no explanation' })
+
+  return issues
+}

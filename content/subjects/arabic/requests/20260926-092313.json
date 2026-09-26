@@ -1,0 +1,28 @@
+{
+  "status": "done",
+  "completedAt": "2026-09-26T12:30:00+03:00",
+  "result": {
+    "exams": ["2026-09-26-adad-tamyeez"]
+  },
+  "mode": "generate",
+  "material": [
+    "2026-09-26"
+  ],
+  "section": "Regular",
+  "exams": 1,
+  "questionsPerExam": 10,
+  "difficulty": "mixed",
+  "language": "ar",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "tf",
+    "fill",
+    "written"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "avoidExams": [],
+  "notes": "",
+  "createdAt": "2026-09-26T09:23:13.363Z"
+}
