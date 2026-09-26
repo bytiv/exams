@@ -1,0 +1,148 @@
+{
+  "title": "16th & 17th Centuries: Elizabethan Poetry to the Puritan Age",
+  "icon": "🎭",
+  "section": "Regular",
+  "lang": "en",
+  "createdAt": "2026-09-26T13:05:53+03:00",
+  "kind": "generated",
+  "request": "20260926-100229",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "What does the word \"Renaissance\" mean?",
+      "options": ["Rebirth", "Reform", "Reason", "Restoration"],
+      "correctAnswer": 0,
+      "category": "The English Renaissance",
+      "topic": "Meaning of Renaissance",
+      "difficulty": "easy",
+      "explanation": "The lecture describes the Renaissance as a cultural movement \"meaning rebirth\" that renewed interest in classical learning, art and literature. \"Restoration\" is tempting, but it refers to the return of the monarchy under Charles II, not to the Renaissance.",
+      "source": "video transcript, 16th century 0:44"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "Which poet wrote \"The Faerie Queene\", an allegorical epic that celebrates Queen Elizabeth I and the virtues of chivalry?",
+      "options": ["Sir Philip Sidney", "Edmund Spenser", "William Shakespeare", "John Milton"],
+      "correctAnswer": 1,
+      "category": "Elizabethan poets",
+      "topic": "Edmund Spenser",
+      "difficulty": "easy",
+      "explanation": "Edmund Spenser is best known for his epic poem The Faerie Queene. Sir Philip Sidney is the tempting wrong choice, but his famous work is the sonnet sequence Astrophel and Stella.",
+      "source": "video transcript, 16th century 1:49"
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "question": "Sir Philip Sidney's \"Astrophel and Stella\" is a sonnet sequence that charts the course of unrequited love.",
+      "answer": true,
+      "category": "Elizabethan poets",
+      "topic": "Sir Philip Sidney",
+      "difficulty": "easy",
+      "explanation": "The lecture describes Sidney, a courtier, soldier and poet, as the author of Astrophel and Stella, a sonnet sequence that charts the course of unrequited love.",
+      "source": "video transcript, 16th century 2:01"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "How did the influence of ancient Greek and Roman writers show itself in 16th-century English poetry?",
+      "options": [
+        "In the adoption of the sonnet and the epic, and the use of mythology and allegory",
+        "In the rise of biography, autobiography and the keeping of personal diaries",
+        "In satire that ridiculed real men from opposing political and religious groups",
+        "In the rejection of love themes in favour of facts, science and systematic analysis"
+      ],
+      "correctAnswer": 0,
+      "category": "The English Renaissance",
+      "topic": "Classical influence on Elizabethan poetry",
+      "difficulty": "medium",
+      "explanation": "English poets sought to emulate classical forms and themes, which shows in their adoption of genres like the sonnet and the epic and their use of mythology and allegory. Biography, diaries and personal satire are features of the 17th century, not of Renaissance classical imitation.",
+      "source": "video transcript, 16th century 1:00"
+    },
+    {
+      "id": "q5",
+      "type": "tf",
+      "question": "According to the lecture, love was a minor theme in 16th-century English poetry, which focused mainly on politics and religion.",
+      "answer": false,
+      "category": "Themes of Elizabethan poetry",
+      "topic": "Love as a central theme",
+      "difficulty": "medium",
+      "explanation": "Love was a central theme: poets wrote about romantic, platonic and unrequited love, its joys and sorrows. Beyond love they also treated fate, fortune and the human condition, such as the transience of life and the inevitability of death.",
+      "source": "video transcript, 16th century 2:14"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "The lecture describes the \"modern spirit\" that came into being in the 17th century. What was this spirit?",
+      "options": [
+        "A spirit of romance, chivalry and impossible love inherited from medieval times",
+        "A spirit of observation, attention to detail and systematic analysis of facts",
+        "A spirit of imitating Greek and Roman forms such as the sonnet and the epic",
+        "A spirit of comic satire that aimed to reform society while educating the public"
+      ],
+      "correctAnswer": 1,
+      "category": "The 17th-century modern spirit",
+      "topic": "The spirit of science and observation",
+      "difficulty": "medium",
+      "explanation": "The modern spirit is defined as the spirit of observation, preoccupation with details and systematic analysis of facts, feelings and ideas, in other words the spirit of science. Imitating Greek and Roman forms belongs to the Renaissance, and chivalry and impossible loves had disappeared by the Puritan age.",
+      "source": "video transcript, 17th century 0:52"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "In the field of literature, which form does the lecture say the 17th-century spirit of science created in England?",
+      "options": ["Criticism", "The sonnet", "The epic", "Allegory"],
+      "correctAnswer": 0,
+      "category": "The 17th-century modern spirit",
+      "topic": "Criticism as a 17th-century creation",
+      "difficulty": "medium",
+      "explanation": "The spirit of science \"manifested itself in the form of criticism which in England is the creation of the 17th century\". The sonnet, the epic and allegory were already used by 16th-century poets under classical influence.",
+      "source": "video transcript, 17th century 1:10"
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "question": "The art of biography was already widely practised in the 16th century, which is why we have detailed records of Shakespeare's life.",
+      "answer": false,
+      "category": "The 17th-century modern spirit",
+      "topic": "Rise of biography",
+      "difficulty": "hard",
+      "explanation": "Biography was unknown in the 16th century and became popular only in the 17th. That is why there is no recorded information about Shakespeare's life, while 17th-century authors like Fuller and Aubrey collected the smallest facts about the great men of their day.",
+      "source": "video transcript, 17th century 1:33"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "According to the lecture, what were the two objects of the Puritan movement?",
+      "options": [
+        "Classical learning and the imitation of Roman writers",
+        "Personal righteousness and civil and religious liberty",
+        "Scientific observation and the systematic study of facts",
+        "Loyalty to the king and a strong national church"
+      ],
+      "correctAnswer": 1,
+      "category": "The Puritan age",
+      "topic": "Aims of Puritanism",
+      "difficulty": "hard",
+      "explanation": "The Puritan movement had two objects: personal righteousness and civil and religious liberty; it aimed at making men honest and free. Loyalty to the king is the opposite of its aim, since Puritanism became a national movement against the tyrannical rule of Charles I.",
+      "source": "video transcript, 17th century 3:24"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Why does the lecture call the Puritan movement a \"second and greater Renaissance\"?",
+      "options": [
+        "It revived the study of Greek and Roman writers that the first Renaissance had neglected",
+        "It brought back the medieval ideals of chivalry and romance found in Spenser and Sidney",
+        "It added a rebirth of man's moral nature to the mostly sensuous culture of the Renaissance",
+        "It replaced religious feeling with the scientific spirit popularized by Newton and Bacon"
+      ],
+      "correctAnswer": 2,
+      "category": "The Puritan age",
+      "topic": "Puritanism as a second Renaissance",
+      "difficulty": "hard",
+      "explanation": "The Renaissance brought culture but was \"mostly sensuous and pagan\"; Puritanism contributed moral sobriety and depth, a rebirth of the moral nature of man. The chivalry and romances of Spenser and Sidney actually disappeared in the Puritan age.",
+      "source": "video transcript, 17th century 2:54"
+    }
+  ]
+}

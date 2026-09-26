@@ -1,0 +1,30 @@
+{
+  "status": "done",
+  "mode": "generate",
+  "material": [
+    "2026-09-26"
+  ],
+  "section": "Regular",
+  "exams": 2,
+  "questionsPerExam": 10,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "tf"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "avoidExams": [],
+  "notes": "",
+  "createdAt": "2026-09-26T09:58:49.528Z",
+  "completedAt": "2026-09-26T13:03:21+03:00",
+  "result": {
+    "exams": [
+      "2026-09-26-greek-roman-middle-ages",
+      "2026-09-26-england-and-renaissance"
+    ],
+    "notes": "The handwritten notes contain some points that are unclear or historically doubtful (e.g. Apollo as god of fear, Salah Eldin in the 2nd Crusade, Henry VII as 'the only English king killed in battle', the Tudors 'ruling till today', Henry VI's ages). I left those out rather than test them. Crusades, Greek kings and the Socratic dialogue aren't covered in these two exams."
+  }
+}

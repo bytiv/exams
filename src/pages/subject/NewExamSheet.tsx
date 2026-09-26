@@ -211,25 +211,11 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
             <div className="flex flex-wrap gap-5">
               <label className="space-y-1.5">
                 <span className="block text-sm font-medium">Questions</span>
-                <input
-                  type="number"
-                  min={3}
-                  max={60}
-                  className={cx(inputClass, 'w-24')}
-                  value={settings.questionsPerExam}
-                  onChange={(e) => set('questionsPerExam', Math.min(60, Math.max(3, Number(e.target.value) || 3)))}
-                />
+                <NumberField value={settings.questionsPerExam} min={3} max={60} onChange={(v) => set('questionsPerExam', v)} />
               </label>
               <label className="space-y-1.5">
                 <span className="block text-sm font-medium">Exams</span>
-                <input
-                  type="number"
-                  min={1}
-                  max={10}
-                  className={cx(inputClass, 'w-24')}
-                  value={settings.exams}
-                  onChange={(e) => set('exams', Math.min(10, Math.max(1, Number(e.target.value) || 1)))}
-                />
+                <NumberField value={settings.exams} min={1} max={10} onChange={(v) => set('exams', v)} />
               </label>
               <div className="space-y-1.5">
                 <span className="block text-sm font-medium">Difficulty</span>
@@ -344,5 +330,31 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
         </Button>
       </div>
     </Dialog>
+  )
+}
+
+/** Type any number freely; it's kept within min–max when you leave the field. */
+function NumberField({ value, min, max, onChange }: { value: number; min: number; max: number; onChange: (v: number) => void }) {
+  const [text, setText] = useState(String(value))
+  const commit = () => {
+    const n = Math.min(max, Math.max(min, Math.round(Number(text)) || min))
+    setText(String(n))
+    onChange(n)
+  }
+  return (
+    <input
+      inputMode="numeric"
+      size={6}
+      className={cx(inputClass, 'w-24')}
+      value={text}
+      onFocus={(e) => e.target.select()}
+      onChange={(e) => {
+        const digits = e.target.value.replace(/\D/g, '')
+        setText(digits)
+        const n = Number(digits)
+        if (digits && n >= min && n <= max) onChange(n)
+      }}
+      onBlur={commit}
+    />
   )
 }

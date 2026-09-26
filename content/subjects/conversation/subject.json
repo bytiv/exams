@@ -1,0 +1,12 @@
+{
+  "name": "Conversation",
+  "icon": "📘",
+  "color": "emerald",
+  "lang": "en",
+  "sections": [
+    "Regular",
+    "Midterm",
+    "Final"
+  ],
+  "createdAt": "2026-09-26T09:46:17.315Z"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Prose & Short Story",
+  "icon": "📘",
+  "color": "teal",
+  "lang": "en",
+  "sections": [
+    "Regular",
+    "Midterm",
+    "Final"
+  ],
+  "createdAt": "2026-09-26T09:46:02.743Z"
+}

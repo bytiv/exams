@@ -1,0 +1,163 @@
+{
+  "title": "Lecture 1: Greeks, Romans & the Medieval Church",
+  "icon": "🏛️",
+  "section": "Regular",
+  "lang": "en",
+  "createdAt": "2026-09-26T13:02:25+03:00",
+  "kind": "generated",
+  "request": "20260926-095849",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "In the study of Western civilization, what is meant by a civilization's \"point of reference\" (or world view)?",
+      "options": [
+        "A specific belief that organizes how people think and the way they live",
+        "A famous city that people from every region travel to for trade",
+        "A written law code that the king uses to judge people in court",
+        "A historical date that marks where a new period of history begins"
+      ],
+      "correctAnswer": 0,
+      "category": "Point of reference",
+      "topic": "Definition of point of reference",
+      "difficulty": "easy",
+      "explanation": "The notes define the point of reference (الرؤية الكونية) as a specific belief that organizes how people think and also the way they live. It is not a place, a law code or a date; for example, the Greeks' point of reference was reason and the Renaissance's was science.",
+      "source": "Scanned notes p.1; lec.txt"
+    },
+    {
+      "id": "q2",
+      "type": "tf",
+      "question": "Greek culture was characterized by polytheism: the Greeks believed in various gods, and it was said that these gods controlled their destiny.",
+      "answer": true,
+      "category": "Greek civilization",
+      "topic": "Greek polytheism",
+      "difficulty": "easy",
+      "explanation": "The notes state that Greek culture was characterized by polytheism (belief in various gods, such as Aphrodite for love and Poseidon for the sea), and that these gods were said to control people's destiny. This is also why the Greeks are described as pagans (وثنيين).",
+      "source": "Scanned notes p.2; lec.txt"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "Which work is described as the first book that deals with literary criticism?",
+      "options": [
+        "The Republic by Plato",
+        "The Poetics by Aristotle",
+        "The Odyssey by Homer",
+        "Oedipus by Sophocles"
+      ],
+      "correctAnswer": 1,
+      "category": "Greek literature and philosophy",
+      "topic": "Aristotle and The Poetics",
+      "difficulty": "medium",
+      "explanation": "Aristotle was the first to write a book of criticism, The Poetics, the first book dealing with literary criticism. In it he divided drama into tragedy and comedy. The Republic is Plato's book about an ideal (utopian) world, while The Odyssey and Oedipus are literary works, not criticism.",
+      "source": "Scanned notes p.2, p.17"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "How did Plato's theory of forms shape his view of literature?",
+      "options": [
+        "He saw literature as a copy of a copy, since our world is itself a copy of an ideal world",
+        "He saw literature as the best path to truth, since poets copy the ideal world directly",
+        "He saw literature as useful only for moral lessons, since gods control human destiny",
+        "He saw literature as two separate kinds, tragedy and comedy, each with its own effect"
+      ],
+      "correctAnswer": 0,
+      "category": "Greek literature and philosophy",
+      "topic": "Plato's theory of forms and literature",
+      "difficulty": "hard",
+      "explanation": "Plato believed our world is a copy of another ideal world, so literature, which copies our world, is a copy of a copy. That is why he was against literature: it is fantasy that doesn't present reality. Dividing drama into tragedy and comedy was Aristotle's contribution, not Plato's.",
+      "source": "Scanned notes p.3"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "In Plato's Republic, which social class has the job of protecting the guardians?",
+      "options": [
+        "The craftsmen",
+        "The philosophers",
+        "The auxiliaries",
+        "The senators"
+      ],
+      "correctAnswer": 2,
+      "category": "Greek literature and philosophy",
+      "topic": "Social classes in The Republic",
+      "difficulty": "medium",
+      "explanation": "Plato classified society into three classes: the guardians (the philosophers), the auxiliaries (the soldiers, who protect the guardians), and the people who work in crafts. The philosophers are the guardians themselves, so they are the ones being protected.",
+      "source": "Scanned notes p.3"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "Julius Caesar's senators conspired to kill him because they feared he might become like an earlier ruler known for being oppressive, collecting taxes from people and executing them. Who was that ruler?",
+      "options": [
+        "Nero",
+        "Constantine",
+        "Romulus",
+        "Tarquin the Proud"
+      ],
+      "correctAnswer": 3,
+      "category": "Roman rulers",
+      "topic": "Tarquin the Proud and Julius Caesar",
+      "difficulty": "hard",
+      "explanation": "Tarquin the Proud was oppressive (طاغية): he collected taxes from people, was known for his pride and executed people. The senators feared Caesar would become like Tarquin. Nero was also cruel, but he came after Caesar, so he can't be the example the senators feared.",
+      "source": "Scanned notes p.5, p.17"
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "question": "Julius Caesar was killed by the people of Rome, who hated him because of his cruelty.",
+      "answer": false,
+      "category": "Roman rulers",
+      "topic": "Julius Caesar",
+      "difficulty": "medium",
+      "explanation": "The people actually loved Julius Caesar. It was his senators who conspired to kill him, stabbing him to death, because they were afraid he might become like Tarquin the Proud.",
+      "source": "Scanned notes p.5, p.17"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "A Roman gives up every earthly enjoyment and refuses to believe in love, lust or envy. Which idea is this person following?",
+      "options": [
+        "Polytheism",
+        "Stoicism",
+        "Secularism",
+        "Protestantism"
+      ],
+      "correctAnswer": 1,
+      "category": "Point of reference",
+      "topic": "Roman Stoicism",
+      "difficulty": "medium",
+      "explanation": "The Romans' point of reference was reason in the form of Stoicism (التقشف والزهد): they abandoned any earthly enjoyment and didn't believe in love, lust or envy. Polytheism is belief in many gods, and secularism and Protestantism belong to much later periods.",
+      "source": "Scanned notes p.6; whiteboard photo"
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "question": "In the Middle Ages, people paid 10% of their income to the Church, and in return the Church was responsible for protecting them in war.",
+      "answer": false,
+      "category": "The Middle Ages",
+      "topic": "Church taxes",
+      "difficulty": "easy",
+      "explanation": "The 10% tax part is correct, but in return it was the Church's responsibility to educate people, not to protect them in war. In this period the Pope was the most powerful figure, and the duty of every king and queen was to support the Church.",
+      "source": "Scanned notes p.6"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Joan of Arc was tried and then burned. Which accusations were made against her?",
+      "options": [
+        "Acting like men and receiving a voice from God",
+        "Betraying King Charles and helping the English army",
+        "Refusing to pay taxes and speaking against the Pope",
+        "Spreading the heliocentric model and burning a church"
+      ],
+      "correctAnswer": 0,
+      "category": "The Middle Ages",
+      "topic": "Joan of Arc and the Inquisition",
+      "difficulty": "hard",
+      "explanation": "Joan of Arc said she received voices from God to take part in the war against England. The Church, which considered itself the voice of God, tried her and burned her on two accusations: acting like men and receiving a voice from God. She fought against the English, so helping their army is the opposite of what she did.",
+      "source": "Scanned notes p.4"
+    }
+  ]
+}
