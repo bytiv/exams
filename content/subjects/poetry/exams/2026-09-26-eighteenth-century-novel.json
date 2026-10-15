@@ -6,6 +6,42 @@
   "createdAt": "2026-09-26T13:05:53+03:00",
   "kind": "generated",
   "request": "20260926-100229",
+  "lesson": {
+    "part": 2,
+    "parts": 2,
+    "pages": [
+      {
+        "title": "Four names for one age",
+        "body": "Recall from Part 1: after Charles I was beheaded in 1649, England became a **Commonwealth** under **Cromwell**.\n\n| Name | Why |\n|---|---|\n| **The Restoration** | The **monarchy was restored**: **Charles II** returned to the throne after an **eleven-year Commonwealth**, when Parliament governed under the Puritan General **Oliver Cromwell** |\n| **The Age of Reason** or **Enlightenment** | **Human reason** came first, with an **empirical** philosophy: we know the world **through the senses**, and by **applying reason** to what they take in |\n| **The Neoclassical period** | Writers prized **classical Greek and Roman** literature and imitated the age of **Caesar Augustus**, writers such as **Horace** |\n| **The Age of Satire** | **Satire** was the most popular literary tool |\n\n**Satire** names a problem in society and tries to **reform it in a comical way** while still **educating the public**. Through it, writers **exposed and criticized social injustices**."
+      },
+      {
+        "title": "The rise of the novel",
+        "body": "The **English novel** appeared as a genre in the 18th century and later came to dominate literature. Two factors shaped its themes and style:\n\n- **Realism**: a recurring way of representing life in literature. *Robinson Crusoe*, the extraordinary adventures of a shipwrecked sailor, is a realist novel.\n- **Individualism**: every person is **independent** of others, so each must **choose and decide their own future**. The rise of the novel is closely tied to it.",
+        "check": {
+          "type": "tf",
+          "question": "The lecture gives “Robinson Crusoe” as an example of a realist novel.",
+          "answer": true,
+          "explanation": "Its story of a shipwrecked sailor’s adventures is the lecture’s example of realism."
+        }
+      },
+      {
+        "title": "Early forms of the novel",
+        "body": "| Form | What it is | Example |\n|---|---|---|\n| **Epistolary novel** | Told through **documents**, usually **letters or diaries**. This adds **realism** because it mimics real life | *Pamela, or Virtue Rewarded* (1740) by **Samuel Richardson**: Pamela Andrews, a 15-year-old maidservant, faces unwanted advances from her master, Mr B |\n| **Picaresque novel** | A series of **adventures** told in a simple, romance manner for a **middle-class** audience. The hero is a **social rascal** who comments on the places and people they meet | *Moll Flanders* (1722) by **Daniel Defoe**: a beautiful, smart, self-interested woman tries to escape the poverty she was born into |",
+        "check": {
+          "type": "mcq",
+          "question": "A novel told entirely through a young woman’s letters is…",
+          "options": [
+            "An epistolary novel",
+            "A picaresque novel",
+            "A neoclassical satire",
+            "A realist travelogue"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Epistolary novels are told through documents such as letters or diaries, like Richardson’s “Pamela”."
+        }
+      }
+    ]
+  },
   "questions": [
     {
       "id": "q1",

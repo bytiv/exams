@@ -3,7 +3,7 @@
 @custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
 
 @theme inline {
-  --font-sans: 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Readex Pro', ui-sans-serif, system-ui, sans-serif;
   --color-bg: var(--bg);
   --color-surface: var(--surface);
   --color-sunken: var(--sunken);
@@ -19,45 +19,170 @@
   --color-bad-soft: var(--bad-soft);
   --color-warn: var(--warn);
   --color-warn-soft: var(--warn-soft);
+  --color-gold: var(--gold);
+  --color-flame: var(--flame);
+
+  --shadow-soft: 0 1px 2px rgb(20 18 40 / 0.04), 0 6px 20px -8px rgb(20 18 40 / 0.1);
+  --shadow-lift: 0 2px 6px rgb(20 18 40 / 0.05), 0 18px 40px -14px rgb(20 18 40 / 0.22);
+  --shadow-glow: 0 10px 28px -10px color-mix(in oklab, var(--accent) 70%, transparent);
+
+  /* Motion (Apple-style): a fast settle for most things, a light spring (bounce 0.3) and a small pop for rewards. */
+  --ease-out-expo: cubic-bezier(0.2, 0, 0, 1);
+  --ease-spring: linear(0, 0.028 3.5%, 0.113 7.5%, 0.224 11.3%, 0.577 22.3%, 0.763 29.3%, 0.886 35.7%, 0.971 42.2%, 1.025 50%, 1.046 59.2%, 1);
+  --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --animate-rise: rise 0.55s var(--ease-out-expo) both;
+  --animate-fade: fade 0.35s ease-out both;
+  --animate-pop: pop 0.4s var(--ease-pop) both;
+  --animate-bump: bump 0.3s var(--ease-out-expo);
+  --animate-page-next: page-next 0.45s var(--ease-out-expo) both;
+  --animate-page-prev: page-prev 0.45s var(--ease-out-expo) both;
+  --animate-sheet: sheet 0.45s var(--ease-out-expo) both;
+  --animate-flicker: flicker 1.6s ease-in-out infinite;
+  --animate-glow: glow 1.4s ease-in-out 2;
+  --animate-shine: shine 2.4s ease-in-out infinite;
 }
 
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+}
+@keyframes glow {
+  50% {
+    box-shadow: 0 0 0 6px color-mix(in oklab, var(--flame) 22%, transparent);
+  }
+}
+@keyframes bump {
+  45% {
+    transform: scale(1.03);
+  }
+}
+@keyframes page-next {
+  from {
+    opacity: 0;
+    transform: translateX(32px);
+  }
+}
+@keyframes page-prev {
+  from {
+    opacity: 0;
+    transform: translateX(-32px);
+  }
+}
+@keyframes sheet {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+@keyframes menu {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(-4px);
+  }
+}
+@keyframes sweep {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -150% 0;
+  }
+}
+@keyframes shake-x {
+  20% {
+    transform: translateX(-8px);
+  }
+  40% {
+    transform: translateX(7px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(2px);
+  }
+}
+@keyframes flicker {
+  0%,
+  100% {
+    transform: scale(1) rotate(0);
+  }
+  50% {
+    transform: scale(1.12) rotate(-4deg);
+  }
+}
+@keyframes shine {
+  0% {
+    transform: translateX(-100%);
+  }
+  60%,
+  100% {
+    transform: translateX(250%);
+  }
+}
+
+/* Warm paper neutrals (cool gray reads "dusty"); feedback colors pass WCAG AA as text and always come with an icon. */
 :root {
-  --bg: #f5f6f8;
+  --bg: #f9f6f1;
   --surface: #ffffff;
-  --sunken: #eef0f4;
-  --line: #e1e4ea;
-  --ink: #171a21;
-  --muted: #677084;
-  --accent: #6366f1;
-  --good: #14a150;
-  --bad: #e5484d;
-  --warn: #d98206;
+  --sunken: #f1ece4;
+  --line: #e7e0d6;
+  --ink: #1f1d1a;
+  --muted: #6b6560;
+  --accent: #4f46e5;
+  --good: #15803d;
+  --bad: #c81e1e;
+  --warn: #b45309;
+  --gold: #d99a00;
+  --flame: #f2600c;
   color-scheme: light;
 }
 
 [data-theme='dark'] {
-  --bg: #0e1015;
-  --surface: #161920;
-  --sunken: #1d2129;
-  --line: #2a2f3a;
-  --ink: #e9ebf0;
-  --muted: #99a1b2;
-  --good: #3ecf8e;
-  --bad: #ff6b70;
-  --warn: #f5a524;
+  --bg: #141311;
+  --surface: #1d1b19;
+  --sunken: #272421;
+  --line: #36322d;
+  --ink: #edeae6;
+  --muted: #a39e97;
+  --good: #4ade80;
+  --bad: #f87171;
+  --warn: #fbbf24;
+  --gold: #ffc83d;
+  --flame: #ff8a3d;
   color-scheme: dark;
 }
 
 /* Derived colors. Any element that sets its own --accent also gets .accent-scope so these follow it. */
 :root,
 .accent-scope {
-  --accent-soft: color-mix(in oklab, var(--accent) 14%, var(--surface));
-  --accent-ink: color-mix(in oklab, var(--accent) 78%, var(--ink));
+  --accent-soft: color-mix(in oklab, var(--accent) 13%, var(--surface));
+  --accent-ink: color-mix(in oklab, var(--accent) 80%, var(--ink));
+}
+/* On dark backgrounds saturated colors vibrate: lighter accent text, a stronger tint. */
+[data-theme='dark'],
+[data-theme='dark'] .accent-scope {
+  --accent-soft: color-mix(in oklab, var(--accent) 24%, var(--surface));
+  --accent-ink: color-mix(in oklab, var(--accent) 55%, white);
 }
 :root {
-  --good-soft: color-mix(in oklab, var(--good) 13%, var(--surface));
-  --bad-soft: color-mix(in oklab, var(--bad) 12%, var(--surface));
-  --warn-soft: color-mix(in oklab, var(--warn) 14%, var(--surface));
+  --good-soft: color-mix(in oklab, var(--good) 12%, var(--surface));
+  --bad-soft: color-mix(in oklab, var(--bad) 10%, var(--surface));
+  --warn-soft: color-mix(in oklab, var(--warn) 13%, var(--surface));
 }
 
 html,
@@ -68,6 +193,7 @@ body {
 
 body {
   -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
   min-height: 100dvh;
 }
 
@@ -82,5 +208,39 @@ button:not(:disabled),
 }
 
 dialog::backdrop {
-  background: rgb(0 0 0 / 0.45);
+  background: rgb(10 10 20 / 0.42);
+  backdrop-filter: blur(3px);
+}
+
+dialog[open] {
+  animation: sheet 0.4s var(--ease-out-expo);
+}
+
+/* Reading text in lessons: 18px, about 65 characters a line. Arabic reads smaller at the same size,
+   so it gets a Naskh face (better for running text), a larger size and more line height. */
+.lesson-text {
+  font-size: 1.125rem;
+  line-height: 1.65;
+  max-width: 65ch;
+  color: color-mix(in oklab, var(--ink) 90%, var(--muted));
+}
+.lesson-text:lang(ar) {
+  font-family: 'Noto Naskh Arabic', var(--font-sans);
+  font-size: 1.12em;
+  line-height: 1.85;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

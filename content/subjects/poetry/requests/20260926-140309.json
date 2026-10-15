@@ -1,0 +1,31 @@
+{
+  "status": "done",
+  "completedAt": "2026-09-26T17:05:10+03:00",
+  "result": {
+    "exams": ["2026-09-26-renaissance-to-enlightenment-review"]
+  },
+  "mode": "generate",
+  "material": [
+    "2026-09-26"
+  ],
+  "section": "Regular",
+  "exams": 1,
+  "questionsPerExam": 10,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "tf",
+    "fill",
+    "written"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "avoidExams": [
+    "2026-09-26-eighteenth-century-novel",
+    "2026-09-26-renaissance-puritan-age"
+  ],
+  "notes": "",
+  "createdAt": "2026-09-26T14:03:09.042Z"
+}

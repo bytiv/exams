@@ -1,13 +1,16 @@
 import { useState } from 'react'
-import { Link, NavLink, Outlet } from 'react-router'
-import { CloudUpload, Moon, Sun, Trash2, TriangleAlert } from 'lucide-react'
+import { Link, NavLink, Outlet, useLocation } from 'react-router'
+import { CloudUpload, Flame, GraduationCap, Moon, Sun, Trash2, TriangleAlert } from 'lucide-react'
 import { api, isLocal } from '../lib/api.ts'
 import { useCatalog } from '../lib/data.tsx'
+import { studyStats } from '../lib/progress.ts'
 import { useUi } from './overlays.tsx'
 import { Badge, Button, Spinner, cx } from './ui.tsx'
 
 export default function Layout() {
   const { catalog, error } = useCatalog()
+  useLocation() // re-render on navigation so the streak stays current
+  const { streak } = studyStats()
   const [theme, setTheme] = useState(() => (document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'))
 
   const toggleTheme = () => {
@@ -23,10 +26,12 @@ export default function Layout() {
 
   return (
     <div className="min-h-dvh">
-      <header className="sticky top-0 z-10 border-b border-line bg-bg/85 backdrop-blur">
-        <div className="mx-auto flex h-14 max-w-5xl items-center gap-3 px-4">
-          <Link to="/" className="flex items-center gap-2 font-semibold">
-            <span className="grid size-8 place-items-center rounded-lg bg-accent text-base text-white">📝</span>
+      <header className="sticky top-0 z-20 border-b border-line/60 bg-bg/80 backdrop-blur-xl">
+        <div className="mx-auto flex h-14 max-w-5xl items-center gap-2 px-4">
+          <Link to="/" className="flex items-center gap-2.5 font-bold tracking-tight">
+            <span className="grid size-8 place-items-center rounded-[10px] bg-linear-to-br from-[#7c7cf8] to-[#4f46e5] text-white shadow-[0_6px_16px_-6px_#4f46e5]">
+              <GraduationCap className="size-[18px]" />
+            </span>
             Exams
           </Link>
           {isLocal && (
@@ -34,24 +39,30 @@ export default function Layout() {
               Local
             </Badge>
           )}
-          <nav className="ms-auto flex items-center gap-1">
+          <nav className="ms-auto flex items-center gap-0.5">
+            {streak > 0 && (
+              <span
+                className="me-1 flex items-center gap-1 rounded-full bg-[color-mix(in_oklab,var(--flame)_12%,var(--surface))] px-2.5 py-1 text-sm font-bold tabular-nums text-flame"
+                title={`${streak}-day streak: you studied ${streak === 1 ? 'today' : `${streak} days in a row`}`}
+              >
+                <Flame className="size-4 fill-flame/25" /> {streak}
+              </span>
+            )}
             {isLocal && <PublishButton />}
             {isLocal && (
               <NavLink
                 to="/trash"
                 className={({ isActive }) =>
-                  cx(
-                    'flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-sm hover:bg-sunken',
-                    isActive ? 'text-ink' : 'text-muted',
-                  )
+                  cx('flex items-center gap-1.5 rounded-xl px-2.5 py-2 text-sm font-medium transition hover:bg-sunken', isActive ? 'text-ink' : 'text-muted')
                 }
+                aria-label="Trash"
               >
-                <Trash2 className="size-4" /> Trash
+                <Trash2 className="size-4" /> <span className="hidden sm:inline">Trash</span>
               </NavLink>
             )}
             <button
               onClick={toggleTheme}
-              className="rounded-lg p-2 text-muted hover:bg-sunken hover:text-ink"
+              className="rounded-xl p-2.5 text-muted transition hover:bg-sunken hover:text-ink active:scale-90"
               aria-label="Toggle dark mode"
             >
               {theme === 'dark' ? <Sun className="size-4" /> : <Moon className="size-4" />}
@@ -62,12 +73,12 @@ export default function Layout() {
 
       {error && (
         <div className="mx-auto mt-4 max-w-5xl px-4">
-          <div className="rounded-xl bg-bad-soft px-4 py-3 text-sm text-bad">Couldn't load exams: {error}</div>
+          <div className="rounded-2xl bg-bad-soft px-4 py-3 text-sm text-bad">Couldn't load exams: {error}</div>
         </div>
       )}
       {isLocal && !!catalog?.problems.length && (
         <div className="mx-auto mt-4 max-w-5xl px-4">
-          <details className="rounded-xl bg-warn-soft px-4 py-3 text-sm">
+          <details className="rounded-2xl bg-warn-soft px-4 py-3 text-sm">
             <summary className="flex cursor-pointer items-center gap-2 font-medium text-warn">
               <TriangleAlert className="size-4" />
               {catalog.problems.length} file(s) have errors and are hidden (publishing would fail)
@@ -81,7 +92,7 @@ export default function Layout() {
         </div>
       )}
 
-      <main className="mx-auto max-w-5xl px-4 py-6 sm:py-8">
+      <main className="mx-auto max-w-5xl px-4 pb-10 pt-5 sm:pt-8">
         <Outlet />
       </main>
     </div>
@@ -110,8 +121,8 @@ function PublishButton() {
     }
   }
   return (
-    <Button size="sm" variant="ghost" onClick={publish} disabled={busy} title="Publish the exams to GitHub Pages">
-      {busy ? <Spinner /> : <CloudUpload className="size-4" />} Publish
+    <Button size="sm" variant="ghost" onClick={publish} disabled={busy} title="Publish the exams to GitHub Pages" aria-label="Publish">
+      {busy ? <Spinner /> : <CloudUpload className="size-4" />} <span className="hidden sm:inline">Publish</span>
     </Button>
   )
 }

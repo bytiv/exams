@@ -1,12 +1,12 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useState, type CSSProperties } from 'react'
 import { Link } from 'react-router'
-import { ArrowRightLeft, Ellipsis, Flag, Pencil, Trash2 } from 'lucide-react'
+import { ArrowRightLeft, BookOpen, Check, Ellipsis, Flag, Headphones, Pencil, Play, Trash2 } from 'lucide-react'
 import { Menu, MenuItem, MenuLabel, useUi } from '../../components/overlays.tsx'
-import { Badge, Button, Empty } from '../../components/ui.tsx'
+import { Badge, Button, Empty, Ring, cx } from '../../components/ui.tsx'
 import { useDelete } from '../../components/useDelete.ts'
 import { api, isLocal } from '../../lib/api.ts'
 import { TYPE_LABELS, formatDate } from '../../lib/format.ts'
-import { examStatus, type ExamStatus } from '../../lib/progress.ts'
+import { examStatus, loadLesson, type ExamStatus } from '../../lib/progress.ts'
 import type { ExamSummary, SubjectSummary } from '../../lib/schema.ts'
 
 type Sort = 'newest' | 'oldest' | 'name' | 'score' | 'untaken'
@@ -55,10 +55,12 @@ export default function ExamsTab({ subject, onNewExam }: { subject: SubjectSumma
     const s = statuses[e.id]
     return s.state === 'done' ? s.best : -1
   }
+  // The parts of a lesson series keep their reading order whatever the date sort says.
+  const series = (a: ExamSummary, b: ExamSummary) => (a.request && a.request === b.request ? (a.lesson?.part ?? 0) - (b.lesson?.part ?? 0) : 0)
   const sorted = [...subject.exams].sort((a, b) => {
     switch (sort) {
       case 'oldest':
-        return a.createdAt.localeCompare(b.createdAt)
+        return series(a, b) || a.createdAt.localeCompare(b.createdAt)
       case 'name':
         return a.title.localeCompare(b.title)
       case 'score':
@@ -66,7 +68,7 @@ export default function ExamsTab({ subject, onNewExam }: { subject: SubjectSumma
       case 'untaken':
         return Number(statuses[a.id].state === 'done') - Number(statuses[b.id].state === 'done') || b.createdAt.localeCompare(a.createdAt)
       default:
-        return b.createdAt.localeCompare(a.createdAt)
+        return series(a, b) || b.createdAt.localeCompare(a.createdAt)
     }
   })
 
@@ -85,10 +87,10 @@ export default function ExamsTab({ subject, onNewExam }: { subject: SubjectSumma
               <button
                 key={s}
                 onClick={() => setSection(s)}
-                className={
-                  'rounded-full px-3 py-1.5 text-sm font-medium transition ' +
-                  (section === s ? 'bg-accent text-white' : 'bg-sunken text-muted hover:text-ink')
-                }
+                className={cx(
+                  'rounded-full px-3.5 py-1.5 text-sm font-medium transition active:scale-95',
+                  section === s ? 'bg-ink text-bg' : 'bg-surface text-muted shadow-soft hover:text-ink',
+                )}
               >
                 {s === 'all' ? 'All' : s} <span className="opacity-70">{count}</span>
               </button>
@@ -106,7 +108,7 @@ export default function ExamsTab({ subject, onNewExam }: { subject: SubjectSumma
               // ignore
             }
           }}
-          className="rounded-xl border border-line bg-surface px-3 py-2 text-sm"
+          className="rounded-2xl border border-line bg-surface px-3.5 py-2 text-sm font-medium shadow-soft"
           aria-label="Sort exams"
         >
           {SORTS.map((s) => (
@@ -124,9 +126,9 @@ export default function ExamsTab({ subject, onNewExam }: { subject: SubjectSumma
           <h2 className="text-xs font-semibold uppercase tracking-wider text-muted">
             {g.name} · {g.exams.length}
           </h2>
-          <div className="space-y-2">
-            {g.exams.map((e) => (
-              <ExamRow key={e.id} subject={subject} exam={e} status={statuses[e.id]} />
+          <div className="space-y-2.5">
+            {g.exams.map((e, i) => (
+              <ExamRow key={e.id} subject={subject} exam={e} status={statuses[e.id]} index={i} />
             ))}
           </div>
         </section>
@@ -135,24 +137,40 @@ export default function ExamsTab({ subject, onNewExam }: { subject: SubjectSumma
   )
 }
 
-function ExamRow({ subject, exam, status }: { subject: SubjectSummary; exam: ExamSummary; status: ExamStatus }) {
+function ExamRow({ subject, exam, status, index }: { subject: SubjectSummary; exam: ExamSummary; status: ExamStatus; index: number }) {
   const { prompt, toast } = useUi()
   const remove = useDelete()
   const fail = (e: Error) => toast(e.message, { tone: 'error' })
   const extraTypes = exam.types.filter((t) => t !== 'mcq')
+  const lessonDone = !!exam.lesson && !!loadLesson(subject.slug, exam.id)?.doneAt
 
   return (
-    <div className="flex items-center gap-2 rounded-2xl border border-line bg-surface pe-2 transition hover:border-accent/40 hover:shadow-md">
-      <Link to={`/s/${subject.slug}/${exam.id}`} className="flex min-w-0 flex-1 items-center gap-4 p-4">
-        <div className="grid size-11 shrink-0 place-items-center rounded-xl bg-sunken text-xl">{exam.icon ?? '📝'}</div>
+    <div
+      className="group flex animate-rise items-center gap-2 rounded-3xl border border-line bg-surface pe-2 shadow-soft transition duration-300 ease-out-expo hover:-translate-y-0.5 hover:border-accent/40 hover:shadow-lift"
+      style={{ animationDelay: `${Math.min(index, 12) * 35}ms` } as CSSProperties}
+    >
+      <Link to={`/s/${subject.slug}/${exam.id}`} className="flex min-w-0 flex-1 items-center gap-3.5 p-3.5 active:scale-[0.99] sm:gap-4 sm:p-4">
+        <div className="grid size-12 shrink-0 place-items-center rounded-2xl bg-accent-soft text-[1.4rem] transition duration-300 ease-spring group-hover:scale-110">
+          {exam.icon ?? '📝'}
+        </div>
         <div className="min-w-0 flex-1">
-          <div dir="auto" className="truncate text-left font-medium">
+          <div dir="auto" className="truncate text-left font-semibold">
             {exam.title}
           </div>
           <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted">
-            <span>{exam.questionCount} questions</span>
-            <span>·</span>
+            <span className="inline-flex items-center gap-1">
+              {exam.questionCount} questions
+              {!!exam.audio?.questions && <Headphones className="size-3" aria-label="read aloud" />}
+            </span>
+            <span aria-hidden>·</span>
             <span title={new Date(exam.createdAt).toLocaleString()}>{formatDate(exam.createdAt)}</span>
+            {exam.lesson && (
+              <Badge tone={lessonDone ? 'good' : 'accent'}>
+                {lessonDone ? <Check className="size-3" strokeWidth={3} /> : <BookOpen className="size-3" />}
+                Lesson{exam.lesson.part && exam.lesson.parts ? ` · Part ${exam.lesson.part}/${exam.lesson.parts}` : ''}
+                {!!exam.audio?.lesson && <Headphones className="size-3" aria-label="with audio" />}
+              </Badge>
+            )}
             {exam.kind === 'copied' && <Badge>Copied exam</Badge>}
             {extraTypes.map((t) => (
               <Badge key={t}>{TYPE_LABELS[t]}</Badge>
@@ -189,12 +207,7 @@ function ExamRow({ subject, exam, status }: { subject: SubjectSummary; exam: Exa
           >
             <Pencil className="size-4" /> Rename
           </MenuItem>
-          <MenuItem
-            danger
-            onClick={() =>
-              remove({ title: `Delete “${exam.title}”?`, run: () => api.deleteExam(subject.slug, exam.id) })
-            }
-          >
+          <MenuItem danger onClick={() => remove({ title: `Delete “${exam.title}”?`, run: () => api.deleteExam(subject.slug, exam.id) })}>
             <Trash2 className="size-4" /> Delete
           </MenuItem>
         </Menu>
@@ -204,13 +217,26 @@ function ExamRow({ subject, exam, status }: { subject: SubjectSummary; exam: Exa
 }
 
 function StatusBadge({ status }: { status: ExamStatus }) {
-  if (status.state === 'new') return <Badge>New</Badge>
+  if (status.state === 'new')
+    return (
+      <span className="grid size-11 shrink-0 place-items-center rounded-full bg-accent text-white shadow-glow transition group-hover:scale-110" title="Not taken yet">
+        <Play className="ms-0.5 size-4 fill-current" />
+      </span>
+    )
   if (status.state === 'progress')
     return (
-      <Badge tone="accent">
-        In progress · {status.answered}/{status.total}
-      </Badge>
+      <Ring value={(status.answered / status.total) * 100} size={44} stroke={4.5} color="var(--accent)">
+        <span className="text-[10px] font-bold tabular-nums text-accent-ink">
+          {status.answered}/{status.total}
+        </span>
+      </Ring>
     )
-  const tone = status.best >= 80 ? 'good' : status.best >= 60 ? 'warn' : 'bad'
-  return <Badge tone={tone}>Best {status.best}%</Badge>
+  const color = status.best >= 80 ? 'var(--good)' : status.best >= 60 ? 'var(--warn)' : 'var(--bad)'
+  return (
+    <Ring value={status.best} size={44} stroke={4.5} color={color}>
+      <span className="text-[11px] font-bold tabular-nums" style={{ color }} title={`Best ${status.best}% · last ${status.last}% · ${status.attempts} attempt(s)`}>
+        {status.best}%
+      </span>
+    </Ring>
+  )
 }

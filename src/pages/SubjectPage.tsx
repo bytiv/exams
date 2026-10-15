@@ -2,7 +2,7 @@ import { useState, type CSSProperties } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router'
 import { ArrowLeft, Plus, Settings2, Sparkles, Trash2, X } from 'lucide-react'
 import { Dialog, useUi } from '../components/overlays.tsx'
-import { Button, Empty, Field, Segmented, Spinner, cx, inputClass } from '../components/ui.tsx'
+import { Button, Empty, Field, Segmented, Spinner, inputClass } from '../components/ui.tsx'
 import { useDelete } from '../components/useDelete.ts'
 import { api, isLocal } from '../lib/api.ts'
 import { useCatalog } from '../lib/data.tsx'
@@ -38,54 +38,57 @@ export default function SubjectPage() {
       </Empty>
     )
 
-  const tab = isLocal ? (params.get('tab') ?? 'exams') : 'exams'
+  const tab = (isLocal ? (params.get('tab') ?? 'exams') : 'exams') as (typeof TABS)[number]['id']
+
+  const accent = accentOf(subject.color)
+  const lessons = subject.exams.filter((e) => e.lesson).length
 
   return (
-    <div className="accent-scope space-y-6" style={{ '--accent': accentOf(subject.color) } as CSSProperties}>
-      <Link to="/" className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-ink">
+    <div className="accent-scope space-y-6" style={{ '--accent': accent } as CSSProperties}>
+      <Link to="/" className="inline-flex items-center gap-1.5 rounded-full py-1 pe-3 text-sm font-medium text-muted transition hover:text-ink">
         <ArrowLeft className="size-4" /> Subjects
       </Link>
 
-      <div className="flex items-center gap-4">
-        <div className="grid size-14 shrink-0 place-items-center rounded-2xl bg-accent-soft text-3xl">{subject.icon ?? '📘'}</div>
-        <div className="min-w-0 flex-1">
-          <h1 dir="auto" className="truncate text-left text-2xl font-bold tracking-tight">
-            {subject.name}
-          </h1>
-          <p className="text-sm text-muted">
-            {subject.exams.length} exam{subject.exams.length === 1 ? '' : 's'}
-            {isLocal && <> · content/subjects/{subject.slug}</>}
-          </p>
+      <div className="relative animate-rise overflow-hidden rounded-[28px] border border-line bg-surface p-5 shadow-soft sm:p-7">
+        <span aria-hidden className="absolute -end-16 -top-24 size-64 rounded-full opacity-60 blur-2xl" style={{ background: `color-mix(in oklab, ${accent} 28%, transparent)` }} />
+        <div className="relative flex flex-wrap items-center gap-4">
+          <div
+            className="grid size-16 shrink-0 animate-pop place-items-center rounded-[20px] text-[2.1rem] shadow-[inset_0_1px_0_rgb(255_255_255/0.35)]"
+            style={{ background: `linear-gradient(140deg, color-mix(in oklab, ${accent} 55%, white), ${accent})` }}
+          >
+            {subject.icon ?? '📘'}
+          </div>
+          <div className="min-w-0 flex-1">
+            <h1 dir="auto" className="truncate text-left text-[1.7rem] font-bold leading-tight tracking-tight">
+              {subject.name}
+            </h1>
+            <p className="text-sm text-muted">
+              {subject.exams.length} exam{subject.exams.length === 1 ? '' : 's'}
+              {lessons > 0 && <> · {lessons} with lessons</>}
+              {isLocal && <span className="hidden sm:inline"> · content/subjects/{subject.slug}</span>}
+            </p>
+          </div>
+          {isLocal && (
+            <div className="flex w-full items-center gap-2 sm:w-auto">
+              <Button variant="secondary" size="icon" onClick={() => setEditing(true)} aria-label="Subject settings">
+                <Settings2 className="size-4" />
+              </Button>
+              <Button variant="primary" className="flex-1 sm:flex-none" onClick={() => setCreating(true)}>
+                <Sparkles className="size-4" /> New exam
+              </Button>
+            </div>
+          )}
         </div>
-        {isLocal && (
-          <>
-            <Button variant="ghost" onClick={() => setEditing(true)} aria-label="Subject settings">
-              <Settings2 className="size-4" />
-            </Button>
-            <Button variant="primary" onClick={() => setCreating(true)}>
-              <Sparkles className="size-4" /> New exam
-            </Button>
-          </>
-        )}
       </div>
 
       {isLocal && <GenerationStatus subject={subject} refreshKey={refreshKey} />}
 
       {isLocal && (
-        <div className="flex gap-1 border-b border-line">
-          {TABS.map((t) => (
-            <button
-              key={t.id}
-              onClick={() => setParams(t.id === 'exams' ? {} : { tab: t.id })}
-              className={cx(
-                '-mb-px border-b-2 px-4 py-2.5 text-sm font-medium transition',
-                tab === t.id ? 'border-accent text-ink' : 'border-transparent text-muted hover:text-ink',
-              )}
-            >
-              {t.label}
-            </button>
-          ))}
-        </div>
+        <Segmented
+          value={tab}
+          onChange={(v) => setParams(v === 'exams' ? {} : { tab: v })}
+          options={TABS.map((t) => ({ value: t.id, label: t.label }))}
+        />
       )}
 
       {tab === 'exams' && <ExamsTab subject={subject} onNewExam={() => setCreating(true)} />}

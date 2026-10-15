@@ -6,6 +6,7 @@ import { z } from 'zod'
 export const LANGS = ['ar', 'en'] as const
 export const DIFFICULTIES = ['easy', 'medium', 'hard'] as const
 export const QUESTION_TYPES = ['mcq', 'tf', 'fill', 'written'] as const
+export const LESSON_LENGTHS = ['brief', 'medium', 'detailed'] as const
 
 const text = z.string().trim().min(1)
 const isoDate = z.string().refine((s) => !Number.isNaN(Date.parse(s)), 'must be an ISO date')
@@ -22,6 +23,11 @@ const questionBase = {
   answerBy: z.literal('claude').optional(),
   /** Set from the app when a question looks wrong; the next generation run fixes it. */
   flag: z.object({ reason: z.string(), at: z.string() }).optional(),
+  /**
+   * What the voice reads instead of the question (and options): for Arabic, the same text with full tashkeel.
+   * Never shown (only through "View tashkeel" locally).
+   */
+  spoken: z.object({ question: text, options: z.array(text).optional() }).optional(),
 }
 
 export const McqSchema = z.object({
@@ -53,6 +59,49 @@ export const WrittenSchema = z.object({
 
 export const QuestionSchema = z.discriminatedUnion('type', [McqSchema, TfSchema, FillSchema, WrittenSchema])
 
+/** A quick check on a lesson page: answered right there, never scored. */
+export const LessonCheckSchema = z.discriminatedUnion('type', [McqSchema.omit({ id: true }), TfSchema.omit({ id: true })])
+
+export const LessonPageSchema = z.object({
+  title: text,
+  /** Markdown: paragraphs, ### subheadings, - and 1. lists, | tables |, > quotes, **bold**, *italic*. */
+  body: text,
+  check: LessonCheckSchema.optional(),
+  /**
+   * What the voice reads instead of title/body: for Arabic, the same text with full tashkeel on every word.
+   * Same sentences in the same order, so highlighting matches. Never shown (only through "View tashkeel" locally).
+   */
+  spoken: z.object({ title: text, body: text }).optional(),
+})
+
+/** One recording made by server/audio.ts (a lesson page, a quick check or a question): the MP3, and where each segment starts and ends, in seconds. */
+export const AudioClipSchema = z.object({
+  file: text,
+  voice: text,
+  speaker: z.string().nullable().optional(),
+  duration: z.number(),
+  starts: z.array(z.number()),
+  /** End of the speech in each segment (before the pause). Older lesson pages don't have it. */
+  ends: z.array(z.number()).optional(),
+  /** speechHash of the text it was made from; audio for an older version of the text isn't used. */
+  hash: text,
+  createdAt: isoDate,
+})
+
+/** content/subjects/<s>/audio/<exam>/audio.json: lesson pages and quick checks by page (null = none), questions by id. */
+export const ExamAudioSchema = z.object({
+  pages: z.array(AudioClipSchema.nullable()).default([]),
+  checks: z.array(AudioClipSchema.nullable()).optional(),
+  questions: z.record(z.string(), AudioClipSchema).optional(),
+})
+
+/** Read before the exam. Lessons from one request with several exams form a series: part `part` of `parts`. */
+export const LessonSchema = z.object({
+  part: z.number().int().min(1).optional(),
+  parts: z.number().int().min(2).optional(),
+  pages: z.array(LessonPageSchema).min(1),
+})
+
 export const ExamSchema = z.object({
   title: text,
   icon: z.string().optional(),
@@ -63,7 +112,10 @@ export const ExamSchema = z.object({
   kind: z.enum(['generated', 'copied', 'imported']).optional(),
   request: z.string().optional(),
   description: z.string().optional(),
+  lesson: LessonSchema.optional(),
   questions: z.array(QuestionSchema).min(1),
+  /** Attached by the server from the audio folder (never written in exam files). */
+  audio: ExamAudioSchema.optional(),
 })
 
 export const SubjectSchema = z.object({
@@ -88,6 +140,8 @@ export const RequestSchema = z.object({
   types: z.array(z.enum(QUESTION_TYPES)).min(1),
   scope: z.enum(['split', 'full']),
   copyFormat: z.enum(['original', 'mcq']),
+  /** Write a lesson with each exam, at this length. Missing = no lesson. */
+  lesson: z.enum(LESSON_LENGTHS).optional(),
   /** Ids of existing exams whose questions must not be repeated. Missing = every exam in the subject. */
   avoidExams: z.array(z.string()).optional(),
   notes: z.string(),
@@ -103,6 +157,14 @@ export type Tf = z.infer<typeof TfSchema>
 export type Fill = z.infer<typeof FillSchema>
 export type Written = z.infer<typeof WrittenSchema>
 export type Question = z.infer<typeof QuestionSchema>
+export type LessonCheck = z.infer<typeof LessonCheckSchema>
+export type LessonPage = z.infer<typeof LessonPageSchema>
+export type Lesson = z.infer<typeof LessonSchema>
+export type LessonLength = (typeof LESSON_LENGTHS)[number]
+export type AudioClip = z.infer<typeof AudioClipSchema>
+export type ExamAudio = z.infer<typeof ExamAudioSchema>
+/** A voice on the local voice server (GET /api/voices there). */
+export type Voice = { id: string; language: string; label: string; speakers: string[] }
 export type Exam = z.infer<typeof ExamSchema>
 export type Subject = z.infer<typeof SubjectSchema>
 export type ExamRequest = z.infer<typeof RequestSchema>
@@ -120,6 +182,9 @@ export type ExamSummary = {
   types: QuestionType[]
   flagged: number
   request?: string
+  lesson?: { pages: number; part?: number; parts?: number }
+  /** How many lesson pages and questions can be listened to (none in the published page until audio is hosted). */
+  audio?: { lesson: number; questions: number }
 }
 
 export type SubjectSummary = Subject & { slug: string; exams: ExamSummary[] }

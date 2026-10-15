@@ -6,6 +6,68 @@
   "createdAt": "2026-09-26T13:05:53+03:00",
   "kind": "generated",
   "request": "20260926-100229",
+  "lesson": {
+    "part": 1,
+    "parts": 2,
+    "pages": [
+      {
+        "title": "The English Renaissance",
+        "body": "The 16th century brought the **Renaissance**, the English Reformation and the reign of **Queen Elizabeth I**. It is called the **Elizabethan era** or the **English Renaissance**: a golden age for English poetry.\n\n- **Renaissance** means **rebirth**. It began in **Italy in the 14th century** and renewed interest in classical learning, art and literature.\n- English poets set out to emulate **ancient Greek and Roman** writers, so they adopted classical genres such as the **sonnet** and the **epic**, and used **mythology** and **allegory**.\n- **Humanism**, the spirit of the Renaissance, emphasized **the value and potential of human beings**, and it shaped the poetry too.",
+        "check": {
+          "type": "tf",
+          "question": "The Renaissance began in England in the 16th century.",
+          "answer": false,
+          "explanation": "It began in Italy in the 14th century; its influence reached English poetry in the 16th."
+        }
+      },
+      {
+        "title": "Three Elizabethan poets",
+        "body": "| Poet | Known for |\n|---|---|\n| **William Shakespeare** | **154 sonnets** on love, beauty, time and mortality |\n| **Edmund Spenser** | *The Faerie Queene*, an **allegorical epic** celebrating Queen Elizabeth I and the virtues of chivalry |\n| **Sir Philip Sidney** | *Astrophel and Stella*, a **sonnet sequence** that charts the course of **unrequited love** |\n\n**Love** was the central theme: romantic, platonic and unrequited love, its joys and sorrows, the pain of separation and its power to transform.\n\nPoets also wrote about **fate, fortune and the human condition**: how short life is, the certainty of death, and the search for meaning in an uncertain world.",
+        "check": {
+          "type": "mcq",
+          "question": "What kind of work is Spenser’s “The Faerie Queene”?",
+          "options": [
+            "An allegorical epic poem",
+            "A sonnet sequence on love",
+            "A satire of court life",
+            "A verse biography of a queen"
+          ],
+          "correctAnswer": 0,
+          "explanation": "It is an allegorical epic that celebrates Queen Elizabeth I and chivalry. The sonnet sequence is Sidney’s “Astrophel and Stella”."
+        }
+      },
+      {
+        "title": "The 17th century: a modern spirit",
+        "body": "17th-century literature has two parts:\n\n1. **The Puritan age**, or **age of Milton** (up to 1660), divided into the **Jacobean** period (after **James I**, 1603–1625) and the **Caroline** period (after **Charles I**, 1625–1649)\n2. **The Restoration period**, or **age of Dryden** (1660–1700)\n\nThe Renaissance spirit declined. Writers imitated the Elizabethan masters or followed new paths, and no one matched Shakespeare, Spenser or Sidney.\n\nThe break with the medieval past was now **completed**, and the **modern spirit** was born: **observation**, attention to **detail**, and **systematic analysis** of facts, feelings and ideas. It was the **spirit of science**, popularized by **Newton, Bacon and Descartes**.\n\nIn the 16th century England **expanded** in all directions; in the 17th, people **took stock** of what had been gained and analyzed, classified and systematized it."
+      },
+      {
+        "title": "New kinds of writing",
+        "body": "The spirit of science created **criticism**, which in England is a creation of the 17th century. Writers began using English to store and convey **facts**.\n\n- **Biography** became popular. It was unknown in the 16th century, which is why we know so little about **Shakespeare’s** life. Now **Fuller** and **Aubrey** recorded the smallest facts about great men.\n- **Autobiography** followed, then **diaries** and **journals**, such as **Pepys’s** diary and **Fox’s** journal.\n- The **character**: a short descriptive essay on a contemporary type, such as a tobacco seller or an old shoemaker.\n- **Drama** portrayed the follies of fashionable society, and **satire** ridiculed **actual men** from opposing political and religious groups, not the common faults of people.\n\nReaders became critical too: they demanded facts so they could judge and take sides.",
+        "check": {
+          "type": "mcq",
+          "question": "In 17th-century writing, what was a “character”?",
+          "options": [
+            "A short descriptive essay on a contemporary type",
+            "A diary kept by a famous public figure",
+            "A comedy mocking fashionable society",
+            "A long poem praising a great statesman"
+          ],
+          "correctAnswer": 0,
+          "explanation": "A character described a type of person of the day, like a tobacco seller or an old shoemaker."
+        }
+      },
+      {
+        "title": "The Puritan age and Milton",
+        "body": "Up to 1660 the century was dominated by **Puritanism**: the **Puritan age**, or **age of Milton**, its noblest representative.\n\n- A **second and greater Renaissance**: the Renaissance had awakened the intellect, but its culture was mostly **sensuous and pagan**; Puritanism added a **rebirth of man’s moral nature**.\n- **Two objects**: **personal righteousness** and **civil and religious liberty**, making men honest and free.\n- *Puritan* first meant those who wanted changes in worship in Elizabeth’s reformed church. Opposed by **Charles I** and Bishop **Laud**, it grew into a national movement against the king’s tyranny.\n- After Charles I was beheaded in **1649**, the **Commonwealth** under **Cromwell** passed severe laws, banned simple amusements and imposed an austere life.\n- Restoration writers mocked the Puritans as gloomy, narrow-minded dogmatists, but they were **champions of liberty** and toleration.\n\nIts literature had **no fixed standards**: imitation of older poets and the exaggeration of the **metaphysical poets** replaced the dignified, imaginative work of the Elizabethans. Its one great master was **John Milton**.",
+        "check": {
+          "type": "tf",
+          "question": "The Puritans formed a separate religious sect.",
+          "answer": false,
+          "explanation": "They were deeply religious, but the lecture stresses that they did not form a separate sect."
+        }
+      }
+    ]
+  },
   "questions": [
     {
       "id": "q1",

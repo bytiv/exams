@@ -1,6 +1,6 @@
 // Dialogs (confirm / prompt), toasts, and a small dropdown menu.
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
-import { X } from 'lucide-react'
+import { CircleAlert, CircleCheck, X } from 'lucide-react'
 import { Button, cx, inputClass } from './ui.tsx'
 
 type ConfirmOptions = { title: string; message?: ReactNode; confirmLabel?: string; danger?: boolean }
@@ -54,15 +54,16 @@ export function UiProvider({ children }: { children: ReactNode }) {
     <UiContext.Provider value={{ confirm, prompt, toast }}>
       {children}
       {pending && <PendingDialog pending={pending} onClose={close} />}
-      <div className="pointer-events-none fixed inset-x-0 bottom-4 z-50 flex flex-col items-center gap-2 px-4">
+      <div className="pointer-events-none fixed inset-x-0 bottom-[max(1rem,env(safe-area-inset-bottom))] z-50 flex flex-col items-center gap-2 px-4">
         {toasts.map((t) => (
           <div
             key={t.id}
             className={cx(
-              'pointer-events-auto flex max-w-md items-center gap-3 rounded-xl px-4 py-2.5 text-sm shadow-lg',
+              'pointer-events-auto flex max-w-md animate-sheet items-center gap-2.5 rounded-2xl px-4 py-3 text-sm font-medium shadow-lift',
               t.tone === 'error' ? 'bg-bad text-white' : 'bg-ink text-bg',
             )}
           >
+            {t.tone === 'error' ? <CircleAlert className="size-4 shrink-0" /> : <CircleCheck className="size-4 shrink-0 text-good" />}
             <span>{t.message}</span>
             {t.action && (
               <button
@@ -164,18 +165,20 @@ export function Dialog({
         onClose()
       }}
       onClick={(e) => e.target === ref.current && onClose()}
+      // On a phone the dialog is a sheet that rises from the bottom; on wider screens it's a centered card.
       className={cx(
-        'm-auto w-[calc(100%-2rem)] rounded-2xl border border-line bg-surface p-0 text-ink shadow-2xl',
-        wide ? 'max-w-2xl' : 'max-w-md',
+        'w-full max-w-none rounded-t-[28px] border border-line bg-surface p-0 text-ink shadow-lift max-sm:mb-0 max-sm:mt-auto sm:m-auto sm:w-[calc(100%-2rem)] sm:rounded-[28px]',
+        wide ? 'sm:max-w-2xl' : 'sm:max-w-md',
       )}
     >
-      <div className="flex items-center justify-between border-b border-line px-5 py-3.5">
-        <h2 className="font-semibold">{title}</h2>
-        <button onClick={onClose} className="rounded-lg p-1 text-muted hover:bg-sunken hover:text-ink" aria-label="Close">
+      <div className="mx-auto mt-2.5 h-1.5 w-10 rounded-full bg-line sm:hidden" aria-hidden />
+      <div className="flex items-center justify-between px-5 pb-2 pt-3 sm:pt-5">
+        <h2 className="text-lg font-bold tracking-tight">{title}</h2>
+        <button onClick={onClose} className="rounded-full bg-sunken p-1.5 text-muted transition hover:text-ink active:scale-90" aria-label="Close">
           <X className="size-4" />
         </button>
       </div>
-      <div className="max-h-[75dvh] overflow-y-auto p-5">{children}</div>
+      <div className="max-h-[80dvh] overflow-y-auto px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-2">{children}</div>
     </dialog>
   )
 }
@@ -202,14 +205,14 @@ export function Menu({ trigger, children }: { trigger: ReactNode; children: Reac
           e.stopPropagation()
           setOpen((o) => !o)
         }}
-        className="rounded-lg p-1.5 text-muted hover:bg-sunken hover:text-ink"
+        className="rounded-full p-2 text-muted transition hover:bg-sunken hover:text-ink active:scale-90"
         aria-label="Actions"
       >
         {trigger}
       </button>
       {open && (
         <div
-          className="absolute end-0 top-full z-20 mt-1 min-w-48 rounded-xl border border-line bg-surface p-1 shadow-xl"
+          className="absolute end-0 top-full z-30 mt-1.5 min-w-52 origin-top-right animate-[menu_0.22s_var(--ease-out-expo)] rounded-2xl border border-line bg-surface p-1.5 shadow-lift"
           onClick={(e) => {
             e.stopPropagation()
             setOpen(false)
@@ -227,7 +230,7 @@ export function MenuItem({ onClick, children, danger }: { onClick: () => void; c
     <button
       onClick={onClick}
       className={cx(
-        'flex w-full items-center gap-2 rounded-lg px-3 py-2 text-start text-sm hover:bg-sunken',
+        'flex w-full items-center gap-2.5 rounded-xl px-3 py-2.5 text-start text-sm font-medium transition hover:bg-sunken',
         danger && 'text-bad',
       )}
     >

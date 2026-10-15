@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { useUi } from '../../components/overlays.tsx'
-import { Button, Card, Spinner } from '../../components/ui.tsx'
+import { Button, Card, Spinner, cx } from '../../components/ui.tsx'
 import { api, type GenerateStatus, type RequestItem } from '../../lib/api.ts'
 import { useCatalog } from '../../lib/data.tsx'
 import type { SubjectSummary } from '../../lib/schema.ts'
@@ -43,12 +43,12 @@ export default function GenerationStatus({ subject, refreshKey }: { subject: Sub
   if (!running && !pending.length && !failed.length && !crashed) return null
 
   return (
-    <Card className="space-y-3 p-4">
+    <Card className={cx('animate-rise space-y-3 p-4 sm:p-5', running && 'border-accent/40 bg-[linear-gradient(110deg,var(--surface)_40%,var(--accent-soft)_50%,var(--surface)_60%)] bg-[length:250%_100%] animate-[sweep_2.4s_linear_infinite]')}>
       {running ? (
         <Row
           title={
             <span className="flex items-center gap-2">
-              <Spinner className="text-accent" /> Generating exams…
+              <Spinner className="text-accent" /> Claude is writing your exams…
             </span>
           }
           subtitle={lastLine}
@@ -96,7 +96,7 @@ export default function GenerationStatus({ subject, refreshKey }: { subject: Sub
       ))}
 
       {details && !!status?.log.length && (
-        <pre dir="auto" className="max-h-72 overflow-y-auto whitespace-pre-wrap rounded-xl bg-[#0d1017] p-4 font-mono text-xs leading-relaxed text-[#c9d1e0]">
+        <pre dir="auto" className="max-h-72 overflow-y-auto whitespace-pre-wrap rounded-2xl bg-[#0d1017] p-4 font-mono text-xs leading-relaxed text-[#c9d1e0]">
           {status.log.join('\n')}
         </pre>
       )}

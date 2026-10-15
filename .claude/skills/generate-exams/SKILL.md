@@ -40,7 +40,8 @@ Some files are the professor's exercise sheets or past exams. They show what kin
    - Repeats: run `node scripts/existing-questions.mjs <subject> <requestId>`. It prints the questions of the exams the user chose not to repeat (`avoidExams`). Don't ask any of them again, even reworded. Testing the same idea from a clearly different angle is fine.
 3. Difficulty: `easy`, `medium` or `hard` means every question is that level. `mixed` means a random mix of all three, roughly a third each, varied between exams.
 4. Types: use only those in `types`. When several are allowed, make most questions multiple choice unless the notes say otherwise.
-5. Write one file per exam (see format.md): exactly `questionsPerExam` questions each, in `language`, with explanations in `explanationLanguage` (`same` means the exam's language). Follow rules.md and the request's `notes`.
+5. Write one file per exam (see format.md): exactly `questionsPerExam` questions each, in `language`, with explanations in `explanationLanguage` (`same` means the exam's language). Follow rules.md and the request's `notes`. Arabic questions also get their fully vowelled `spoken` copy.
+6. Lesson: if the request has `lesson`, add one to each exam after writing its questions (see "Lessons" in rules.md). Check that every question can be answered from the lesson. For Arabic lessons, give every page its fully vowelled `spoken` copy. With several exams, write the lessons in order as one series, so later parts build on earlier ones instead of repeating them.
 
 ## 3b. Copy mode (`"mode": "copy"`)
 
@@ -64,4 +65,4 @@ Rewrite each flagged question to fix what its `flag.reason` says. Keep its `id`,
 
 - Update each request you handled: `"status": "done"`, `"completedAt"`, and `"result": { "exams": [<exam ids>], "notes": "<anything the user should know>" }`. Omit `notes` when there's nothing to say. If a request can't be done, set `"status": "failed"` and give the reason in `result.notes`.
 - Get timestamps with `date -Iseconds` and dates with `date +%F`.
-- Reply with a short summary: each exam's title and question count, plus anything you skipped.
+- Reply with a short summary: each exam's title and question count (and lesson pages, if any), plus anything you skipped.

@@ -4,8 +4,9 @@ import fs from 'node:fs'
 import type { IncomingMessage, ServerResponse } from 'node:http'
 import path from 'node:path'
 import { pipeline } from 'node:stream/promises'
-import { RequestSchema, SubjectSchema } from '../src/lib/schema.ts'
+import { ExamSchema, RequestSchema, SubjectSchema } from '../src/lib/schema.ts'
 import type { ExamRequest, Subject } from '../src/lib/schema.ts'
+import { makeAudio, voices, type AudioTarget } from './audio.ts'
 import { generateStatus, startGenerate, stopGenerate } from './generate.ts'
 import { HttpError, P, listDirs, listFiles, readJson, safeName, seg, slugify, today, uniquePath, writeJson } from './paths.ts'
 import { listTrash, moveToTrash, purgeFromTrash, restoreFromTrash } from './trash.ts'
@@ -264,6 +265,26 @@ route('POST', '/api/subjects/:s/exams/:id/flag', async ({ params, body }) => {
   writeJson(file, exam)
 })
 
+// ── Lesson audio (read by the local voice server) ───────────────────────────
+
+route('GET', '/api/tts/voices', () => voices())
+
+/** Records one piece of an exam's audio; the app calls it piece by piece to show progress. */
+async function recordPiece(params: Record<string, string>, body: () => Promise<any>, target: AudioTarget) {
+  const exam = ExamSchema.parse(readJson(examFile(params.s, params.id)))
+  const { voice, speaker } = await body()
+  if (typeof voice !== 'string' || !voice) throw new HttpError(400, 'Pick a voice')
+  return { audio: await makeAudio(seg(params.s), seg(params.id), exam, target, voice, typeof speaker === 'string' && speaker ? speaker : null) }
+}
+const pageNumber = (v: string) => {
+  const n = Number(v)
+  if (!Number.isInteger(n) || n < 0) throw new HttpError(400, 'Bad page')
+  return n
+}
+route('POST', '/api/subjects/:s/exams/:id/audio/page/:page', ({ params, body }) => recordPiece(params, body, { kind: 'page', page: pageNumber(params.page) }))
+route('POST', '/api/subjects/:s/exams/:id/audio/check/:page', ({ params, body }) => recordPiece(params, body, { kind: 'check', page: pageNumber(params.page) }))
+route('POST', '/api/subjects/:s/exams/:id/audio/question/:qid', ({ params, body }) => recordPiece(params, body, { kind: 'question', id: params.qid }))
+
 // ── Trash ───────────────────────────────────────────────────────────────────
 
 route('GET', '/api/trash', () => listTrash())
@@ -294,8 +315,8 @@ route(
 
 route('GET', '/api/generate', () => generateStatus())
 route('POST', '/api/generate', async ({ body }) => {
-  const { target, effort } = await body()
-  startGenerate(typeof target === 'string' && /^[^\s/]+\/[^\s/]+$/.test(target) ? target : undefined, effort)
+  const { target, effort, model } = await body()
+  startGenerate(typeof target === 'string' && /^[^\s/]+\/[^\s/]+$/.test(target) ? target : undefined, effort, model)
   return generateStatus()
 })
 route('DELETE', '/api/generate', () => stopGenerate())

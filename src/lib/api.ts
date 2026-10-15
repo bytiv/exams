@@ -1,10 +1,32 @@
 // Client for the local API in server/api.ts. Only available under `npm run dev`.
-import type { ExamRequest, Lang, Subject } from './schema.ts'
+import type { ExamAudio, ExamRequest, Lang, Subject, Voice } from './schema.ts'
 
 /** Local-only UI (create, delete, generate, publish). Never in the published page, which carries its exams inline. */
 export const isLocal = import.meta.env.DEV && !document.getElementById('exams-data')
 
-/** Claude Code effort for generation runs (the model is always Opus). Remembered in this browser. */
+/** Claude Code model for generation runs. Remembered in this browser. */
+export const MODELS = [
+  { value: 'opus', label: 'Opus' },
+  { value: 'sonnet', label: 'Sonnet' },
+] as const
+export type Model = (typeof MODELS)[number]['value']
+export function getModel(): Model {
+  try {
+    const v = localStorage.getItem('exams:model')
+    return MODELS.some((m) => m.value === v) ? (v as Model) : 'opus'
+  } catch {
+    return 'opus'
+  }
+}
+export function saveModel(model: Model) {
+  try {
+    localStorage.setItem('exams:model', model)
+  } catch {
+    // ignore
+  }
+}
+
+/** Claude Code effort for generation runs (same levels for both models). Remembered in this browser. */
 export const EFFORTS = [
   { value: 'low', label: 'Low' },
   { value: 'medium', label: 'Medium' },
@@ -99,7 +121,13 @@ export const api = {
 
   publish: () => call<{ url?: string }>('POST', '/api/publish'),
 
+  voices: () => call<Voice[]>('GET', '/api/tts/voices'),
+  /** Records one lesson page, quick check (by page number) or question (by id); returns the exam's audio now. */
+  recordAudio: (s: string, id: string, kind: 'page' | 'check' | 'question', key: number | string, voice: string, speaker: string | null) =>
+    call<{ audio: ExamAudio | null }>('POST', `${subj(s)}/exams/${e(id)}/audio/${kind}/${e(String(key))}`, { voice, speaker }),
+
   generateStatus: () => call<GenerateStatus>('GET', '/api/generate'),
-  generate: (target?: string, effort: Effort = getEffort()) => call<GenerateStatus>('POST', '/api/generate', { target, effort }),
+  generate: (target?: string, effort: Effort = getEffort(), model: Model = getModel()) =>
+    call<GenerateStatus>('POST', '/api/generate', { target, effort, model }),
   stopGenerate: () => call('DELETE', '/api/generate'),
 }

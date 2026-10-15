@@ -1,10 +1,12 @@
 import { Fragment, useEffect, useState } from 'react'
-import { BookOpen, CircleCheck, CircleX, Info } from 'lucide-react'
-import { Badge, Button, cx, inputClass } from '../../components/ui.tsx'
+import { AudioLines, BookOpen, Check, CircleCheck, CircleX, Eye, Info, Volume2, X } from 'lucide-react'
+import { Badge, Button, Spinner, cx, inputClass } from '../../components/ui.tsx'
 import { BLANK } from '../../lib/checks.ts'
 import { gradeFill } from '../../lib/grading.ts'
+import { praiseFor } from '../../lib/praise.ts'
 import type { Attempt } from '../../lib/progress.ts'
-import type { Fill, Mcq, Question, Tf, Written } from '../../lib/schema.ts'
+import type { Fill, Lang, Mcq, Question, Tf, Written } from '../../lib/schema.ts'
+import { OPTION_KEYS } from '../../lib/speech.ts'
 
 type Props = {
   question: Question
@@ -13,9 +15,23 @@ type Props = {
   reviewing: boolean
   onAnswer: (a: Attempt) => void
   onOverride: () => void
+  /** The exam's language: Arabic options are keyed أ ب ج د. */
+  lang?: Lang
+  /** What the voice is reading now: 0 = the question, n = option n-1 (null = nothing). */
+  reading?: number | null
+  /** Reads the question aloud (only when it has audio). */
+  onRead?: () => void
+  /** Its audio is loading (a spinner shows on the read button). */
+  loading?: boolean
+  /** Local only: show the fully vowelled text the voice reads instead (Arabic). */
+  vowelled?: boolean
 }
 
-const LETTERS = 'ABCDEF'
+/** Text as shown, or its vowelled spoken copy when `vowelled` is on. */
+const shownText = (q: Question, vowelled?: boolean) => (vowelled && q.spoken ? q.spoken.question : q.question)
+const shownOption = (q: Mcq, i: number, vowelled?: boolean) => (vowelled && q.spoken?.options?.[i]) || q.options[i]
+const READING = 'rounded-lg bg-accent/15 shadow-[0_0_0_4px_color-mix(in_oklab,var(--accent)_15%,transparent)] transition-colors'
+const DIFFICULTY = { easy: 1, medium: 2, hard: 3 } as const
 
 const typingInField = () => {
   const el = document.activeElement
@@ -24,22 +40,53 @@ const typingInField = () => {
 
 /** Renders one question; `dir="auto"` blocks let Arabic content flow right-to-left inside the English UI. */
 export default function QuestionCard(props: Props) {
-  const { question: q, attempt, reviewing } = props
+  const { question: q, attempt, reviewing, reading, onRead, vowelled, loading } = props
+  const level = q.difficulty ? DIFFICULTY[q.difficulty] : 0
   return (
-    <div className="space-y-5">
-      <div className="flex flex-wrap items-center gap-2">
-        {q.category && (
-          <Badge tone="accent">
-            <span dir="auto">{q.category}</span>
-          </Badge>
-        )}
-        {q.difficulty && <Badge className="capitalize">{q.difficulty}</Badge>}
-        {reviewing && <Badge tone="warn">Second try — doesn't change your score</Badge>}
-      </div>
+    <div className="space-y-6">
+      {(q.category || level > 0 || reviewing || onRead) && (
+        <div className="flex flex-wrap items-center gap-2">
+          {q.category && (
+            <Badge tone="accent">
+              <span dir="auto">{q.category}</span>
+            </Badge>
+          )}
+          {level > 0 && (
+            <span className="inline-flex items-center gap-1 text-xs font-medium capitalize text-muted" title={`${q.difficulty} question`}>
+              {[1, 2, 3].map((i) => (
+                <span key={i} className={cx('size-1.5 rounded-full', i <= level ? 'bg-accent' : 'bg-line')} />
+              ))}
+              <span className="ms-0.5">{q.difficulty}</span>
+            </span>
+          )}
+          {reviewing && <Badge tone="warn">Second try · doesn't change your score</Badge>}
+          {onRead && (
+            <button
+              onClick={onRead}
+              className={cx(
+                'ms-auto grid size-9 place-items-center rounded-full transition active:scale-90',
+                reading != null || loading ? 'bg-accent text-white' : 'bg-sunken text-muted hover:text-ink',
+              )}
+              aria-label="Read the question aloud"
+              title="Read it aloud"
+            >
+              {loading ? <Spinner className="size-4" /> : reading != null ? <AudioLines className="size-4 animate-pulse" /> : <Volume2 className="size-4" />}
+            </button>
+          )}
+        </div>
+      )}
 
       {q.type !== 'fill' && (
-        <p dir="auto" className="whitespace-pre-line text-lg font-medium leading-relaxed sm:text-xl">
-          {q.question}
+        <p
+          dir="auto"
+          onClick={onRead}
+          className={cx(
+            'whitespace-pre-line text-[1.3rem] font-semibold leading-snug tracking-tight sm:text-2xl sm:leading-snug',
+            onRead && 'cursor-pointer',
+            reading === 0 && READING,
+          )}
+        >
+          {shownText(q, vowelled)}
         </p>
       )}
 
@@ -53,18 +100,36 @@ export default function QuestionCard(props: Props) {
   )
 }
 
-function optionClass(state: 'idle' | 'correct' | 'wrong' | 'dim') {
+type OptionState = 'idle' | 'correct' | 'wrong' | 'answer' | 'dim'
+
+/** correct = you picked it and it's right; wrong = you picked it and it isn't; answer = the right one you missed. */
+function optionClass(state: OptionState) {
   return cx(
-    'flex w-full items-center gap-3 rounded-xl border-2 p-3.5 text-start transition sm:p-4',
-    state === 'idle' && 'border-line bg-surface hover:border-accent hover:bg-accent-soft',
-    state === 'correct' && 'border-good bg-good-soft',
+    'group flex w-full items-center gap-3.5 rounded-2xl border-2 p-3.5 text-start transition-[transform,background-color,border-color,opacity,box-shadow] duration-200 ease-out-expo sm:p-4',
+    state === 'idle' && 'border-line bg-surface hover:-translate-y-0.5 hover:border-accent/60 hover:shadow-soft active:translate-y-0 active:scale-[0.985]',
+    state === 'correct' && 'animate-bump border-good bg-good-soft shadow-[0_8px_24px_-12px_var(--good)]',
     state === 'wrong' && 'border-bad bg-bad-soft',
-    state === 'dim' && 'border-line bg-surface opacity-55',
+    state === 'answer' && 'border-good/70 bg-good-soft/60',
+    state === 'dim' && 'border-line bg-surface opacity-45',
   )
 }
 
-function McqBody({ question: q, attempt, optionOrder, onAnswer }: Props & { question: Mcq }) {
+function Key({ state, children }: { state: OptionState; children: string }) {
+  return (
+    <span
+      className={cx(
+        'grid size-9 shrink-0 place-items-center rounded-xl text-sm font-bold transition-colors duration-200',
+        state === 'correct' || state === 'answer' ? 'bg-good text-white' : state === 'wrong' ? 'bg-bad text-white' : 'bg-sunken text-muted group-hover:bg-accent-soft group-hover:text-accent-ink',
+      )}
+    >
+      {state === 'correct' || state === 'answer' ? <Check className="size-5 animate-pop" strokeWidth={3} /> : state === 'wrong' ? <X className="size-5 animate-pop" strokeWidth={3} /> : children}
+    </span>
+  )
+}
+
+function McqBody({ question: q, attempt, optionOrder, onAnswer, lang = 'en', reading, vowelled }: Props & { question: Mcq }) {
   const order = optionOrder ?? q.options.map((_, i) => i)
+  const keys = OPTION_KEYS[lang]
   const choose = (original: number) =>
     !attempt && onAnswer({ points: original === q.correctAnswer ? 1 : 0, response: { type: 'mcq', choice: original } })
 
@@ -84,22 +149,20 @@ function McqBody({ question: q, attempt, optionOrder, onAnswer }: Props & { ques
   return (
     <div className="space-y-2.5">
       {order.map((original, pos) => {
-        const state = !attempt ? 'idle' : original === q.correctAnswer ? 'correct' : original === chosen ? 'wrong' : 'dim'
+        const isAnswer = original === q.correctAnswer
+        const state: OptionState = !attempt ? 'idle' : original === chosen ? (isAnswer ? 'correct' : 'wrong') : isAnswer ? 'answer' : 'dim'
         return (
-          <button key={original} disabled={!!attempt} onClick={() => choose(original)} className={optionClass(state)}>
-            <span
-              className={cx(
-                'grid size-8 shrink-0 place-items-center rounded-lg text-sm font-semibold',
-                state === 'correct' ? 'bg-good text-white' : state === 'wrong' ? 'bg-bad text-white' : 'bg-sunken text-muted',
-              )}
-            >
-              {LETTERS[pos]}
+          <button
+            key={original}
+            disabled={!!attempt}
+            onClick={() => choose(original)}
+            className={cx(optionClass(state), 'animate-rise', !attempt && reading === original + 1 && 'border-accent bg-accent-soft shadow-glow')}
+            style={{ animationDelay: attempt ? undefined : `${pos * 45}ms` }}
+          >
+            <Key state={state}>{keys[pos]}</Key>
+            <span dir="auto" className="flex-1 text-[1.02rem] leading-relaxed">
+              {shownOption(q, original, vowelled)}
             </span>
-            <span dir="auto" className="flex-1 leading-relaxed">
-              {q.options[original]}
-            </span>
-            {state === 'correct' && <CircleCheck className="size-5 shrink-0 text-good" />}
-            {state === 'wrong' && <CircleX className="size-5 shrink-0 text-bad" />}
           </button>
         )
       })}
@@ -108,8 +171,7 @@ function McqBody({ question: q, attempt, optionOrder, onAnswer }: Props & { ques
 }
 
 function TfBody({ question: q, attempt, onAnswer }: Props & { question: Tf }) {
-  const choose = (value: boolean) =>
-    !attempt && onAnswer({ points: value === q.answer ? 1 : 0, response: { type: 'tf', value } })
+  const choose = (value: boolean) => !attempt && onAnswer({ points: value === q.answer ? 1 : 0, response: { type: 'tf', value } })
 
   useEffect(() => {
     if (attempt) return
@@ -126,9 +188,32 @@ function TfBody({ question: q, attempt, onAnswer }: Props & { question: Tf }) {
   return (
     <div className="grid grid-cols-2 gap-3">
       {[true, false].map((value) => {
-        const state = !attempt ? 'idle' : value === q.answer ? 'correct' : value === chosen ? 'wrong' : 'dim'
+        const isAnswer = value === q.answer
+        const state: OptionState = !attempt ? 'idle' : value === chosen ? (isAnswer ? 'correct' : 'wrong') : isAnswer ? 'answer' : 'dim'
         return (
-          <button key={String(value)} disabled={!!attempt} onClick={() => choose(value)} className={cx(optionClass(state), 'justify-center py-5 text-lg font-semibold')}>
+          <button
+            key={String(value)}
+            disabled={!!attempt}
+            onClick={() => choose(value)}
+            className={cx(optionClass(state), 'flex-col justify-center gap-2 py-6 text-lg font-semibold')}
+          >
+            {/* Before answering the icons just name the choice; after, ✓ marks the right one and ✗ your miss. */}
+            <span
+              className={cx(
+                'grid size-11 place-items-center rounded-full transition-colors',
+                state === 'correct' || state === 'answer' ? 'bg-good text-white' : state === 'wrong' ? 'bg-bad text-white' : 'bg-sunken text-muted',
+              )}
+            >
+              {state === 'correct' || state === 'answer' ? (
+                <Check className="size-6 animate-pop" strokeWidth={3} />
+              ) : state === 'wrong' ? (
+                <X className="size-6 animate-pop" strokeWidth={3} />
+              ) : value ? (
+                <Check className="size-6" strokeWidth={3} />
+              ) : (
+                <X className="size-6" strokeWidth={3} />
+              )}
+            </span>
             {value ? 'True' : 'False'}
           </button>
         )
@@ -137,11 +222,9 @@ function TfBody({ question: q, attempt, onAnswer }: Props & { question: Tf }) {
   )
 }
 
-function FillBody({ question: q, attempt, onAnswer, onOverride }: Props & { question: Fill }) {
-  const parts = q.question.split(BLANK)
-  const [values, setValues] = useState<string[]>(() =>
-    attempt?.response.type === 'fill' ? attempt.response.values : q.answers.map(() => ''),
-  )
+function FillBody({ question: q, attempt, onAnswer, onOverride, reading, vowelled }: Props & { question: Fill }) {
+  const parts = shownText(q, vowelled).split(BLANK)
+  const [values, setValues] = useState<string[]>(() => (attempt?.response.type === 'fill' ? attempt.response.values : q.answers.map(() => '')))
   const graded = attempt ? gradeFill(values, q.answers) : null
 
   const check = () => {
@@ -151,13 +234,13 @@ function FillBody({ question: q, attempt, onAnswer, onOverride }: Props & { ques
 
   return (
     <form
-      className="space-y-4"
+      className="space-y-5"
       onSubmit={(e) => {
         e.preventDefault()
         check()
       }}
     >
-      <p dir="auto" className="whitespace-pre-line text-lg font-medium leading-[2.4] sm:text-xl">
+      <p dir="auto" className={cx('whitespace-pre-line text-[1.3rem] font-semibold leading-[2.5] tracking-tight sm:text-2xl sm:leading-[2.4]', reading === 0 && READING)}>
         {parts.map((part, i) => (
           <Fragment key={i}>
             {part}
@@ -170,9 +253,9 @@ function FillBody({ question: q, attempt, onAnswer, onOverride }: Props & { ques
                 placeholder="type…"
                 onChange={(e) => setValues(values.map((v, j) => (j === i ? e.target.value : v)))}
                 className={cx(
-                  'mx-1 inline-block w-40 rounded-lg border-2 bg-surface px-2 py-0.5 align-middle text-base outline-none sm:w-48',
-                  !graded && 'border-line focus:border-accent',
-                  graded && (graded.blanks[i].points === 1 ? 'border-good' : graded.blanks[i].points > 0 ? 'border-warn' : 'border-bad'),
+                  'mx-1 inline-block w-40 rounded-xl border-2 bg-surface px-2.5 py-0.5 align-middle text-base font-medium outline-none transition sm:w-48',
+                  !graded && 'border-line focus:border-accent focus:ring-4 focus:ring-accent/15',
+                  graded && (graded.blanks[i].points === 1 ? 'border-good bg-good-soft' : graded.blanks[i].points > 0 ? 'border-warn bg-warn-soft' : 'border-bad bg-bad-soft'),
                 )}
               />
             )}
@@ -180,7 +263,7 @@ function FillBody({ question: q, attempt, onAnswer, onOverride }: Props & { ques
         ))}
       </p>
       {!attempt && (
-        <Button type="submit" variant="primary" disabled={values.every((v) => !v.trim())}>
+        <Button type="submit" variant="primary" size="lg" className="w-full sm:w-auto" disabled={values.every((v) => !v.trim())}>
           Check
         </Button>
       )}
@@ -190,17 +273,17 @@ function FillBody({ question: q, attempt, onAnswer, onOverride }: Props & { ques
             const accepted = Array.isArray(q.answers[i]) ? (q.answers[i] as string[]) : [q.answers[i] as string]
             const color = b.points === 1 ? 'text-good' : b.points > 0 ? 'text-warn' : 'text-bad'
             return (
-              <div key={i} className="rounded-xl border border-line bg-surface p-3 text-sm">
+              <div key={i} className="animate-rise rounded-2xl border border-line bg-surface p-3.5 text-sm">
                 <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
                   {graded.blanks.length > 1 && <span className="font-semibold text-muted">{i + 1}.</span>}
                   <span>
-                    Your answer:{' '}
+                    You wrote:{' '}
                     <b dir="auto" className={color}>
                       {values[i]?.trim() || '—'}
                     </b>
                   </span>
                   <span>
-                    Correct: <b dir="auto">{accepted[0]}</b>
+                    Answer: <b dir="auto">{accepted[0]}</b>
                   </span>
                   <Badge tone={b.points === 1 ? 'good' : b.points > 0 ? 'warn' : 'bad'}>{Math.round(b.similarity * 100)}% match</Badge>
                 </div>
@@ -214,7 +297,7 @@ function FillBody({ question: q, attempt, onAnswer, onOverride }: Props & { ques
           })}
           {attempt && attempt.points < 1 && (
             <Button size="sm" variant="ghost" onClick={onOverride}>
-              I was right — count it as correct
+              I was right, count it
             </Button>
           )}
         </div>
@@ -233,39 +316,48 @@ function WrittenBody({ question: q, attempt, onAnswer }: Props & { question: Wri
       <textarea
         dir="auto"
         rows={5}
-        className={inputClass}
+        className={cx(inputClass, 'text-base leading-relaxed')}
         value={text}
         disabled={!!attempt}
         placeholder="Write your answer here (optional)…"
         onChange={(e) => setText(e.target.value)}
       />
       {!shown ? (
-        <Button variant="primary" onClick={() => setShown(true)}>
-          Show model answer
+        <Button variant="primary" size="lg" className="w-full sm:w-auto" onClick={() => setShown(true)}>
+          <Eye className="size-5" /> Show the model answer
         </Button>
       ) : (
-        <div className="space-y-3 rounded-2xl border border-line bg-sunken p-5">
-          <div className="font-semibold">Model answer</div>
+        <div className="animate-rise space-y-3 rounded-3xl border border-line bg-sunken/70 p-5">
+          <div className="text-xs font-semibold uppercase tracking-wider text-muted">Model answer</div>
           <div dir="auto" className="whitespace-pre-line leading-relaxed">
             {q.modelAnswer}
           </div>
           {q.keyPoints?.length ? (
             <>
-              <div className="pt-1 font-semibold">Key points</div>
-              <ul dir="auto" className="list-disc space-y-1 ps-5">
+              <div className="pt-1 text-xs font-semibold uppercase tracking-wider text-muted">Key points</div>
+              <ul dir="auto" className="space-y-1.5">
                 {q.keyPoints.map((p) => (
-                  <li key={p}>{p}</li>
+                  <li key={p} className="flex gap-2">
+                    <CircleCheck className="mt-0.5 size-4 shrink-0 text-accent" />
+                    <span>{p}</span>
+                  </li>
                 ))}
               </ul>
             </>
           ) : null}
           {!attempt && (
-            <div className="space-y-2 border-t border-line pt-3">
-              <div className="text-sm font-medium">How did you do?</div>
-              <div className="flex flex-wrap gap-2">
-                <Button onClick={() => grade(1)}>✅ Got it</Button>
-                <Button onClick={() => grade(0.5)}>🟡 Partly</Button>
-                <Button onClick={() => grade(0)}>❌ Missed it</Button>
+            <div className="space-y-2.5 border-t border-line pt-4">
+              <div className="text-sm font-semibold">How did you do?</div>
+              <div className="grid grid-cols-3 gap-2">
+                <Button className="h-auto flex-col py-3" onClick={() => grade(1)}>
+                  <span className="text-xl">✅</span> Got it
+                </Button>
+                <Button className="h-auto flex-col py-3" onClick={() => grade(0.5)}>
+                  <span className="text-xl">🟡</span> Partly
+                </Button>
+                <Button className="h-auto flex-col py-3" onClick={() => grade(0)}>
+                  <span className="text-xl">❌</span> Missed
+                </Button>
               </div>
             </div>
           )}
@@ -279,17 +371,19 @@ function Feedback({ question: q, attempt }: { question: Question; attempt: Attem
   // Self-graded written answers already show everything unless there's an explanation or source.
   if (q.type === 'written' && !q.explanation && !q.topic && !q.source) return null
   const tone = attempt.points >= 1 ? 'good' : attempt.points > 0 ? 'warn' : 'bad'
+  const Icon = tone === 'good' ? CircleCheck : tone === 'warn' ? Info : CircleX
   return (
     <div
+      data-feedback
       className={cx(
-        'space-y-3 rounded-2xl border p-5',
-        tone === 'good' && 'border-good/30 bg-good-soft',
-        tone === 'warn' && 'border-warn/30 bg-warn-soft',
-        tone === 'bad' && 'border-bad/30 bg-bad-soft',
+        'animate-sheet space-y-3 rounded-3xl border p-5',
+        tone === 'good' && 'border-good/25 bg-good-soft',
+        tone === 'warn' && 'border-warn/25 bg-warn-soft',
+        tone === 'bad' && 'border-bad/25 bg-bad-soft',
       )}
     >
-      <div className={cx('font-semibold', tone === 'good' ? 'text-good' : tone === 'warn' ? 'text-warn' : 'text-bad')}>
-        {tone === 'good' ? 'Correct!' : tone === 'warn' ? 'Partly correct' : 'Not quite'}
+      <div className={cx('flex items-center gap-2 text-[1.05rem] font-bold', tone === 'good' ? 'text-good' : tone === 'warn' ? 'text-warn' : 'text-bad')}>
+        <Icon className="size-5 shrink-0 animate-pop" strokeWidth={2.5} /> {praiseFor(q.id, attempt.points)}
       </div>
       {q.type === 'tf' && attempt.points < 1 && (
         <div className="text-sm">
@@ -301,8 +395,8 @@ function Feedback({ question: q, attempt }: { question: Question; attempt: Attem
           {q.explanation}
         </p>
       )}
-      {q.topic && (
-        <p className="flex items-center gap-2 text-sm font-medium text-accent-ink">
+      {q.topic && attempt.points < 1 && (
+        <p className="flex items-center gap-2 text-sm font-semibold text-accent-ink">
           <BookOpen className="size-4 shrink-0" /> Review: <span dir="auto">{q.topic}</span>
         </p>
       )}
@@ -313,7 +407,7 @@ function Feedback({ question: q, attempt }: { question: Question; attempt: Attem
       )}
       {q.answerBy === 'claude' && (
         <p className="flex items-center gap-1.5 text-xs text-warn">
-          <Info className="size-3.5 shrink-0" /> This answer was worked out by Claude — it wasn't on the paper.
+          <Info className="size-3.5 shrink-0" /> This answer was worked out by Claude. It wasn't on the paper.
         </p>
       )}
     </div>

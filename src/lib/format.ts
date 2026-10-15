@@ -1,15 +1,16 @@
-import type { QuestionType } from './schema.ts'
+import type { LessonLength, QuestionType } from './schema.ts'
 
+/** Subject colors, deep enough for white text on buttons (vivid tints come from mixing them lighter). */
 export const COLORS: Record<string, string> = {
-  indigo: '#6366f1',
-  violet: '#8b5cf6',
-  sky: '#0ea5e9',
-  teal: '#14b8a6',
-  emerald: '#10b981',
-  amber: '#f59e0b',
-  orange: '#f97316',
-  rose: '#f43f5e',
-  slate: '#64748b',
+  indigo: '#4f46e5',
+  violet: '#7c3aed',
+  sky: '#0369a1',
+  teal: '#0f766e',
+  emerald: '#047857',
+  amber: '#b45309',
+  orange: '#c2410c',
+  rose: '#e11d48',
+  slate: '#475569',
 }
 
 export const accentOf = (color?: string) =>
@@ -43,4 +44,16 @@ export const TYPE_LABELS: Record<QuestionType, string> = {
   tf: 'True / False',
   fill: 'Fill in the blank',
   written: 'Written',
+}
+
+export const LESSON_LABELS: Record<LessonLength, string> = {
+  brief: 'Brief recap',
+  medium: 'Medium',
+  detailed: 'Detailed',
+}
+
+export const LESSON_HINTS: Record<LessonLength, string> = {
+  brief: 'Every point the exam needs, said once, as short as the material allows. Good for a quick recap.',
+  medium: 'Each point with a short explanation of why or how, and the best example from the material.',
+  detailed: 'The whole material in depth, with fuller explanations, examples and how the ideas connect.',
 }

@@ -1,7 +1,8 @@
 // Checks on a parsed exam. Structure checks run everywhere (the build fails on them);
 // quality checks run in scripts/validate.ts after Claude writes an exam.
 // Quality checks are deliberately light: they only catch answers you could guess from the options.
-import type { Exam } from './schema.ts'
+import { pageSpeech } from './markdown.ts'
+import type { Exam, LessonCheck, Question } from './schema.ts'
 import { visible, visibleLength } from './text.ts'
 
 export type Issue = { level: 'error' | 'warning'; where: string; message: string }
@@ -25,19 +26,51 @@ export function structureIssues(exam: Exam): Issue[] {
     const where = `q ${q.id}`
     if (ids.has(q.id)) issues.push({ level: 'error', where, message: 'duplicate question id' })
     ids.add(q.id)
-    if (q.type === 'mcq') {
-      if (q.correctAnswer >= q.options.length)
-        issues.push({ level: 'error', where, message: `correctAnswer ${q.correctAnswer} is out of range (${q.options.length} options)` })
-      // Raw text, not `visible`: Arabic grammar options can differ only in their diacritics.
-      const seen = q.options.map((o) => o.replace(/\s+/g, ' ').trim().toLowerCase())
-      if (new Set(seen).size !== seen.length) issues.push({ level: 'error', where, message: 'two options are identical' })
-    }
-    if (q.type === 'fill') {
-      const n = countBlanks(q.question)
-      if (n === 0) issues.push({ level: 'error', where, message: 'fill question has no ___ blank' })
-      else if (n !== q.answers.length)
-        issues.push({ level: 'error', where, message: `${n} blank(s) but ${q.answers.length} answer(s)` })
-    }
+    issues.push(...answerIssues(q, where))
+  }
+  const lesson = exam.lesson
+  if (lesson) {
+    if ((lesson.part === undefined) !== (lesson.parts === undefined))
+      issues.push({ level: 'error', where: 'lesson', message: 'set both part and parts (a series), or neither' })
+    else if (lesson.part && lesson.parts && lesson.part > lesson.parts)
+      issues.push({ level: 'error', where: 'lesson', message: `part ${lesson.part} is more than parts (${lesson.parts})` })
+    lesson.pages.forEach((page, i) => {
+      if (page.check) issues.push(...answerIssues(page.check, `lesson page ${i + 1} check`))
+      if (page.spoken) {
+        const shown = pageSpeech(page).length
+        const spoken = pageSpeech(page.spoken).length
+        if (shown !== spoken)
+          issues.push({
+            level: 'error',
+            where: `lesson page ${i + 1} spoken`,
+            message: `${spoken} sentence(s) but the page has ${shown}; keep the same sentences, punctuation and Markdown, only add tashkeel`,
+          })
+      }
+    })
+  }
+  return issues
+}
+
+/** Answers that can't work: out-of-range MCQ answer, identical options, blanks that don't match the answers. */
+function answerIssues(q: Question | LessonCheck, where: string): Issue[] {
+  const issues: Issue[] = []
+  if (q.type === 'mcq') {
+    if (q.correctAnswer >= q.options.length)
+      issues.push({ level: 'error', where, message: `correctAnswer ${q.correctAnswer} is out of range (${q.options.length} options)` })
+    // Raw text, not `visible`: Arabic grammar options can differ only in their diacritics.
+    const seen = q.options.map((o) => o.replace(/\s+/g, ' ').trim().toLowerCase())
+    if (new Set(seen).size !== seen.length) issues.push({ level: 'error', where, message: 'two options are identical' })
+  }
+  if (q.type === 'fill') {
+    const n = countBlanks(q.question)
+    if (n === 0) issues.push({ level: 'error', where, message: 'fill question has no ___ blank' })
+    else if (n !== q.answers.length) issues.push({ level: 'error', where, message: `${n} blank(s) but ${q.answers.length} answer(s)` })
+  }
+  // The vowelled copy the voice reads must line up with what's shown.
+  if (q.spoken) {
+    if (q.type === 'mcq' && q.spoken.options && q.spoken.options.length !== q.options.length)
+      issues.push({ level: 'error', where, message: `spoken has ${q.spoken.options.length} option(s) but the question has ${q.options.length}` })
+    if (countBlanks(q.spoken.question) !== countBlanks(q.question)) issues.push({ level: 'error', where, message: 'spoken question has a different number of ___ blanks' })
   }
   return issues
 }
@@ -50,10 +83,26 @@ export function qualityIssues(exam: Exam): Issue[] {
   const issues: Issue[] = []
   const mcqs = exam.questions.filter((q) => q.type === 'mcq')
 
-  for (const q of mcqs) {
-    if (q.options.some((o) => POSITIONAL.test(visible(o))))
-      issues.push({ level: 'error', where: `q ${q.id}`, message: 'uses an "all/none of the above"-style option; options are shuffled, so replace it' })
+  // The Arabic voice needs full tashkeel to pronounce correctly, so Arabic lesson pages, quick checks and
+  // questions carry a fully vowelled copy for it.
+  if (exam.lang === 'ar') {
+    const vowelled = (q: Question | LessonCheck, where: string) => {
+      if (!q.spoken) issues.push({ level: 'error', where, message: 'Arabic questions need "spoken": the question (and options) with full tashkeel (see format.md)' })
+      else if (q.type === 'mcq' && !q.spoken.options) issues.push({ level: 'error', where, message: '"spoken" needs the options too' })
+    }
+    exam.lesson?.pages.forEach((page, i) => {
+      if (!page.spoken)
+        issues.push({ level: 'error', where: `lesson page ${i + 1}`, message: 'Arabic lesson pages need "spoken": the same title and body with full tashkeel (see format.md)' })
+      if (page.check) vowelled(page.check, `lesson page ${i + 1} check`)
+    })
+    for (const q of exam.questions) vowelled(q, `q ${q.id}`)
   }
+
+  const positional = (options: string[], where: string) =>
+    options.some((o) => POSITIONAL.test(visible(o))) &&
+    issues.push({ level: 'error', where, message: 'uses an "all/none of the above"-style option; options are shuffled, so replace it' })
+  for (const q of mcqs) positional(q.options, `q ${q.id}`)
+  exam.lesson?.pages.forEach((page, i) => page.check?.type === 'mcq' && positional(page.check.options, `lesson page ${i + 1} check`))
 
   // Copied exams are the professor's wording and imported ones are old data: leave their lengths alone.
   if (exam.kind === 'copied' || exam.kind === 'imported') return issues

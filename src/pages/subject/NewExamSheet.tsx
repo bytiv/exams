@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Upload, X } from 'lucide-react'
 import { Dialog, useUi } from '../../components/overlays.tsx'
-import { Badge, Button, Segmented, Spinner, cx, inputClass } from '../../components/ui.tsx'
-import { EFFORTS, api, getEffort, saveEffort, type Batch, type Effort, type RequestItem } from '../../lib/api.ts'
-import { TYPE_LABELS, formatDate } from '../../lib/format.ts'
-import type { QuestionType, SubjectSummary } from '../../lib/schema.ts'
+import { Badge, Button, Segmented, Spinner, Switch, cx, inputClass } from '../../components/ui.tsx'
+import { EFFORTS, MODELS, api, getEffort, getModel, saveEffort, saveModel, type Batch, type Effort, type Model, type RequestItem } from '../../lib/api.ts'
+import { LESSON_HINTS, LESSON_LABELS, TYPE_LABELS, formatDate } from '../../lib/format.ts'
+import { LESSON_LENGTHS, type LessonLength, type QuestionType, type SubjectSummary } from '../../lib/schema.ts'
 
 type Settings = {
   section: string
@@ -12,13 +12,23 @@ type Settings = {
   exams: number
   difficulty: 'mixed' | 'easy' | 'medium' | 'hard'
   types: QuestionType[]
+  lesson: boolean
+  lessonLength: LessonLength
 }
 
 const storageKey = (slug: string) => `exams:new-exam:${slug}`
 
 /** Last used settings for this subject, so the defaults are usually already right. */
 function loadSettings(subject: SubjectSummary): Settings {
-  const base: Settings = { section: subject.sections[0] ?? 'Regular', questionsPerExam: 20, exams: 1, difficulty: 'mixed', types: ['mcq'] }
+  const base: Settings = {
+    section: subject.sections[0] ?? 'Regular',
+    questionsPerExam: 20,
+    exams: 1,
+    difficulty: 'mixed',
+    types: ['mcq'],
+    lesson: false,
+    lessonLength: 'medium',
+  }
   try {
     const saved = JSON.parse(localStorage.getItem(storageKey(subject.slug)) ?? '{}')
     return {
@@ -27,6 +37,8 @@ function loadSettings(subject: SubjectSummary): Settings {
       exams: saved.exams ?? base.exams,
       difficulty: saved.difficulty ?? base.difficulty,
       types: saved.types?.length ? saved.types : base.types,
+      lesson: saved.lesson ?? base.lesson,
+      lessonLength: LESSON_LENGTHS.includes(saved.lessonLength) ? saved.lessonLength : base.lessonLength,
     }
   } catch {
     return base
@@ -47,6 +59,7 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
   const [avoid, setAvoid] = useState<string[] | null>(null)
   const [choosing, setChoosing] = useState(false)
   const [effort, setEffort] = useState<Effort>(getEffort)
+  const [model, setModel] = useState<Model>(getModel)
   const [busy, setBusy] = useState(false)
   const [over, setOver] = useState(false)
   const picker = useRef<HTMLInputElement>(null)
@@ -83,8 +96,9 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
         material.unshift(name)
       }
       localStorage.setItem(storageKey(subject.slug), JSON.stringify(settings))
+      const { lesson, lessonLength, ...counts } = settings
       await api.createRequest(subject.slug, {
-        ...settings,
+        ...counts,
         mode: copy ? 'copy' : 'generate',
         material,
         avoidExams: copy ? [] : avoidList,
@@ -92,9 +106,10 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
         explanationLanguage: 'same',
         scope: 'split',
         copyFormat: 'original',
+        lesson: !copy && lesson ? lessonLength : undefined,
         notes: notes.trim(),
       })
-      await api.generate(undefined, effort).then(
+      await api.generate(undefined, effort, model).then(
         () => toast('Generating… your exams will show up here'),
         () => toast('Saved. Claude Code is busy — press Generate when it finishes.'),
       )
@@ -124,9 +139,11 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
               setOver(false)
               addFiles(e.dataTransfer.files)
             }}
-            className={cx('rounded-2xl border-2 border-dashed p-5 text-center transition', over ? 'border-accent bg-accent-soft' : 'border-line')}
+            className={cx('rounded-3xl border-2 border-dashed p-6 text-center transition duration-300', over ? 'scale-[1.01] border-accent bg-accent-soft' : 'border-line hover:border-accent/50')}
           >
-            <Upload className="mx-auto size-6 text-muted" />
+            <span className="mx-auto grid size-12 place-items-center rounded-2xl bg-accent-soft text-accent-ink">
+              <Upload className="size-6" />
+            </span>
             <p className="mt-2 text-sm">
               {copy ? 'Drop photos of the exam' : 'Drop new material'} here, or{' '}
               <button type="button" className="font-medium text-accent-ink underline" onClick={() => picker.current?.click()}>
@@ -191,13 +208,35 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
           )}
         </div>
 
-        <label className="flex items-center gap-3 rounded-xl bg-sunken px-3 py-2.5 text-sm">
-          <input type="checkbox" className="size-4 accent-accent" checked={copy} onChange={(e) => setCopy(e.target.checked)} />
-          <span>
-            <b className="font-medium">Copy a real exam as it is</b>
-            <span className="block text-xs text-muted">For photos of a past or current exam. Missing answers are solved by Claude and marked.</span>
-          </span>
-        </label>
+        <div className="divide-y divide-line overflow-hidden rounded-3xl border border-line bg-surface">
+          <Switch
+            className="px-4 py-3.5"
+            checked={copy}
+            onChange={setCopy}
+            label="Copy a real exam as it is"
+            hint="For photos of a past or current exam. Missing answers are solved by Claude and marked."
+          />
+          {!copy && (
+            <div className="space-y-3 px-4 py-3.5">
+              <Switch
+                checked={settings.lesson}
+                onChange={(v) => set('lesson', v)}
+                label="📖 Add a lesson"
+                hint="Teaches the material before the exam. You can always skip it."
+              />
+              {settings.lesson && (
+                <div className="animate-rise space-y-2">
+                  <Segmented
+                    value={settings.lessonLength}
+                    onChange={(v) => set('lessonLength', v)}
+                    options={LESSON_LENGTHS.map((l) => ({ value: l, label: LESSON_LABELS[l] }))}
+                  />
+                  <p className="text-xs text-muted">{LESSON_HINTS[settings.lessonLength]}</p>
+                </div>
+              )}
+            </div>
+          )}
+        </div>
 
         {subject.sections.length > 1 && (
           <div className="space-y-1.5">
@@ -314,7 +353,16 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
         />
 
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-          <span className="text-sm font-medium">Opus · Effort</span>
+          <span className="text-sm font-medium">Model</span>
+          <Segmented
+            value={model}
+            onChange={(v) => {
+              setModel(v)
+              saveModel(v)
+            }}
+            options={MODELS.map((m) => ({ value: m.value, label: m.label }))}
+          />
+          <span className="text-sm font-medium">Effort</span>
           <Segmented
             value={effort}
             onChange={(v) => {

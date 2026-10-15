@@ -59,5 +59,50 @@ The goal is questions that test understanding of the material, where the right a
 ## Language
 
 - Arabic: Modern Standard Arabic. Add tashkeel wherever it matters for the answer. In grammar/إعراب questions, fully vowel the words being tested. Elsewhere use normal spelling.
+- Arabic questions also get a `spoken` copy (format.md) with full tashkeel on every word of the question and options, vowelled by meaning in context, so the voice reads them correctly. Change nothing else.
 - English: clear and simple. Keep terms exactly as the material uses them.
 - Don't mix languages within an exam, except for technical terms.
+
+# How to write lessons
+
+A lesson teaches what the exam tests, so the student can read it first and then pass the exam. It's for learning, not a summary for its own sake. It is only written when the request has `lesson`.
+
+## What goes in
+
+- Everything the exam asks about: every question must be answerable from the lesson.
+- What is most likely on the real exam: what the material stresses (points it repeats, defines or numbers, such as "three characteristics of…"), comparisons and distinctions, names with their works, dates and schools, rules with their examples, and anything that appears in the professor's exercise sheets or past exams.
+- Only facts from the selected material. Never invent content to fill a page.
+- Leave out what won't be examined: greetings, course logistics, anecdotes, digressions, and the same point said twice.
+
+## Length
+
+The request's `lesson` sets how deep the lesson goes. The material sets how long it is: never pad it to reach a size, and never drop an examinable point to save space.
+
+- `brief`: a recap. Every examinable point, each said once, in the fewest words that keep it clear: mostly bullets and tables, with a short explanation only where a point would not make sense without one. As a rough guide (not a target), a one-hour lecture fits in 1–3 pages.
+- `medium`: every examinable point with a short explanation of why or how (one or two sentences), plus the material's best example of it. Roughly 2–5 pages for a one-hour lecture.
+- `detailed`: teaches the whole material in depth, including points less likely to be examined, with fuller explanations, the material's examples, and how the ideas connect. Still no filler. Roughly 4–8 pages for a one-hour lecture.
+
+## Style
+
+- No filler: no intro ("In this lesson we will…"), no closing summary that repeats the lesson, no motivational lines. Start with the content.
+- One page per topic, in the material's order, short enough to read on a phone without much scrolling (about 80–250 words). Split a long topic rather than writing a long page.
+- `title`: the topic in a few words.
+- Use the form the content has: a list for a list, a table for a comparison (side by side is easier to remember), a `>` quote for a line of poetry or a definition the professor gives word for word.
+- **Bold** the key terms and the facts most likely to be asked. Don't bold whole sentences.
+- Plain, short sentences in the exam's language (`language`), using the material's terms exactly as the exam uses them. In Arabic lessons, the shown text gets tashkeel only where it matters, as in the questions.
+- Arabic lessons also get a `spoken` copy of every page (format.md): full tashkeel on every word, including words the shown text leaves bare or only partly vowelled. Vowel by the meaning in context, and give إعراب endings as they are read aloud. Change nothing else.
+
+## Quick checks
+
+- About one check every page or two, on the page's main point. Skip it where a check would be trivial.
+- Easy, `mcq` or `tf`, following the multiple choice and true/false rules above, with a one-sentence explanation.
+- Never repeat or reword an exam question: the check practises the idea, and the exam tests it later.
+
+## Several exams from one request
+
+The lessons form a series, one per exam, so together they cover the material once.
+
+- Order the exams so that earlier parts lay the foundations; usually that is the material's own order. Set `part` and `parts` in each lesson.
+- Each part teaches only its own exam's topics.
+- Background that several parts need is taught once, in the first part that needs it. Later parts recall it in one line, e.g. "Recall from Part 1: …", instead of teaching it again.
+- With `scope: "full"`, every exam covers the same topics: write one lesson in the first exam and no lesson in the others.

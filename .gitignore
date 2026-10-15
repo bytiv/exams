@@ -5,6 +5,7 @@ dist
 
 # local-only (never committed, never pushed)
 content/subjects/*/material/
+content/subjects/*/audio/
 trash/
 .cache/
 example/

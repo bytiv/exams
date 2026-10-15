@@ -3,6 +3,7 @@ import type { z } from 'zod'
 import { structureIssues } from '../src/lib/checks.ts'
 import { ExamSchema, SubjectSchema } from '../src/lib/schema.ts'
 import type { Catalog, Exam, ExamSummary, SubjectSummary } from '../src/lib/schema.ts'
+import { currentAudio } from './audio.ts'
 import { P, listDirs, listFiles, readJson } from './paths.ts'
 
 export type LoadedExam = { subject: string; id: string; file: string; exam: Exam }
@@ -53,6 +54,8 @@ export function loadContent(): { catalog: Catalog; exams: LoadedExam[] } {
           continue
         }
         const id = name.slice(0, -'.json'.length)
+        const audio = currentAudio(slug, id, exam)
+        if (audio) exam.audio = audio
         exams.push({ subject: slug, id, file, exam })
         summaries.push({
           id,
@@ -66,6 +69,8 @@ export function loadContent(): { catalog: Catalog; exams: LoadedExam[] } {
           types: [...new Set(exam.questions.map((q) => q.type))],
           flagged: exam.questions.filter((q) => q.flag).length,
           request: exam.request,
+          lesson: exam.lesson && { pages: exam.lesson.pages.length, part: exam.lesson.part, parts: exam.lesson.parts },
+          audio: audio && { lesson: audio.pages.filter(Boolean).length, questions: Object.keys(audio.questions ?? {}).length },
         })
       } catch (e) {
         problems.push(`${rel(file)}: ${(e as Error).message}`)

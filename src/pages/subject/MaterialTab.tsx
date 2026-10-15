@@ -53,7 +53,7 @@ export default function MaterialTab({ subject }: { subject: SubjectSummary }) {
     <div className="space-y-6">
       <DropZone
         onFiles={async (files) => upload(await createBatch(), files)}
-        className="flex flex-col items-center gap-3 rounded-2xl border-2 border-dashed border-line p-6 text-center"
+        className="flex flex-col items-center gap-3 rounded-3xl border-2 border-dashed border-line p-6 text-center transition hover:border-accent/50"
         activeClassName="border-accent bg-accent-soft"
       >
         {(pick) => (
@@ -98,7 +98,7 @@ export default function MaterialTab({ subject }: { subject: SubjectSummary }) {
             <DropZone
               key={b.name}
               onFiles={(files) => upload(b.name, files)}
-              className="rounded-2xl border border-line bg-surface"
+              className="rounded-3xl border border-line bg-surface shadow-soft"
               activeClassName="ring-2 ring-accent"
             >
               {(pick) => (

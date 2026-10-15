@@ -1,4 +1,4 @@
-// Runs Claude Code headless (`claude -p /generate-exams`) for the Generate button and keeps a readable log.
+// Runs Claude Code headless (`claude -p /generate-exams`, Opus or Sonnet) for the Generate button and keeps a readable log.
 import { spawn, type ChildProcess } from 'node:child_process'
 import path from 'node:path'
 import { HttpError, P } from './paths.ts'
@@ -20,19 +20,21 @@ export function generateStatus() {
   return { running: !endedAt, target, startedAt, endedAt, exitCode, log: log.slice(-400) }
 }
 
+export const MODELS = ['opus', 'sonnet']
 export const EFFORTS = ['low', 'medium', 'high', 'xhigh', 'max']
 
-/** target: "<subject>/<requestId>" to run one request; omit to run everything pending. Always Opus. */
-export function startGenerate(target?: string, effort = 'high') {
+/** target: "<subject>/<requestId>" to run one request; omit to run everything pending. Model aliases follow the latest Opus/Sonnet. */
+export function startGenerate(target?: string, effort = 'high', model = 'opus') {
   if (run && !run.endedAt) throw new HttpError(409, 'Generation is already running')
+  if (!MODELS.includes(model)) throw new HttpError(400, `Unknown model "${model}"`)
   if (!EFFORTS.includes(effort)) throw new HttpError(400, `Unknown effort "${effort}"`)
   const prompt = target ? `/generate-exams ${target}` : '/generate-exams'
   const proc = spawn(
     'claude',
-    ['-p', prompt, '--model', 'opus', '--effort', effort, '--permission-mode', 'acceptEdits', '--output-format', 'stream-json', '--verbose'],
+    ['-p', prompt, '--model', model, '--effort', effort, '--permission-mode', 'acceptEdits', '--output-format', 'stream-json', '--verbose'],
     { cwd: P.root, env: process.env, stdio: ['ignore', 'pipe', 'pipe'] },
   )
-  const current: Run = { proc, target, log: [`$ claude -p "${prompt}" --model opus --effort ${effort}`], startedAt: new Date().toISOString() }
+  const current: Run = { proc, target, log: [`$ claude -p "${prompt}" --model ${model} --effort ${effort}`], startedAt: new Date().toISOString() }
   run = current
   const push = (line: string) => line && current.log.push(line)
   const end = (code: number | null) => {
