@@ -4,7 +4,8 @@ import { Dialog, useUi } from '../../components/overlays.tsx'
 import { Badge, Button, Segmented, Spinner, Switch, cx, inputClass } from '../../components/ui.tsx'
 import { EFFORTS, MODELS, api, getEffort, getModel, saveEffort, saveModel, type Batch, type Effort, type Model, type RequestItem } from '../../lib/api.ts'
 import { LESSON_HINTS, LESSON_LABELS, TYPE_LABELS, formatDate } from '../../lib/format.ts'
-import { LESSON_LENGTHS, type LessonLength, type QuestionType, type SubjectSummary } from '../../lib/schema.ts'
+import { LESSON_LENGTHS, type LessonLength, type QuestionType, type SubjectSummary, type Voice } from '../../lib/schema.ts'
+import { LANGUAGE, defaultVoice, remember } from '../lesson/AudioSheet.tsx'
 
 type Settings = {
   section: string
@@ -14,6 +15,8 @@ type Settings = {
   types: QuestionType[]
   lesson: boolean
   lessonLength: LessonLength
+  /** Audio recorded after the exam is written: none, the lesson, the questions, or both. */
+  audio: 'none' | 'lesson' | 'questions' | 'both'
 }
 
 const storageKey = (slug: string) => `exams:new-exam:${slug}`
@@ -28,6 +31,7 @@ function loadSettings(subject: SubjectSummary): Settings {
     types: ['mcq'],
     lesson: false,
     lessonLength: 'medium',
+    audio: 'none',
   }
   try {
     const saved = JSON.parse(localStorage.getItem(storageKey(subject.slug)) ?? '{}')
@@ -39,6 +43,7 @@ function loadSettings(subject: SubjectSummary): Settings {
       types: saved.types?.length ? saved.types : base.types,
       lesson: saved.lesson ?? base.lesson,
       lessonLength: LESSON_LENGTHS.includes(saved.lessonLength) ? saved.lessonLength : base.lessonLength,
+      audio: ['none', 'lesson', 'questions', 'both'].includes(saved.audio) ? saved.audio : base.audio,
     }
   } catch {
     return base
@@ -60,6 +65,9 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
   const [choosing, setChoosing] = useState(false)
   const [effort, setEffort] = useState<Effort>(getEffort)
   const [model, setModel] = useState<Model>(getModel)
+  const [voices, setVoices] = useState<Voice[] | null>(null)
+  const [voice, setVoice] = useState('')
+  const [voiceError, setVoiceError] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
   const [over, setOver] = useState(false)
   const picker = useRef<HTMLInputElement>(null)
@@ -68,7 +76,24 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
   useEffect(() => {
     api.material(subject.slug).then((b) => setBatches(b.filter((x) => x.files.length > 0)), () => {})
     api.requests(subject.slug).then(setRequests, () => {})
-  }, [subject.slug])
+    api.voices().then(
+      (list) => {
+        setVoices(list)
+        setVoice(defaultVoice(list, subject.lang))
+      },
+      (e: Error) => setVoiceError(e.message),
+    )
+  }, [subject.slug, subject.lang])
+
+  // What audio to record, given the switches: no lesson means only questions can be voiced.
+  const lessonOn = !copy && settings.lesson
+  const audioParts =
+    settings.audio === 'none' || !voice ? null : { lesson: lessonOn && settings.audio !== 'questions', questions: settings.audio !== 'lesson' || !lessonOn }
+  const audioOptions = (lessonOn ? (['none', 'lesson', 'questions', 'both'] as const) : (['none', 'questions'] as const)).map((v) => ({
+    value: v,
+    label: { none: 'None', lesson: 'Lesson', questions: 'Questions', both: 'Both' }[v],
+  }))
+  const audioValue = lessonOn ? settings.audio : settings.audio === 'none' ? 'none' : 'questions'
 
   // Which material each exam was made from (through the request that created it).
   const examMaterial = useMemo(() => {
@@ -107,6 +132,7 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
         scope: 'split',
         copyFormat: 'original',
         lesson: !copy && lesson ? lessonLength : undefined,
+        audio: audioParts ? { ...audioParts, voice, speaker: null } : undefined,
         notes: notes.trim(),
       })
       await api.generate(undefined, effort, model).then(
@@ -236,6 +262,41 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
               )}
             </div>
           )}
+        </div>
+
+        <div className="space-y-3 rounded-3xl border border-line bg-surface px-4 py-3.5">
+          <div>
+            <div className="text-sm font-semibold">🎧 Audio</div>
+            <div className="mt-0.5 text-xs text-muted">Recorded on this PC right after the exam is written, so it can be listened to on your phone too.</div>
+          </div>
+          <Segmented value={audioValue} onChange={(v) => set('audio', v)} options={audioOptions} />
+          {audioValue !== 'none' &&
+            (voices ? (
+              <select
+                className={inputClass}
+                value={voice}
+                onChange={(e) => {
+                  setVoice(e.target.value)
+                  remember(`exams:voice:${subject.lang}`, e.target.value)
+                }}
+              >
+                {[...new Set(voices.map((v) => v.language))]
+                  .sort((a, b) => Number(b === LANGUAGE[subject.lang]) - Number(a === LANGUAGE[subject.lang]))
+                  .map((language) => (
+                    <optgroup key={language} label={language}>
+                      {voices
+                        .filter((v) => v.language === language)
+                        .map((v) => (
+                          <option key={v.id} value={v.id}>
+                            {v.label}
+                          </option>
+                        ))}
+                    </optgroup>
+                  ))}
+              </select>
+            ) : (
+              <p className="text-xs text-warn">{voiceError ?? 'Asking the voice server for its voices…'}</p>
+            ))}
         </div>
 
         {subject.sections.length > 1 && (

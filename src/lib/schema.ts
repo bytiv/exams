@@ -142,6 +142,10 @@ export const RequestSchema = z.object({
   copyFormat: z.enum(['original', 'mcq']),
   /** Write a lesson with each exam, at this length. Missing = no lesson. */
   lesson: z.enum(LESSON_LENGTHS).optional(),
+  /** For the app, not Claude: after the exams are written it records this audio with this voice (server/generate.ts). */
+  audio: z.object({ lesson: z.boolean(), questions: z.boolean(), voice: text, speaker: z.string().nullable().optional() }).optional(),
+  /** Set by the app once the requested audio is recorded (or failed: the reason). */
+  audioDone: z.union([z.literal(true), z.string()]).optional(),
   /** Ids of existing exams whose questions must not be repeated. Missing = every exam in the subject. */
   avoidExams: z.array(z.string()).optional(),
   notes: z.string(),

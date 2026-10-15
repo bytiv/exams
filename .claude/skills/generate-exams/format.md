@@ -119,5 +119,6 @@ Path: `content/subjects/<subject>/requests/<id>.json`
 - Generate mode: `exams`, `questionsPerExam`, `difficulty` (`easy`, `medium`, `hard` or `mixed`), `types` (any of `mcq`, `tf`, `fill`, `written`), `scope` (`split` or `full`)
 - `avoidExams`: ids of existing exams whose questions must not be repeated (see step 3 in SKILL.md). Missing means every exam in the subject; an empty list means don't check.
 - `lesson`: `brief`, `medium` or `detailed` to write a lesson with each exam (see rules.md). Missing means no lesson.
+- `audio`, `audioDone`: for the app, which records audio after you finish. Ignore them.
 - Copy mode: `copyFormat` (`original` or `mcq`)
 - You add: `completedAt` and `result: { "exams": [...], "notes": "..." }`

@@ -1,7 +1,9 @@
 // Runs Claude Code headless (`claude -p /generate-exams`, Opus or Sonnet) for the Generate button and keeps a readable log.
 import { spawn, type ChildProcess } from 'node:child_process'
 import path from 'node:path'
-import { HttpError, P } from './paths.ts'
+import { ExamSchema, RequestSchema } from '../src/lib/schema.ts'
+import { makeAudio, type AudioTarget } from './audio.ts'
+import { HttpError, P, listDirs, listFiles, readJson, writeJson } from './paths.ts'
 
 type Run = {
   proc: ChildProcess
@@ -58,7 +60,11 @@ export function startGenerate(target?: string, effort = 'high', model = 'opus') 
     push(`Could not start Claude Code: ${e.message}. Is "claude" on your PATH?`)
     end(-1)
   })
-  proc.on('close', (code) => end(code))
+  proc.on('close', (code) => {
+    if (code !== 0) return end(code)
+    // The run stays "running" while the requested audio is recorded, so the app shows the progress.
+    recordRequestedAudio(push).finally(() => end(code))
+  })
 }
 
 export function stopGenerate() {
@@ -100,4 +106,44 @@ function describeTool(name: string, input: Record<string, unknown>) {
   if (input.skill) return `${name} ${String(input.skill)}`
   if (input.description) return `${name}: ${String(input.description)}`
   return name
+}
+
+/**
+ * Records the audio that finished requests asked for (the New exam sheet's audio choice): lesson pages and quick
+ * checks, and/or questions, for every exam the request made. Marks each request when done, so it runs once.
+ */
+export async function recordRequestedAudio(push: (line: string) => void) {
+  for (const subject of listDirs(P.subjects)) {
+    const dir = path.join(P.subjects, subject, 'requests')
+    for (const name of listFiles(dir, '.json')) {
+      const file = path.join(dir, name)
+      const parsed = RequestSchema.safeParse(readJson(file))
+      if (!parsed.success) continue
+      const request = parsed.data
+      if (request.status !== 'done' || !request.audio || request.audioDone) continue
+      const { lesson, questions, voice, speaker } = request.audio
+      let outcome: true | string = true
+      try {
+        for (const id of request.result?.exams ?? []) {
+          const exam = ExamSchema.parse(readJson(path.join(P.subjects, subject, 'exams', `${id}.json`)))
+          const jobs: AudioTarget[] = []
+          if (lesson && exam.lesson)
+            exam.lesson.pages.forEach((page, i) => {
+              jobs.push({ kind: 'page', page: i })
+              if (page.check) jobs.push({ kind: 'check', page: i })
+            })
+          if (questions) for (const q of exam.questions) jobs.push({ kind: 'question', id: q.id })
+          for (const [i, job] of jobs.entries()) {
+            push(`Recording audio for “${exam.title}”: ${i + 1} of ${jobs.length}`)
+            await makeAudio(subject, id, exam, job, voice, speaker ?? null)
+          }
+        }
+        push('✓ Audio recorded')
+      } catch (e) {
+        outcome = (e as Error).message
+        push(`✗ Couldn't record the audio: ${outcome}`)
+      }
+      writeJson(file, { ...readJson<object>(file), audioDone: outcome })
+    }
+  }
 }

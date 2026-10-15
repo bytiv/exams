@@ -7,10 +7,10 @@ import { Button, ProgressBar, Spinner, cx, inputClass } from '../../components/u
 import { api } from '../../lib/api.ts'
 import type { AudioClip, ExamAudio, Lang, Voice } from '../../lib/schema.ts'
 
-const LANGUAGE: Record<Lang, string> = { ar: 'Arabic', en: 'English' }
+export const LANGUAGE: Record<Lang, string> = { ar: 'Arabic', en: 'English' }
 
 // The last voice is remembered per lesson language, so Arabic and English lessons each keep their own.
-const remember = (key: string, value?: string) => {
+export const remember = (key: string, value?: string) => {
   try {
     if (value === undefined) return localStorage.getItem(key)
     localStorage.setItem(key, value)
@@ -20,7 +20,7 @@ const remember = (key: string, value?: string) => {
   return null
 }
 
-function defaultVoice(voices: Voice[], lang: Lang) {
+export function defaultVoice(voices: Voice[], lang: Lang) {
   const saved = remember(`exams:voice:${lang}`)
   if (saved && voices.some((v) => v.id === saved)) return saved
   return (voices.find((v) => v.language === LANGUAGE[lang]) ?? voices[0])?.id ?? ''
