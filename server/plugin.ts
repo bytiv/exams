@@ -9,7 +9,7 @@ import type { Plugin } from 'vite'
 import type { Exam } from '../src/lib/schema.ts'
 import { handleApi } from './api.ts'
 import { loadContent } from './catalog.ts'
-import { audioDir, ensureVoiceServer } from './audio.ts'
+import { AUDIO_HOST, audioDir, ensureVoiceServer } from './audio.ts'
 import { P, setRoot } from './paths.ts'
 
 export function contentPlugin(): Plugin {
@@ -57,9 +57,15 @@ export function contentPlugin(): Plugin {
         if (ctx.server) return // dev reads /data live
         const { catalog, exams } = loadContent()
         if (catalog.problems.length) throw new Error(`Invalid content files:\n${catalog.problems.join('\n')}`)
-        // Lesson audio isn't hosted online yet, so the published catalog shows none (no headphone badges).
-        const subjects = catalog.subjects.map((s) => ({ ...s, exams: s.exams.map((e) => ({ ...e, audio: undefined })) }))
-        const data = { catalog: { ...catalog, subjects }, exams: Object.fromEntries(exams.map((e) => [`${e.subject}/${e.id}`, forPublishing(e.exam)])) }
+        // Audio is published only when scripts/publish.mjs has just uploaded it to Azure (PUBLISH_AUDIO=1);
+        // otherwise the page carries none, so it never shows a Listen button that can't play.
+        const withAudio = process.env.PUBLISH_AUDIO === '1'
+        const subjects = withAudio ? catalog.subjects : catalog.subjects.map((s) => ({ ...s, exams: s.exams.map((e) => ({ ...e, audio: undefined })) }))
+        const data = {
+          catalog: { ...catalog, subjects },
+          exams: Object.fromEntries(exams.map((e) => [`${e.subject}/${e.id}`, forPublishing(e.exam, withAudio)])),
+          audioBase: withAudio ? AUDIO_HOST : undefined,
+        }
         // "<" escaped so nothing in the data can close the script tag.
         const children = JSON.stringify(data).replace(/</g, '\\u003c')
         return [{ tag: 'script', attrs: { id: 'exams-data', type: 'application/json' }, children, injectTo: 'body' }]
@@ -102,10 +108,10 @@ function json(res: ServerResponse, data: unknown, status = 200) {
   res.end(JSON.stringify(data))
 }
 
-/** Flags are local notes for the next generation run, and lesson audio stays on this PC until it's hosted online. */
-const forPublishing = (exam: Exam): Exam => ({
+/** Flags are local notes for the next generation run; audio goes along only when it has been uploaded. */
+const forPublishing = (exam: Exam, withAudio: boolean): Exam => ({
   ...exam,
-  audio: undefined,
+  audio: withAudio ? exam.audio : undefined,
   questions: exam.questions.map(({ flag: _flag, ...q }) => q),
 })
 

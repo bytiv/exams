@@ -4,6 +4,7 @@
 // One <audio> element for everything: browsers (iOS especially) only let an element play after a tap, and
 // reusing it keeps that permission for later pages and questions.
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { audioBase } from './data.tsx'
 import type { AudioClip } from './schema.ts'
 import type { Step } from './speech.ts'
 
@@ -20,9 +21,41 @@ function savedSpeed() {
   }
 }
 
-/** Where a page MP3 is served. Locally the dev server reads it from the audio folder. */
-export const audioUrl = (subject: string, exam: string, a: AudioClip) =>
-  `/data/subjects/${encodeURIComponent(subject)}/audio/${encodeURIComponent(exam)}/${a.file}?v=${Date.parse(a.createdAt)}`
+/**
+ * Where a recording is served: from Azure in the published page (the container mirrors the audio folders),
+ * from the dev server locally. `v` changes when it's re-recorded, so a cached old version is never played.
+ */
+export const audioUrl = (subject: string, exam: string, a: AudioClip) => {
+  const path = `${encodeURIComponent(subject)}/audio/${encodeURIComponent(exam)}/${a.file}?v=${Date.parse(a.createdAt)}`
+  return audioBase ? `${audioBase}/${path}` : `/data/subjects/${path}`
+}
+
+// Recordings fetched ahead of time (the next question, the next lesson page, the quick check), kept in memory
+// so they start instantly and can jump anywhere. Keyed by URL, which carries the recording's version.
+const ready = new Map<string, string>() // url → object URL of the downloaded file
+const loading = new Set<string>()
+const KEEP = 16
+
+/** Starts downloading a recording so it plays without waiting. Safe to call again for the same URL. */
+export function preload(url: string | null | undefined) {
+  if (!url || ready.has(url) || loading.has(url)) return
+  loading.add(url)
+  fetch(url)
+    .then((r) => (r.ok ? r.blob() : Promise.reject(new Error(String(r.status)))))
+    .then((blob) => {
+      ready.set(url, URL.createObjectURL(blob))
+      // Keep the most recent few; drop older ones that nothing is playing.
+      for (const [old, objectUrl] of ready) {
+        if (ready.size <= KEEP) break
+        if (playingUrl === old) continue
+        URL.revokeObjectURL(objectUrl)
+        ready.delete(old)
+      }
+    })
+    .catch(() => {}) // not fatal: it then streams when played
+    .finally(() => loading.delete(url))
+}
+let playingUrl: string | null = null
 
 export type Player = {
   /** The page audio loaded now (its URL), whether it's playing, and the segment being read. */
@@ -139,10 +172,17 @@ export function usePlayer(): Player {
   const load = useCallback(
     (url: string, at: number) => {
       const a = element()
+      playingUrl = url
       if (a.dataset.url === url && a.readyState >= 1) a.currentTime = at
       else {
         a.dataset.url = url
-        a.src = `${url}#t=${at}` // a media fragment starts there even before the file has loaded
+        const local = ready.get(url)
+        if (local) {
+          // Already downloaded: starts at once; jump to `at` as soon as it's open.
+          a.src = local
+          if (at > 0) a.addEventListener('loadedmetadata', () => (a.currentTime = at), { once: true })
+        } else a.src = `${url}#t=${at}` // a media fragment starts there even before the file has loaded
+        preload(url)
       }
       a.defaultPlaybackRate = a.playbackRate = rate.current
       setSrc(url)

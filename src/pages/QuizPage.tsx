@@ -8,7 +8,7 @@ import { confetti } from '../lib/confetti.ts'
 import { fetchExam, useCatalog } from '../lib/data.tsx'
 import { cheer, getSound, play, setSound } from '../lib/feedback.ts'
 import { accentOf } from '../lib/format.ts'
-import { audioUrl, usePlayer } from '../lib/player.ts'
+import { audioUrl, preload, usePlayer } from '../lib/player.ts'
 import { streakLine } from '../lib/praise.ts'
 import {
   addHistory,
@@ -25,7 +25,7 @@ import {
   type Session,
 } from '../lib/progress.ts'
 import type { Exam, Question } from '../lib/schema.ts'
-import { questionSteps } from '../lib/speech.ts'
+import { explanationSteps, questionSteps } from '../lib/speech.ts'
 import AudioSheet from './lesson/AudioSheet.tsx'
 import SpeedSheet, { formatSpeed } from './lesson/SpeedSheet.tsx'
 import LessonIntro from './quiz/LessonIntro.tsx'
@@ -85,11 +85,28 @@ export default function QuizPage() {
   const list = session ? (session.phase === 'main' ? session.order : session.review) : []
   const question = exam && session && !session.finishedAt ? exam.questions.find((q) => q.id === list[session.index]) : undefined
 
+  // Which part was asked for last, so its button shows the spinner while the audio loads.
+  const [lastRead, setLastRead] = useState<'question' | 'explanation'>('question')
+
   /** Reads a question in screen order; call it from a tap (or a key press) so the browser allows sound. */
   const readQuestion = useCallback(
     (q: Question | undefined, s: Session) => {
       const clip = q && exam?.audio?.questions?.[q.id]
-      if (q && clip) player.playSteps(audioUrl(slug, examId, clip), questionSteps(q, clip, s.optionOrder[q.id]))
+      if (!q || !clip) return
+      setLastRead('question')
+      player.playSteps(audioUrl(slug, examId, clip), questionSteps(q, clip, s.optionOrder[q.id]))
+    },
+    [exam, player, slug, examId],
+  )
+
+  /** Reads the explanation (a written question's model answer first), after answering. */
+  const readExplanation = useCallback(
+    (q: Question) => {
+      const clip = exam?.audio?.questions?.[q.id]
+      const steps = clip && exam ? explanationSteps(q, clip, exam.lang) : []
+      if (!clip || !steps.length) return
+      setLastRead('explanation')
+      player.playSteps(audioUrl(slug, examId, clip), steps)
     },
     [exam, player, slug, examId],
   )
@@ -115,6 +132,17 @@ export default function QuizPage() {
       )
     }
   }, [session, exam, list.length, slug, examId, update, player, autoRead, readQuestion])
+
+  // Fetch the audio of this question and the next one ahead, so reading starts without waiting.
+  useEffect(() => {
+    if (!exam?.audio?.questions || !session || session.finishedAt) return
+    const ids = session.phase === 'main' ? session.order : session.review
+    const upcoming = [ids[session.index], ids[session.index + 1] ?? (session.phase === 'main' ? session.review[0] : undefined)]
+    for (const id of upcoming) {
+      const clip = id ? exam.audio.questions[id] : undefined
+      if (clip) preload(audioUrl(slug, examId, clip))
+    }
+  }, [exam, session, slug, examId])
 
   // Enter moves on once the question is answered.
   useEffect(() => {
@@ -222,6 +250,8 @@ export default function QuizPage() {
       cheer('streak')
       if (run >= 10) confetti({ colors: [accentOf(subject?.color), '#fbbf24', '#fb923c'], count: 45, y: 0.9 })
     } else cheer(right ? 'correct' : 'wrong')
+    // With auto-read on, the explanation follows the answer (Continue stops it).
+    if (autoRead) readExplanation(question)
   }
 
   /** "I guessed": a lucky right answer goes to the retry round too (the score keeps the point). */
@@ -401,8 +431,9 @@ export default function QuizPage() {
           lang={exam.lang}
           vowelled={vowelled}
           reading={questionSrc && player.src === questionSrc ? player.active : null}
-          loading={!!questionSrc && player.src === questionSrc && player.playing && player.loading}
+          loading={questionSrc && player.src === questionSrc && player.playing && player.loading ? lastRead : null}
           onRead={questionSrc ? () => readQuestion(question, session) : undefined}
+          onReadExplanation={questionClip && explanationSteps(question, questionClip, exam.lang).length ? () => readExplanation(question) : undefined}
         />
       </div>
 

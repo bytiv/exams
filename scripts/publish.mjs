@@ -1,8 +1,9 @@
 // Publishes the exams on GitHub Pages and backs up the project on GitHub:
 //   1. commits a snapshot (exams, requests, settings, the app; material is gitignored and never leaves this PC)
-//   2. builds the site: one index.html with every exam
-//   3. force-pushes that file as the only file on the gh-pages branch (what GitHub Pages serves)
-//   4. pushes main (the snapshot history)
+//   2. uploads new and changed lesson/question audio to Azure Blob storage (public, played by the page)
+//   3. builds the site: one index.html with every exam (with audio, if the upload worked)
+//   4. force-pushes that file as the only file on the gh-pages branch (what GitHub Pages serves)
+//   5. pushes main (the snapshot history)
 //   npm run publish            snapshot, build and push
 //   npm run publish -- --dry   build and prepare, no snapshot and no push
 import { execFileSync } from 'node:child_process'
@@ -21,9 +22,15 @@ if (!dry && execFileSync('git', ['status', '--porcelain'], { cwd: root, encoding
   console.log('Saved a local snapshot (history stays on this PC).')
 }
 
+const withAudio = !dry && uploadAudio()
+
 // Always a production build: when started from the dev server, NODE_ENV=development would leak in
 // and produce a development build that shows the local-only buttons.
-execFileSync('npm', ['run', 'build', '--silent'], { cwd: root, stdio: ['ignore', 'inherit', 'inherit'], env: { ...process.env, NODE_ENV: 'production' } })
+execFileSync('npm', ['run', 'build', '--silent'], {
+  cwd: root,
+  stdio: ['ignore', 'inherit', 'inherit'],
+  env: { ...process.env, NODE_ENV: 'production', PUBLISH_AUDIO: withAudio ? '1' : '' },
+})
 
 const remote = execFileSync('git', ['remote', 'get-url', 'origin'], { cwd: root, encoding: 'utf8' }).trim()
 const repo = /github\.com[:/]([^/]+)\/([^/]+?)(?:\.git)?$/.exec(remote)
@@ -46,4 +53,55 @@ if (dry) {
   console.log(`Published: ${url}`)
   run('git', ['push', '-q', 'origin', 'main'])
   console.log('Backed up main on GitHub (without material).')
+}
+
+/**
+ * Uploads the MP3s under content/subjects/<subject>/audio/ that are new or changed since the last upload (remembered in
+ * .cache/azure-uploaded.json) to the public Azure container, keeping their folder layout. Returns whether the
+ * published page can play audio; if the upload fails it's published without audio rather than with broken buttons.
+ */
+function uploadAudio() {
+  const account = 'examsaudio15246' // keep in sync with AZURE in server/audio.ts
+  const container = 'audio'
+  const subjects = path.join(root, 'content', 'subjects')
+  const record = path.join(root, '.cache', 'azure-uploaded.json')
+  const uploaded = fs.existsSync(record) ? JSON.parse(fs.readFileSync(record, 'utf8')) : {}
+  const files = []
+  for (const subject of fs.readdirSync(subjects)) {
+    const audio = path.join(subjects, subject, 'audio')
+    if (!fs.existsSync(audio)) continue
+    for (const exam of fs.readdirSync(audio))
+      for (const name of fs.readdirSync(path.join(audio, exam)).filter((n) => n.endsWith('.mp3'))) {
+        const rel = `${subject}/audio/${exam}/${name}`
+        const stat = fs.statSync(path.join(subjects, rel))
+        files.push({ rel, stamp: `${stat.size}:${Math.round(stat.mtimeMs)}` })
+      }
+  }
+  const changed = files.filter((f) => uploaded[f.rel] !== f.stamp)
+  if (!changed.length) {
+    console.log(`Audio: all ${files.length} file(s) already on Azure.`)
+    return files.length > 0
+  }
+  const staging = path.join(root, '.cache', 'upload')
+  fs.rmSync(staging, { recursive: true, force: true })
+  for (const f of changed) {
+    fs.mkdirSync(path.dirname(path.join(staging, f.rel)), { recursive: true })
+    fs.copyFileSync(path.join(subjects, f.rel), path.join(staging, f.rel))
+  }
+  try {
+    execFileSync(
+      'az',
+      ['storage', 'blob', 'upload-batch', '--account-name', account, '--destination', container, '--source', staging, '--overwrite', 'true',
+        '--content-type', 'audio/mpeg', '--content-cache-control', 'public, max-age=31536000', '--auth-mode', 'key', '--output', 'none'],
+      { cwd: root, stdio: ['ignore', 'ignore', 'pipe'] },
+    )
+  } catch (e) {
+    console.warn(`Audio upload to Azure failed, so this publish has no audio: ${String(e.stderr ?? e.message).trim().split('\n').pop()}`)
+    return false
+  }
+  for (const f of changed) uploaded[f.rel] = f.stamp
+  fs.writeFileSync(record, JSON.stringify(uploaded, null, 1))
+  fs.rmSync(staging, { recursive: true, force: true })
+  console.log(`Audio: uploaded ${changed.length} new or changed file(s) to Azure.`)
+  return true
 }

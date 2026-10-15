@@ -41,7 +41,7 @@ Every question has:
 
 Optional: `"answerBy": "claude"`, only in copied exams when the answer wasn't on the paper.
 
-**Arabic exams: every question also has `spoken`**, the text the app's voice reads aloud, with full tashkeel on every word: `{ "question": "…", "options": ["…", "…", "…", "…"] }`. `options` is for multiple choice only, in the same order. It's never shown (the question keeps its normal tashkeel). Keep it identical apart from the tashkeel, including every `___` blank. The checker compares them. Write numbers and years as fully vowelled words (the voice garbles digits). Quick checks in Arabic lessons get the same `spoken` field.
+**Arabic exams: every question also has `spoken`**, the text the app's voice reads aloud, with full tashkeel on every word: `{ "question": "…", "options": ["…", "…", "…", "…"], "explanation": "…" }`. `options` is for multiple choice only, in the same order. Written questions also get `"modelAnswer"`. It's never shown (the question keeps its normal tashkeel). Keep it identical apart from the tashkeel, including every `___` blank. The checker compares them. Write numbers and years as fully vowelled words (the voice garbles digits). Quick checks in Arabic lessons get the same `spoken` field.
 
 ### Multiple choice
 

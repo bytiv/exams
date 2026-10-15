@@ -2,9 +2,10 @@
 // Voices clip lone words, so each option is spoken together with its label as one short sentence
 // ("Option A: The Renaissance." / «الْخِيَارُ أَلِفْ: يَا.»). Options are shuffled on screen, so the recording
 // holds the question and then every option with every label (position × option); the player picks, for each
-// position, the option shown there, with a pause between options.
+// position, the option shown there, with a pause between options. The end of the recording is what's read after
+// answering: the explanation (and a written question's model answer).
 import { BLANK } from './checks.ts'
-import { sentence, speech, type Segment } from './markdown.ts'
+import { sentence, sentences, speech, type Segment } from './markdown.ts'
 import type { AudioClip, Lang, LessonCheck, Question } from './schema.ts'
 
 /** The keys shown on multiple-choice options. */
@@ -13,9 +14,33 @@ export const OPTION_KEYS: Record<Lang, string[]> = {
   ar: ['أ', 'ب', 'ج', 'د', 'هـ', 'و'],
 }
 
-const WORDS: Record<Lang, { labels: string[]; tf: string; blank: string }> = {
-  en: { labels: OPTION_KEYS.en.map((k) => `Option ${k}`), tf: 'True or false?', blank: 'blank' },
-  ar: { labels: ['أَلِفْ', 'بَاءْ', 'جِيمْ', 'دَالْ', 'هَاءْ', 'وَاوْ'].map((l) => `الْخِيَارُ ${l}`), tf: 'صَوَابٌ أَمْ خَطَأٌ؟', blank: 'فَرَاغٌ' },
+const WORDS: Record<Lang, { labels: string[]; tf: string; blank: string; truth: [string, string] }> = {
+  en: { labels: OPTION_KEYS.en.map((k) => `Option ${k}`), tf: 'True or false?', blank: 'blank', truth: ['The statement is false.', 'The statement is true.'] },
+  ar: {
+    labels: ['أَلِفْ', 'بَاءْ', 'جِيمْ', 'دَالْ', 'هَاءْ', 'وَاوْ'].map((l) => `الْخِيَارُ ${l}`),
+    tf: 'صَوَابٌ أَمْ خَطَأٌ؟',
+    blank: 'فَرَاغٌ',
+    truth: ['الْعِبَارَةُ خَاطِئَةٌ.', 'الْعِبَارَةُ صَحِيحَةٌ.'],
+  },
+}
+
+/** Marks for what's read after answering: the explanation, and a written question's model answer. */
+export const EXPLANATION = 1000
+export const MODEL_ANSWER = 1001
+
+/** How many segments come before the part that's read after answering. */
+const askedCount = (q: Question | LessonCheck) => (q.type === 'mcq' ? 1 + q.options.length ** 2 : q.type === 'tf' ? 2 : 1)
+
+/** Read after answering: a written question's model answer, then the explanation (true/false first says which it is). */
+function afterSpeech(q: Question | LessonCheck, lang: Lang): (Segment & { mark: number })[] {
+  const w = WORDS[lang]
+  const out: (Segment & { mark: number })[] = []
+  const add = (text: string, mark: number) => sentences(text).forEach((s) => out.push({ text: sentence(speech(s.text)), pause: 0.35, mark }))
+  if (q.type === 'written') add(q.spoken?.modelAnswer ?? q.modelAnswer, MODEL_ANSWER)
+  const why = q.spoken?.explanation ?? q.explanation
+  if (q.type === 'tf') add(`${w.truth[Number(q.answer)]} ${why ?? ''}`, EXPLANATION)
+  else if (why) add(why, EXPLANATION)
+  return out
 }
 
 /** Segments of a question's recording (see above). Arabic uses the fully vowelled `spoken` copy when there is one. */
@@ -28,7 +53,7 @@ export function questionSpeech(q: Question | LessonCheck, lang: Lang): Segment[]
     for (const label of w.labels.slice(0, options.length)) for (const o of options) segments.push({ text: say(`${label}: ${o}`), pause: 0.3 })
   }
   if (q.type === 'tf') segments.push({ text: w.tf, pause: 0.3 })
-  return segments
+  return [...segments, ...afterSpeech(q, lang).map(({ text, pause }) => ({ text, pause }))]
 }
 
 /** A stretch of a recording to play, what to highlight meanwhile (0 = the question, n = option n-1), and the pause after it. */
@@ -44,4 +69,13 @@ export function questionSteps(q: Question | LessonCheck, clip: AudioClip, order?
   }
   if (q.type === 'tf') steps.push({ ...part(1), mark: 0, gap: 0 })
   return steps
+}
+
+/** What's read after answering, if the recording has it. */
+export function explanationSteps(q: Question | LessonCheck, clip: AudioClip, lang: Lang): Step[] {
+  const first = askedCount(q)
+  const marks = afterSpeech(q, lang).map((s) => s.mark)
+  if (clip.starts.length !== first + marks.length) return []
+  const part = (i: number) => ({ from: clip.starts[i], to: clip.ends?.[i] ?? (clip.starts[i + 1] ?? clip.duration) - 0.25 })
+  return marks.map((mark, i) => ({ ...part(first + i), mark, gap: 0.35 }))
 }

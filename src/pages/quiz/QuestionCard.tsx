@@ -6,7 +6,7 @@ import { gradeFill } from '../../lib/grading.ts'
 import { praiseFor } from '../../lib/praise.ts'
 import type { Attempt } from '../../lib/progress.ts'
 import type { Fill, Lang, Mcq, Question, Tf, Written } from '../../lib/schema.ts'
-import { OPTION_KEYS } from '../../lib/speech.ts'
+import { EXPLANATION, MODEL_ANSWER, OPTION_KEYS } from '../../lib/speech.ts'
 
 type Props = {
   question: Question
@@ -21,8 +21,10 @@ type Props = {
   reading?: number | null
   /** Reads the question aloud (only when it has audio). */
   onRead?: () => void
-  /** Its audio is loading (a spinner shows on the read button). */
-  loading?: boolean
+  /** Reads the explanation (and a written question's model answer) aloud, after answering. */
+  onReadExplanation?: () => void
+  /** Which part's audio is loading (a spinner shows on its read button). */
+  loading?: 'question' | 'explanation' | null
   /** Local only: show the fully vowelled text the voice reads instead (Arabic). */
   vowelled?: boolean
 }
@@ -65,12 +67,18 @@ export default function QuestionCard(props: Props) {
               onClick={onRead}
               className={cx(
                 'ms-auto grid size-9 place-items-center rounded-full transition active:scale-90',
-                reading != null || loading ? 'bg-accent text-white' : 'bg-sunken text-muted hover:text-ink',
+                (reading != null && reading < EXPLANATION) || loading === 'question' ? 'bg-accent text-white' : 'bg-sunken text-muted hover:text-ink',
               )}
               aria-label="Read the question aloud"
               title="Read it aloud"
             >
-              {loading ? <Spinner className="size-4" /> : reading != null ? <AudioLines className="size-4 animate-pulse" /> : <Volume2 className="size-4" />}
+              {loading === 'question' ? (
+                <Spinner className="size-4" />
+              ) : reading != null && reading < EXPLANATION ? (
+                <AudioLines className="size-4 animate-pulse" />
+              ) : (
+                <Volume2 className="size-4" />
+              )}
             </button>
           )}
         </div>
@@ -95,7 +103,7 @@ export default function QuestionCard(props: Props) {
       {q.type === 'fill' && <FillBody {...props} question={q} />}
       {q.type === 'written' && <WrittenBody {...props} question={q} />}
 
-      {attempt && <Feedback question={q} attempt={attempt} />}
+      {attempt && <Feedback question={q} attempt={attempt} reading={reading} onRead={props.onReadExplanation} loading={loading === 'explanation'} />}
     </div>
   )
 }
@@ -306,7 +314,7 @@ function FillBody({ question: q, attempt, onAnswer, onOverride, reading, vowelle
   )
 }
 
-function WrittenBody({ question: q, attempt, onAnswer }: Props & { question: Written }) {
+function WrittenBody({ question: q, attempt, onAnswer, reading }: Props & { question: Written }) {
   const [text, setText] = useState(attempt?.response.type === 'written' ? attempt.response.text : '')
   const [shown, setShown] = useState(!!attempt)
   const grade = (points: number) => onAnswer({ points, response: { type: 'written', text } })
@@ -329,7 +337,7 @@ function WrittenBody({ question: q, attempt, onAnswer }: Props & { question: Wri
       ) : (
         <div className="animate-rise space-y-3 rounded-3xl border border-line bg-sunken/70 p-5">
           <div className="text-xs font-semibold uppercase tracking-wider text-muted">Model answer</div>
-          <div dir="auto" className="whitespace-pre-line leading-relaxed">
+          <div dir="auto" className={cx('whitespace-pre-line leading-relaxed', reading === MODEL_ANSWER && READING)}>
             {q.modelAnswer}
           </div>
           {q.keyPoints?.length ? (
@@ -367,9 +375,22 @@ function WrittenBody({ question: q, attempt, onAnswer }: Props & { question: Wri
   )
 }
 
-function Feedback({ question: q, attempt }: { question: Question; attempt: Attempt }) {
-  // Self-graded written answers already show everything unless there's an explanation or source.
-  if (q.type === 'written' && !q.explanation && !q.topic && !q.source) return null
+function Feedback({
+  question: q,
+  attempt,
+  reading,
+  onRead,
+  loading,
+}: {
+  question: Question
+  attempt: Attempt
+  reading?: number | null
+  onRead?: () => void
+  loading?: boolean
+}) {
+  // Self-graded written answers already show everything unless there's an explanation, a source or audio.
+  if (q.type === 'written' && !q.explanation && !q.topic && !q.source && !onRead) return null
+  const explaining = reading === EXPLANATION || reading === MODEL_ANSWER
   const tone = attempt.points >= 1 ? 'good' : attempt.points > 0 ? 'warn' : 'bad'
   const Icon = tone === 'good' ? CircleCheck : tone === 'warn' ? Info : CircleX
   return (
@@ -384,14 +405,27 @@ function Feedback({ question: q, attempt }: { question: Question; attempt: Attem
     >
       <div className={cx('flex items-center gap-2 text-[1.05rem] font-bold', tone === 'good' ? 'text-good' : tone === 'warn' ? 'text-warn' : 'text-bad')}>
         <Icon className="size-5 shrink-0 animate-pop" strokeWidth={2.5} /> {praiseFor(q.id, attempt.points)}
+        {onRead && (
+          <button
+            onClick={onRead}
+            className={cx(
+              'ms-auto grid size-9 shrink-0 place-items-center rounded-full transition active:scale-90',
+              explaining || loading ? 'bg-accent text-white' : 'bg-surface/70 text-muted hover:text-ink',
+            )}
+            aria-label="Read the explanation aloud"
+            title="Read it aloud"
+          >
+            {loading ? <Spinner className="size-4" /> : explaining ? <AudioLines className="size-4 animate-pulse" /> : <Volume2 className="size-4" />}
+          </button>
+        )}
       </div>
       {q.type === 'tf' && attempt.points < 1 && (
-        <div className="text-sm">
+        <div className={cx('text-sm', reading === EXPLANATION && READING)}>
           The statement is <b>{q.answer ? 'true' : 'false'}</b>.
         </div>
       )}
       {q.explanation && (
-        <p dir="auto" className="whitespace-pre-line leading-relaxed">
+        <p dir="auto" onClick={onRead} className={cx('whitespace-pre-line leading-relaxed', onRead && 'cursor-pointer', reading === EXPLANATION && READING)}>
           {q.explanation}
         </p>
       )}

@@ -14,8 +14,11 @@ const CatalogContext = createContext<CatalogState>({ catalog: null, error: null,
 /** In the published single-file site every exam is embedded in index.html (see server/plugin.ts). */
 const embedded = (() => {
   const text = document.getElementById('exams-data')?.textContent
-  return text ? (JSON.parse(text) as { catalog: Catalog; exams: Record<string, Exam> }) : null
+  return text ? (JSON.parse(text) as { catalog: Catalog; exams: Record<string, Exam>; audioBase?: string }) : null
 })()
+
+/** Where the published page plays audio from (Azure); locally the dev server serves the audio folders. */
+export const audioBase = embedded?.audioBase
 
 async function getJson<T>(url: string): Promise<T> {
   const res = await fetch(url, { cache: 'no-store' })

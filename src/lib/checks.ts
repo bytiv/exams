@@ -89,6 +89,8 @@ export function qualityIssues(exam: Exam): Issue[] {
     const vowelled = (q: Question | LessonCheck, where: string) => {
       if (!q.spoken) issues.push({ level: 'error', where, message: 'Arabic questions need "spoken": the question (and options) with full tashkeel (see format.md)' })
       else if (q.type === 'mcq' && !q.spoken.options) issues.push({ level: 'error', where, message: '"spoken" needs the options too' })
+      else if (q.explanation && !q.spoken.explanation) issues.push({ level: 'error', where, message: '"spoken" needs the explanation too' })
+      else if (q.type === 'written' && !q.spoken.modelAnswer) issues.push({ level: 'error', where, message: '"spoken" needs the model answer too' })
     }
     exam.lesson?.pages.forEach((page, i) => {
       if (!page.spoken)

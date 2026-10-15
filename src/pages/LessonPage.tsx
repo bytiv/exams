@@ -8,8 +8,8 @@ import Markdown, { Seg, type Listening } from '../components/Markdown.tsx'
 import { Button, Empty, Spinner, cx } from '../components/ui.tsx'
 import { api, isLocal } from '../lib/api.ts'
 import { useCatalog, fetchExam } from '../lib/data.tsx'
-import { audioUrl, usePlayer } from '../lib/player.ts'
-import { questionSteps } from '../lib/speech.ts'
+import { audioUrl, preload, usePlayer } from '../lib/player.ts'
+import { explanationSteps, questionSteps } from '../lib/speech.ts'
 import { cheer } from '../lib/feedback.ts'
 import { accentOf } from '../lib/format.ts'
 import { loadLesson, recordActivity, saveLesson, shuffle, type Attempt } from '../lib/progress.ts'
@@ -31,6 +31,8 @@ export default function LessonPage() {
   const [finished, setFinished] = useState(false)
   const [sheet, setSheet] = useState(false)
   const [speedSheet, setSpeedSheet] = useState(false)
+  // Which part of the quick check was asked for last (its button shows the spinner while loading).
+  const [checkPart, setCheckPart] = useState<'question' | 'explanation'>('question')
   // Local only: show the hidden fully vowelled text the voice reads (Arabic lessons).
   const [vowelled, setVowelled] = useState(false)
   const player = usePlayer()
@@ -106,6 +108,13 @@ export default function LessonPage() {
     window.scrollTo({ top: 0 })
     cheer('complete') // confetti is saved for strong exam results
   }, [lesson, slug, examId, stop])
+
+  // Fetch this page's audio, its quick check and the next page ahead, so listening carries on without waiting.
+  useEffect(() => {
+    const audio = exam?.audio
+    if (!audio) return
+    for (const clip of [audio.pages[page], audio.checks?.[page], audio.pages[page + 1]]) if (clip) preload(audioUrl(slug, examId, clip))
+  }, [exam, page, slug, examId])
 
   // Keep the sentence being read on screen (below the top bar, above the bottom bar).
   const reading = player.src === src ? player.active : null
@@ -312,12 +321,22 @@ export default function LessonPage() {
               lang={exam.lang}
               vowelled={vowelled}
               reading={checkSrc && player.src === checkSrc ? player.active : null}
-          loading={!!checkSrc && player.src === checkSrc && player.playing && player.loading}
+              loading={checkSrc && player.src === checkSrc && player.playing && player.loading ? checkPart : null}
               onRead={
                 checkSrc && checkClip
                   ? () => {
                       listening.current = false
+                      setCheckPart('question')
                       player.playSteps(checkSrc, questionSteps(check, checkClip, orders[page]))
+                    }
+                  : undefined
+              }
+              onReadExplanation={
+                checkSrc && checkClip && explanationSteps(check, checkClip, exam.lang).length
+                  ? () => {
+                      listening.current = false
+                      setCheckPart('explanation')
+                      player.playSteps(checkSrc, explanationSteps(check, checkClip, exam.lang))
                     }
                   : undefined
               }

@@ -16,6 +16,13 @@ const TTS = process.env.TTS_URL ?? 'http://127.0.0.1:8765'
 
 export const audioDir = (subject: string, exam: string) => path.join(P.subjects, subject, 'audio', exam)
 
+/**
+ * Where the published page plays audio from: a public Azure Blob container that mirrors the audio folders
+ * (<subject>/audio/<exam>/<file>). scripts/publish.mjs uploads new and changed files before each publish.
+ */
+export const AZURE = { account: 'examsaudio15246', container: 'audio' }
+export const AUDIO_HOST = `https://${AZURE.account}.blob.core.windows.net/${AZURE.container}`
+
 // The voice server runs alongside the dev server: the app starts it when the dev server starts (or later, if it
 // isn't running when a voice is needed) and stops it when the dev server stops, but only if the app started it.
 // A voice server started some other way is never stopped.

@@ -24,10 +24,10 @@ const questionBase = {
   /** Set from the app when a question looks wrong; the next generation run fixes it. */
   flag: z.object({ reason: z.string(), at: z.string() }).optional(),
   /**
-   * What the voice reads instead of the question (and options): for Arabic, the same text with full tashkeel.
+   * What the voice reads instead of the question, options, explanation (and model answer): for Arabic, the same text with full tashkeel.
    * Never shown (only through "View tashkeel" locally).
    */
-  spoken: z.object({ question: text, options: z.array(text).optional() }).optional(),
+  spoken: z.object({ question: text, options: z.array(text).optional(), explanation: text.optional(), modelAnswer: text.optional() }).optional(),
 }
 
 export const McqSchema = z.object({
