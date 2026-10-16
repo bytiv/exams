@@ -35,6 +35,8 @@ The goal is questions that test understanding of the material, where the right a
 - Use 1–2 blanks per question, 3 at most. Give enough context that the answer is unique.
 - List real alternatives in the answer arrays.
 
+- `hints`: one clue per blank, in order, shown only when the student asks. Point toward the answer without giving it: a definition, what it's known for, its context or a related fact, e.g. for "Aristotle is well known for his book the ___": "His study of tragedy and drama". Never include the answer or a word from it; the app can show its first letter and length on its own. In the exam's language, one short line.
+
 ## Written
 
 - Give a clear task (define, explain, compare, analyze, give an example) and say how much is expected, e.g. "in 3–4 sentences".

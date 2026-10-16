@@ -1,11 +1,12 @@
 import { Fragment, useEffect, useState } from 'react'
-import { AudioLines, BookOpen, Check, CircleCheck, CircleX, Eye, Info, Volume2, X } from 'lucide-react'
+import { AudioLines, BookOpen, Check, CircleCheck, CircleX, Eye, Info, Lightbulb, Volume2, X } from 'lucide-react'
 import { Badge, Button, Spinner, cx, inputClass } from '../../components/ui.tsx'
 import { BLANK } from '../../lib/checks.ts'
 import { gradeFill } from '../../lib/grading.ts'
 import { praiseFor } from '../../lib/praise.ts'
 import type { Attempt } from '../../lib/progress.ts'
 import type { Fill, Lang, Mcq, Question, Tf, Written } from '../../lib/schema.ts'
+import { visible } from '../../lib/text.ts'
 import { EXPLANATION, MODEL_ANSWER, OPTION_KEYS } from '../../lib/speech.ts'
 
 type Props = {
@@ -236,6 +237,11 @@ function FillBody({ question: q, attempt, onAnswer, onOverride, reading, vowelle
   const parts = shownText(q, vowelled).split(BLANK)
   const [values, setValues] = useState<string[]>(() => (attempt?.response.type === 'fill' ? attempt.response.values : q.answers.map(() => '')))
   const graded = attempt ? gradeFill(values, q.answers) : null
+  // Hints, one step per tap: Claude's clue for each blank (when it has them), then each answer's first letter and length.
+  const steps = q.hints?.length ? 2 : 1
+  const [hint, setHint] = useState(0)
+  const clues = hint >= 1 && steps === 2 ? q.hints : null
+  const letters = hint >= steps ? q.answers.map((a) => letterHint([a].flat()[0])) : null
 
   const check = () => {
     if (attempt || values.every((v) => !v.trim())) return
@@ -272,10 +278,31 @@ function FillBody({ question: q, attempt, onAnswer, onOverride, reading, vowelle
           </Fragment>
         ))}
       </p>
+      {(clues || letters) && (
+        <div className="animate-rise space-y-1.5 rounded-2xl border border-warn/25 bg-warn-soft p-3.5 text-sm">
+          {q.answers.map((_, i) => (
+            <div key={i} className="flex gap-2">
+              <Lightbulb className="mt-0.5 size-4 shrink-0 text-warn" />
+              <span dir="auto" className="min-w-0">
+                {q.answers.length > 1 && <b>{i + 1}. </b>}
+                {clues?.[i]}
+                {letters && <span className={cx('font-mono whitespace-nowrap', clues && 'mt-0.5 block')}>{letters[i]}</span>}
+              </span>
+            </div>
+          ))}
+        </div>
+      )}
       {!attempt && (
-        <Button type="submit" variant="primary" size="lg" className="w-full sm:w-auto" disabled={values.every((v) => !v.trim())}>
-          Check
-        </Button>
+        <div className="flex flex-wrap gap-2">
+          <Button type="submit" variant="primary" size="lg" className="flex-1 sm:flex-none" disabled={values.every((v) => !v.trim())}>
+            Check
+          </Button>
+          {hint < steps && (
+            <Button size="lg" variant="ghost" onClick={() => setHint(hint + 1)}>
+              <Lightbulb className="size-5" /> {hint ? 'Another hint' : 'Hint'}
+            </Button>
+          )}
+        </div>
       )}
       {graded && (
         <div className="space-y-2">
@@ -462,4 +489,12 @@ function Feedback({
       )}
     </div>
   )
+}
+
+/** The last step of a hint: the answer's first letter and length, e.g. `P _ _ _ _ _ _ (7 letters)`. */
+function letterHint(answer: string) {
+  const words = visible(answer).split(' ')
+  const length = words.reduce((n, w) => n + [...w].length, 0)
+  const shape = words.map((w) => [...w].map((c, i) => (i ? '_' : c)).join(' ')).join('   ')
+  return `${shape} (${length} ${/^\d+$/.test(words.join('')) ? 'digits' : 'letters'})`
 }

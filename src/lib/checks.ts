@@ -3,7 +3,7 @@
 // Quality checks are deliberately light: they only catch answers you could guess from the options.
 import { pageSpeech } from './markdown.ts'
 import type { Exam, LessonCheck, Question } from './schema.ts'
-import { visible, visibleLength } from './text.ts'
+import { normalize, visible, visibleLength } from './text.ts'
 
 export type Issue = { level: 'error' | 'warning'; where: string; message: string }
 
@@ -65,6 +65,7 @@ function answerIssues(q: Question | LessonCheck, where: string): Issue[] {
     const n = countBlanks(q.question)
     if (n === 0) issues.push({ level: 'error', where, message: 'fill question has no ___ blank' })
     else if (n !== q.answers.length) issues.push({ level: 'error', where, message: `${n} blank(s) but ${q.answers.length} answer(s)` })
+    if (q.hints && q.hints.length !== n) issues.push({ level: 'error', where, message: `${n} blank(s) but ${q.hints.length} hint(s)` })
   }
   // The vowelled copy the voice reads must line up with what's shown.
   if (q.spoken) {
@@ -147,6 +148,21 @@ export function qualityIssues(exam: Exam): Issue[] {
 
   for (const q of exam.questions)
     if (!q.explanation?.trim()) issues.push({ level: 'warning', where: `q ${q.id}`, message: 'no explanation' })
+
+  // Every blank gets a clue, and a clue must not contain its answer.
+  for (const q of exam.questions) {
+    if (q.type !== 'fill') continue
+    if (!q.hints?.length) {
+      issues.push({ level: 'warning', where: `q ${q.id}`, message: 'no hints (one clue per blank, see format.md)' })
+      continue
+    }
+    q.hints.forEach((hint, i) => {
+      const accepted = q.answers[i] === undefined ? [] : [q.answers[i]].flat()
+      const words = ` ${normalize(hint)} `
+      const given = accepted.find((a) => normalize(a) && words.includes(` ${normalize(a)} `))
+      if (given) issues.push({ level: 'error', where: `q ${q.id}`, message: `hint ${i + 1} gives away the answer ("${given}")` })
+    })
+  }
 
   return issues
 }

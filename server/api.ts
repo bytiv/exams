@@ -8,6 +8,7 @@ import { ExamSchema, RequestSchema, SubjectSchema } from '../src/lib/schema.ts'
 import type { ExamRequest, Subject } from '../src/lib/schema.ts'
 import { audioDir, deleteFromAzure, makeAudio, voices, type AudioTarget } from './audio.ts'
 import { forgetRun, generateStatus, isRunning, startQueue, stopRun } from './generate.ts'
+import { publish } from './publish.ts'
 import { HttpError, P, listDirs, listFiles, readJson, safeName, seg, slugify, today, uniquePath, writeJson } from './paths.ts'
 import { listTrash, moveToTrash, purgeFromTrash, restoreFromTrash } from './trash.ts'
 
@@ -308,23 +309,7 @@ route('DELETE', '/api/trash/:id', ({ params }) => purgeFromTrash(params.id))
 
 // ── Publish (builds the single-file site and pushes it to GitHub Pages) ─────
 
-route(
-  'POST',
-  '/api/publish',
-  () =>
-    new Promise((resolve, reject) => {
-      const proc = spawn(process.execPath, ['scripts/publish.mjs'], { cwd: P.root, env: { ...process.env, GIT_TERMINAL_PROMPT: '0' } })
-      let out = ''
-      proc.stdout.on('data', (d) => (out += d))
-      proc.stderr.on('data', (d) => (out += d))
-      proc.on('error', reject)
-      proc.on('close', (code) => {
-        if (code === 0) return resolve({ url: /https:\/\/\S+\.github\.io\/\S*/.exec(out)?.[0] })
-        const tail = out.trim().split('\n').slice(-8).join('\n')
-        reject(new HttpError(500, tail || `Publishing failed (exit ${code})`))
-      })
-    }),
-)
+route('POST', '/api/publish', () => publish())
 
 // ── Generate (runs Claude Code) ─────────────────────────────────────────────
 

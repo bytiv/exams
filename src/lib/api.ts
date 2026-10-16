@@ -83,8 +83,15 @@ export type GenerateRun = {
   endedAt?: string
   log: string[]
 }
-/** Up to `max` runs at once; `queue` is the requests waiting for one, oldest first. */
-export type GenerateStatus = { max: number; runs: GenerateRun[]; queue: { key: string; subject: string; request: string; label: string }[] }
+/** The last publish, from the button or `auto` (on its own once generation and its audio were done). */
+export type PublishResult = { ok: boolean; auto: boolean; at: string; url?: string; message?: string }
+/** Up to `max` runs at once; `queue` is the requests waiting for one, oldest first; `publish` is publishing's state. */
+export type GenerateStatus = {
+  max: number
+  runs: GenerateRun[]
+  queue: { key: string; subject: string; request: string; label: string }[]
+  publish: { running: boolean; auto: boolean; last?: PublishResult }
+}
 export type NewSubject = { name: string; slug: string; icon: string; color: string; lang: Lang; sections: string[] }
 export type SubjectUpdate = Partial<Subject> & { renames?: [string, string][] }
 

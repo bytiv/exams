@@ -58,10 +58,10 @@ Every question has:
 ### Fill in the blank
 
 ```json
-{ "id": "q3", "type": "fill", "question": "The ___ is the voice box; it contains the ___.", "answers": ["larynx", ["vocal cords", "vocal folds"]] }
+{ "id": "q3", "type": "fill", "question": "The ___ is the voice box; it contains the ___.", "answers": ["larynx", ["vocal cords", "vocal folds"]], "hints": ["The organ in your throat that makes sound", "The two bands of tissue that vibrate when you speak"] }
 ```
 
-Each `___` (three underscores) is one blank. `answers` has one entry per blank, in order. Use an array to list accepted alternatives. The app grades by closeness and forgives typos and diacritics, so list real alternatives (synonyms, with or without ال), not spelling variants.
+Each `___` (three underscores) is one blank. `answers` has one entry per blank, in order. Use an array to list accepted alternatives. The app grades by closeness and forgives typos and diacritics, so list real alternatives (synonyms, with or without ال), not spelling variants. `hints` has one clue per blank, in order (see rules.md).
 
 ### Written
 

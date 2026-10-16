@@ -48,6 +48,8 @@ export const FillSchema = z.object({
   ...questionBase,
   type: z.literal('fill'),
   answers: z.array(z.union([text, z.array(text).min(1)])).min(1),
+  /** A clue for each blank, shown on request; it points to the answer without giving it away. */
+  hints: z.array(text).optional(),
 })
 
 export const WrittenSchema = z.object({

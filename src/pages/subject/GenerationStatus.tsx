@@ -24,7 +24,7 @@ export default function GenerationStatus({ subject, refreshKey }: { subject: Sub
     api.generateStatus().then(setStatus).catch(() => {})
   }, [refreshKey, version])
   useEffect(() => {
-    if (!status?.runs.some((r) => !r.endedAt)) return
+    if (!status?.runs.some((r) => !r.endedAt) && !status?.publish.running) return
     const timer = setTimeout(() => api.generateStatus().then(setStatus).catch(() => {}), 1500)
     return () => clearTimeout(timer)
   }, [status])
@@ -50,6 +50,17 @@ export default function GenerationStatus({ subject, refreshKey }: { subject: Sub
     )
   }, [status, slug, toast])
 
+  // Publishing on its own after generation: say when it's done (a failure stays on the card until dismissed).
+  const [dismissed, setDismissed] = useState<string | null>(null)
+  const wasPublishing = useRef(false)
+  useEffect(() => {
+    const p = status?.publish
+    if (!p) return
+    if (wasPublishing.current && !p.running && p.last?.auto && p.last.ok)
+      toast('Published — your phone gets the new exams in about a minute', p.last.url ? { action: { label: 'Open', run: () => window.open(p.last?.url, '_blank') } } : undefined)
+    wasPublishing.current = p.running
+  }, [status?.publish, toast])
+
   const runs = status?.runs ?? []
   const going = runs.filter((r) => !r.outcome).length // Claude runs in every subject, the ones that take a slot
   const working = runs.filter((r) => r.subject === slug && !r.endedAt)
@@ -58,7 +69,11 @@ export default function GenerationStatus({ subject, refreshKey }: { subject: Sub
   const failed = requests.filter((r) => r.status === 'failed')
   const stopped = runs.filter((r) => r.subject === slug && r.outcome === 'stopped' && !failed.some((f) => f.id === r.request))
 
-  if (!working.length && !queued.length && !stopped.length && !failed.length) return null
+  const publishing = !!status?.publish.running
+  const lastPublish = status?.publish.last
+  const publishFailed = !status?.publish.running && lastPublish?.auto && !lastPublish.ok && dismissed !== lastPublish.at ? lastPublish : null
+
+  if (!working.length && !queued.length && !stopped.length && !failed.length && !publishing && !publishFailed) return null
 
   const start = () => api.generate().then(setStatus).catch(fail)
   const toggle = (key: string) => setDetails((d) => (d === key ? null : key))
@@ -77,7 +92,7 @@ export default function GenerationStatus({ subject, refreshKey }: { subject: Sub
     <Card
       className={cx(
         'animate-rise space-y-3 p-4 sm:p-5',
-        working.length > 0 && 'border-accent/40 bg-[linear-gradient(110deg,var(--surface)_40%,var(--accent-soft)_50%,var(--surface)_60%)] bg-[length:250%_100%] animate-[sweep_2.4s_linear_infinite]',
+        (working.length > 0 || publishing) && 'border-accent/40 bg-[linear-gradient(110deg,var(--surface)_40%,var(--accent-soft)_50%,var(--surface)_60%)] bg-[length:250%_100%] animate-[sweep_2.4s_linear_infinite]',
       )}
     >
       {working.map((run) => (
@@ -146,6 +161,37 @@ export default function GenerationStatus({ subject, refreshKey }: { subject: Sub
           {details === run.key && <Log lines={run.log} />}
         </Fragment>
       ))}
+
+      {publishing && (
+        <Row
+          title={
+            <span className="flex items-center gap-2">
+              <Spinner className="shrink-0 text-accent" /> Publishing to your phone…
+            </span>
+          }
+          subtitle="Uploading the audio, then the exams. Anything queued starts right after."
+        />
+      )}
+
+      {publishFailed && (
+        <Row title="Couldn't publish automatically" subtitle={publishFailed.message?.split('\n').pop()}>
+          <Button size="sm" variant="ghost" onClick={() => setDismissed(publishFailed.at)}>
+            Dismiss
+          </Button>
+          <Button
+            size="sm"
+            onClick={() => {
+              api.publish().then(
+                () => (refresh(), toast('Published — your phone gets the new exams in about a minute')),
+                (e: Error) => (refresh(), fail(e)),
+              )
+              setTimeout(refresh, 300) // shows "Publishing…" while it runs
+            }}
+          >
+            Try again
+          </Button>
+        </Row>
+      )}
 
       {failed.map((r) => (
         <Row key={r.id} title={r.mode === 'edit' ? "Couldn't edit an exam" : "Couldn't generate an exam"} subtitle={r.result?.notes ?? 'No reason given.'}>

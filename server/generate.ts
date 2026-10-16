@@ -1,13 +1,15 @@
 // Runs Claude Code headless (`claude -p "/generate-exams <subject>/<request>"`, Opus or Sonnet) for the app's requests
 // and keeps a readable log of each run. Up to MAX_RUNS run at once, each on its own request; the rest wait in a queue,
 // oldest first, and start as runs finish. A subject's flagged questions get a run of their own. After a run, the audio
-// its request asked for goes into a single line: one request's audio after another, never two at once.
+// its request asked for goes into a single line: one request's audio after another, never two at once. Once every
+// run and its audio are done, the exams are published (no new run starts while that's under way).
 import { spawn, type ChildProcess } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import { ExamSchema, RequestSchema, type ExamRequest } from '../src/lib/schema.ts'
 import { changedAudio, makeAudio, type AudioTarget } from './audio.ts'
 import { HttpError, P, listDirs, listFiles, readJson, writeJson } from './paths.ts'
+import { isPublishing, publish, publishStatus } from './publish.ts'
 
 export const MODELS = ['opus', 'sonnet']
 export const EFFORTS = ['low', 'medium', 'high', 'xhigh', 'max']
@@ -51,9 +53,11 @@ type State = {
   audio: Promise<void>
   /** Requests whose audio is in the line. */
   audioKeys: Set<string>
+  /** A run finished with something new since the last publish: publish once everything is done. */
+  publishPending?: boolean
 }
 // Kept on globalThis so a dev-server reload (which re-imports this file) still knows the runs in progress.
-const state = ((globalThis as { __examsRuns?: State }).__examsRuns ??= {
+const state: State = ((globalThis as { __examsRuns?: State }).__examsRuns ??= {
   runs: new Map(),
   defaults: { model: 'opus', effort: 'high' },
   audio: Promise.resolve(),
@@ -79,7 +83,7 @@ export function generateStatus() {
     if (run.endedAt && run.request && !fs.existsSync(requestFile(run.subject, run.request))) state.runs.delete(key)
   const runs = [...state.runs.values()].map(({ proc: _proc, log, ...run }) => ({ ...run, log: log.slice(-400) }))
   const queue = waitingRequests().map(({ key, subject, request, label }) => ({ key, subject, request, label }))
-  return { max: MAX_RUNS, runs, queue }
+  return { max: MAX_RUNS, runs, queue, publish: publishStatus() }
 }
 
 /** Starts waiting work while there's room. `model`/`effort` become the defaults; `retry` re-queues a run that stopped. */
@@ -116,6 +120,7 @@ export function forgetRun(key: string) {
 
 /** Starts the oldest waiting work while fewer than MAX_RUNS runs are going, skipping work that clashes with a run. */
 function pump() {
+  if (isPublishing()) return // the publish snapshot must not catch a run half-way; publishing pumps when it's done
   const active = [...state.runs.values()].filter((r) => !r.outcome)
   for (const work of [...waitingRequests(), ...flaggedWork()].sort((a, b) => a.since.localeCompare(b.since))) {
     if (active.length >= MAX_RUNS) return
@@ -279,11 +284,30 @@ function needsAudio(subject: string, request: string) {
 function end(run: Run) {
   run.audio = undefined
   run.endedAt = new Date().toISOString()
-  if (run.outcome === 'done') run.log.push('✓ Finished')
+  if (run.outcome === 'done') {
+    run.log.push('✓ Finished')
+    state.publishPending = true
+  }
   // Keep the last 20 finished requests. Stopped runs stay until retried or dismissed, so they don't start again on
   // their own, and so do flag runs, so flags Claude couldn't fix don't start a run after every other run.
   const finished = [...state.runs.values()].filter((r) => r.endedAt && r.request && r.outcome !== 'stopped')
   for (const r of finished.slice(0, -20)) state.runs.delete(r.key)
+  publishWhenDone()
+}
+
+/** Publishes once no run is going (Claude or audio) and nothing waits in the queue, then lets the queue go on. */
+function publishWhenDone() {
+  if (!state.publishPending || isPublishing() || [...state.runs.values()].some((r) => !r.endedAt) || waitingRequests().length) return
+  state.publishPending = false
+  publish(true)
+    .catch((e) => console.warn(`Publishing after generation failed: ${(e as Error).message}`))
+    .finally(() => {
+      try {
+        pump()
+      } catch (e) {
+        console.error(e)
+      }
+    })
 }
 
 /** The "Thinking…" line of the main agent's open thinking block: "Thought for …" when it ends, dropped if it was short. */
