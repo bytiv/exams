@@ -1,14 +1,13 @@
 // Small rewards for answering: short synthesized sounds (Web Audio, no audio files) and a light vibration
-// (Android only; iOS browsers ignore it). Sound is off until you turn it on (people expect optional sounds
-// to be silent, and extra sound can distract from learning); the choice is remembered per browser.
+// (Android only; iOS browsers ignore it). Sound is on unless you turn it off; the choice is remembered per browser.
 
 const SOUND_KEY = 'exams:sound'
 
 export function getSound(): boolean {
   try {
-    return localStorage.getItem(SOUND_KEY) === 'on'
+    return localStorage.getItem(SOUND_KEY) !== 'off'
   } catch {
-    return false
+    return true
   }
 }
 
