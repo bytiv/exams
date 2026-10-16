@@ -6,8 +6,8 @@ import path from 'node:path'
 import { pipeline } from 'node:stream/promises'
 import { ExamSchema, RequestSchema, SubjectSchema } from '../src/lib/schema.ts'
 import type { ExamRequest, Subject } from '../src/lib/schema.ts'
-import { makeAudio, voices, type AudioTarget } from './audio.ts'
-import { generateStatus, startGenerate, stopGenerate } from './generate.ts'
+import { audioDir, deleteFromAzure, makeAudio, voices, type AudioTarget } from './audio.ts'
+import { forgetRun, generateStatus, isRunning, startQueue, stopRun } from './generate.ts'
 import { HttpError, P, listDirs, listFiles, readJson, safeName, seg, slugify, today, uniquePath, writeJson } from './paths.ts'
 import { listTrash, moveToTrash, purgeFromTrash, restoreFromTrash } from './trash.ts'
 
@@ -149,7 +149,9 @@ route('PATCH', '/api/subjects/:s', async ({ params, body }) => {
 route('DELETE', '/api/subjects/:s', ({ params }) => {
   const dir = subjectDir(params.s)
   const { name } = readJson<Subject>(path.join(dir, 'subject.json'))
-  return moveToTrash(dir, { kind: 'subject', label: name, subject: params.s })
+  const item = moveToTrash(dir, { kind: 'subject', label: name, subject: params.s })
+  deleteFromAzure(seg(params.s))
+  return item
 })
 
 // ── Material ────────────────────────────────────────────────────────────────
@@ -238,9 +240,11 @@ route('POST', '/api/subjects/:s/requests/:id/retry', ({ params }) => {
   const file = path.join(subjectDir(params.s), 'requests', `${seg(params.id)}.json`)
   const { result: _result, completedAt: _completedAt, ...request } = readJson<ExamRequest>(file)
   writeJson(file, { ...request, status: 'pending' })
+  forgetRun(`${seg(params.s)}/${seg(params.id)}`)
 })
 
 route('DELETE', '/api/subjects/:s/requests/:id', ({ params }) => {
+  if (isRunning(`${seg(params.s)}/${seg(params.id)}`)) throw new HttpError(409, 'Claude is working on this request. Stop it first.')
   const file = path.join(subjectDir(params.s), 'requests', `${seg(params.id)}.json`)
   return moveToTrash(file, { kind: 'request', label: `Request ${params.id}`, subject: params.s })
 })
@@ -259,7 +263,10 @@ route('PATCH', '/api/subjects/:s/exams/:id', async ({ params, body }) => {
 route('DELETE', '/api/subjects/:s/exams/:id', ({ params }) => {
   const file = examFile(params.s, params.id)
   const { title } = readJson<{ title: string }>(file)
-  return moveToTrash(file, { kind: 'exam', label: title, subject: params.s })
+  // Its audio goes to Trash with it, and off Azure right away (a restored exam's audio goes up on the next publish).
+  const item = moveToTrash(file, { kind: 'exam', label: title, subject: params.s, audio: audioDir(seg(params.s), seg(params.id)) })
+  deleteFromAzure(`${seg(params.s)}/audio/${seg(params.id)}`)
+  return item
 })
 
 route('POST', '/api/subjects/:s/exams/:id/flag', async ({ params, body }) => {
@@ -322,9 +329,10 @@ route(
 // ── Generate (runs Claude Code) ─────────────────────────────────────────────
 
 route('GET', '/api/generate', () => generateStatus())
+/** Starts waiting requests while there's room (up to 3 runs at once); `retry` queues a stopped run's request again. */
 route('POST', '/api/generate', async ({ body }) => {
-  const { target, effort, model } = await body()
-  startGenerate(typeof target === 'string' && /^[^\s/]+\/[^\s/]+$/.test(target) ? target : undefined, effort, model)
+  startQueue(await body())
   return generateStatus()
 })
-route('DELETE', '/api/generate', () => stopGenerate())
+/** Stops a run, or dismisses one that ended. */
+route('DELETE', '/api/generate', ({ query }) => stopRun(query.get('key') ?? ''))

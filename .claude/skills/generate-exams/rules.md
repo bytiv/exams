@@ -38,7 +38,11 @@ The goal is questions that test understanding of the material, where the right a
 ## Written
 
 - Give a clear task (define, explain, compare, analyze, give an example) and say how much is expected, e.g. "in 3–4 sentences".
-- `modelAnswer` is a concise full-mark answer. `keyPoints` lists the 3–6 points a grader would check.
+- `modelAnswer` is a full-mark answer, as long as the request's `answerLength` says (missing means `medium`). Fit it to the question: a short note needs less than an essay, and if the question says how much to write, follow the question.
+  - `short`: only the key points, in 2–3 sentences: about 40 words (an essay question, about 80).
+  - `medium`: what a good student writes in the exam: about 60 words for a definition or short note, about 120 for an essay question.
+  - `long`: a full, detailed answer: about 120 words for a short note, about 250 for an essay question.
+- `keyPoints` lists the 3–6 points a grader would check.
 
 ## Difficulty
 
@@ -71,7 +75,7 @@ A lesson teaches what the exam tests, so the student can read it first and then 
 
 - Everything the exam asks about: every question must be answerable from the lesson.
 - What is most likely on the real exam: what the material stresses (points it repeats, defines or numbers, such as "three characteristics of…"), comparisons and distinctions, names with their works, dates and schools, rules with their examples, and anything that appears in the professor's exercise sheets or past exams.
-- Only facts from the selected material. Never invent content to fill a page.
+- Only facts from the selected material. Never invent content to fill a page. The one exception is a copied exam's lesson (SKILL.md 3b): its material is usually only the exam, so it teaches from well-established knowledge of the subject.
 - Leave out what won't be examined: greetings, course logistics, anecdotes, digressions, and the same point said twice.
 
 ## Length

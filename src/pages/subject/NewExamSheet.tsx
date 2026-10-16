@@ -3,9 +3,10 @@ import { ChevronRight, Upload, X } from 'lucide-react'
 import { Dialog, useUi } from '../../components/overlays.tsx'
 import { Badge, Button, Segmented, Spinner, Switch, cx, inputClass } from '../../components/ui.tsx'
 import { EFFORTS, MODELS, api, getEffort, getModel, saveEffort, saveModel, type Batch, type Effort, type Model, type RequestItem } from '../../lib/api.ts'
-import { LESSON_HINTS, LESSON_LABELS, TYPE_LABELS, formatDate } from '../../lib/format.ts'
-import { LESSON_LENGTHS, type LessonLength, type QuestionType, type SubjectSummary, type Voice } from '../../lib/schema.ts'
+import { ANSWER_HINTS, ANSWER_LABELS, LESSON_HINTS, LESSON_LABELS, TYPE_LABELS, formatDate } from '../../lib/format.ts'
+import { ANSWER_LENGTHS, LESSON_LENGTHS, type AnswerLength, type LessonLength, type QuestionType, type SubjectSummary, type Voice } from '../../lib/schema.ts'
 import { LANGUAGE, defaultVoice, remember } from '../lesson/AudioSheet.tsx'
+import VoicePicker from '../lesson/VoicePicker.tsx'
 
 type Settings = {
   section: string
@@ -15,6 +16,8 @@ type Settings = {
   types: QuestionType[]
   lesson: boolean
   lessonLength: LessonLength
+  /** How long written questions' model answers are. */
+  answerLength: AnswerLength
   /** Audio recorded after the exam is written: none, the lesson, the questions, or both. */
   audio: 'none' | 'lesson' | 'questions' | 'both'
 }
@@ -31,6 +34,7 @@ function loadSettings(subject: SubjectSummary): Settings {
     types: ['mcq'],
     lesson: false,
     lessonLength: 'medium',
+    answerLength: 'medium',
     audio: 'none',
   }
   try {
@@ -43,6 +47,7 @@ function loadSettings(subject: SubjectSummary): Settings {
       types: saved.types?.length ? saved.types : base.types,
       lesson: saved.lesson ?? base.lesson,
       lessonLength: LESSON_LENGTHS.includes(saved.lessonLength) ? saved.lessonLength : base.lessonLength,
+      answerLength: ANSWER_LENGTHS.includes(saved.answerLength) ? saved.answerLength : base.answerLength,
       audio: ['none', 'lesson', 'questions', 'both'].includes(saved.audio) ? saved.audio : base.audio,
     }
   } catch {
@@ -88,7 +93,7 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
   }, [subject.slug, subject.lang])
 
   // What audio to record, given the switches: no lesson means only questions can be voiced.
-  const lessonOn = !copy && settings.lesson
+  const lessonOn = settings.lesson
   const audioParts =
     settings.audio === 'none' || !voice ? null : { lesson: lessonOn && settings.audio !== 'questions', questions: settings.audio !== 'lesson' || !lessonOn }
   const audioOptions = (lessonOn ? (['none', 'lesson', 'questions', 'both'] as const) : (['none', 'questions'] as const)).map((v) => ({
@@ -155,7 +160,7 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
       }
       localStorage.setItem(storageKey(subject.slug), JSON.stringify(settings))
       const { lesson, lessonLength, ...counts } = settings
-      await api.createRequest(subject.slug, {
+      const { id } = await api.createRequest(subject.slug, {
         ...counts,
         mode: copy ? 'copy' : 'generate',
         material,
@@ -164,13 +169,15 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
         explanationLanguage: 'same',
         scope: 'split',
         copyFormat: 'original',
-        lesson: !copy && lesson ? lessonLength : undefined,
+        lesson: lesson ? lessonLength : undefined,
         audio: audioParts ? { ...audioParts, voice, speaker: null } : undefined,
         notes: notes.trim(),
+        model,
+        effort,
       })
-      await api.generate(undefined, effort, model).then(
-        () => toast('Generating… your exams will show up here'),
-        () => toast('Saved. Claude Code is busy — press Generate when it finishes.'),
+      await api.generate({ effort, model }).then(
+        (s) => toast(s.runs.some((r) => r.key === `${subject.slug}/${id}`) ? 'Generating… your exams will show up here' : 'Queued: it starts as soon as a run finishes'),
+        (e: Error) => toast(`Saved, but it didn't start: ${e.message}`, { tone: 'error' }),
       )
       onStarted()
       onClose()
@@ -308,26 +315,28 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
             label="Copy a real exam as it is"
             hint="For photos of a past or current exam. Missing answers are solved by Claude and marked."
           />
-          {!copy && (
-            <div className="space-y-3 px-4 py-3.5">
-              <Switch
-                checked={settings.lesson}
-                onChange={(v) => set('lesson', v)}
-                label="📖 Add a lesson"
-                hint="Teaches the material before the exam. You can always skip it."
-              />
-              {settings.lesson && (
-                <div className="animate-rise space-y-2">
-                  <Segmented
-                    value={settings.lessonLength}
-                    onChange={(v) => set('lessonLength', v)}
-                    options={LESSON_LENGTHS.map((l) => ({ value: l, label: LESSON_LABELS[l] }))}
-                  />
-                  <p className="text-xs text-muted">{LESSON_HINTS[settings.lessonLength]}</p>
-                </div>
-              )}
-            </div>
-          )}
+          <div className="space-y-3 px-4 py-3.5">
+            <Switch
+              checked={settings.lesson}
+              onChange={(v) => set('lesson', v)}
+              label="📖 Add a lesson"
+              hint={
+                copy
+                  ? 'Teaches the topics this exam covers, so you can learn them before taking it.'
+                  : 'Teaches the material before the exam. You can always skip it.'
+              }
+            />
+            {settings.lesson && (
+              <div className="animate-rise space-y-2">
+                <Segmented
+                  value={settings.lessonLength}
+                  onChange={(v) => set('lessonLength', v)}
+                  options={LESSON_LENGTHS.map((l) => ({ value: l, label: LESSON_LABELS[l] }))}
+                />
+                <p className="text-xs text-muted">{LESSON_HINTS[settings.lessonLength]}</p>
+              </div>
+            )}
+          </div>
         </div>
 
         <div className="space-y-3 rounded-3xl border border-line bg-surface px-4 py-3.5">
@@ -338,28 +347,15 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
           <Segmented value={audioValue} onChange={(v) => set('audio', v)} options={audioOptions} />
           {audioValue !== 'none' &&
             (voices ? (
-              <select
-                className={inputClass}
+              <VoicePicker
+                voices={voices}
                 value={voice}
-                onChange={(e) => {
-                  setVoice(e.target.value)
-                  remember(`exams:voice:${subject.lang}`, e.target.value)
+                onChange={(id) => {
+                  setVoice(id)
+                  remember(`exams:voice:${subject.lang}`, id)
                 }}
-              >
-                {[...new Set(voices.map((v) => v.language))]
-                  .sort((a, b) => Number(b === LANGUAGE[subject.lang]) - Number(a === LANGUAGE[subject.lang]))
-                  .map((language) => (
-                    <optgroup key={language} label={language}>
-                      {voices
-                        .filter((v) => v.language === language)
-                        .map((v) => (
-                          <option key={v.id} value={v.id}>
-                            {v.label}
-                          </option>
-                        ))}
-                    </optgroup>
-                  ))}
-              </select>
+                language={LANGUAGE[subject.lang]}
+              />
             ) : (
               <p className="text-xs text-warn">{voiceError ?? 'Asking the voice server for its voices…'}</p>
             ))}
@@ -468,6 +464,18 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
               </div>
             )}
           </>
+        )}
+
+        {(copy || settings.types.includes('written')) && (
+          <div className="space-y-1.5">
+            <div className="text-sm font-medium">Model answers</div>
+            <Segmented
+              value={settings.answerLength}
+              onChange={(v) => set('answerLength', v)}
+              options={ANSWER_LENGTHS.map((l) => ({ value: l, label: ANSWER_LABELS[l] }))}
+            />
+            <p className="text-xs text-muted">{ANSWER_HINTS[settings.answerLength]}</p>
+          </div>
         )}
 
         <textarea

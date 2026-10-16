@@ -1,5 +1,4 @@
 import { useMemo, useState, type CSSProperties } from 'react'
-import { Link } from 'react-router'
 import { ArrowRightLeft, BookOpen, Check, Ellipsis, Flag, Headphones, Pencil, Play, Sparkles, Trash2 } from 'lucide-react'
 import { Menu, MenuItem, MenuLabel, useUi } from '../../components/overlays.tsx'
 import { Badge, Button, Empty, Ring, cx } from '../../components/ui.tsx'
@@ -9,6 +8,7 @@ import { TYPE_LABELS, formatDate } from '../../lib/format.ts'
 import { examStatus, loadLesson, type ExamStatus } from '../../lib/progress.ts'
 import type { ExamSummary, SubjectSummary } from '../../lib/schema.ts'
 import EditSheet from './EditSheet.tsx'
+import ExamSheet from './ExamSheet.tsx'
 
 type Sort = 'newest' | 'oldest' | 'name' | 'score' | 'untaken'
 const SORTS: { value: Sort; label: string }[] = [
@@ -145,13 +145,15 @@ function ExamRow({ subject, exam, status, index }: { subject: SubjectSummary; ex
   const extraTypes = exam.types.filter((t) => t !== 'mcq')
   const lessonDone = !!exam.lesson && !!loadLesson(subject.slug, exam.id)?.doneAt
   const [editing, setEditing] = useState(false)
+  // Tapping the exam asks what to do: the lesson (start, continue, redo) or the exam (start, resume, redo).
+  const [choosing, setChoosing] = useState(false)
 
   return (
     <div
       className="group flex animate-rise items-center gap-2 rounded-3xl border border-line bg-surface pe-2 shadow-soft transition duration-300 ease-out-expo hover:-translate-y-0.5 hover:border-accent/40 hover:shadow-lift"
       style={{ animationDelay: `${Math.min(index, 12) * 35}ms` } as CSSProperties}
     >
-      <Link to={`/s/${subject.slug}/${exam.id}`} className="flex min-w-0 flex-1 items-center gap-3.5 p-3.5 active:scale-[0.99] sm:gap-4 sm:p-4">
+      <button type="button" onClick={() => setChoosing(true)} className="flex min-w-0 flex-1 items-center gap-3.5 p-3.5 text-start active:scale-[0.99] sm:gap-4 sm:p-4">
         <div className="grid size-12 shrink-0 place-items-center rounded-2xl bg-accent-soft text-[1.4rem] transition duration-300 ease-spring group-hover:scale-110">
           {exam.icon ?? '📝'}
         </div>
@@ -185,7 +187,7 @@ function ExamRow({ subject, exam, status, index }: { subject: SubjectSummary; ex
           </div>
         </div>
         <StatusBadge status={status} />
-      </Link>
+      </button>
       {isLocal && (
         <Menu trigger={<Ellipsis className="size-4" />}>
           <MenuItem onClick={() => setEditing(true)}>
@@ -219,6 +221,7 @@ function ExamRow({ subject, exam, status, index }: { subject: SubjectSummary; ex
         </Menu>
       )}
       {editing && <EditSheet subject={subject} exam={exam} onClose={() => setEditing(false)} />}
+      {choosing && <ExamSheet subject={subject} exam={exam} onClose={() => setChoosing(false)} />}
     </div>
   )
 }

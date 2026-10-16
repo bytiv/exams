@@ -1,0 +1,45 @@
+{
+  "status": "done",
+  "notes": "",
+  "createdAt": "2026-10-16T11:05:31.551Z",
+  "completedAt": "2026-10-16T14:24:43+03:00",
+  "result": {
+    "exams": [
+      "2026-10-16-sonnet-origins-petrarchan-shakespearean-spenserian",
+      "2026-10-16-spenser-sonnet-75-amoretti"
+    ],
+    "notes": "Exam 1 covers the sonnet's origins and the Petrarchan, Shakespearean and Spenserian forms; exam 2 reads Spenser's “Sonnet 75” line by line. The lecture only names the Elizabethan sonnet without describing it, so no question covers it, and slide typos (“quod she” for “quod I”, “deceive” for “devise”) were left out. Rhyme schemes are written with spaced letters (A B B A A B B A) so they are easier to read aloud."
+  },
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "kokoro:af_heart",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "max",
+  "mode": "generate",
+  "material": [
+    "2026-10-16/Lecture 2 (Poetry 2).pdf"
+  ],
+  "section": "Regular",
+  "exams": 2,
+  "questionsPerExam": 12,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "tf",
+    "fill"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "medium",
+  "answerLength": "medium",
+  "avoidExams": [
+    "2026-10-16-humanism-metaphysical-courtly-love",
+    "2026-10-16-sonnet-iambic-conceits-themes"
+  ],
+  "audioDone": true
+}

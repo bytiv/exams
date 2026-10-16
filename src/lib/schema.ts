@@ -7,6 +7,8 @@ export const LANGS = ['ar', 'en'] as const
 export const DIFFICULTIES = ['easy', 'medium', 'hard'] as const
 export const QUESTION_TYPES = ['mcq', 'tf', 'fill', 'written'] as const
 export const LESSON_LENGTHS = ['brief', 'medium', 'detailed'] as const
+/** How long written questions' model answers are (rules.md says what each means). */
+export const ANSWER_LENGTHS = ['short', 'medium', 'long'] as const
 
 const text = z.string().trim().min(1)
 const isoDate = z.string().refine((s) => !Number.isNaN(Date.parse(s)), 'must be an ISO date')
@@ -19,8 +21,6 @@ const questionBase = {
   difficulty: z.enum(DIFFICULTIES).optional(),
   explanation: z.string().optional(),
   source: z.string().optional(),
-  /** Set on copied exams when the answer wasn't in the photo and Claude solved it. */
-  answerBy: z.literal('claude').optional(),
   /** Set from the app when a question looks wrong; the next generation run fixes it. */
   flag: z.object({ reason: z.string(), at: z.string() }).optional(),
   /**
@@ -138,6 +138,9 @@ const requestBase = {
   audio: z.object({ lesson: z.boolean(), questions: z.boolean(), voice: text, speaker: z.string().nullable().optional() }).optional(),
   /** Set by the app once the requested (or, after an edit, the changed) audio is recorded, or failed: the reason. */
   audioDone: z.union([z.literal(true), z.string()]).optional(),
+  /** For the app: the Claude Code model and effort picked for this request, used when its turn in the queue comes. */
+  model: z.enum(['opus', 'sonnet']).optional(),
+  effort: z.enum(['low', 'medium', 'high', 'xhigh', 'max']).optional(),
 }
 
 /** New exams from material (generate), or a real exam copied from photos (copy). `material`: folders or `<folder>/<file>`. */
@@ -156,6 +159,8 @@ export const GenerateRequestSchema = z.object({
   copyFormat: z.enum(['original', 'mcq']),
   /** Write a lesson with each exam, at this length. Missing = no lesson. */
   lesson: z.enum(LESSON_LENGTHS).optional(),
+  /** How long written questions' model answers are. Missing = medium. */
+  answerLength: z.enum(ANSWER_LENGTHS).optional(),
   /** Ids of existing exams whose questions must not be repeated. Missing = every exam in the subject. */
   avoidExams: z.array(z.string()).optional(),
 })
@@ -181,6 +186,7 @@ export type LessonCheck = z.infer<typeof LessonCheckSchema>
 export type LessonPage = z.infer<typeof LessonPageSchema>
 export type Lesson = z.infer<typeof LessonSchema>
 export type LessonLength = (typeof LESSON_LENGTHS)[number]
+export type AnswerLength = (typeof ANSWER_LENGTHS)[number]
 export type AudioClip = z.infer<typeof AudioClipSchema>
 export type ExamAudio = z.infer<typeof ExamAudioSchema>
 /** A voice on the local voice server (GET /api/voices there). */

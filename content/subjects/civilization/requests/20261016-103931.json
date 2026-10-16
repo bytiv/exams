@@ -1,0 +1,44 @@
+{
+  "status": "done",
+  "completedAt": "2026-10-16T14:01:00+03:00",
+  "result": {
+    "exams": [
+      "2026-10-16-greek-civilization-early-rome",
+      "2026-10-16-roman-senate-tarquin-caesar",
+      "2026-10-16-nero-constantine-stoicism"
+    ],
+    "notes": "I skipped the faint, half-erased parts of the whiteboard (the Ideal to copies chain and the circled 'Spirit' and 'Being') because I couldn't read them with confidence. The lessons stick to the lecture; the only additions are plain-meaning notes on 'unity' (one time, one place, one action) and 'geocentric' so the application questions can be answered."
+  },
+  "notes": "",
+  "createdAt": "2026-10-16T10:39:31.287Z",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "kokoro:af_heart",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "max",
+  "mode": "generate",
+  "material": [
+    "2026-10-16/whiteboardprofesseur.jpeg",
+    "2026-10-16/whatsapptextdescriptionforexamslectures.txt"
+  ],
+  "section": "Regular",
+  "exams": 3,
+  "questionsPerExam": 9,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "tf",
+    "fill"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "medium",
+  "answerLength": "short",
+  "avoidExams": [],
+  "audioDone": true
+}

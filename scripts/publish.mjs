@@ -1,6 +1,7 @@
 // Publishes the exams on GitHub Pages and backs up the project on GitHub:
 //   1. commits a snapshot (exams, requests, settings, the app; material is gitignored and never leaves this PC)
-//   2. uploads new and changed lesson/question audio to Azure Blob storage (public, played by the page)
+//   2. uploads new and changed lesson/question audio to Azure Blob storage (public, played by the page), and removes
+//      the audio of exams that no longer exist
 //   3. builds the site: one index.html with every exam (with audio, if the upload worked)
 //   4. force-pushes that file as the only file on the gh-pages branch (what GitHub Pages serves)
 //   5. pushes main (the snapshot history)
@@ -66,11 +67,14 @@ function uploadAudio() {
   const subjects = path.join(root, 'content', 'subjects')
   const record = path.join(root, '.cache', 'azure-uploaded.json')
   const uploaded = fs.existsSync(record) ? JSON.parse(fs.readFileSync(record, 'utf8')) : {}
+  const examExists = (subject, exam) => fs.existsSync(path.join(subjects, subject, 'exams', `${exam}.json`))
+  pruneAudio(account, container, examExists, uploaded)
+  fs.writeFileSync(record, JSON.stringify(uploaded, null, 1))
   const files = []
   for (const subject of fs.readdirSync(subjects)) {
     const audio = path.join(subjects, subject, 'audio')
     if (!fs.existsSync(audio)) continue
-    for (const exam of fs.readdirSync(audio))
+    for (const exam of fs.readdirSync(audio).filter((e) => examExists(subject, e)))
       for (const name of fs.readdirSync(path.join(audio, exam)).filter((n) => n.endsWith('.mp3'))) {
         const rel = `${subject}/audio/${exam}/${name}`
         const stat = fs.statSync(path.join(subjects, rel))
@@ -104,4 +108,35 @@ function uploadAudio() {
   fs.rmSync(staging, { recursive: true, force: true })
   console.log(`Audio: uploaded ${changed.length} new or changed file(s) to Azure.`)
   return true
+}
+
+/**
+ * Deletes from Azure the audio of exams that no longer exist. The app deletes it when an exam is deleted; this catches
+ * whatever that missed (deleted while offline, say), and drops it from the upload record.
+ */
+function pruneAudio(account, container, examExists, uploaded) {
+  const az = (args) => execFileSync('az', [...args, '--account-name', account, '--auth-mode', 'key'], { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] })
+  let names
+  try {
+    names = JSON.parse(az(['storage', 'blob', 'list', '--container-name', container, '--num-results', '*', '--query', '[].name', '--output', 'json']))
+  } catch (e) {
+    console.warn(`Couldn't list the audio on Azure, so nothing old was removed: ${String(e.stderr ?? e.message).trim().split('\n').pop()}`)
+    return
+  }
+  const gone = new Set(
+    names
+      .map((name) => name.split('/'))
+      .filter(([subject, kind, exam]) => kind === 'audio' && exam && !examExists(subject, exam))
+      .map((parts) => parts.slice(0, 3).join('/'))
+      .filter((prefix) => !/[*?[\]]/.test(prefix)), // a wildcard in the pattern would match other exams' audio
+  )
+  for (const prefix of gone) {
+    try {
+      az(['storage', 'blob', 'delete-batch', '--source', container, '--pattern', `${prefix}/*`, '--output', 'none'])
+      for (const key of Object.keys(uploaded)) if (key.startsWith(`${prefix}/`)) delete uploaded[key]
+    } catch (e) {
+      console.warn(`Couldn't remove ${prefix} from Azure: ${String(e.stderr ?? e.message).trim().split('\n').pop()}`)
+    }
+  }
+  if (gone.size) console.log(`Audio: removed the audio of ${gone.size} deleted exam(s) from Azure.`)
 }

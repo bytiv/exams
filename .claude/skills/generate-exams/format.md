@@ -39,8 +39,6 @@ Every question has:
 - `explanation`
 - `source`: where in the material, e.g. `"المساء لإيليا.pdf p.1"` or `"notes photo 3"`
 
-Optional: `"answerBy": "claude"`, only in copied exams when the answer wasn't on the paper.
-
 **Arabic exams: every question also has `spoken`**, the text the app's voice reads aloud, with full tashkeel on every word: `{ "question": "…", "options": ["…", "…", "…", "…"], "explanation": "…" }`. `options` is for multiple choice only, in the same order. Written questions also get `"modelAnswer"`. It's never shown (the question keeps its normal tashkeel). Keep it identical apart from the tashkeel, including every `___` blank. The checker compares them. Write numbers and years as fully vowelled words (the voice garbles digits). Quick checks in Arabic lessons get the same `spoken` field.
 
 ### Multiple choice
@@ -118,7 +116,8 @@ Path: `content/subjects/<subject>/requests/<id>.json`
 - `notes`: free text from the user. Follow it.
 - Generate mode: `exams`, `questionsPerExam`, `difficulty` (`easy`, `medium`, `hard` or `mixed`), `types` (any of `mcq`, `tf`, `fill`, `written`), `scope` (`split` or `full`)
 - `avoidExams`: ids of existing exams whose questions must not be repeated (see step 3 in SKILL.md). Missing means every exam in the subject; an empty list means don't check.
-- `lesson`: `brief`, `medium` or `detailed` to write a lesson with each exam (see rules.md). Missing means no lesson.
-- `audio`, `audioDone`: for the app, which records audio after you finish. Ignore them.
+- `lesson`: `brief`, `medium` or `detailed` to write a lesson with each exam (see rules.md), in generate and copy mode. Missing means no lesson.
+- `answerLength`: `short`, `medium` or `long`: how long written questions' model answers are (see rules.md). Missing means `medium`.
+- `audio`, `audioDone`, `model`, `effort`: for the app (the audio it records after you finish, and how it runs Claude Code). Ignore them.
 - Copy mode: `copyFormat` (`original` or `mcq`)
 - You add: `completedAt` and `result: { "exams": [...], "notes": "..." }`

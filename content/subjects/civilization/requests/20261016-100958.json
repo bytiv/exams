@@ -1,0 +1,20 @@
+{
+  "status": "done",
+  "completedAt": "2026-10-16T13:11:01+03:00",
+  "result": {
+    "exams": [
+      "2026-10-16-midterm-2025-2026-copied"
+    ],
+    "notes": "Shortened the model answers of the seven written questions (q9–q15) to about 60 words for the short notes and about 120 for the two essays, and trimmed their key points to match. Nothing else changed."
+  },
+  "notes": "The model answers are too long. Rewrite every written question's model answer at the medium length in rules.md (answerLength \"medium\"): about 60 words for each short note and about 120 for each of the two essay questions. Keep the most important points and the facts as they are, and keep each question's keyPoints in line with its shorter answer. Change nothing else.",
+  "createdAt": "2026-10-16T10:09:58.337Z",
+  "model": "sonnet",
+  "effort": "high",
+  "mode": "edit",
+  "exam": "2026-10-16-midterm-2025-2026-copied",
+  "material": [
+    "2026-10-16"
+  ],
+  "audioDone": true
+}

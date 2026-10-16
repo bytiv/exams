@@ -18,10 +18,10 @@ export default function EditSheet({ subject, exam, onClose }: { subject: Subject
   const send = async () => {
     setBusy(true)
     try {
-      await api.createRequest(subject.slug, { mode: 'edit', exam: exam.id, material: [], notes: notes.trim() })
-      await api.generate(undefined, effort, model).then(
-        () => toast('Claude is editing the exam…'),
-        () => toast('Saved. Claude Code is busy — press Generate when it finishes.'),
+      const { id } = await api.createRequest(subject.slug, { mode: 'edit', exam: exam.id, material: [], notes: notes.trim(), model, effort })
+      await api.generate({ effort, model }).then(
+        (s) => toast(s.runs.some((r) => r.key === `${subject.slug}/${id}`) ? 'Claude is editing the exam…' : 'Queued: Claude edits it as soon as a run finishes'),
+        (e: Error) => toast(`Saved, but it didn't start: ${e.message}`, { tone: 'error' }),
       )
       onClose()
     } catch (e) {

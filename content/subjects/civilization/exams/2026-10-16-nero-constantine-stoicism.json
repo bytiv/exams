@@ -1,0 +1,169 @@
+{
+  "title": "Nero, Constantine the Great and Stoicism",
+  "icon": "👑",
+  "section": "Regular",
+  "lang": "en",
+  "createdAt": "2026-10-16T14:00:00+03:00",
+  "kind": "generated",
+  "request": "20261016-103931",
+  "lesson": {
+    "part": 3,
+    "parts": 3,
+    "pages": [
+      {
+        "title": "Nero",
+        "body": "**Nero** is remembered for four things:\n\n- He was well known for his **mental instability**.\n- The **Great Fire of Rome** is linked to him: the lecture says he burned Rome.\n- He **persecuted the Christians**.\n- He **established the Colosseum**.",
+        "check": {
+          "type": "mcq",
+          "question": "What does it mean to persecute a group, as Nero did to the Christians?",
+          "options": [
+            "To treat them cruelly for their beliefs",
+            "To defend them against their enemies",
+            "To let them worship in complete freedom",
+            "To make them pay for their own safety"
+          ],
+          "correctAnswer": 0,
+          "explanation": "To persecute is to treat a group cruelly because of what it believes. Nero did this to the Christians."
+        }
+      },
+      {
+        "title": "Constantine the Great",
+        "body": "**Constantine the Great** changed how Rome treated Christianity.\n\n- He was the **first Roman emperor to embrace Christianity**.\n- He **tolerated the Christians**. Nero, by contrast, persecuted them.\n- He **established the Roman Catholic Church**, in the Middle Ages.\n- After that, the **point of reference** became **religion**: people looked to religion as their main guide.",
+        "check": {
+          "type": "tf",
+          "question": "Before Constantine the Great, no Roman emperor had embraced Christianity.",
+          "answer": true,
+          "explanation": "Constantine was the first Roman emperor to embrace Christianity, so none had done it before him."
+        }
+      },
+      {
+        "title": "Stoicism",
+        "body": "**Stoicism** rests on two ideas:\n\n- One must be **free of passion**.\n- **Reason** meant **using logic**.\n\nSo a Stoic stays calm and decides by logic, not by feeling.",
+        "check": {
+          "type": "mcq",
+          "question": "What must a Stoic be free of?",
+          "options": ["Logic", "Passion", "Religion", "Reason"],
+          "correctAnswer": 1,
+          "explanation": "A Stoic must be free of passion. Reason, which means using logic, is what a Stoic follows."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Which Roman ruler was well known for his mental instability?",
+      "options": ["Tarquin the Proud", "Julius Caesar", "Nero", "Constantine the Great"],
+      "correctAnswer": 2,
+      "category": "Nero",
+      "topic": "Nero's mental instability",
+      "difficulty": "easy",
+      "explanation": "Nero was well known for his mental instability. Tarquin the Proud is tempting because he was cruel, but he was known for being oppressive and arrogant, not for mental instability.",
+      "source": "notes text and whiteboard photo: Nero"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "Which event does the lecture link to Nero?",
+      "options": ["The defeat of Pompey", "The Great Fire of Rome", "The murder of Julius Caesar", "The founding of Rome"],
+      "correctAnswer": 1,
+      "category": "Nero",
+      "topic": "The Great Fire of Rome",
+      "difficulty": "medium",
+      "explanation": "The lecture links Nero to the Great Fire of Rome: it says he burned Rome. The other events belong to other stories: Caesar defeated Pompey, the Senate murdered Caesar, and Romulus formed Rome.",
+      "source": "notes text and whiteboard photo: Nero"
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Nero established the ___ in Rome.",
+      "answers": [["Colosseum", "Coliseum"]],
+      "category": "Nero",
+      "topic": "The Colosseum",
+      "difficulty": "easy",
+      "explanation": "The lecture says Nero established the Colosseum. Link the building to his name: Nero, the Colosseum.",
+      "source": "notes text and whiteboard photo: Nero"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "Which Roman emperor was the first to embrace Christianity?",
+      "options": ["Julius Caesar", "Nero", "Tarquin the Proud", "Constantine the Great"],
+      "correctAnswer": 3,
+      "category": "Constantine the Great",
+      "topic": "First emperor to embrace Christianity",
+      "difficulty": "easy",
+      "explanation": "Constantine the Great was the first Roman emperor to embrace Christianity. Nero is the tempting answer because the lecture also mentions him together with the Christians, but he is not the one who embraced Christianity.",
+      "source": "notes text and whiteboard photo: Constantine the Great"
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "Constantine the Great established the ___ Church.",
+      "answers": [["Roman Catholic", "Catholic", "Roman Catholic Church"]],
+      "category": "Constantine the Great",
+      "topic": "The Roman Catholic Church",
+      "difficulty": "medium",
+      "explanation": "The lecture says Constantine the Great established the Roman Catholic Church, and ties it to the Middle Ages.",
+      "source": "notes text and whiteboard photo: Constantine the Great"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "How did Nero and Constantine the Great each treat the Christians?",
+      "options": [
+        "Nero persecuted them, while Constantine tolerated them",
+        "Nero tolerated them, while Constantine persecuted them",
+        "Both persecuted them, but Nero did so more harshly",
+        "Both tolerated them, but Constantine did so more openly"
+      ],
+      "correctAnswer": 0,
+      "category": "Nero and Constantine",
+      "topic": "Treatment of the Christians",
+      "difficulty": "hard",
+      "explanation": "Nero persecuted the Christians, while Constantine the Great tolerated them. The opposite pairing is the tempting mistake, because both emperors are tied to the Christians in the lecture, but in opposite ways.",
+      "source": "notes text and whiteboard photo: Nero and Constantine the Great"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "According to the lecture, what became the point of reference in the Middle Ages?",
+      "options": ["Reason", "The Senate", "Religion", "Mythology"],
+      "correctAnswer": 2,
+      "category": "Constantine the Great",
+      "topic": "Point of reference",
+      "difficulty": "medium",
+      "explanation": "The lecture says the point of reference becomes religion once the Church is established, in the Middle Ages. Reason is the tempting answer because it was a key Stoic idea, but the lecture says religion became the point of reference.",
+      "source": "notes text: Constantine the Great"
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "question": "In Stoicism, reason meant following your passions.",
+      "answer": false,
+      "category": "Stoicism",
+      "topic": "Reason in Stoicism",
+      "difficulty": "medium",
+      "explanation": "In Stoicism, reason meant using logic. A Stoic must be free of passion, so following passions is the opposite of reason.",
+      "source": "whiteboard photo: Stoicism"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "Which person is acting like a Stoic?",
+      "options": [
+        "A man who shouts in anger after losing his job and acts on impulse",
+        "A man who stays calm after losing his job and plans his next step",
+        "A man who weeps for days after losing his job and gives up",
+        "A man who blames his boss after losing his job and seeks revenge"
+      ],
+      "correctAnswer": 1,
+      "category": "Stoicism",
+      "topic": "Applying Stoicism",
+      "difficulty": "hard",
+      "explanation": "A Stoic is free of passion and uses logic. The man who stays calm and plans his next step does both. The others act on anger, sadness or revenge, which are passions.",
+      "source": "whiteboard photo: Stoicism"
+    }
+  ]
+}

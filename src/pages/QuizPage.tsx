@@ -25,7 +25,7 @@ import {
   type Session,
 } from '../lib/progress.ts'
 import type { Exam, Question } from '../lib/schema.ts'
-import { explanationSteps, questionSteps } from '../lib/speech.ts'
+import { MODEL_ANSWER, explanationSteps, questionSteps } from '../lib/speech.ts'
 import AudioSheet from './lesson/AudioSheet.tsx'
 import SpeedSheet, { formatSpeed } from './lesson/SpeedSheet.tsx'
 import LessonIntro from './quiz/LessonIntro.tsx'
@@ -86,7 +86,7 @@ export default function QuizPage() {
   const question = exam && session && !session.finishedAt ? exam.questions.find((q) => q.id === list[session.index]) : undefined
 
   // Which part was asked for last, so its button shows the spinner while the audio loads.
-  const [lastRead, setLastRead] = useState<'question' | 'explanation'>('question')
+  const [lastRead, setLastRead] = useState<'question' | 'explanation' | 'answer'>('question')
 
   /** Reads a question in screen order; call it from a tap (or a key press) so the browser allows sound. */
   const readQuestion = useCallback(
@@ -106,6 +106,18 @@ export default function QuizPage() {
       const steps = clip && exam ? explanationSteps(q, clip, exam.lang) : []
       if (!clip || !steps.length) return
       setLastRead('explanation')
+      player.playSteps(audioUrl(slug, examId, clip), steps)
+    },
+    [exam, player, slug, examId],
+  )
+
+  /** Reads only a written question's model answer, as soon as it's shown. */
+  const readAnswer = useCallback(
+    (q: Question) => {
+      const clip = exam?.audio?.questions?.[q.id]
+      const steps = clip && exam ? explanationSteps(q, clip, exam.lang).filter((s) => s.mark === MODEL_ANSWER) : []
+      if (!clip || !steps.length) return
+      setLastRead('answer')
       player.playSteps(audioUrl(slug, examId, clip), steps)
     },
     [exam, player, slug, examId],
@@ -434,6 +446,7 @@ export default function QuizPage() {
           loading={questionSrc && player.src === questionSrc && player.playing && player.loading ? lastRead : null}
           onRead={questionSrc ? () => readQuestion(question, session) : undefined}
           onReadExplanation={questionClip && explanationSteps(question, questionClip, exam.lang).length ? () => readExplanation(question) : undefined}
+          onReadAnswer={questionClip && explanationSteps(question, questionClip, exam.lang).some((s) => s.mark === MODEL_ANSWER) ? () => readAnswer(question) : undefined}
         />
       </div>
 

@@ -23,6 +23,30 @@ export const audioDir = (subject: string, exam: string) => path.join(P.subjects,
 export const AZURE = { account: 'examsaudio15246', container: 'audio' }
 export const AUDIO_HOST = `https://${AZURE.account}.blob.core.windows.net/${AZURE.container}`
 
+/**
+ * Deletes audio from the Azure container right away: a deleted exam's (`<subject>/audio/<exam>`) or a whole subject's
+ * (`<subject>`). Runs in the background; if it fails (offline, say), the next publish removes what's left. The files
+ * are also dropped from publish's upload record, so a restored exam's audio is uploaded again on the next publish.
+ */
+export function deleteFromAzure(prefix: string) {
+  if (/[*?[\]]/.test(prefix)) return console.warn(`Not deleting "${prefix}" from Azure: wildcards would match other audio`)
+  const record = path.join(P.root, '.cache', 'azure-uploaded.json')
+  try {
+    const uploaded = JSON.parse(fs.readFileSync(record, 'utf8')) as Record<string, string>
+    for (const key of Object.keys(uploaded)) if (key.startsWith(`${prefix}/`)) delete uploaded[key]
+    fs.writeFileSync(record, JSON.stringify(uploaded, null, 1))
+  } catch {
+    // nothing uploaded yet
+  }
+  const args = ['storage', 'blob', 'delete-batch', '--account-name', AZURE.account, '--source', AZURE.container, '--pattern', `${prefix}/*`]
+  const child = spawn('az', [...args, '--auth-mode', 'key', '--output', 'none'], { stdio: ['ignore', 'ignore', 'pipe'] })
+  let err = ''
+  child.stderr?.on('data', (d) => (err += d))
+  const warn = (why: string) => console.warn(`Couldn't delete ${prefix} from Azure (the next publish will): ${why}`)
+  child.on('error', (e) => warn(e.message))
+  child.on('close', (code) => code !== 0 && warn(err.trim().split('\n').pop() ?? `exit ${code}`))
+}
+
 // The voice server runs alongside the dev server: the app starts it when the dev server starts (or later, if it
 // isn't running when a voice is needed) and stops it when the dev server stops, but only if the app started it.
 // A voice server started some other way is never stopped.
@@ -176,8 +200,40 @@ const ARABIC_READING = 'a3'
 const SUN_LETTER_DOUBLED = /(\s|[بوفك][\u064E\u0650])ال(?=[تثدذرزسشصضطظلن]\u0651)/g
 const MOON_ARTICLE = /(\s|[بوفك][\u064E\u0650])الْ/g
 
-function forVoice(text: string): { text: string; asWritten?: boolean } {
-  if (!ARABIC.test(text)) return { text }
+// English: Roman numerals after a name are read as ordinals ("Charles II" → "Charles the Second"), and after a word
+// that numbers things as cardinals ("World War II" → "World War Two", "Part III" → "Part Three"). A lone I, V or X
+// only counts after a ruler's name or such a word, so "When I" stays a pronoun and "Malcolm X" stays as it is.
+const NUMBERING = new Set(
+  'War Part Chapter Volume Book Act Scene Section Article Episode Phase Type Class Level Stage Round Unit Lesson Lecture Grade Vatican Apollo Title Appendix Table Figure Canto Psalm Dynasty Period Question Exercise Step Case Paper Week Term Group Category Tier Amendment'.split(' '),
+)
+const RULERS = new Set(
+  'Charles Henry Edward Elizabeth James George William Richard Robert David Stephen John Paul Louis Philip Peter Catherine Mary Isabella Ferdinand Francis Frederick Friedrich Wilhelm Maximilian Rudolf Otto Napoleon Alexander Nicholas Ivan Leo Gregory Innocent Pius Urban Boniface Clement Benedict Honorius Constantine Justinian Theodosius Valentinian Basil Michael Romanos Manuel Alfonso Carlos Pedro Sancho Casimir Sigismund Ladislaus Bela Ottokar Wenceslaus Harold Olaf Haakon Magnus Eric Valdemar Gustav Christian Baldwin Ramesses Rameses Thutmose Amenhotep Cleopatra Nebuchadnezzar Shalmaneser Sargon Darius Xerxes Cyrus Cambyses Artaxerxes Shapur Khosrow Ptolemy Antiochus Seleucus Selim Suleiman Mehmed Murad Muhammad Mohammed Fuad Faisal Abdullah Hussein Farouk Hassan'.split(' '),
+)
+const ROMAN_AFTER_WORD = /\b([A-Z][a-z]+)(\s+)(?=[IVX]+\b)(X{0,3}(?:IX|IV|V?I{0,3}))\b/g
+const UNITS = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen', 'Nineteen']
+const UNITS_TH = ['', 'First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth', 'Seventh', 'Eighth', 'Ninth', 'Tenth', 'Eleventh', 'Twelfth', 'Thirteenth', 'Fourteenth', 'Fifteenth', 'Sixteenth', 'Seventeenth', 'Eighteenth', 'Nineteenth']
+
+/** 1–39 in words: `Fourteen`, or as an ordinal `Fourteenth`, `Twenty-third`. */
+function numberWords(n: number, ordinal = false) {
+  const units = ordinal ? UNITS_TH : UNITS
+  if (n < 20) return units[n]
+  const tens = ['', '', 'Twenty', 'Thirty'][Math.floor(n / 10)]
+  return n % 10 ? `${tens}-${units[n % 10].toLowerCase()}` : ordinal ? tens.replace(/y$/, 'ieth') : tens
+}
+
+function readNumerals(text: string) {
+  return text.replace(ROMAN_AFTER_WORD, (match, word: string, space: string, numeral: string) => {
+    if (!numeral || (numeral.length === 1 && !NUMBERING.has(word) && !RULERS.has(word))) return match
+    const values: Record<string, number> = { I: 1, V: 5, X: 10 }
+    const n = [...numeral].reduce((sum, c, i) => sum + (values[c] < (values[numeral[i + 1]] ?? 0) ? -values[c] : values[c]), 0)
+    return NUMBERING.has(word) ? `${word}${space}${numberWords(n)}` : `${word}${space}the ${numberWords(n, true)}`
+  })
+}
+
+const englishVoice = (voice: string) => /^(kokoro:[ab]|en_)/.test(voice)
+
+function forVoice(text: string, english: boolean): { text: string; asWritten?: boolean } {
+  if (!ARABIC.test(text)) return { text: english ? readNumerals(text) : text }
   const shaddaFirst = text.replace(/([\u064B-\u0650\u0652])\u0651/g, '\u0651$1')
   const words = shaddaFirst.split(/\s+/).filter((w) => ARABIC.test(w))
   const asWritten = words.length > 0 && words.filter((w) => HARAKAT.test(w)).length / words.length >= 0.9
@@ -185,15 +241,20 @@ function forVoice(text: string): { text: string; asWritten?: boolean } {
   return { text: shaddaFirst.replace(SUN_LETTER_DOUBLED, '$1').replace(MOON_ARTICLE, '$1ٱلْ'), asWritten }
 }
 
-/** Identifies what a recording was made from; Arabic includes how it's voiced. */
+/** Bump when the way English is voiced changes, so older recordings of the text it affects count as out of date. */
+const ENGLISH_READING = 'n1'
+
+/** Identifies what a recording was made from, including how it's voiced (Arabic, and English with Roman numerals). */
 const audioHash = (segments: Segment[]) =>
-  speechHash(segments) + (segments.some((s) => ARABIC.test(s.text)) ? `-${ARABIC_READING}` : '')
+  speechHash(segments) +
+  (segments.some((s) => ARABIC.test(s.text)) ? `-${ARABIC_READING}` : '') +
+  (segments.some((s) => !ARABIC.test(s.text) && readNumerals(s.text) !== s.text) ? `-${ENGLISH_READING}` : '')
 
 // Short bits that repeat in every question (option labels, "True or false?") are voiced once per voice.
 const repeated = new Map<string, { pcm: Buffer; rate: number }>()
 
 async function synth(raw: string, voice: string, speaker: string | null) {
-  const { text, asWritten } = forVoice(raw)
+  const { text, asWritten } = forVoice(raw, englishVoice(voice))
   const key = `${voice}|${speaker}|${text}`
   const short = text.length <= 24
   const hit = short && repeated.get(key)
@@ -247,8 +308,18 @@ function save(subject: string, id: string, exam: Exam, change: (audio: ExamAudio
 
 export type AudioTarget = { kind: 'page' | 'check'; page: number } | { kind: 'question'; id: string }
 
+// One piece at a time, whoever asks (a finished request or the app's record buttons): the voice server reads one
+// piece at a time anyway, and every piece rewrites its exam's audio.json. On globalThis so a reload keeps the line.
+const line = ((globalThis as { __examsAudioLine?: { last: Promise<unknown> } }).__examsAudioLine ??= { last: Promise.resolve() })
+
 /** Records one lesson page, quick check or question, and returns the exam's audio as it is now. */
-export async function makeAudio(subject: string, id: string, exam: Exam, target: AudioTarget, voice: string, speaker: string | null) {
+export function makeAudio(subject: string, id: string, exam: Exam, target: AudioTarget, voice: string, speaker: string | null) {
+  const next = line.last.then(() => makePiece(subject, id, exam, target, voice, speaker))
+  line.last = next.catch(() => {})
+  return next
+}
+
+async function makePiece(subject: string, id: string, exam: Exam, target: AudioTarget, voice: string, speaker: string | null) {
   if (target.kind === 'question') {
     const q = exam.questions.find((x) => x.id === target.id)
     if (!q) throw new HttpError(404, 'No such question')

@@ -6,6 +6,7 @@ import { Dialog } from '../../components/overlays.tsx'
 import { Button, ProgressBar, Spinner, cx, inputClass } from '../../components/ui.tsx'
 import { api } from '../../lib/api.ts'
 import type { AudioClip, ExamAudio, Lang, Voice } from '../../lib/schema.ts'
+import VoicePicker, { describeVoice } from './VoicePicker.tsx'
 
 export const LANGUAGE: Record<Lang, string> = { ar: 'Arabic', en: 'English' }
 
@@ -85,10 +86,6 @@ export default function AudioSheet({ title, description, lang, used, jobs, onClo
     }
   }
 
-  // All voices, grouped by language, the exam's language first.
-  const groups = new Map<string, Voice[]>()
-  for (const v of [...(voices ?? [])].sort((a, b) => Number(b.language === LANGUAGE[lang]) - Number(a.language === LANGUAGE[lang])))
-    groups.set(v.language, [...(groups.get(v.language) ?? []), v])
   const busy = done !== null
 
   return (
@@ -104,20 +101,10 @@ export default function AudioSheet({ title, description, lang, used, jobs, onClo
 
         {voices && (
           <div className="space-y-3">
-            <label className="block space-y-1.5">
+            <div className="space-y-1.5">
               <span className="text-sm font-semibold">Voice</span>
-              <select className={inputClass} value={voice} onChange={(e) => pick(e.target.value)} disabled={busy}>
-                {[...groups].map(([language, list]) => (
-                  <optgroup key={language} label={language}>
-                    {list.map((v) => (
-                      <option key={v.id} value={v.id}>
-                        {v.label}
-                      </option>
-                    ))}
-                  </optgroup>
-                ))}
-              </select>
-            </label>
+              <VoicePicker voices={voices} value={voice} onChange={pick} language={LANGUAGE[lang]} disabled={busy} />
+            </div>
             {!!chosen?.speakers.length && (
               <label className="block space-y-1.5">
                 <span className="text-sm font-semibold">Speaker</span>
@@ -141,7 +128,7 @@ export default function AudioSheet({ title, description, lang, used, jobs, onClo
             )}
             {used && !busy && (
               <p className="text-xs text-muted">
-                Now read by {voices.find((v) => v.id === used.voice)?.label ?? used.voice}. Making it again replaces it.
+                Now read by {usedName(voices, used.voice)}. Making it again replaces it.
               </p>
             )}
           </div>
@@ -168,4 +155,11 @@ export default function AudioSheet({ title, description, lang, used, jobs, onClo
       </div>
     </Dialog>
   )
+}
+
+function usedName(voices: Voice[], id: string) {
+  const v = voices.find((x) => x.id === id)
+  if (!v) return id
+  const { name, details } = describeVoice(v)
+  return `${name} (${details})`
 }

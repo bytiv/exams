@@ -1,0 +1,168 @@
+{
+  "title": "Rome: The Senate, Tarquin the Proud and Julius Caesar",
+  "icon": "🦅",
+  "section": "Regular",
+  "lang": "en",
+  "createdAt": "2026-10-16T13:59:30+03:00",
+  "kind": "generated",
+  "request": "20261016-103931",
+  "lesson": {
+    "part": 2,
+    "parts": 3,
+    "pages": [
+      {
+        "title": "The Senate",
+        "body": "The Romans were the **first to introduce amendments to the political system**.\n\nThey did it by **forming a parliament**, the **Senate**.\n\nThis part follows two of the lecture's **major kings**: **Tarquin the Proud** and **Julius Caesar**."
+      },
+      {
+        "title": "Tarquin the Proud",
+        "body": "**Tarquin the Proud** was well known for being **oppressive**.\n\n- He **imposed taxes**.\n- He **killed a lot of people**.\n- He was **arrogant**, which fits his nickname, 'the Proud'.",
+        "check": {
+          "type": "mcq",
+          "question": "Which trait of Tarquin the Proud does his nickname fit?",
+          "options": ["Generous", "Humble", "Arrogant", "Forgiving"],
+          "correctAnswer": 2,
+          "explanation": "The lecture calls Tarquin arrogant, which fits being proud. Humble is the opposite of proud."
+        }
+      },
+      {
+        "title": "Julius Caesar: hero and ruler",
+        "body": "**Julius Caesar** was **seen as a hero for the Romans**.\n\n- He **defeated Pompey**.\n- He **ruled two-thirds of Europe**.",
+        "check": {
+          "type": "tf",
+          "question": "Pompey defeated Julius Caesar.",
+          "answer": false,
+          "explanation": "It was the other way round: Julius Caesar defeated Pompey."
+        }
+      },
+      {
+        "title": "Julius Caesar: the Senate's fear",
+        "body": "Caesar's power became **extreme**. The **Senate feared** that this extreme power would turn him into an **oppressive** ruler.\n\nSo the Senate **murdered him**, and a **civil war** broke out.\n\n**Do not mix up the two rulers.** Tarquin the Proud *was* oppressive. Caesar was a hero for the Romans, and the Senate only *feared* what he might become.",
+        "check": {
+          "type": "mcq",
+          "question": "Who feared that Julius Caesar's extreme power would make him oppressive?",
+          "options": ["Pompey", "The Senate", "The Greeks", "Tarquin the Proud"],
+          "correctAnswer": 1,
+          "explanation": "The Senate feared it, and that fear led to his murder."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "fill",
+      "question": "The Romans were the first to amend the political system by forming a parliament, called the ___.",
+      "answers": [["Senate", "The Senate"]],
+      "category": "The Senate",
+      "topic": "The Roman parliament",
+      "difficulty": "easy",
+      "explanation": "The lecture says the Romans were the first to introduce amendments to the political system by forming a parliament. That parliament was the Senate.",
+      "source": "notes text and whiteboard photo: Roman civilization"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "Which ruler was well known for being oppressive and arrogant?",
+      "options": ["Julius Caesar", "Pompey", "Tarquin the Proud", "Romulus"],
+      "correctAnswer": 2,
+      "category": "Tarquin the Proud",
+      "topic": "Tarquin's character",
+      "difficulty": "easy",
+      "explanation": "Tarquin the Proud was well known for being oppressive and arrogant. Julius Caesar is the tempting answer because he is the other major king in this part, but the lecture does not describe him that way.",
+      "source": "notes text and whiteboard photo: Major kings"
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "Tarquin the Proud imposed ___ on the people and killed a lot of them.",
+      "answers": [["taxes", "tax"]],
+      "category": "Tarquin the Proud",
+      "topic": "Taxes and killing",
+      "difficulty": "easy",
+      "explanation": "Tarquin the Proud imposed taxes and killed a lot of people. These are the two actions that show why he is remembered as an oppressive king.",
+      "source": "whiteboard photo: Tarquin the Proud"
+    },
+    {
+      "id": "q4",
+      "type": "tf",
+      "question": "The Romans saw Julius Caesar as an oppressor.",
+      "answer": false,
+      "category": "Julius Caesar",
+      "topic": "How the Romans saw Caesar",
+      "difficulty": "medium",
+      "explanation": "The lecture says Julius Caesar was seen as a hero for the Romans, not as an oppressor. Do not confuse being seen as a hero with the fear that came later.",
+      "source": "notes text and whiteboard photo: Julius Caesar"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "Whom did Julius Caesar defeat?",
+      "options": ["Pompey", "Mark Antony", "Hannibal", "Augustus"],
+      "correctAnswer": 0,
+      "category": "Julius Caesar",
+      "topic": "Defeating Pompey",
+      "difficulty": "medium",
+      "explanation": "The lecture says Julius Caesar defeated Pompey. Mark Antony, Hannibal and Augustus are famous names from Roman history, but the lecture does not link any of them to a defeat by Caesar.",
+      "source": "notes text and whiteboard photo: Julius Caesar"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "How much of Europe did Julius Caesar rule?",
+      "options": ["One-third", "Three-quarters", "Half", "Two-thirds"],
+      "correctAnswer": 3,
+      "category": "Julius Caesar",
+      "topic": "Two-thirds of Europe",
+      "difficulty": "hard",
+      "explanation": "The lecture says Julius Caesar ruled two-thirds of Europe. One-third and half are too small, and three-quarters is too large, so only the exact fraction is right.",
+      "source": "notes text and whiteboard photo: Julius Caesar"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Why did the Senate turn against Julius Caesar?",
+      "options": [
+        "It was angry that he had lost an important war",
+        "It feared his extreme power would make him oppressive",
+        "It blamed him for killing a lot of innocent people",
+        "It believed that he had insulted the Roman gods"
+      ],
+      "correctAnswer": 1,
+      "category": "Caesar's downfall",
+      "topic": "Why the Senate acted",
+      "difficulty": "hard",
+      "explanation": "The Senate feared that Julius Caesar's extreme power would turn him into an oppressive ruler. The tempting wrong answer is the one about killing people, because that is what an oppressive king did, but the lecture only says the Senate feared what Caesar might become.",
+      "source": "notes text and whiteboard photo: Julius Caesar"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "What broke out after Julius Caesar was murdered?",
+      "options": ["A famine", "A foreign invasion", "A civil war", "A great fire"],
+      "correctAnswer": 2,
+      "category": "Caesar's downfall",
+      "topic": "Civil war",
+      "difficulty": "easy",
+      "explanation": "After Julius Caesar was murdered, a civil war broke out. A foreign invasion is the tempting mistake, but a civil war is fought inside Rome, between Romans.",
+      "source": "notes text and whiteboard photo: Julius Caesar"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "Which statement correctly compares Tarquin the Proud with Julius Caesar?",
+      "options": [
+        "Both were seen as heroes for the Romans, and neither was oppressive",
+        "Tarquin was seen as a hero, but Caesar was known for oppression",
+        "Both were known for oppression, and neither was seen as a hero",
+        "Tarquin was known for oppression, but Caesar was seen as a hero"
+      ],
+      "correctAnswer": 3,
+      "category": "Comparing rulers",
+      "topic": "Tarquin and Caesar compared",
+      "difficulty": "hard",
+      "explanation": "Tarquin the Proud was well known for being oppressive, while Julius Caesar was seen as a hero for the Romans. Swapping the two is the tempting mistake; the lecture never calls Caesar oppressive.",
+      "source": "notes text and whiteboard photo: Major kings"
+    }
+  ]
+}

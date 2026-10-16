@@ -1,101 +1,151 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { Fragment, useEffect, useRef, useState, type ReactNode } from 'react'
 import { useUi } from '../../components/overlays.tsx'
 import { Button, Card, Spinner, cx } from '../../components/ui.tsx'
-import { api, type GenerateStatus, type RequestItem } from '../../lib/api.ts'
+import { api, type GenerateRun, type GenerateStatus, type RequestItem } from '../../lib/api.ts'
 import { useCatalog } from '../../lib/data.tsx'
 import type { SubjectSummary } from '../../lib/schema.ts'
 
-/** Shows only when something is happening: generating, waiting, or failed. */
+/** Shows only when something is happening in this subject: runs, requests in the queue, or ones that failed or stopped. */
 export default function GenerationStatus({ subject, refreshKey }: { subject: SubjectSummary; refreshKey: number }) {
   const { version } = useCatalog()
   const { confirm, toast } = useUi()
   const [status, setStatus] = useState<GenerateStatus | null>(null)
   const [requests, setRequests] = useState<RequestItem[]>([])
-  const [details, setDetails] = useState(false)
+  const [details, setDetails] = useState<string | null>(null)
   const slug = subject.slug
   const fail = (e: Error) => toast(e.message, { tone: 'error' })
+  const refresh = () => api.generateStatus().then(setStatus).catch(() => {})
 
   useEffect(() => {
     api.requests(slug).then(setRequests).catch(() => {})
   }, [slug, version])
+  // Also when content changes: a request saved elsewhere (Edit with Claude) starts a run this card should show.
   useEffect(() => {
     api.generateStatus().then(setStatus).catch(() => {})
-  }, [refreshKey])
+  }, [refreshKey, version])
   useEffect(() => {
-    if (!status?.running) return
+    if (!status?.runs.some((r) => !r.endedAt)) return
     const timer = setTimeout(() => api.generateStatus().then(setStatus).catch(() => {}), 1500)
     return () => clearTimeout(timer)
   }, [status])
 
-  const wasRunning = useRef(false)
+  // Say how each of this subject's runs went when Claude finishes: an edit shows Claude's summary of its changes.
+  const seen = useRef(new Map<string, GenerateRun['outcome']>())
   useEffect(() => {
-    if (wasRunning.current && !status?.running && status?.exitCode === 0) {
-      // Say what the run did: an edit shows Claude's summary of its changes.
-      api.requests(slug).then(
-        (list) => {
-          const edits = list.filter((r) => r.mode === 'edit' && r.completedAt && status.startedAt && r.completedAt >= status.startedAt.slice(0, 19))
-          if (!edits.length) return toast('Done — new exams are in the list')
-          for (const r of edits) toast(r.status === 'done' ? `Edited: ${r.result?.notes ?? 'done'}` : `Couldn't edit: ${r.result?.notes ?? 'see the details'}`, { tone: r.status === 'done' ? 'info' : 'error' })
-        },
-        () => toast('Done'),
-      )
-    }
-    wasRunning.current = !!status?.running
-  }, [status?.running, status?.exitCode, status?.startedAt, slug, toast])
+    if (!status) return
+    const finished = status.runs.filter((r) => r.subject === slug && r.outcome && r.outcome !== 'stopped' && seen.current.has(r.key) && !seen.current.get(r.key))
+    for (const r of status.runs) seen.current.set(r.key, r.outcome)
+    if (!finished.length) return
+    api.requests(slug).then(
+      (list) => {
+        for (const run of finished) {
+          const r = list.find((x) => x.id === run.request)
+          if (!run.request) toast('Fixed the flagged questions')
+          else if (r?.mode === 'edit')
+            toast(r.status === 'done' ? `Edited: ${r.result?.notes ?? 'done'}` : `Couldn't edit: ${r.result?.notes ?? 'see the details'}`, { tone: r.status === 'done' ? 'info' : 'error' })
+          else if (r?.status === 'done') toast(`Done — ${run.label}`)
+        }
+      },
+      () => {},
+    )
+  }, [status, slug, toast])
+
+  const runs = status?.runs ?? []
+  const going = runs.filter((r) => !r.outcome).length // Claude runs in every subject, the ones that take a slot
+  const working = runs.filter((r) => r.subject === slug && !r.endedAt)
+  const queue = status?.queue ?? []
+  const queued = queue.filter((q) => q.subject === slug)
+  const failed = requests.filter((r) => r.status === 'failed')
+  const stopped = runs.filter((r) => r.subject === slug && r.outcome === 'stopped' && !failed.some((f) => f.id === r.request))
+
+  if (!working.length && !queued.length && !stopped.length && !failed.length) return null
 
   const start = () => api.generate().then(setStatus).catch(fail)
-  const pending = requests.filter((r) => r.status === 'pending')
-  const failed = requests.filter((r) => r.status === 'failed')
-  const running = !!status?.running
-  const crashed = !running && status?.exitCode != null && status.exitCode !== 0
-  const lastLine = [...(status?.log ?? [])].reverse().find((l) => l.trim() && !l.startsWith('$') && !l.startsWith('→'))
-
-  if (!running && !pending.length && !failed.length && !crashed) return null
+  const toggle = (key: string) => setDetails((d) => (d === key ? null : key))
+  const lastLine = (run: GenerateRun) => [...run.log].reverse().find((l) => l.trim() && !l.startsWith('$') && !l.startsWith('→'))
+  const remove = async (request: string) => {
+    if (!(await confirm({ title: 'Remove this request from the queue?', confirmLabel: 'Remove', danger: true }))) return
+    await api.deleteRequest(slug, request).then(refresh).catch(fail)
+  }
+  const discardWaiting = async () => {
+    if (!(await confirm({ title: 'Discard the waiting requests?', confirmLabel: 'Discard', danger: true }))) return
+    for (const q of queued) await api.deleteRequest(slug, q.request).catch(fail)
+    refresh()
+  }
 
   return (
-    <Card className={cx('animate-rise space-y-3 p-4 sm:p-5', running && 'border-accent/40 bg-[linear-gradient(110deg,var(--surface)_40%,var(--accent-soft)_50%,var(--surface)_60%)] bg-[length:250%_100%] animate-[sweep_2.4s_linear_infinite]')}>
-      {running ? (
-        <Row
-          title={
-            <span className="flex items-center gap-2">
-              <Spinner className="text-accent" /> Claude is working on your exams…
-            </span>
-          }
-          subtitle={lastLine}
-        >
-          <Button size="sm" variant="ghost" onClick={() => setDetails(!details)}>
-            Details
-          </Button>
-          <Button size="sm" onClick={() => api.stopGenerate().catch(fail)}>
-            Stop
-          </Button>
-        </Row>
-      ) : pending.length ? (
-        <Row
-          title={`${pending.length} request${pending.length === 1 ? '' : 's'} waiting${pending.every((r) => r.mode === 'edit') ? ' (edits)' : ''}`}
-          subtitle="Generate now, or run /generate-exams in Claude Code."
-        >
-          <Button
-            size="sm"
-            variant="ghost"
-            onClick={async () => {
-              if (!(await confirm({ title: 'Discard the waiting requests?', confirmLabel: 'Discard', danger: true }))) return
-              for (const r of pending) await api.deleteRequest(slug, r.id).catch(fail)
-            }}
+    <Card
+      className={cx(
+        'animate-rise space-y-3 p-4 sm:p-5',
+        working.length > 0 && 'border-accent/40 bg-[linear-gradient(110deg,var(--surface)_40%,var(--accent-soft)_50%,var(--surface)_60%)] bg-[length:250%_100%] animate-[sweep_2.4s_linear_infinite]',
+      )}
+    >
+      {working.map((run) => (
+        <Fragment key={run.key}>
+          <Row
+            title={
+              <span className="flex items-center gap-2">
+                <Spinner className="shrink-0 text-accent" />
+                <span dir="auto" className="truncate">
+                  {run.label}
+                </span>
+              </span>
+            }
+            subtitle={lastLine(run)}
           >
-            Discard
-          </Button>
-          <Button size="sm" variant="primary" onClick={start}>
-            Generate
-          </Button>
-        </Row>
-      ) : crashed ? (
-        <Row title="Claude Code stopped before finishing" subtitle={lastLine}>
-          <Button size="sm" variant="ghost" onClick={() => setDetails(!details)}>
-            Details
-          </Button>
-        </Row>
-      ) : null}
+            <Button size="sm" variant="ghost" onClick={() => toggle(run.key)}>
+              Details
+            </Button>
+            {!run.outcome && (
+              <Button size="sm" onClick={() => api.stopGenerate(run.key).then(refresh).catch(fail)}>
+                Stop
+              </Button>
+            )}
+          </Row>
+          {details === run.key && <Log lines={run.log} />}
+        </Fragment>
+      ))}
+
+      {queued.length > 0 &&
+        (going === 0 ? (
+          // Nothing is running, so nothing starts these on its own (after the dev server restarted, say).
+          <Row
+            title={`${queued.length} request${queued.length === 1 ? '' : 's'} waiting`}
+            subtitle="Generate now, or run /generate-exams in Claude Code."
+          >
+            <Button size="sm" variant="ghost" onClick={discardWaiting}>
+              Discard
+            </Button>
+            <Button size="sm" variant="primary" onClick={start}>
+              Generate
+            </Button>
+          </Row>
+        ) : (
+          queued.map((q) => (
+            <Row key={q.key} title={`In queue: ${q.label}`} subtitle={`#${queue.indexOf(q) + 1} in line · ${going} of ${status?.max ?? 3} running`}>
+              <Button size="sm" variant="ghost" onClick={() => remove(q.request)}>
+                Remove
+              </Button>
+            </Row>
+          ))
+        ))}
+
+      {stopped.map((run) => (
+        <Fragment key={run.key}>
+          <Row title={`Stopped before finishing: ${run.label}`} subtitle={lastLine(run)}>
+            <Button size="sm" variant="ghost" onClick={() => toggle(run.key)}>
+              Details
+            </Button>
+            <Button size="sm" variant="ghost" onClick={() => (run.request ? api.deleteRequest(slug, run.request) : api.stopGenerate(run.key)).then(refresh).catch(fail)}>
+              {run.request ? 'Discard' : 'Dismiss'}
+            </Button>
+            <Button size="sm" onClick={() => api.generate({ retry: run.key }).then(setStatus).catch(fail)}>
+              Retry
+            </Button>
+          </Row>
+          {details === run.key && <Log lines={run.log} />}
+        </Fragment>
+      ))}
 
       {failed.map((r) => (
         <Row key={r.id} title={r.mode === 'edit' ? "Couldn't edit an exam" : "Couldn't generate an exam"} subtitle={r.result?.notes ?? 'No reason given.'}>
@@ -107,12 +157,6 @@ export default function GenerationStatus({ subject, refreshKey }: { subject: Sub
           </Button>
         </Row>
       ))}
-
-      {details && !!status?.log.length && (
-        <pre dir="auto" className="max-h-72 overflow-y-auto whitespace-pre-wrap rounded-2xl bg-[#0d1017] p-4 font-mono text-xs leading-relaxed text-[#c9d1e0]">
-          {status.log.join('\n')}
-        </pre>
-      )}
     </Card>
   )
 }
@@ -130,5 +174,13 @@ function Row({ title, subtitle, children }: { title: ReactNode; subtitle?: strin
       </div>
       {children}
     </div>
+  )
+}
+
+function Log({ lines }: { lines: string[] }) {
+  return (
+    <pre dir="auto" className="max-h-72 overflow-y-auto whitespace-pre-wrap rounded-2xl bg-[#0d1017] p-4 font-mono text-xs leading-relaxed text-[#c9d1e0]">
+      {lines.join('\n')}
+    </pre>
   )
 }

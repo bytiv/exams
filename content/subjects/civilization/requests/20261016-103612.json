@@ -1,0 +1,39 @@
+{
+  "status": "done",
+  "completedAt": "2026-10-16T13:46:56+03:00",
+  "result": {
+    "exams": [
+      "2026-10-16-midterm-2025-2026-copied-2"
+    ],
+    "notes": "The paper has 15 items, not 20: 8 multiple-choice questions (3 options each, as printed), 5 short-note concepts (the paper asks for any 4) and 2 essays (answer 1 of 2), all copied in order with three typos fixed ('Galelei', 'ElizabethI', 'introducedProtestantism'). I ignored the pen marks and solved every question myself. The request lists only exam.jpeg, so the answers, model answers and lesson come from general knowledge, not from your lecture notes or the other two files in that folder: please check Q2 (Guardians) and the written answers against your notes. It is saved as ...-copied-2 so it can't clash with the older copy in Trash."
+  },
+  "notes": "",
+  "createdAt": "2026-10-16T10:36:12.760Z",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "kokoro:af_heart",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "max",
+  "mode": "copy",
+  "material": [
+    "2026-10-16/exam.jpeg"
+  ],
+  "section": "Midterm",
+  "exams": 1,
+  "questionsPerExam": 20,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "medium",
+  "answerLength": "short",
+  "avoidExams": [],
+  "audioDone": true
+}

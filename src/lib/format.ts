@@ -1,4 +1,4 @@
-import type { LessonLength, QuestionType } from './schema.ts'
+import type { AnswerLength, LessonLength, QuestionType } from './schema.ts'
 
 /** Subject colors, deep enough for white text on buttons (vivid tints come from mixing them lighter). */
 export const COLORS: Record<string, string> = {
@@ -56,4 +56,12 @@ export const LESSON_HINTS: Record<LessonLength, string> = {
   brief: 'Every point the exam needs, said once, as short as the material allows. Good for a quick recap.',
   medium: 'Each point with a short explanation of why or how, and the best example from the material.',
   detailed: 'The whole material in depth, with fuller explanations, examples and how the ideas connect.',
+}
+
+export const ANSWER_LABELS: Record<AnswerLength, string> = { short: 'Short', medium: 'Medium', long: 'Long' }
+
+export const ANSWER_HINTS: Record<AnswerLength, string> = {
+  short: 'Only the key points, in 2–3 sentences.',
+  medium: 'What a good student writes in the exam: about 60 words for a short note, 120 for an essay.',
+  long: 'A full, detailed answer: about 120 words for a short note, 250 for an essay.',
 }

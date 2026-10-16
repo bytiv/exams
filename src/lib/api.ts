@@ -65,14 +65,26 @@ export type TrashItem = {
   originalPath: string
   deletedAt: string
 }
-export type GenerateStatus = {
-  running: boolean
-  target?: string
-  startedAt?: string
-  endedAt?: string
+/** One run of Claude Code: a request (`<subject>/<requestId>`) or a subject's flagged questions (`<subject>/flags`). */
+export type GenerateRun = {
+  key: string
+  subject: string
+  request?: string
+  label: string
+  model: Model
+  effort: Effort
+  startedAt: string
+  /** Set when Claude Code exits. */
+  outcome?: 'done' | 'failed' | 'stopped'
   exitCode?: number | null
+  /** After Claude, while the request's audio waits for its turn or is being recorded. */
+  audio?: 'waiting' | 'recording'
+  /** Set once the run and its audio are over. */
+  endedAt?: string
   log: string[]
 }
+/** Up to `max` runs at once; `queue` is the requests waiting for one, oldest first. */
+export type GenerateStatus = { max: number; runs: GenerateRun[]; queue: { key: string; subject: string; request: string; label: string }[] }
 export type NewSubject = { name: string; slug: string; icon: string; color: string; lang: Lang; sections: string[] }
 export type SubjectUpdate = Partial<Subject> & { renames?: [string, string][] }
 
@@ -130,7 +142,9 @@ export const api = {
     call<{ audio: ExamAudio | null }>('POST', `${subj(s)}/exams/${e(id)}/audio/${kind}/${e(String(key))}`, { voice, speaker }),
 
   generateStatus: () => call<GenerateStatus>('GET', '/api/generate'),
-  generate: (target?: string, effort: Effort = getEffort(), model: Model = getModel()) =>
-    call<GenerateStatus>('POST', '/api/generate', { target, effort, model }),
-  stopGenerate: () => call('DELETE', '/api/generate'),
+  /** Starts waiting requests while there's room; `retry` is a stopped run's key, to queue its request again. */
+  generate: ({ effort = getEffort(), model = getModel(), retry }: { effort?: Effort; model?: Model; retry?: string } = {}) =>
+    call<GenerateStatus>('POST', '/api/generate', { effort, model, retry }),
+  /** Stops a run, or dismisses one that ended. */
+  stopGenerate: (key: string) => call('DELETE', `/api/generate?key=${e(key)}`),
 }

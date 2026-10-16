@@ -1,50 +1,198 @@
-// Runs Claude Code headless (`claude -p /generate-exams`, Opus or Sonnet) for the Generate button and keeps a readable log.
+// Runs Claude Code headless (`claude -p "/generate-exams <subject>/<request>"`, Opus or Sonnet) for the app's requests
+// and keeps a readable log of each run. Up to MAX_RUNS run at once, each on its own request; the rest wait in a queue,
+// oldest first, and start as runs finish. A subject's flagged questions get a run of their own. After a run, the audio
+// its request asked for goes into a single line: one request's audio after another, never two at once.
 import { spawn, type ChildProcess } from 'node:child_process'
+import fs from 'node:fs'
 import path from 'node:path'
-import { ExamSchema, RequestSchema } from '../src/lib/schema.ts'
+import { ExamSchema, RequestSchema, type ExamRequest } from '../src/lib/schema.ts'
 import { changedAudio, makeAudio, type AudioTarget } from './audio.ts'
 import { HttpError, P, listDirs, listFiles, readJson, writeJson } from './paths.ts'
 
-type Run = {
-  proc: ChildProcess
-  target?: string
-  log: string[]
-  startedAt: string
-  endedAt?: string
-  exitCode?: number | null
-}
-
-let run: Run | null = null
-
-export function generateStatus() {
-  if (!run) return { running: false, log: [] as string[] }
-  const { target, log, startedAt, endedAt, exitCode } = run
-  return { running: !endedAt, target, startedAt, endedAt, exitCode, log: log.slice(-400) }
-}
-
 export const MODELS = ['opus', 'sonnet']
 export const EFFORTS = ['low', 'medium', 'high', 'xhigh', 'max']
+export const MAX_RUNS = 3
 
-/** target: "<subject>/<requestId>" to run one request; omit to run everything pending. Model aliases follow the latest Opus/Sonnet. */
-export function startGenerate(target?: string, effort = 'high', model = 'opus') {
-  if (run && !run.endedAt) throw new HttpError(409, 'Generation is already running')
-  if (!MODELS.includes(model)) throw new HttpError(400, `Unknown model "${model}"`)
-  if (!EFFORTS.includes(effort)) throw new HttpError(400, `Unknown effort "${effort}"`)
-  const prompt = target ? `/generate-exams ${target}` : '/generate-exams'
+/** Work for one run: a request (key `<subject>/<requestId>`) or a subject's flagged questions (`<subject>/flags`). */
+type Work = {
+  key: string
+  subject: string
+  /** Missing for flagged questions. */
+  request?: string
+  /** The exam an edit changes. */
+  exam?: string
+  label: string
+  /** Its place in the queue: when the request was made, or the oldest flag. */
+  since: string
+  model?: string
+  effort?: string
+}
+
+type Run = Omit<Work, 'model' | 'effort'> & {
+  model: string
+  effort: string
+  proc: ChildProcess | null
+  log: string[]
+  startedAt: string
+  stopping?: boolean
+  /** Set when Claude Code exits: done, failed (Claude couldn't do the request), or stopped before finishing. */
+  outcome?: 'done' | 'failed' | 'stopped'
+  exitCode?: number | null
+  /** After Claude, while the request's audio waits for its turn in the audio line or is being recorded. */
+  audio?: 'waiting' | 'recording'
+  endedAt?: string
+}
+
+type State = {
+  runs: Map<string, Run>
+  /** Model and effort for work that has none of its own (flags, older requests): the latest picked in the app. */
+  defaults: { model: string; effort: string }
+  /** The audio line: each finished request's audio is recorded after the audio queued before it. */
+  audio: Promise<void>
+  /** Requests whose audio is in the line. */
+  audioKeys: Set<string>
+}
+// Kept on globalThis so a dev-server reload (which re-imports this file) still knows the runs in progress.
+const state = ((globalThis as { __examsRuns?: State }).__examsRuns ??= {
+  runs: new Map(),
+  defaults: { model: 'opus', effort: 'high' },
+  audio: Promise.resolve(),
+  audioKeys: new Set(),
+})
+
+const requestFile = (subject: string, id: string) => path.join(P.subjects, subject, 'requests', `${id}.json`)
+const examFile = (subject: string, id: string) => path.join(P.subjects, subject, 'exams', `${id}.json`)
+
+/** A JSON file, or undefined when it's missing or half-written. */
+function tryRead<T = unknown>(file: string): T | undefined {
+  try {
+    return readJson<T>(file)
+  } catch {
+    return undefined
+  }
+}
+
+/** The runs (going, recording audio, or ended this session) and the requests waiting for one, oldest first. */
+export function generateStatus() {
+  // A request discarded after its run ended takes the run with it.
+  for (const [key, run] of state.runs)
+    if (run.endedAt && run.request && !fs.existsSync(requestFile(run.subject, run.request))) state.runs.delete(key)
+  const runs = [...state.runs.values()].map(({ proc: _proc, log, ...run }) => ({ ...run, log: log.slice(-400) }))
+  const queue = waitingRequests().map(({ key, subject, request, label }) => ({ key, subject, request, label }))
+  return { max: MAX_RUNS, runs, queue }
+}
+
+/** Starts waiting work while there's room. `model`/`effort` become the defaults; `retry` re-queues a run that stopped. */
+export function startQueue({ model, effort, retry }: { model?: unknown; effort?: unknown; retry?: unknown }) {
+  if (model !== undefined) {
+    if (!MODELS.includes(String(model))) throw new HttpError(400, `Unknown model "${model}"`)
+    state.defaults.model = String(model)
+  }
+  if (effort !== undefined) {
+    if (!EFFORTS.includes(String(effort))) throw new HttpError(400, `Unknown effort "${effort}"`)
+    state.defaults.effort = String(effort)
+  }
+  if (typeof retry === 'string') forgetRun(retry)
+  pump()
+}
+
+/** Stops a run, or dismisses one that already ended. */
+export function stopRun(key: string) {
+  const run = state.runs.get(key)
+  if (!run) return
+  if (run.endedAt) return void state.runs.delete(key)
+  if (!run.proc) return // its audio is recording; that finishes on its own
+  run.stopping = true
+  run.proc.kill('SIGTERM')
+}
+
+/** Whether Claude is working on this request right now. */
+export const isRunning = (key: string) => !!state.runs.get(key) && !state.runs.get(key)!.outcome
+
+/** Forgets how a run ended, so its request can be queued again (Retry). */
+export function forgetRun(key: string) {
+  if (state.runs.get(key)?.endedAt) state.runs.delete(key)
+}
+
+/** Starts the oldest waiting work while fewer than MAX_RUNS runs are going, skipping work that clashes with a run. */
+function pump() {
+  const active = [...state.runs.values()].filter((r) => !r.outcome)
+  for (const work of [...waitingRequests(), ...flaggedWork()].sort((a, b) => a.since.localeCompare(b.since))) {
+    if (active.length >= MAX_RUNS) return
+    if (!active.some((r) => clashes(r, work))) active.push(start(work))
+  }
+}
+
+/** Runs that change existing exams don't overlap: two edits of one exam, or a subject's flags and its edits. */
+function clashes(a: Work, b: Work) {
+  if (a.subject !== b.subject) return false
+  const changesExams = (w: Work) => !w.request || !!w.exam
+  if (!a.request || !b.request) return changesExams(a) && changesExams(b)
+  return !!a.exam && a.exam === b.exam
+}
+
+/** Pending requests no run has taken, oldest first. A run that stopped keeps its request out until it's retried. */
+function waitingRequests(): Work[] {
+  const work = listDirs(P.subjects).flatMap((subject) =>
+    listFiles(path.join(P.subjects, subject, 'requests'), '.json').flatMap((name): Work[] => {
+      const request = name.slice(0, -5)
+      const key = `${subject}/${request}`
+      const parsed = RequestSchema.safeParse(tryRead(requestFile(subject, request)))
+      if (!parsed.success || parsed.data.status !== 'pending' || state.runs.has(key)) return []
+      const r = parsed.data
+      const exam = r.mode === 'edit' ? r.exam : undefined
+      return [{ key, subject, request, exam, label: describe(subject, r), since: r.createdAt, model: r.model, effort: r.effort }]
+    }),
+  )
+  return work.sort((a, b) => a.since.localeCompare(b.since))
+}
+
+/** A run for each subject with flagged questions, unless one is going or nothing was flagged since the last one. */
+function flaggedWork(): Work[] {
+  return listDirs(P.subjects).flatMap((subject): Work[] => {
+    const key = `${subject}/flags`
+    const dir = path.join(P.subjects, subject, 'exams')
+    const flagged = listFiles(dir, '.json')
+      .flatMap((name) => tryRead<{ questions?: { flag?: { at?: string } }[] }>(path.join(dir, name))?.questions ?? [])
+      .flatMap((q) => (q.flag ? [q.flag.at ?? ''] : []))
+      .sort()
+    const last = state.runs.get(key)
+    if (!flagged.length || (last && (!last.endedAt || flagged.every((at) => at <= last.startedAt)))) return []
+    return [{ key, subject, label: 'Fixes for flagged questions', since: flagged[0] }]
+  })
+}
+
+/** A short name for a request in the app: `3 exams from Lecture 5`, `Edit of “Midterm 2025”`… */
+function describe(subject: string, r: ExamRequest) {
+  if (r.mode === 'edit') return `Edit of “${tryRead<{ title?: string }>(examFile(subject, r.exam))?.title ?? r.exam}”`
+  const from = r.material.map((m) => materialName(subject, m)).join(', ')
+  return r.mode === 'copy' ? `Copy of the exam in ${from}` : `${r.exams} exam${r.exams === 1 ? '' : 's'} from ${from}`
+}
+
+/** A material folder by its title (or its name), or a single file by its name. */
+function materialName(subject: string, entry: string) {
+  const [folder, ...file] = entry.split('/')
+  if (file.length) return file.join('/')
+  try {
+    return fs.readFileSync(path.join(P.subjects, subject, 'material', folder, '.title'), 'utf8').trim() || folder
+  } catch {
+    return folder
+  }
+}
+
+function start(work: Work): Run {
+  const model = work.model ?? state.defaults.model
+  const effort = work.effort ?? state.defaults.effort
+  const prompt = `/generate-exams ${work.key}`
   const proc = spawn(
     'claude',
     ['-p', prompt, '--model', model, '--effort', effort, '--permission-mode', 'acceptEdits', '--output-format', 'stream-json', '--verbose', '--include-partial-messages'],
     { cwd: P.root, env: process.env, stdio: ['ignore', 'pipe', 'pipe'] },
   )
-  const current: Run = { proc, target, log: [`$ claude -p "${prompt}" --model ${model} --effort ${effort}`], startedAt: new Date().toISOString() }
-  run = current
-  const push = (line: string) => line && current.log.push(line)
-  const end = (code: number | null) => {
-    if (current.endedAt) return
-    current.endedAt = new Date().toISOString()
-    current.exitCode = code
-    push(code === 0 ? '✓ Finished' : `✗ Claude Code exited with code ${code}`)
-  }
+  const run: Run = { ...work, model, effort, proc, log: [`$ claude -p "${prompt}" --model ${model} --effort ${effort}`], startedAt: new Date().toISOString() }
+  state.runs.delete(work.key) // a new run of the same work goes to the end of the list
+  state.runs.set(work.key, run)
+  const push = (line: string) => line && run.log.push(line)
 
   let buffer = ''
   const thinking: Thinking = {}
@@ -52,24 +200,90 @@ export function startGenerate(target?: string, effort = 'high', model = 'opus') 
     buffer += chunk
     let i
     while ((i = buffer.indexOf('\n')) >= 0) {
-      handleEvent(buffer.slice(0, i), push, current.log, thinking)
+      handleEvent(buffer.slice(0, i), push, run.log, thinking)
       buffer = buffer.slice(i + 1)
     }
   })
   proc.stderr?.on('data', (chunk) => push(String(chunk).trim()))
   proc.on('error', (e) => {
     push(`Could not start Claude Code: ${e.message}. Is "claude" on your PATH?`)
-    end(-1)
+    claudeEnded(run, -1)
   })
-  proc.on('close', (code) => {
-    if (code !== 0) return end(code)
-    // The run stays "running" while the requested audio is recorded, so the app shows the progress.
-    recordRequestedAudio(push).finally(() => end(code))
-  })
+  proc.on('close', (code) => claudeEnded(run, code))
+  return run
 }
 
-export function stopGenerate() {
-  if (run && !run.endedAt) run.proc.kill('SIGTERM')
+/** Claude Code exited: its slot goes to the next waiting work, and the request's audio joins the audio line. */
+function claudeEnded(run: Run, code: number | null) {
+  if (run.outcome) return
+  run.proc = null
+  run.exitCode = code
+  const status = run.request ? tryRead<{ status?: string }>(requestFile(run.subject, run.request))?.status : 'done'
+  run.outcome = code === 0 && status === 'done' ? 'done' : code === 0 && status === 'failed' ? 'failed' : 'stopped'
+  if (run.stopping) run.log.push('■ Stopped')
+  else if (code !== 0) run.log.push(`✗ Claude Code exited with code ${code}`)
+  else if (run.outcome === 'stopped') run.log.push('✗ Claude Code finished without finishing the request')
+  try {
+    pump()
+  } catch (e) {
+    console.error(e)
+  }
+  queueAudio(run)
+}
+
+/**
+ * Puts the audio this run's request asked for, plus any other finished request's missing audio (from a run in the
+ * terminal, say), at the end of the audio line. The run ends when it's recorded.
+ */
+function queueAudio(run: Run) {
+  const push = (line: string) => void run.log.push(line)
+  const todo = audioWork(run)
+  if (!todo.length) return end(run)
+  if (state.audioKeys.size) push('Waiting for the audio of another request to finish…')
+  for (const t of todo) state.audioKeys.add(t.key)
+  run.audio = 'waiting'
+  state.audio = state.audio
+    .then(async () => {
+      run.audio = 'recording'
+      for (const t of todo) await recordAudio(t.subject, t.request, push)
+    })
+    .catch((e) => push(`✗ ${(e as Error).message}`))
+    .finally(() => {
+      for (const t of todo) state.audioKeys.delete(t.key)
+      end(run)
+    })
+}
+
+/** This run's request if it still needs its audio, then other finished requests that do and that no run holds. */
+function audioWork(run: Run) {
+  const todo: { key: string; subject: string; request: string }[] = []
+  if (run.outcome === 'done' && run.request && needsAudio(run.subject, run.request)) todo.push({ key: run.key, subject: run.subject, request: run.request })
+  for (const subject of listDirs(P.subjects))
+    for (const name of listFiles(path.join(P.subjects, subject, 'requests'), '.json')) {
+      const request = name.slice(0, -5)
+      const key = `${subject}/${request}`
+      if (!state.runs.has(key) && !state.audioKeys.has(key) && needsAudio(subject, request)) todo.push({ key, subject, request })
+    }
+  return todo
+}
+
+function needsAudio(subject: string, request: string) {
+  const parsed = RequestSchema.safeParse(tryRead(requestFile(subject, request)))
+  if (!parsed.success || parsed.data.status !== 'done' || parsed.data.audioDone) return false
+  const r = parsed.data
+  if (r.mode !== 'edit') return !!r.audio && (r.audio.lesson || r.audio.questions)
+  const exam = ExamSchema.safeParse(tryRead(examFile(subject, r.exam)))
+  return exam.success && changedAudio(subject, r.exam, exam.data).length > 0
+}
+
+function end(run: Run) {
+  run.audio = undefined
+  run.endedAt = new Date().toISOString()
+  if (run.outcome === 'done') run.log.push('✓ Finished')
+  // Keep the last 20 finished requests. Stopped runs stay until retried or dismissed, so they don't start again on
+  // their own, and so do flag runs, so flags Claude couldn't fix don't start a run after every other run.
+  const finished = [...state.runs.values()].filter((r) => r.endedAt && r.request && r.outcome !== 'stopped')
+  for (const r of finished.slice(0, -20)) state.runs.delete(r.key)
 }
 
 /** The "Thinking…" line of the main agent's open thinking block: "Thought for …" when it ends, dropped if it was short. */
@@ -128,54 +342,46 @@ function describeTool(name: string, input: Record<string, unknown>) {
 }
 
 /**
- * Records the audio that finished requests asked for (the New exam sheet's audio choice): lesson pages and quick
- * checks, and/or questions, for every exam the request made. Marks each request when done, so it runs once.
+ * Records the audio a finished request asked for (the New exam sheet's audio choice): lesson pages and quick checks,
+ * and/or questions, for every exam the request made; after an edit, the audio the edit changed (or added). Marks the
+ * request when done, so it runs once.
  */
-export async function recordRequestedAudio(push: (line: string) => void) {
-  for (const subject of listDirs(P.subjects)) {
-    const dir = path.join(P.subjects, subject, 'requests')
-    for (const name of listFiles(dir, '.json')) {
-      const file = path.join(dir, name)
-      const parsed = RequestSchema.safeParse(readJson(file))
-      if (!parsed.success) continue
-      const request = parsed.data
-      if (request.status !== 'done' || request.audioDone) continue
-      if (request.mode === 'edit') {
-        writeJson(file, { ...readJson<object>(file), audioDone: await rerecordEdited(subject, request.exam, push) })
-        continue
+async function recordAudio(subject: string, requestId: string, push: (line: string) => void) {
+  const file = requestFile(subject, requestId)
+  const request = RequestSchema.parse(readJson(file))
+  if (request.status !== 'done' || request.audioDone) return
+  const mark = (audioDone: true | string) => fs.existsSync(file) && writeJson(file, { ...readJson<object>(file), audioDone })
+  if (request.mode === 'edit') return mark(await rerecordEdited(subject, request.exam, push))
+  if (!request.audio) return
+  const { lesson, questions, voice, speaker } = request.audio
+  let outcome: true | string = true
+  try {
+    for (const id of request.result?.exams ?? []) {
+      const exam = ExamSchema.parse(readJson(examFile(subject, id)))
+      const jobs: AudioTarget[] = []
+      if (lesson && exam.lesson)
+        exam.lesson.pages.forEach((page, i) => {
+          jobs.push({ kind: 'page', page: i })
+          if (page.check) jobs.push({ kind: 'check', page: i })
+        })
+      if (questions) for (const q of exam.questions) jobs.push({ kind: 'question', id: q.id })
+      for (const [i, job] of jobs.entries()) {
+        push(`Recording audio for “${exam.title}”: ${i + 1} of ${jobs.length}`)
+        await makeAudio(subject, id, exam, job, voice, speaker ?? null)
       }
-      if (!request.audio) continue
-      const { lesson, questions, voice, speaker } = request.audio
-      let outcome: true | string = true
-      try {
-        for (const id of request.result?.exams ?? []) {
-          const exam = ExamSchema.parse(readJson(path.join(P.subjects, subject, 'exams', `${id}.json`)))
-          const jobs: AudioTarget[] = []
-          if (lesson && exam.lesson)
-            exam.lesson.pages.forEach((page, i) => {
-              jobs.push({ kind: 'page', page: i })
-              if (page.check) jobs.push({ kind: 'check', page: i })
-            })
-          if (questions) for (const q of exam.questions) jobs.push({ kind: 'question', id: q.id })
-          for (const [i, job] of jobs.entries()) {
-            push(`Recording audio for “${exam.title}”: ${i + 1} of ${jobs.length}`)
-            await makeAudio(subject, id, exam, job, voice, speaker ?? null)
-          }
-        }
-        push('✓ Audio recorded')
-      } catch (e) {
-        outcome = (e as Error).message
-        push(`✗ Couldn't record the audio: ${outcome}`)
-      }
-      writeJson(file, { ...readJson<object>(file), audioDone: outcome })
     }
+    push('✓ Audio recorded')
+  } catch (e) {
+    outcome = (e as Error).message
+    push(`✗ Couldn't record the audio: ${outcome}`)
   }
+  mark(outcome)
 }
 
 /** After an edit, re-records only the audio the edit changed (or added), with the voice it had. */
 async function rerecordEdited(subject: string, id: string, push: (line: string) => void): Promise<true | string> {
   try {
-    const exam = ExamSchema.parse(readJson(path.join(P.subjects, subject, 'exams', `${id}.json`)))
+    const exam = ExamSchema.parse(readJson(examFile(subject, id)))
     const jobs = changedAudio(subject, id, exam)
     for (const [i, job] of jobs.entries()) {
       push(`Re-recording the changed audio of “${exam.title}”: ${i + 1} of ${jobs.length}`)

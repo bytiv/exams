@@ -1,0 +1,327 @@
+{
+  "title": "Midterm 2025/2026 (copied)",
+  "icon": "🏛️",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-10-16T13:44:52+03:00",
+  "kind": "copied",
+  "request": "20261016-103612",
+  "lesson": {
+    "pages": [
+      {
+        "title": "Greek thinkers: Socrates, Plato, Aristotle",
+        "body": "| Philosopher | Key facts |\n|---|---|\n| **Socrates** | Taught by asking questions and **wrote nothing**; we know him through Plato's dialogues |\n| **Plato** | Student of Socrates; wrote the **Republic**, a plan for an ideal state |\n| **Aristotle** | Student of Plato; wrote the **Poetics**, the first major study of drama |\n\n### Plato's ideal state\n\nIn the **Republic** the state has three classes:\n\n- **Guardians**: the wise rulers. They also **protect the society from dangerous ideas**, censoring stories, poetry and drama that could mislead people.\n- **Auxiliaries**: the soldiers who defend the city.\n- **Common people**: the farmers and craftsmen who produce what the city needs.\n\nPlato distrusted poets and dramatists, because art imitates life and stirs emotion instead of reason. **Aristotle** answered him in the *Poetics*: tragedy arouses pity and fear and brings **catharsis**, a healthy release of emotion.",
+        "check": {
+          "type": "tf",
+          "question": "Aristotle agreed with Plato that tragedy is harmful and should be censored.",
+          "answer": false,
+          "explanation": "Aristotle defended tragedy in the Poetics: it arouses pity and fear and brings catharsis, a healthy release of emotion. It was Plato who wanted dramatists censored."
+        }
+      },
+      {
+        "title": "Greek and Roman theatre",
+        "body": "Western theatre began in **Athens** as **religious worship**: plays were performed at festivals honouring **Dionysus**, the god of wine. Citizens attended together, and the plays dealt with the city's own problems of war, justice and power.\n\nThe **Romans** copied the Greeks but used theatre mainly for **entertainment**, and plays competed with cruder shows and gladiator fights in the Colosseum.\n\n| Genre | Greek | Roman |\n|---|---|---|\n| **Tragedy** | Aeschylus, Sophocles, Euripides: heroes, fate and the gods | Seneca: violent and rhetorical |\n| **Comedy** | Aristophanes: mocked politicians and daily life | Plautus, Terence: light comedies copied from the Greeks |"
+      },
+      {
+        "title": "Rome and the rise of Christianity",
+        "body": "Christianity began in the Roman province of Judea and spread across the empire. Christians refused to worship the Roman gods and the emperor, so they were often persecuted.\n\n- **Nero** (ruled AD 54–68): after the **Great Fire of Rome** (AD 64) he **blamed the Christians** and punished them cruelly. Many Romans suspected that Nero himself was responsible.\n- **Constantine** (ruled 306–337): the **first Roman emperor to become a Christian**. His **Edict of Milan** (313) gave Christians the freedom to worship.\n- **Theodosius** (ruled 379–395): in 380 he made Christianity the **official religion** of the empire.\n\nKeep two other names apart from the emperors: **Julius Caesar** died in 44 BC, before the empire and before Christianity, and **Mark Antony** was a Roman general. Neither was an emperor.",
+        "check": {
+          "type": "mcq",
+          "question": "What did the Edict of Milan (313) do?",
+          "options": [
+            "Ordered the arrest of Christians across Rome",
+            "Gave Christians the freedom to worship",
+            "Made Christianity the official state religion",
+            "Split the empire into an East and a West"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The Edict of Milan ended persecution and allowed Christians to worship freely. Christianity became the official religion later, under Theodosius in 380."
+        }
+      },
+      {
+        "title": "The Roman Catholic Church in the Middle Ages",
+        "body": "After the Western Roman Empire fell (476), the **Roman Catholic Church**, headed by the **Pope** in Rome, became the one power that united Europe.\n\n- In the **Middle Ages** (about the 5th to the 15th century) **all European countries were under the authority of the Pope**, and even kings were expected to obey him.\n- The Church controlled **religion, education and learning**: monks copied books, and schools and universities grew up around it.\n- It could punish a king by **excommunication**, cutting him off from the Church.\n- It taught that it alone held the truth, so ideas that contradicted its teaching were treated as dangerous.\n\nThis total power was challenged in the 16th century by the **Reformation** and by the new **science**."
+      },
+      {
+        "title": "Theatre and the Church",
+        "body": "Theatre changed when **Christianity rose**.\n\n1. **Opposition.** Church leaders condemned the Roman stage as **pagan** (it honoured false gods) and **immoral**. Christians were told not to attend, and after Rome fell, theatre almost disappeared from Western Europe.\n2. **Revival inside the Church** (10th century). Priests acted short scenes at Easter, such as the women finding Christ's empty tomb, to explain the Bible to people who could not read.\n3. **Religious plays of the Middle Ages.** The plays moved out of the church into town squares, were performed in English by trade guilds, and taught the Bible and Christian morals.\n\n| Kind of play | Subject |\n|---|---|\n| **Mystery plays** | Bible stories, from Creation to the Last Judgment |\n| **Miracle plays** | Lives and miracles of saints |\n| **Morality plays** | Good and evil forces fighting for a human soul, as in *Everyman* |\n\nFor the essay: theatre **mirrored the dominant belief of each age**, from pagan worship in Greece, to Christian disapproval in late Rome, to Christian teaching in the Middle Ages.",
+        "check": {
+          "type": "mcq",
+          "question": "What did a medieval morality play such as Everyman show on stage?",
+          "options": [
+            "The lives and miracles of saints",
+            "Bible stories from Creation to the Last Judgment",
+            "Good and evil forces fighting for a human soul",
+            "Greek heroes struggling against fate"
+          ],
+          "correctAnswer": 2,
+          "explanation": "Morality plays were allegories in which virtues and vices fight for a person's soul. Bible stories were told in mystery plays, and the lives of saints in miracle plays."
+        }
+      },
+      {
+        "title": "Before the Tudors: Henry VI",
+        "body": "England and France fought the **Hundred Years' War** (1337–1453). **Henry V** won at Agincourt (1415) and was accepted as heir to the French throne.\n\n- **Henry VI** became king as a baby in 1422, when Henry V died, and **inherited the French crown too**. He was crowned **King of France** in Paris in 1431: the **only English king to rule both France and England**.\n- Under him almost all of France was lost; by 1453 England held only Calais.\n- His weak rule led to the **Wars of the Roses**, a struggle between the houses of Lancaster and York.\n\nDo not confuse him with **Henry IV** (his grandfather, who seized the crown in 1399) or **Richard III** (the last Yorkist king, killed at Bosworth in 1485). The victor at Bosworth, **Henry VII**, founded the **Tudor** dynasty."
+      },
+      {
+        "title": "Henry VIII and the English Reformation",
+        "body": "**Henry VII** founded the **Tudor** dynasty in 1485. His son **Henry VIII** (ruled 1509–1547) married **six** times.\n\n- Henry wanted a **male heir**. His first wife, **Catherine of Aragon**, gave him no son, only a daughter, Mary, so he asked the **Pope** to annul the marriage.\n- The Pope refused, so Henry **broke with Rome**. The **Act of Supremacy** (1534) made him **Supreme Head of the Church of England**.\n- This brought **Protestantism** into the English Church (the **English Reformation**). He also closed the monasteries and took their wealth.\n- It was part of a wider **Reformation**: in 1517 **Martin Luther** attacked Church practices in Germany and started the Protestant movement.\n\nHis three children each ruled: **Edward VI** (a firm Protestant), **Mary I** (Catholic, daughter of Catherine of Aragon) and **Elizabeth I** (daughter of **Anne Boleyn**). Charles I and Charles II, of the later Stuart dynasty, ruled in the 17th century.",
+        "check": {
+          "type": "mcq",
+          "question": "Why did Henry VIII break with the Roman Catholic Church?",
+          "options": [
+            "The Pope refused to annul his marriage to Catherine of Aragon",
+            "He had become a follower of Martin Luther and his teachings",
+            "The Pope had tried to give the English crown to a rival",
+            "Parliament demanded an end to Catholic worship in England"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Henry wanted a male heir, and the Pope would not annul his marriage to Catherine of Aragon. Henry broke with Rome, and the Act of Supremacy (1534) made him head of the English Church."
+        }
+      },
+      {
+        "title": "Queen Elizabeth I",
+        "body": "**Elizabeth I** (queen 1558–1603) was the **daughter of Henry VIII and Anne Boleyn** and the **last Tudor** monarch. She never married and was called the **Virgin Queen**.\n\n- **Religion:** the **Religious Settlement** (1559) made England Protestant again after the Catholic Mary I.\n- **Defence:** in **1588** her navy defeated the **Spanish Armada**, the fleet Catholic Spain sent to invade England. England became a sea power and national pride soared.\n- **Culture:** her reign is the **Elizabethan Age**, a golden age of English drama and literature (**Shakespeare**, **Marlowe**) and of exploration (Drake, Raleigh).\n\nHer mother, Anne Boleyn, was Henry's second wife and was executed in 1536. Henry's first wife, Catherine of Aragon, was Mary I's mother."
+      },
+      {
+        "title": "Renaissance science: Copernicus, Galileo, Bacon",
+        "body": "The Church taught that the **Earth is the centre** of the universe, as Aristotle and Ptolemy had said. New thinkers tested this against evidence.\n\n- **Copernicus** (1543): the **Sun** is the centre, and the Earth moves around it.\n- **Galileo Galilei** (1564–1642), an Italian astronomer: his **telescope** showed moons around Jupiter and mountains on the Moon, supporting Copernicus. The Church tried him in **1633**, made him take back his claim and kept him under **house arrest** for the rest of his life.\n- **Francis Bacon** (1561–1626), English philosopher and statesman: the father of **empiricism**. In **Novum Organum** he argued that knowledge must come from **observation and experiment** (induction), not from authority: \"**knowledge is power**\".",
+        "check": {
+          "type": "mcq",
+          "question": "According to Francis Bacon, where should knowledge come from?",
+          "options": [
+            "The teaching of the Church",
+            "The writings of ancient authorities",
+            "Reasoning alone, without testing",
+            "Careful observation and experiment"
+          ],
+          "correctAnswer": 3,
+          "explanation": "Bacon, the father of empiricism, argued that knowledge must come from observation and experiment, not from authority or from reasoning alone."
+        }
+      },
+      {
+        "title": "Science versus religion: the argument",
+        "body": "### To a large extent, yes\n\n- The Church claimed authority over all knowledge and defended an **Earth-centred** universe.\n- **Copernicus's** Sun-centred theory (1543) and **Galileo's** discoveries contradicted it, and Galileo was **tried** (1633).\n- Contradicting the Church was dangerous, so new ideas spread slowly.\n\n### But not completely\n\n- The **Reformation** broke the Pope's monopoly on truth: **Luther** (1517) and **Henry VIII** (1534) challenged Church authority.\n- **Bacon** made observation, not authority, the test of knowledge.\n- Many scientists, **Copernicus** among them, were believers.\n\nA strong conclusion: the conflict was **real but mainly about authority**, not about faith itself.\n\n### 16th-century events to cite\n\n| Year | Event | Link to the argument |\n|---|---|---|\n| 1517 | Luther starts the Reformation | Challenges the Pope's authority |\n| 1534 | Henry VIII's Act of Supremacy | England breaks with Rome |\n| 1543 | Copernicus: the Sun is the centre | Contradicts the Church's teaching |\n| 1559 | Elizabeth I's Religious Settlement | Protestant Church of England |\n| 1588 | Defeat of the Spanish Armada | Protestant England secure |"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "The philosopher who wrote the \"Poetics\" is ___.",
+      "options": ["Plato", "Socrates", "Aristotle"],
+      "correctAnswer": 2,
+      "category": "Greek philosophy",
+      "topic": "Aristotle's Poetics",
+      "difficulty": "easy",
+      "explanation": "Aristotle wrote the Poetics, the first major study of drama, where he explains tragedy and catharsis. Plato is the tempting choice: he wrote the Republic, where he criticised poets. Socrates wrote nothing at all; we know him only through Plato's dialogues.",
+      "source": "exam.jpeg, A-1"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "Plato explained in the \"Republic\" that the ___ should protect the society from dangerous ideas.",
+      "options": ["Guardians", "Common People", "Auxiliary"],
+      "correctAnswer": 0,
+      "category": "Greek philosophy",
+      "topic": "Plato's Republic: the Guardians",
+      "difficulty": "medium",
+      "explanation": "Plato's ideal state has three classes: the Guardians (the wise rulers), the Auxiliaries (the soldiers) and the common people (the producers). The Guardians also censor the stories, poetry and drama that could spread dangerous ideas. The Auxiliaries only defend the city by force, so they are the tempting wrong choice.",
+      "source": "exam.jpeg, A-2"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "The first Roman Emperor who converted to Christianity is ___.",
+      "options": ["Nero", "Constantine", "Julius Caesar"],
+      "correctAnswer": 1,
+      "category": "Rome and Christianity",
+      "topic": "Constantine and Christianity",
+      "difficulty": "easy",
+      "explanation": "Constantine (ruled 306–337) was the first emperor to become a Christian, and his Edict of Milan (313) gave Christians the freedom to worship. Nero is the tempting choice, but he persecuted Christians. Julius Caesar died in 44 BC, before the empire and before Christianity.",
+      "source": "exam.jpeg, A-3"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "___ is the only English king who ruled France and England.",
+      "options": ["Henry IV", "Richard III", "Henry VI"],
+      "correctAnswer": 2,
+      "category": "Medieval Europe",
+      "topic": "Henry VI and the French crown",
+      "difficulty": "medium",
+      "explanation": "Henry VI became king as a baby in 1422 and inherited the French crown too, and he was crowned King of France in Paris in 1431. His grandfather Henry IV and Richard III never ruled France.",
+      "source": "exam.jpeg, A-4"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "The Roman Emperor who blamed the fire of Rome on the Christians is ___.",
+      "options": ["Constantine", "Nero", "Mark Antony"],
+      "correctAnswer": 1,
+      "category": "Rome and Christianity",
+      "topic": "Nero and the Great Fire of Rome",
+      "difficulty": "easy",
+      "explanation": "After the Great Fire of Rome in AD 64, Nero blamed the Christians and punished them cruelly. Constantine is the tempting choice, but he ended their persecution. Mark Antony was a Roman general, never an emperor.",
+      "source": "exam.jpeg, A-5"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "The English king who introduced Protestantism to the Church of England is ___.",
+      "options": ["Henry VIII", "Charles I", "Charles II"],
+      "correctAnswer": 0,
+      "category": "Tudor England",
+      "topic": "Henry VIII and the English Reformation",
+      "difficulty": "easy",
+      "explanation": "Henry VIII broke with the Pope in 1534, when the Act of Supremacy made him Supreme Head of the Church of England, and Protestantism entered England under him. Charles I and Charles II ruled in the 17th century, long after the Reformation had begun.",
+      "source": "exam.jpeg, A-6"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Queen Elizabeth I is the daughter of ___.",
+      "options": ["Catherine of Aragon", "Anne Boleyn", "Margaret Atwood"],
+      "correctAnswer": 1,
+      "category": "Tudor England",
+      "topic": "Elizabeth I's parents",
+      "difficulty": "easy",
+      "explanation": "Elizabeth I was the daughter of Henry VIII and his second wife, Anne Boleyn, who was executed in 1536. Catherine of Aragon, Henry's first wife, was the mother of Mary I, Elizabeth's half-sister. Margaret Atwood is a modern Canadian writer, not a Tudor queen.",
+      "source": "exam.jpeg, A-7"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "During the Middle Ages, all European countries were under the authority of the ___.",
+      "options": ["Pope", "Chief-Advisor of England", "English Throne"],
+      "correctAnswer": 0,
+      "category": "Medieval Europe",
+      "topic": "The Pope's authority in the Middle Ages",
+      "difficulty": "easy",
+      "explanation": "In the Middle Ages the Roman Catholic Church, headed by the Pope in Rome, was the one authority over all of Christian Europe, and even kings were expected to obey it. The English throne ruled only England, so it is the tempting but wrong choice.",
+      "source": "exam.jpeg, A-8"
+    },
+    {
+      "id": "q9",
+      "type": "written",
+      "question": "Write a short note on Francis Bacon.",
+      "modelAnswer": "Francis Bacon (1561–1626) was an English philosopher and statesman, the father of empiricism. In Novum Organum he argued that knowledge must come from observation and experiment (induction), not from authority or tradition. His phrase \"knowledge is power\" helped found the modern scientific method.",
+      "keyPoints": [
+        "English philosopher and statesman (1561–1626)",
+        "Father of empiricism and the scientific method",
+        "Knowledge comes from observation and experiment (induction), not from authority",
+        "Novum Organum and \"knowledge is power\""
+      ],
+      "category": "Science and religion",
+      "topic": "Francis Bacon and empiricism",
+      "difficulty": "medium",
+      "explanation": "Bacon is the Renaissance thinker who based knowledge on observation and experiment rather than on authority. Mention his method (induction), his book Novum Organum and his phrase \"knowledge is power\".",
+      "source": "exam.jpeg, B-1"
+    },
+    {
+      "id": "q10",
+      "type": "written",
+      "question": "Write a short note on The Roman Catholic Church.",
+      "modelAnswer": "The Roman Catholic Church is the Christian church led by the Pope in Rome. In the Middle Ages it was Europe's supreme power: kings and countries obeyed it, and it controlled religion, education and learning until the Reformation split it in the 16th century.",
+      "keyPoints": [
+        "Christian church headed by the Pope in Rome",
+        "Supreme authority over all European countries in the Middle Ages",
+        "Controlled religion, education and learning",
+        "Challenged by the Reformation and by the new science"
+      ],
+      "category": "Medieval Europe",
+      "topic": "The Roman Catholic Church",
+      "difficulty": "medium",
+      "explanation": "Stress the Church's power: in the Middle Ages it was more than a religion, since it held authority over kings, schools and learning. Then link it to the Reformation, which ended that unity.",
+      "source": "exam.jpeg, B-2"
+    },
+    {
+      "id": "q11",
+      "type": "written",
+      "question": "Write a short note on Queen Elizabeth I.",
+      "modelAnswer": "Elizabeth I (reigned 1558–1603) was the daughter of Henry VIII and Anne Boleyn and the last Tudor monarch. She restored Protestantism in 1559, defeated the Spanish Armada in 1588, and ruled over a golden age of English drama, exploration and literature.",
+      "keyPoints": [
+        "Daughter of Henry VIII and Anne Boleyn; last Tudor (1558–1603)",
+        "Religious Settlement of 1559: Protestant Church of England",
+        "Defeat of the Spanish Armada, 1588",
+        "Golden age of drama and exploration: Shakespeare, Marlowe, Drake"
+      ],
+      "category": "Tudor England",
+      "topic": "Queen Elizabeth I",
+      "difficulty": "medium",
+      "explanation": "Place her in the Tudor story: daughter of Henry VIII and Anne Boleyn, last Tudor, and the queen who made England Protestant again (1559). Add the Armada and the Elizabethan golden age of drama.",
+      "source": "exam.jpeg, B-3"
+    },
+    {
+      "id": "q12",
+      "type": "written",
+      "question": "Write a short note on Henry VIII.",
+      "modelAnswer": "Henry VIII (reigned 1509–1547) married six times. When the Pope refused to annul his marriage to Catherine of Aragon, he broke with Rome (Act of Supremacy, 1534) and made himself head of the Church of England, so Protestantism entered England.",
+      "keyPoints": [
+        "Second Tudor king (1509–1547); married six times",
+        "Wanted a male heir; the Pope refused to annul his marriage to Catherine of Aragon",
+        "Broke with Rome: the Act of Supremacy (1534) made him head of the Church of England",
+        "Introduced Protestantism and closed the monasteries",
+        "Father of Edward VI, Mary I and Elizabeth I"
+      ],
+      "category": "Tudor England",
+      "topic": "Henry VIII",
+      "difficulty": "medium",
+      "explanation": "Focus on why and how he broke with Rome: the annulment, the Act of Supremacy and the Church of England. The six marriages matter because they drove that break.",
+      "source": "exam.jpeg, B-4"
+    },
+    {
+      "id": "q13",
+      "type": "written",
+      "question": "Write a short note on Galileo Galilei.",
+      "modelAnswer": "Galileo Galilei (1564–1642) was an Italian astronomer. With his telescope he found evidence that the Earth moves around the Sun, supporting Copernicus. The Catholic Church, which taught that the Earth is the centre, tried him in 1633 and kept him under house arrest for life.",
+      "keyPoints": [
+        "Italian astronomer (1564–1642)",
+        "Used the telescope: moons of Jupiter, mountains on the Moon",
+        "Supported Copernicus: the Earth moves around the Sun",
+        "Clashed with the Catholic Church: tried in 1633, house arrest"
+      ],
+      "category": "Science and religion",
+      "topic": "Galileo and the Church",
+      "difficulty": "medium",
+      "explanation": "Galileo is the standard example of the clash between science and the Church: his evidence for a moving Earth contradicted the Church's teaching, so the Church punished him.",
+      "source": "exam.jpeg, B-5"
+    },
+    {
+      "id": "q14",
+      "type": "written",
+      "question": "Some people believe that science and religion are in conflict. How far do you believe that this statement is true? Support your explanation with special reference to some events that shaped the European life style during the 16th century.",
+      "modelAnswer": "To a large extent the statement is true. In the 16th century the Catholic Church, which controlled knowledge, defended an Earth-centred universe, so Copernicus's Sun-centred theory (1543) and Galileo's later discoveries clashed with it, and Galileo was tried. But the conflict was not total: the Reformation (Luther, 1517; Henry VIII, 1534) broke the Church's monopoly on truth, Bacon's empiricism freed science from authority, and many scientists, Copernicus included, were believers.",
+      "keyPoints": [
+        "Verdict: to a large extent true, a conflict over authority",
+        "The Church defended the Earth-centred view; Copernicus (1543) and Galileo challenged it; Galileo was tried",
+        "The Reformation (Luther 1517, Henry VIII 1534) broke the Church's monopoly on truth",
+        "Bacon's empiricism: knowledge from observation, not authority",
+        "Not total: many scientists were believers"
+      ],
+      "category": "Science and religion",
+      "topic": "Science versus religion in the 16th century",
+      "difficulty": "hard",
+      "explanation": "Give a clear verdict, then argue it with 16th-century events. Both sides earn marks: the Church–Galileo clash, and the way the Reformation and Bacon's empiricism opened room for science.",
+      "source": "exam.jpeg, C-1"
+    },
+    {
+      "id": "q15",
+      "type": "written",
+      "question": "Western Theatre, as a cultural expression of society, has been shaped and reshaped by the surrounding events which took place throughout different ages. In light of this comment, explain how theatre was sensitive to reality. Support your answer with special reference to the rise of Christianity in Europe.",
+      "modelAnswer": "Theatre always mirrored its society. Greek drama began as worship of Dionysus, so it served the pagan religion. When Christianity rose in the Roman Empire (legalised under Constantine, 313), the Church condemned the stage as pagan and immoral, and theatre faded in the West. In the Middle Ages the Church revived it inside churches (Easter plays), then as mystery, miracle and morality plays that taught the Bible and Christian morals to ordinary people.",
+      "keyPoints": [
+        "Theatre reflects the beliefs and events of each age",
+        "Greek drama grew out of religious festivals for Dionysus",
+        "Rise of Christianity: the Church condemned Roman theatre as pagan and immoral, and it declined",
+        "The Church revived drama: Easter plays, then mystery, miracle and morality plays",
+        "Purpose: teach the Bible and Christian morals to people who could not read"
+      ],
+      "category": "Theatre and society",
+      "topic": "Theatre and the rise of Christianity",
+      "difficulty": "hard",
+      "explanation": "Show that theatre changed with the dominant belief of each age: pagan Greek festivals, then Christian disapproval, then Christian drama in the Middle Ages. Name the Church's three kinds of play.",
+      "source": "exam.jpeg, C-2"
+    }
+  ]
+}

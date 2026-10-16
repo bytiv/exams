@@ -1,7 +1,7 @@
 ---
 name: generate-exams
 description: Generate exams for the exams app from course material (or copy a real exam from photos), and fix questions flagged in the app. Use for /generate-exams, "generate the exams", "process the requests", or when requests are pending in content/subjects/*/requests/.
-argument-hint: "[subject/requestId]"
+argument-hint: "[subject/requestId | subject/flags]"
 ---
 
 # Generate exams
@@ -11,9 +11,15 @@ Before writing anything, read `format.md` (file formats) and `rules.md` (how to 
 
 ## 1. Find the work
 
-- Requests: `content/subjects/*/requests/*.json` with `"status": "pending"`: new exams (`generate`), copies of a real exam (`copy`), or edits of an existing exam (`edit`). If you were given `<subject>/<requestId>` (arguments: $ARGUMENTS), do only that request.
+- Requests: `content/subjects/*/requests/*.json` with `"status": "pending"`: new exams (`generate`), copies of a real exam (`copy`), or edits of an existing exam (`edit`).
 - Flagged questions: questions with a `"flag"` field in `content/subjects/*/exams/*.json` (search for `"flag"`).
+- Arguments: $ARGUMENTS. Given `<subject>/<requestId>`, do only that request: no other requests and no flagged questions. Given `<subject>/flags`, fix only the flagged questions in that subject (step 5). Given nothing, do all of the above.
 - If there's nothing to do, say so and stop.
+
+The app runs up to three of these at once, each on its own request, so other runs may be writing exams in the same subject while you work:
+
+- Give each new exam a file name that isn't taken yet (`ls content/subjects/<subject>/exams/`). Never overwrite an exam file you didn't write: if a write fails because the file already exists, pick another name (add `-2`).
+- Keep your scratch files under `.cache/<requestId>/` (for flagged questions, `.cache/<subject>-flags/`), as in the commands below.
 
 For each request, read `content/subjects/<subject>/subject.json` and the request file.
 
@@ -21,12 +27,12 @@ For each request, read `content/subjects/<subject>/subject.json` and the request
 
 Only what `material` lists. A folder name (`2026-10-16`) means everything in `content/subjects/<subject>/material/<folder>/` (including subfolders); a path (`2026-10-16/Lecture 1.pdf`) means only that file. A batch may have a hidden `.title` file: that's the user's name for the material (e.g. "Lecture 5"). Use it as context, e.g. in exam titles.
 
-- Images: read each one. Photos of screens, projector slides and handwriting are normal. Skip anything you can't read with confidence. To make out small marks (circled or ticked answers, handwriting), crop and enlarge that part, then read the crop:
-  `identify "<file>"` for the size, then `mkdir -p .cache/crops && convert "<file>" -crop <w>x<h>+<x>+<y> -resize 200% .cache/crops/<short-name>.png`
+- Images: read each one. Photos of screens, projector slides and handwriting are normal. Skip anything you can't read with confidence. To make out small or unclear text (small print, handwriting), crop and enlarge that part, then read the crop:
+  `identify "<file>"` for the size, then `mkdir -p .cache/<requestId>/crops && convert "<file>" -crop <w>x<h>+<x>+<y> -resize 200% .cache/<requestId>/crops/<short-name>.png`
 - PDFs: read them. Arabic PDFs exported from Word often have a broken text layer (`عمى` for `على`, `ىو` for `هو`). If the text looks garbled, render the pages and read the images instead:
-  `mkdir -p .cache/pages && pdftoppm -r 100 -png "<file>" .cache/pages/<short-name>`
+  `mkdir -p .cache/<requestId>/pages && pdftoppm -r 100 -png "<file>" .cache/<requestId>/pages/<short-name>`
 - `.pptx` / `.docx`: `node scripts/extract-text.mjs "<file>"`
-- `.zip`: `unzip -o -q "<file>" -d .cache/unzip/<short-name>`, then read what's inside.
+- `.zip`: `unzip -o -q "<file>" -d .cache/<requestId>/unzip/<short-name>`, then read what's inside.
 - `.md` / `.txt`: read directly.
 - Skip duplicates, such as a zip of files that are already extracted next to it, or a PDF print of a `.md` you already read.
 
@@ -50,8 +56,9 @@ The material is photos or screenshots of a real exam (for example last year's mi
 
 - Copy it exactly: same questions, order, wording and options. Don't improve, rebalance or add questions. Write one exam file per source exam, set `"kind": "copied"`, and title it like "Midterm 2025 (copied)".
 - Types: multiple choice becomes `mcq`, true/false becomes `tf`, complete/fill-in becomes `fill`, and define/explain/essay becomes `written`. If `copyFormat` is `"mcq"`, turn non-MCQ questions into `mcq` and write the wrong options following rules.md.
-- Answers: if the paper shows the answer (marked, circled, an answer key), use it. Otherwise solve the question from the material (or from your knowledge of the subject if the material doesn't cover it) and set `"answerBy": "claude"` on that question.
-- Give every question a short explanation.
+- Answers: solve every question yourself, from the material (or from your knowledge of the subject if the material doesn't cover it). Ignore any answers marked or written on the paper (ticks, circles, a student's writing): the photos are often a student's paper, and their answers can be wrong. Don't spend time reading the marks.
+- Give every question a short explanation. Written questions get a model answer as long as `answerLength` says (rules.md), unless the paper gives one.
+- Lesson: if the request has `lesson`, add one after copying the questions (see "How to write lessons" in rules.md). It teaches the topics the exam's questions cover, so the student can learn them first and then answer every question. The material is usually only the exam itself, so teach from well-established knowledge of the subject, plus any course material the request lists. Teach each topic as a whole instead of answering the questions one by one. Check that every question can be answered from the lesson.
 
 ## 3c. Edit mode (`"mode": "edit"`)
 

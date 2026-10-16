@@ -14,16 +14,24 @@ export type TrashItem = {
   /** Relative to the project root. */
   originalPath: string
   deletedAt: string
+  /** A deleted exam's audio folder (relative to the project root), kept in trash/<id>/audio/ until it's restored. */
+  audio?: string
 }
 
-export function moveToTrash(abs: string, info: { kind: TrashKind; label: string; subject: string }, keep = false): TrashItem {
+/** `audio`: a deleted exam's audio folder, which goes to Trash with it. */
+export function moveToTrash(abs: string, info: { kind: TrashKind; label: string; subject: string; audio?: string }, keep = false): TrashItem {
   if (!fs.existsSync(abs)) throw new HttpError(404, 'Not found')
+  const { audio, ...rest } = info
   const id = `${Date.now()}-${Math.random().toString(36).slice(2, 6)}`
   const itemDir = path.join(P.trash, id, 'item')
   fs.mkdirSync(itemDir, { recursive: true })
   if (keep) fs.copyFileSync(abs, path.join(itemDir, path.basename(abs)))
   else fs.renameSync(abs, path.join(itemDir, path.basename(abs)))
-  const item: TrashItem = { ...info, id, originalPath: path.relative(P.root, abs), deletedAt: new Date().toISOString() }
+  const item: TrashItem = { ...rest, id, originalPath: path.relative(P.root, abs), deletedAt: new Date().toISOString() }
+  if (audio && fs.existsSync(audio)) {
+    fs.renameSync(audio, path.join(P.trash, id, 'audio'))
+    item.audio = path.relative(P.root, audio)
+  }
   writeJson(path.join(P.trash, id, 'meta.json'), item)
   return item
 }
@@ -54,6 +62,13 @@ export function restoreFromTrash(id: string): string {
   } else dest = uniquePath(dest)
   fs.mkdirSync(path.dirname(dest), { recursive: true })
   fs.renameSync(path.join(dir, 'item', path.basename(item.originalPath)), dest)
+  // An exam's audio comes back with it, into the folder of the id it's restored under (the next publish uploads it).
+  const audio = path.join(dir, 'audio')
+  const audioDest = path.join(P.subjects, item.subject, 'audio', path.basename(dest, '.json'))
+  if (item.audio && fs.existsSync(audio) && !fs.existsSync(audioDest)) {
+    fs.mkdirSync(path.dirname(audioDest), { recursive: true })
+    fs.renameSync(audio, audioDest)
+  }
   fs.rmSync(dir, { recursive: true, force: true })
   return path.relative(P.root, dest)
 }

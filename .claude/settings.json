@@ -11,6 +11,8 @@
       "Bash(pdfinfo:*)",
       "Bash(pdftotext:*)",
       "Bash(unzip:*)",
+      "Bash(convert:*)",
+      "Bash(identify:*)",
       "Bash(mkdir -p .cache:*)",
       "Bash(date:*)",
       "Bash(ls:*)"

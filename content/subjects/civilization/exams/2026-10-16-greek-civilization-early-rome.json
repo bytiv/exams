@@ -1,0 +1,166 @@
+{
+  "title": "Greek Civilization and Early Rome",
+  "icon": "🏛️",
+  "section": "Regular",
+  "lang": "en",
+  "createdAt": "2026-10-16T13:59:00+03:00",
+  "kind": "generated",
+  "request": "20261016-103931",
+  "lesson": {
+    "part": 1,
+    "parts": 3,
+    "pages": [
+      {
+        "title": "Aristotle and the Poetics",
+        "body": "**Aristotle** was a student of **Plato**.\n\nHe is well known for the **Poetics**. It was the **first book about literary criticism**, which means studying and judging literature.\n\nAristotle also **divided drama into two kinds**: **tragedy** and **comedy**.",
+        "check": {
+          "type": "tf",
+          "question": "Literary criticism means studying and judging literature.",
+          "answer": true,
+          "explanation": "Literary criticism is the study and judging of literature, which is what Aristotle's best-known book did for the first time."
+        }
+      },
+      {
+        "title": "The three unities",
+        "body": "**One thing** is present in every drama: the **three unities**.\n\n1. **Time**\n2. **Place**\n3. **Action**\n\n*Unity* means oneness. So a drama keeps to **one time**, **one place** and **one action** (one story).\n\nFor example, a play set in one palace, on one day, telling one story, keeps all three unities.",
+        "check": {
+          "type": "mcq",
+          "question": "A play takes place entirely in a single market square. Which unity does this respect?",
+          "options": ["Time", "Place", "Action", "Character"],
+          "correctAnswer": 1,
+          "explanation": "One square means one place, so the play respects the unity of place. Character is not one of the three unities."
+        }
+      },
+      {
+        "title": "The geocentric model",
+        "body": "The **geocentric model** is the **belief that the Earth is at the centre of the Universe**. *Geo* means Earth, and *centric* means centred.\n\nThe lecture stresses that this was an **important belief**, and that it was **common among the Greeks**."
+      },
+      {
+        "title": "Early Rome",
+        "body": "The **Roman civilization** was **exactly like the Greek one**: the same ideas, the same thinking and the same gods.\n\n- Like the Greeks, the Romans were **polytheistic**: they **believed in several gods**.\n- **Rome** was **formed by Romulus**.",
+        "check": {
+          "type": "tf",
+          "question": "Polytheistic means believing in one god.",
+          "answer": false,
+          "explanation": "Polytheistic means believing in several gods. The Romans were polytheistic, like the Greeks."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Who was Aristotle's teacher?",
+      "options": ["Socrates", "Plato", "Pythagoras", "Herodotus"],
+      "correctAnswer": 1,
+      "category": "Aristotle",
+      "topic": "Aristotle's teacher",
+      "difficulty": "easy",
+      "explanation": "The lecture says Aristotle was a student of Plato. Socrates is the tempting answer because he taught Plato, but he was not Aristotle's teacher.",
+      "source": "notes text and whiteboard photo: Greek civilization"
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "Aristotle is well known for his book the ___.",
+      "answers": [["Poetics", "The Poetics"]],
+      "category": "Aristotle",
+      "topic": "The Poetics",
+      "difficulty": "easy",
+      "explanation": "The lecture names the Poetics as the book Aristotle is well known for. Link the title to his name: Aristotle, the Poetics.",
+      "source": "notes text and whiteboard photo: Greek civilization"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "According to the lecture, Aristotle's best-known book was the first book about which subject?",
+      "options": ["Greek history", "Astronomy", "Literary criticism", "Greek mythology"],
+      "correctAnswer": 2,
+      "category": "Aristotle",
+      "topic": "First book about literary criticism",
+      "difficulty": "medium",
+      "explanation": "Aristotle's best-known book was the first book about literary criticism, which means studying and judging literature. Astronomy is tempting because the lecture also covers a Greek idea about the Universe, but that idea is not the subject of this book.",
+      "source": "notes text and whiteboard photo: Greek civilization"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "Which statement about Aristotle is correct?",
+      "options": [
+        "He wrote the first book about Greek history",
+        "He was the teacher of Plato",
+        "He was well known for a book called the Republic",
+        "He divided drama into tragedy and comedy"
+      ],
+      "correctAnswer": 3,
+      "category": "Drama",
+      "topic": "Tragedy and comedy",
+      "difficulty": "hard",
+      "explanation": "Aristotle divided drama into two kinds: tragedy and comedy. The other statements each twist a fact: he was Plato's student, not his teacher; his best-known book was not the Republic, which is Plato's; and his first-of-its-kind book was about literary criticism, not history.",
+      "source": "notes text and whiteboard photo: Greek civilization"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "Which group lists the three unities that are present in every drama?",
+      "options": ["Time, place and action", "Time, place and character", "Time, character and theme", "Place, theme and language"],
+      "correctAnswer": 0,
+      "category": "Drama",
+      "topic": "The three unities",
+      "difficulty": "medium",
+      "explanation": "The lecture says one thing is present in every drama: the three unities of time, place and action. Character, theme and language are parts of a story, but they are not among the three unities.",
+      "source": "notes text and whiteboard photo: Greek civilization"
+    },
+    {
+      "id": "q6",
+      "type": "tf",
+      "question": "A play takes place in one house on a single day, but it follows two unrelated stories. This play respects all three unities.",
+      "answer": false,
+      "category": "Drama",
+      "topic": "Applying the unities",
+      "difficulty": "hard",
+      "explanation": "One house keeps the unity of place, and a single day keeps the unity of time. But two unrelated stories break the unity of action, which asks for one action, one story. So the play does not respect all three unities.",
+      "source": "notes text and whiteboard photo: Greek civilization"
+    },
+    {
+      "id": "q7",
+      "type": "fill",
+      "question": "The ___ model is the belief that the Earth is at the centre of the Universe. It was common among the Greeks.",
+      "answers": [["geocentric", "geo-centric"]],
+      "category": "Greek worldview",
+      "topic": "The geocentric model",
+      "difficulty": "medium",
+      "explanation": "Geocentric means Earth-centred, because geo means Earth. The lecture calls this an important belief that was common among the Greek civilization.",
+      "source": "notes text and whiteboard photo: the Geo-centric Model"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "Which statement about Roman religion matches the lecture?",
+      "options": [
+        "They believed in one god, unlike the Greeks",
+        "They believed in several gods, the same ones as the Greeks",
+        "They believed in one god, the same one as the Greeks",
+        "They believed in several gods, but not the same ones as the Greeks"
+      ],
+      "correctAnswer": 1,
+      "category": "Early Rome",
+      "topic": "Roman gods",
+      "difficulty": "hard",
+      "explanation": "The lecture says the Romans were exactly like the Greeks: the same ideas, the same thinking and the same gods. Both were polytheistic, so one god is wrong. Different gods is the tempting mistake, but the lecture says the gods were the same.",
+      "source": "notes text and whiteboard photo: Roman civilization"
+    },
+    {
+      "id": "q9",
+      "type": "fill",
+      "question": "According to the lecture, the city of Rome was formed by ___.",
+      "answers": [["Romulus"]],
+      "category": "Early Rome",
+      "topic": "Romulus",
+      "difficulty": "easy",
+      "explanation": "The lecture says Rome was formed by Romulus. Remember the pair: Romulus, Rome.",
+      "source": "notes text and whiteboard photo: Roman civilization"
+    }
+  ]
+}

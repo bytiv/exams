@@ -23,8 +23,10 @@ type Props = {
   onRead?: () => void
   /** Reads the explanation (and a written question's model answer) aloud, after answering. */
   onReadExplanation?: () => void
+  /** Reads a written question's model answer aloud, once it's shown. */
+  onReadAnswer?: () => void
   /** Which part's audio is loading (a spinner shows on its read button). */
-  loading?: 'question' | 'explanation' | null
+  loading?: 'question' | 'explanation' | 'answer' | null
   /** Local only: show the fully vowelled text the voice reads instead (Arabic). */
   vowelled?: boolean
 }
@@ -314,7 +316,7 @@ function FillBody({ question: q, attempt, onAnswer, onOverride, reading, vowelle
   )
 }
 
-function WrittenBody({ question: q, attempt, onAnswer, reading }: Props & { question: Written }) {
+function WrittenBody({ question: q, attempt, onAnswer, reading, onReadAnswer, loading }: Props & { question: Written }) {
   const [text, setText] = useState(attempt?.response.type === 'written' ? attempt.response.text : '')
   const [shown, setShown] = useState(!!attempt)
   const grade = (points: number) => onAnswer({ points, response: { type: 'written', text } })
@@ -336,8 +338,27 @@ function WrittenBody({ question: q, attempt, onAnswer, reading }: Props & { ques
         </Button>
       ) : (
         <div className="animate-rise space-y-3 rounded-3xl border border-line bg-sunken/70 p-5">
-          <div className="text-xs font-semibold uppercase tracking-wider text-muted">Model answer</div>
-          <div dir="auto" className={cx('whitespace-pre-line leading-relaxed', reading === MODEL_ANSWER && READING)}>
+          <div className="flex items-center gap-2">
+            <div className="text-xs font-semibold uppercase tracking-wider text-muted">Model answer</div>
+            {onReadAnswer && (
+              <button
+                onClick={onReadAnswer}
+                className={cx(
+                  'ms-auto grid size-9 shrink-0 place-items-center rounded-full transition active:scale-90',
+                  reading === MODEL_ANSWER || loading === 'answer' ? 'bg-accent text-white' : 'bg-surface/70 text-muted hover:text-ink',
+                )}
+                aria-label="Read the model answer aloud"
+                title="Read it aloud"
+              >
+                {loading === 'answer' ? <Spinner className="size-4" /> : reading === MODEL_ANSWER ? <AudioLines className="size-4 animate-pulse" /> : <Volume2 className="size-4" />}
+              </button>
+            )}
+          </div>
+          <div
+            dir="auto"
+            onClick={onReadAnswer}
+            className={cx('whitespace-pre-line leading-relaxed', onReadAnswer && 'cursor-pointer', reading === MODEL_ANSWER && READING)}
+          >
             {q.modelAnswer}
           </div>
           {q.keyPoints?.length ? (
@@ -437,11 +458,6 @@ function Feedback({
       {q.source && (
         <p className="text-xs text-muted">
           Source: <span dir="auto">{q.source}</span>
-        </p>
-      )}
-      {q.answerBy === 'claude' && (
-        <p className="flex items-center gap-1.5 text-xs text-warn">
-          <Info className="size-3.5 shrink-0" /> This answer was worked out by Claude. It wasn't on the paper.
         </p>
       )}
     </div>
