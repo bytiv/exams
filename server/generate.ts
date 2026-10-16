@@ -2,7 +2,7 @@
 import { spawn, type ChildProcess } from 'node:child_process'
 import path from 'node:path'
 import { ExamSchema, RequestSchema } from '../src/lib/schema.ts'
-import { makeAudio, type AudioTarget } from './audio.ts'
+import { changedAudio, makeAudio, type AudioTarget } from './audio.ts'
 import { HttpError, P, listDirs, listFiles, readJson, writeJson } from './paths.ts'
 
 type Run = {
@@ -120,7 +120,12 @@ export async function recordRequestedAudio(push: (line: string) => void) {
       const parsed = RequestSchema.safeParse(readJson(file))
       if (!parsed.success) continue
       const request = parsed.data
-      if (request.status !== 'done' || !request.audio || request.audioDone) continue
+      if (request.status !== 'done' || request.audioDone) continue
+      if (request.mode === 'edit') {
+        writeJson(file, { ...readJson<object>(file), audioDone: await rerecordEdited(subject, request.exam, push) })
+        continue
+      }
+      if (!request.audio) continue
       const { lesson, questions, voice, speaker } = request.audio
       let outcome: true | string = true
       try {
@@ -145,5 +150,22 @@ export async function recordRequestedAudio(push: (line: string) => void) {
       }
       writeJson(file, { ...readJson<object>(file), audioDone: outcome })
     }
+  }
+}
+
+/** After an edit, re-records only the audio the edit changed (or added), with the voice it had. */
+async function rerecordEdited(subject: string, id: string, push: (line: string) => void): Promise<true | string> {
+  try {
+    const exam = ExamSchema.parse(readJson(path.join(P.subjects, subject, 'exams', `${id}.json`)))
+    const jobs = changedAudio(subject, id, exam)
+    for (const [i, job] of jobs.entries()) {
+      push(`Re-recording the changed audio of “${exam.title}”: ${i + 1} of ${jobs.length}`)
+      await makeAudio(subject, id, exam, job.target, job.voice, job.speaker)
+    }
+    if (jobs.length) push('✓ Audio updated')
+    return true
+  } catch (e) {
+    push(`✗ Couldn't re-record the audio: ${(e as Error).message}`)
+    return (e as Error).message
   }
 }

@@ -110,8 +110,8 @@ When the request has `"lesson"`, every exam file also gets a `lesson`, which the
 Path: `content/subjects/<subject>/requests/<id>.json`
 
 - `status`: `pending`. Set it to `done` or `failed` when finished.
-- `mode`: `generate` or `copy`
-- `material`: batch folder names under `material/`
+- `mode`: `generate`, `copy` or `edit`. An edit request has only `exam` (the exam's id), `material` (what the exam was made from) and `notes` (what to change); see SKILL.md 3c.
+- `material`: what to read under `material/`: folder names (everything in the folder) or `<folder>/<file>` paths (just that file)
 - `section`
 - `language`: `ar` or `en`
 - `explanationLanguage`: `same`, `ar` or `en`

@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
-import { Upload, X } from 'lucide-react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { ChevronRight, Upload, X } from 'lucide-react'
 import { Dialog, useUi } from '../../components/overlays.tsx'
 import { Badge, Button, Segmented, Spinner, Switch, cx, inputClass } from '../../components/ui.tsx'
 import { EFFORTS, MODELS, api, getEffort, getModel, saveEffort, saveModel, type Batch, type Effort, type Model, type RequestItem } from '../../lib/api.ts'
@@ -55,7 +55,9 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
   const [files, setFiles] = useState<File[]>([])
   const [batches, setBatches] = useState<Batch[]>([])
   const [requests, setRequests] = useState<RequestItem[]>([])
+  // Material to use: whole folders ("<folder>") or single files ("<folder>/<file>").
   const [picked, setPicked] = useState<string[]>([])
+  const [openFolders, setOpenFolders] = useState<string[]>([])
   const [copy, setCopy] = useState(false)
   const [settings, setSettings] = useState(() => loadSettings(subject))
   const [notes, setNotes] = useState('')
@@ -95,16 +97,47 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
   }))
   const audioValue = lessonOn ? settings.audio : settings.audio === 'none' ? 'none' : 'questions'
 
-  // Which material each exam was made from (through the request that created it).
-  const examMaterial = useMemo(() => {
-    const byRequest = new Map(requests.map((r) => [r.id, r.material]))
-    const map = new Map<string, string[]>()
-    for (const r of requests) for (const id of r.result?.exams ?? []) map.set(id, [...(map.get(id) ?? []), ...r.material])
-    for (const e of subject.exams) if (e.request && byRequest.has(e.request)) map.set(e.id, [...(map.get(e.id) ?? []), ...byRequest.get(e.request)!])
-    return map
-  }, [requests, subject.exams])
+  // A folder stands for all its files; a file entry for itself.
+  const filesOf = (b: Batch) => b.files.map((f) => `${b.name}/${f.path}`)
+  const expand = useCallback(
+    (entry: string) => {
+      const folder = batches.find((b) => b.name === entry)
+      return folder ? folder.files.map((f) => `${folder.name}/${f.path}`) : [entry]
+    },
+    [batches],
+  )
+  const pickedFiles = new Set(picked.flatMap(expand))
+  const folderState = (b: Batch) => {
+    const n = filesOf(b).filter((f) => pickedFiles.has(f)).length
+    return n === 0 ? 'none' : n === b.files.length ? 'all' : 'some'
+  }
+  const others = (b: Batch) => picked.filter((p) => p !== b.name && !p.startsWith(`${b.name}/`))
+  const toggleFolder = (b: Batch) => setPicked(folderState(b) === 'all' ? others(b) : [...others(b), b.name])
+  const toggleFile = (b: Batch, file: string) => {
+    const now = new Set(filesOf(b).filter((f) => pickedFiles.has(f)))
+    const entry = `${b.name}/${file}`
+    if (now.has(entry)) now.delete(entry)
+    else now.add(entry)
+    // Every file ticked is the whole folder again (so files added to it later count too).
+    setPicked(now.size === b.files.length ? [...others(b), b.name] : [...others(b), ...now])
+  }
 
-  const suggested = subject.exams.filter((e) => (examMaterial.get(e.id) ?? []).some((b) => picked.includes(b))).map((e) => e.id)
+  // Which material files each exam was made from (through the request that created it).
+  const examFiles = useMemo(() => {
+    const byRequest = new Map(requests.map((r) => [r.id, r.material]))
+    const map = new Map<string, Set<string>>()
+    const add = (id: string, material: string[]) => {
+      const set = map.get(id) ?? new Set<string>()
+      for (const f of material.flatMap(expand)) set.add(f)
+      map.set(id, set)
+    }
+    for (const r of requests) for (const id of r.result?.exams ?? []) add(id, r.material)
+    for (const e of subject.exams) if (e.request && byRequest.has(e.request)) add(e.id, byRequest.get(e.request)!)
+    return map
+  }, [requests, subject.exams, expand])
+
+  // Suggest not repeating exams made from any of the same files.
+  const suggested = subject.exams.filter((e) => [...(examFiles.get(e.id) ?? [])].some((f) => pickedFiles.has(f))).map((e) => e.id)
   const avoidList = avoid ?? suggested
   const toggleAvoid = (id: string) => setAvoid(avoidList.includes(id) ? avoidList.filter((x) => x !== id) : [...avoidList, id])
 
@@ -213,23 +246,56 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
           </div>
 
           {batches.length > 0 && (
-            <div className="max-h-36 space-y-1 overflow-y-auto">
-              {batches.map((b) => (
-                <label key={b.name} className="flex items-center gap-2.5 rounded-lg px-2 py-1 text-sm hover:bg-sunken">
-                  <input
-                    type="checkbox"
-                    className="accent-accent"
-                    checked={picked.includes(b.name)}
-                    onChange={(e) => setPicked(e.target.checked ? [...picked, b.name] : picked.filter((p) => p !== b.name))}
-                  />
-                  <span dir="auto" className="min-w-0 flex-1 truncate text-left">
-                    {b.title ?? b.name}
-                    {b.title && <span className="ms-2 text-xs text-muted">{b.name}</span>}
-                  </span>
-                  {!b.used && <Badge tone="accent">not used yet</Badge>}
-                  <span className="text-xs text-muted">{b.files.length} files</span>
-                </label>
-              ))}
+            <div className="max-h-60 space-y-0.5 overflow-y-auto">
+              {batches.map((b) => {
+                const state = folderState(b)
+                const open = openFolders.includes(b.name) && b.files.length > 1
+                const fresh = b.files.filter((f) => !f.used).length
+                return (
+                  <div key={b.name}>
+                    <div className="flex items-center gap-2.5 rounded-lg px-2 py-1 text-sm hover:bg-sunken">
+                      <input
+                        type="checkbox"
+                        className="accent-accent"
+                        checked={state === 'all'}
+                        ref={(el) => {
+                          if (el) el.indeterminate = state === 'some'
+                        }}
+                        onChange={() => toggleFolder(b)}
+                        aria-label={`Use ${b.title ?? b.name}`}
+                      />
+                      <button
+                        type="button"
+                        disabled={b.files.length < 2}
+                        onClick={() => setOpenFolders(open ? openFolders.filter((n) => n !== b.name) : [...openFolders, b.name])}
+                        className="flex min-w-0 flex-1 items-center gap-1.5 text-left disabled:cursor-default"
+                        title={b.files.length > 1 ? 'Show the files to pick some of them' : undefined}
+                      >
+                        {b.files.length > 1 && <ChevronRight className={cx('size-3.5 shrink-0 text-muted transition', open && 'rotate-90')} />}
+                        <span dir="auto" className="truncate">
+                          {b.title ?? b.name}
+                          {b.title && <span className="ms-2 text-xs text-muted">{b.name}</span>}
+                        </span>
+                      </button>
+                      {fresh > 0 && <Badge tone="accent">{fresh === b.files.length ? 'not used yet' : `${fresh} new`}</Badge>}
+                      <span className="text-xs text-muted">
+                        {state === 'some' ? `${filesOf(b).filter((f) => pickedFiles.has(f)).length} of ` : ''}
+                        {b.files.length} file{b.files.length === 1 ? '' : 's'}
+                      </span>
+                    </div>
+                    {open &&
+                      b.files.map((f) => (
+                        <label key={f.path} className="ms-6 flex animate-rise items-center gap-2.5 rounded-lg px-2 py-1 text-sm hover:bg-sunken">
+                          <input type="checkbox" className="accent-accent" checked={pickedFiles.has(`${b.name}/${f.path}`)} onChange={() => toggleFile(b, f.path)} />
+                          <span dir="auto" className="min-w-0 flex-1 truncate text-left">
+                            {f.path}
+                          </span>
+                          {!f.used && <Badge tone="accent">not used yet</Badge>}
+                        </label>
+                      ))}
+                  </div>
+                )
+              })}
             </div>
           )}
         </div>
@@ -413,26 +479,7 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
           placeholder="Anything Claude should know? (optional) e.g. focus on chapter 3"
         />
 
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-          <span className="text-sm font-medium">Model</span>
-          <Segmented
-            value={model}
-            onChange={(v) => {
-              setModel(v)
-              saveModel(v)
-            }}
-            options={MODELS.map((m) => ({ value: m.value, label: m.label }))}
-          />
-          <span className="text-sm font-medium">Effort</span>
-          <Segmented
-            value={effort}
-            onChange={(v) => {
-              setEffort(v)
-              saveEffort(v)
-            }}
-            options={EFFORTS.map((e) => ({ value: e.value, label: e.label }))}
-          />
-        </div>
+        <RunWith model={model} setModel={setModel} effort={effort} setEffort={setEffort} />
 
         <Button variant="primary" size="lg" className="w-full" disabled={!ready} onClick={generate}>
           {busy && <Spinner />} Generate
@@ -465,5 +512,31 @@ function NumberField({ value, min, max, onChange }: { value: number; min: number
       }}
       onBlur={commit}
     />
+  )
+}
+
+/** Which Claude runs it and how hard it thinks; both are remembered. */
+export function RunWith({ model, setModel, effort, setEffort }: { model: Model; setModel: (m: Model) => void; effort: Effort; setEffort: (e: Effort) => void }) {
+  return (
+    <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+      <span className="text-sm font-medium">Model</span>
+      <Segmented
+        value={model}
+        onChange={(v) => {
+          setModel(v)
+          saveModel(v)
+        }}
+        options={MODELS.map((m) => ({ value: m.value, label: m.label }))}
+      />
+      <span className="text-sm font-medium">Effort</span>
+      <Segmented
+        value={effort}
+        onChange={(v) => {
+          setEffort(v)
+          saveEffort(v)
+        }}
+        options={EFFORTS.map((e) => ({ value: e.value, label: e.label }))}
+      />
+    </div>
   )
 }

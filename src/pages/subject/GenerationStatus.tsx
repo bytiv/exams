@@ -29,9 +29,19 @@ export default function GenerationStatus({ subject, refreshKey }: { subject: Sub
 
   const wasRunning = useRef(false)
   useEffect(() => {
-    if (wasRunning.current && !status?.running && status?.exitCode === 0) toast('Done — new exams are in the list')
+    if (wasRunning.current && !status?.running && status?.exitCode === 0) {
+      // Say what the run did: an edit shows Claude's summary of its changes.
+      api.requests(slug).then(
+        (list) => {
+          const edits = list.filter((r) => r.mode === 'edit' && r.completedAt && status.startedAt && r.completedAt >= status.startedAt.slice(0, 19))
+          if (!edits.length) return toast('Done — new exams are in the list')
+          for (const r of edits) toast(r.status === 'done' ? `Edited: ${r.result?.notes ?? 'done'}` : `Couldn't edit: ${r.result?.notes ?? 'see the details'}`, { tone: r.status === 'done' ? 'info' : 'error' })
+        },
+        () => toast('Done'),
+      )
+    }
     wasRunning.current = !!status?.running
-  }, [status?.running, status?.exitCode, toast])
+  }, [status?.running, status?.exitCode, status?.startedAt, slug, toast])
 
   const start = () => api.generate().then(setStatus).catch(fail)
   const pending = requests.filter((r) => r.status === 'pending')
@@ -48,7 +58,7 @@ export default function GenerationStatus({ subject, refreshKey }: { subject: Sub
         <Row
           title={
             <span className="flex items-center gap-2">
-              <Spinner className="text-accent" /> Claude is writing your exams…
+              <Spinner className="text-accent" /> Claude is working on your exams…
             </span>
           }
           subtitle={lastLine}
@@ -61,7 +71,10 @@ export default function GenerationStatus({ subject, refreshKey }: { subject: Sub
           </Button>
         </Row>
       ) : pending.length ? (
-        <Row title={`${pending.length} exam request${pending.length === 1 ? '' : 's'} waiting`} subtitle="Generate now, or run /generate-exams in Claude Code.">
+        <Row
+          title={`${pending.length} request${pending.length === 1 ? '' : 's'} waiting${pending.every((r) => r.mode === 'edit') ? ' (edits)' : ''}`}
+          subtitle="Generate now, or run /generate-exams in Claude Code."
+        >
           <Button
             size="sm"
             variant="ghost"
@@ -85,7 +98,7 @@ export default function GenerationStatus({ subject, refreshKey }: { subject: Sub
       ) : null}
 
       {failed.map((r) => (
-        <Row key={r.id} title="Couldn't generate an exam" subtitle={r.result?.notes ?? 'No reason given.'}>
+        <Row key={r.id} title={r.mode === 'edit' ? "Couldn't edit an exam" : "Couldn't generate an exam"} subtitle={r.result?.notes ?? 'No reason given.'}>
           <Button size="sm" variant="ghost" onClick={() => api.deleteRequest(slug, r.id).catch(fail)}>
             Dismiss
           </Button>

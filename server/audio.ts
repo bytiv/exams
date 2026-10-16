@@ -268,3 +268,23 @@ export async function makeAudio(subject: string, id: string, exam: Exam, target:
   }
   return currentAudio(subject, id, exam) ?? null
 }
+
+/**
+ * After an edit: the pieces that had audio but no longer match the text, plus new pieces where that part of the
+ * exam was voiced (a new question in an exam whose questions have audio), each with the voice used before.
+ */
+export function changedAudio(subject: string, id: string, exam: Exam): { target: AudioTarget; voice: string; speaker: string | null }[] {
+  const before = readAudio(subject, id)
+  if (!before) return []
+  const now = currentAudio(subject, id, exam) ?? { pages: [], checks: [], questions: {} }
+  const lessonClip = [...before.pages, ...(before.checks ?? [])].find(Boolean)
+  const questionClip = Object.values(before.questions ?? {})[0]
+  const jobs: { target: AudioTarget; voice: string; speaker: string | null }[] = []
+  const add = (target: AudioTarget, clip: AudioClip) => jobs.push({ target, voice: clip.voice, speaker: clip.speaker ?? null })
+  exam.lesson?.pages.forEach((page, i) => {
+    if (lessonClip && !now.pages[i]) add({ kind: 'page', page: i }, lessonClip)
+    if (lessonClip && page.check && !now.checks?.[i]) add({ kind: 'check', page: i }, lessonClip)
+  })
+  if (questionClip) for (const q of exam.questions) if (!now.questions?.[q.id]) add({ kind: 'question', id: q.id }, questionClip)
+  return jobs
+}

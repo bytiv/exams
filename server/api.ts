@@ -156,15 +156,14 @@ route('DELETE', '/api/subjects/:s', ({ params }) => {
 
 route('GET', '/api/subjects/:s/material', ({ params }) => {
   const dir = subjectDir(params.s)
+  // A request lists whole folders ("<folder>") or single files ("<folder>/<file>").
   const used = new Set(listRequests(dir).flatMap((r) => r.material))
   const materialDir = path.join(dir, 'material')
   return listDirs(materialDir)
-    .map((name) => ({
-      name,
-      title: readTitle(path.join(materialDir, name)),
-      used: used.has(name),
-      files: walk(path.join(materialDir, name)),
-    }))
+    .map((name) => {
+      const files = walk(path.join(materialDir, name)).map((f) => ({ ...f, used: used.has(name) || used.has(`${name}/${f.path}`) }))
+      return { name, title: readTitle(path.join(materialDir, name)), used: files.some((f) => f.used), files }
+    })
     .reverse()
 })
 
@@ -219,7 +218,16 @@ route('GET', '/api/subjects/:s/requests', ({ params }) => listRequests(subjectDi
 
 route('POST', '/api/subjects/:s/requests', async ({ params, body }) => {
   const dir = subjectDir(params.s)
-  const request = RequestSchema.parse({ ...(await body()), status: 'pending', createdAt: new Date().toISOString() })
+  const input = await body()
+  if (input.mode === 'edit') {
+    const file = examFile(params.s, String(input.exam))
+    const exam = readJson<{ title?: string; request?: string }>(file)
+    // Claude checks facts against the material the exam was made from.
+    input.material = listRequests(dir).find((r) => r.id === exam.request)?.material ?? []
+    // The version before the edit goes to Trash (a copy), so the edit can be undone.
+    moveToTrash(file, { kind: 'version', label: `Before an edit: ${exam.title ?? input.exam}`, subject: params.s }, true)
+  }
+  const request = RequestSchema.parse({ ...input, status: 'pending', createdAt: new Date().toISOString() })
   const stamp = new Date().toISOString().replace(/[-:]/g, '').replace('T', '-').slice(0, 15) // 20260926-143210
   const file = uniquePath(path.join(dir, 'requests', `${stamp}.json`))
   writeJson(file, request)

@@ -127,8 +127,22 @@ export const SubjectSchema = z.object({
   createdAt: z.string().optional(),
 })
 
-export const RequestSchema = z.object({
+/** What every request has; `notes` is free text from the user. */
+const requestBase = {
   status: z.enum(['pending', 'done', 'failed']),
+  notes: z.string(),
+  createdAt: isoDate,
+  completedAt: z.string().optional(),
+  result: z.object({ exams: z.array(z.string()), notes: z.string().optional() }).optional(),
+  /** For the app, not Claude: after the exams are written it records this audio with this voice (server/generate.ts). */
+  audio: z.object({ lesson: z.boolean(), questions: z.boolean(), voice: text, speaker: z.string().nullable().optional() }).optional(),
+  /** Set by the app once the requested (or, after an edit, the changed) audio is recorded, or failed: the reason. */
+  audioDone: z.union([z.literal(true), z.string()]).optional(),
+}
+
+/** New exams from material (generate), or a real exam copied from photos (copy). `material`: folders or `<folder>/<file>`. */
+export const GenerateRequestSchema = z.object({
+  ...requestBase,
   mode: z.enum(['generate', 'copy']),
   material: z.array(z.string()).min(1),
   section: text,
@@ -142,17 +156,19 @@ export const RequestSchema = z.object({
   copyFormat: z.enum(['original', 'mcq']),
   /** Write a lesson with each exam, at this length. Missing = no lesson. */
   lesson: z.enum(LESSON_LENGTHS).optional(),
-  /** For the app, not Claude: after the exams are written it records this audio with this voice (server/generate.ts). */
-  audio: z.object({ lesson: z.boolean(), questions: z.boolean(), voice: text, speaker: z.string().nullable().optional() }).optional(),
-  /** Set by the app once the requested audio is recorded (or failed: the reason). */
-  audioDone: z.union([z.literal(true), z.string()]).optional(),
   /** Ids of existing exams whose questions must not be repeated. Missing = every exam in the subject. */
   avoidExams: z.array(z.string()).optional(),
-  notes: z.string(),
-  createdAt: isoDate,
-  completedAt: z.string().optional(),
-  result: z.object({ exams: z.array(z.string()), notes: z.string().optional() }).optional(),
 })
+
+/** A change to an existing exam (`exam` is its id): `notes` says what to change; `material` is what it was made from. */
+export const EditRequestSchema = z.object({
+  ...requestBase,
+  mode: z.literal('edit'),
+  exam: text,
+  material: z.array(z.string()),
+})
+
+export const RequestSchema = z.union([GenerateRequestSchema, EditRequestSchema])
 
 export type Lang = (typeof LANGS)[number]
 export type QuestionType = (typeof QUESTION_TYPES)[number]

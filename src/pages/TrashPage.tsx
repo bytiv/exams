@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import { FileText, Folder, FolderOpen, NotebookPen, RotateCcw, Trash2, type LucideIcon } from 'lucide-react'
+import { FileText, Folder, FolderOpen, History, NotebookPen, RotateCcw, Trash2, type LucideIcon } from 'lucide-react'
 import { useUi } from '../components/overlays.tsx'
 import { Button, Card, Empty, Spinner } from '../components/ui.tsx'
 import { api, type TrashItem } from '../lib/api.ts'
@@ -12,6 +12,7 @@ const KINDS: Record<TrashItem['kind'], { label: string; icon: LucideIcon }> = {
   batch: { label: 'Material batch', icon: Folder },
   file: { label: 'File', icon: FileText },
   request: { label: 'Request', icon: FileText },
+  version: { label: 'Exam before an edit · restoring undoes the edit', icon: History },
 }
 
 export default function TrashPage() {

@@ -51,12 +51,15 @@ export function saveEffort(effort: Effort) {
   }
 }
 
-export type Batch = { name: string; title?: string; used: boolean; files: { path: string; size: number }[] }
+/** A material folder; `used` = some request already used it (whole or that file). */
+export type Batch = { name: string; title?: string; used: boolean; files: { path: string; size: number; used: boolean }[] }
 export type RequestItem = ExamRequest & { id: string }
-export type NewRequest = Omit<ExamRequest, 'status' | 'createdAt' | 'completedAt' | 'result'>
+/** A request as the app sends it (the server adds status and dates). Omit each kind on its own. */
+type OmitEach<T, K extends PropertyKey> = T extends unknown ? Omit<T, K> : never
+export type NewRequest = OmitEach<ExamRequest, 'status' | 'createdAt' | 'completedAt' | 'result'>
 export type TrashItem = {
   id: string
-  kind: 'subject' | 'exam' | 'batch' | 'file' | 'request'
+  kind: 'subject' | 'exam' | 'batch' | 'file' | 'request' | 'version'
   label: string
   subject: string
   originalPath: string

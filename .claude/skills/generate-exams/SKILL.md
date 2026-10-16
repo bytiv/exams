@@ -11,7 +11,7 @@ Before writing anything, read `format.md` (file formats) and `rules.md` (how to 
 
 ## 1. Find the work
 
-- Requests: `content/subjects/*/requests/*.json` with `"status": "pending"`. If you were given `<subject>/<requestId>` (arguments: $ARGUMENTS), do only that request.
+- Requests: `content/subjects/*/requests/*.json` with `"status": "pending"`: new exams (`generate`), copies of a real exam (`copy`), or edits of an existing exam (`edit`). If you were given `<subject>/<requestId>` (arguments: $ARGUMENTS), do only that request.
 - Flagged questions: questions with a `"flag"` field in `content/subjects/*/exams/*.json` (search for `"flag"`).
 - If there's nothing to do, say so and stop.
 
@@ -19,7 +19,7 @@ For each request, read `content/subjects/<subject>/subject.json` and the request
 
 ## 2. Read the material
 
-Only the batch folders listed in `material`: `content/subjects/<subject>/material/<batch>/` (including subfolders). A batch may have a hidden `.title` file: that's the user's name for the material (e.g. "Lecture 5"). Use it as context, e.g. in exam titles.
+Only what `material` lists. A folder name (`2026-10-16`) means everything in `content/subjects/<subject>/material/<folder>/` (including subfolders); a path (`2026-10-16/Lecture 1.pdf`) means only that file. A batch may have a hidden `.title` file: that's the user's name for the material (e.g. "Lecture 5"). Use it as context, e.g. in exam titles.
 
 - Images: read each one. Photos of screens, projector slides and handwriting are normal. Skip anything you can't read with confidence.
 - PDFs: read them. Arabic PDFs exported from Word often have a broken text layer (`عمى` for `على`, `ىو` for `هو`). If the text looks garbled, render the pages and read the images instead:
@@ -51,6 +51,17 @@ The material is photos or screenshots of a real exam (for example last year's mi
 - Types: multiple choice becomes `mcq`, true/false becomes `tf`, complete/fill-in becomes `fill`, and define/explain/essay becomes `written`. If `copyFormat` is `"mcq"`, turn non-MCQ questions into `mcq` and write the wrong options following rules.md.
 - Answers: if the paper shows the answer (marked, circled, an answer key), use it. Otherwise solve the question from the material (or from your knowledge of the subject if the material doesn't cover it) and set `"answerBy": "claude"` on that question.
 - Give every question a short explanation.
+
+## 3c. Edit mode (`"mode": "edit"`)
+
+The user asks for a change to an existing exam. `exam` is its id (`exams/<exam>.json` in this subject) and `notes` says what's wrong or what to change. The app has already put a copy of the current version in Trash.
+
+- Read the exam. Read the material in `material` (what the exam was made from) wherever you need facts.
+- Change only what the notes ask for, and leave everything else exactly as it is. If a note points out a mistake, fix it, and also fix the same mistake anywhere else in the exam.
+- Keep the `id` of every question you keep, because saved progress is keyed by it. A replaced question gets a new id (the next free `q<n>`). Keep the number of questions unless the notes say otherwise.
+- Follow rules.md as for new exams: option lengths, explanations, the lesson rules, and for Arabic the `spoken` copies of everything you change.
+- If you fix a flagged question, delete its `flag`.
+- Finish as in step 6, with `result.exams: [<exam>]` and `result.notes`: one or two plain sentences on what you changed.
 
 ## 4. Checks
 

@@ -1,6 +1,6 @@
 import { useMemo, useState, type CSSProperties } from 'react'
 import { Link } from 'react-router'
-import { ArrowRightLeft, BookOpen, Check, Ellipsis, Flag, Headphones, Pencil, Play, Trash2 } from 'lucide-react'
+import { ArrowRightLeft, BookOpen, Check, Ellipsis, Flag, Headphones, Pencil, Play, Sparkles, Trash2 } from 'lucide-react'
 import { Menu, MenuItem, MenuLabel, useUi } from '../../components/overlays.tsx'
 import { Badge, Button, Empty, Ring, cx } from '../../components/ui.tsx'
 import { useDelete } from '../../components/useDelete.ts'
@@ -8,6 +8,7 @@ import { api, isLocal } from '../../lib/api.ts'
 import { TYPE_LABELS, formatDate } from '../../lib/format.ts'
 import { examStatus, loadLesson, type ExamStatus } from '../../lib/progress.ts'
 import type { ExamSummary, SubjectSummary } from '../../lib/schema.ts'
+import EditSheet from './EditSheet.tsx'
 
 type Sort = 'newest' | 'oldest' | 'name' | 'score' | 'untaken'
 const SORTS: { value: Sort; label: string }[] = [
@@ -143,6 +144,7 @@ function ExamRow({ subject, exam, status, index }: { subject: SubjectSummary; ex
   const fail = (e: Error) => toast(e.message, { tone: 'error' })
   const extraTypes = exam.types.filter((t) => t !== 'mcq')
   const lessonDone = !!exam.lesson && !!loadLesson(subject.slug, exam.id)?.doneAt
+  const [editing, setEditing] = useState(false)
 
   return (
     <div
@@ -186,6 +188,10 @@ function ExamRow({ subject, exam, status, index }: { subject: SubjectSummary; ex
       </Link>
       {isLocal && (
         <Menu trigger={<Ellipsis className="size-4" />}>
+          <MenuItem onClick={() => setEditing(true)}>
+            <Sparkles className="size-4 text-accent" /> Edit with Claude…
+          </MenuItem>
+          <div className="my-1 border-t border-line" />
           <MenuLabel>
             <span className="inline-flex items-center gap-1.5">
               <ArrowRightLeft className="size-3" /> Move to
@@ -212,6 +218,7 @@ function ExamRow({ subject, exam, status, index }: { subject: SubjectSummary; ex
           </MenuItem>
         </Menu>
       )}
+      {editing && <EditSheet subject={subject} exam={exam} onClose={() => setEditing(false)} />}
     </div>
   )
 }
