@@ -25,6 +25,7 @@ Path: `content/subjects/<subject>/exams/<YYYY-MM-DD>-<slug>.json`. The file name
 - `request`: the request id (its file name without `.json`).
 - `icon`: one emoji that fits the topic.
 - `lesson`: only when the request has `lesson` (see below).
+- `glossary`: the hard words and terms, with definitions (see "Glossary" below).
 
 ## Questions
 
@@ -102,6 +103,22 @@ When the request has `"lesson"`, every exam file also gets a `lesson`, which the
   - nothing else: no HTML, images or links
 - `check`: one quick question, `mcq` or `tf`, with the same fields as an exam question except `id`, `category`, `topic`, `difficulty` and `source`. Give it an `explanation`. Its text is plain, not Markdown.
 - `spoken`: **Arabic lessons only, required on every page.** `{ "title": "…", "body": "…" }` is the same title and body with full tashkeel on every word. The app never shows it; the lesson's voice reads it, because the Arabic voice only pronounces correctly with full tashkeel. Keep it identical apart from the tashkeel: the same words, punctuation, line breaks and Markdown, so it splits into the same sentences (the checker compares them). The one exception: write numbers and years as fully vowelled words, because the voice garbles digits.
+
+## Glossary
+
+Every exam has a `glossary` (what goes in: "Glossary" in rules.md). The app underlines each term where it appears in the lesson and in the questions (after they're answered); tapping one shows its definition. It's never read aloud.
+
+```json
+"glossary": [
+  { "term": "pastoral", "definition": "Poetry that idealizes the simple country life of shepherds, away from the city." },
+  { "term": "volta", "definition": "The turn in a sonnet, where the argument or mood shifts." },
+  { "term": "المنادى المضاف", "forms": ["منادى مضاف"], "definition": "المنادى الذي أُضيف إلى ما بعده، مثل: يا طالبَ العلم." }
+]
+```
+
+- `term`: as it appears in the text. The app finds it as a whole word anywhere, ignoring case and tashkeel, and takes English plurals in -s/-es on its own.
+- `forms`: other forms that appear in the text (another inflection, with or without ال, an irregular plural), if any.
+- `definition`: one or two short sentences in the exam's language. Plain text, no Markdown.
 
 ## Request file (written by the app)
 

@@ -1,0 +1,18 @@
+{
+  "status": "done",
+  "completedAt": "2026-10-16T15:21:13+03:00",
+  "result": {
+    "exams": ["2026-10-16-greek-civilization-early-rome"],
+    "notes": "Added a glossary of 17 terms. Nothing else changed."
+  },
+  "notes": "Add a glossary to this exam (see \"Glossary\" in rules.md and format.md): the hard words and terms that appear in its lesson and questions, each with a short definition in the context of this lesson, in the exam's language. Change nothing else: the questions, lesson, answers and explanations stay exactly as they are.",
+  "createdAt": "2026-10-16T12:20:42.612Z",
+  "model": "sonnet",
+  "effort": "high",
+  "mode": "edit",
+  "exam": "2026-10-16-greek-civilization-early-rome",
+  "material": [
+    "2026-10-16/whiteboardprofesseur.jpeg",
+    "2026-10-16/whatsapptextdescriptionforexamslectures.txt"
+  ]
+}

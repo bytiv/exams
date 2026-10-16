@@ -48,6 +48,22 @@
       }
     ]
   },
+  "glossary": [
+    { "term": "Senate", "definition": "The council of Roman leaders that acted as the parliament and took part in governing Rome." },
+    { "term": "parliament", "definition": "A body of representatives that takes part in making a state's decisions and laws, instead of one ruler deciding alone." },
+    { "term": "amendments", "forms": ["amend", "amendment"], "definition": "Changes made to improve or correct a system, such as a political system." },
+    { "term": "political system", "definition": "The way a state is organized and governed, and who holds power in it." },
+    { "term": "oppressive", "forms": ["oppression", "oppressor"], "definition": "Ruling people harshly and unfairly, using power to burden or hurt them." },
+    { "term": "arrogant", "definition": "Having too high an opinion of oneself and looking down on others." },
+    { "term": "proud", "definition": "Having too much pride in oneself; in Tarquin's nickname it means haughty." },
+    { "term": "imposed", "forms": ["impose"], "definition": "Forced something on people, such as a rule or a payment, whether or not they agreed." },
+    { "term": "taxes", "forms": ["tax"], "definition": "Money that people are forced to pay to the ruler or the state." },
+    { "term": "Tarquin the Proud", "forms": ["Tarquin"], "definition": "A king of Rome remembered as a harsh and arrogant ruler." },
+    { "term": "Julius Caesar", "forms": ["Caesar"], "definition": "A powerful Roman leader and general who gained great power over Rome and its lands." },
+    { "term": "Pompey", "definition": "A Roman general and political leader who was Caesar's rival." },
+    { "term": "civil war", "definition": "A war fought between groups of people inside the same country." },
+    { "term": "extreme", "definition": "Going far beyond the normal limit; here, power so great that it seemed dangerous." }
+  ],
   "questions": [
     {
       "id": "q1",

@@ -49,6 +49,7 @@ Some files are the professor's exercise sheets or past exams. They show what kin
 4. Types: use only those in `types`. When several are allowed, make most questions multiple choice unless the notes say otherwise.
 5. Write one file per exam (see format.md): exactly `questionsPerExam` questions each, in `language`, with explanations in `explanationLanguage` (`same` means the exam's language). Follow rules.md and the request's `notes`. Arabic questions also get their fully vowelled `spoken` copy.
 6. Lesson: if the request has `lesson`, add one to each exam after writing its questions (see "Lessons" in rules.md). Check that every question can be answered from the lesson. For Arabic lessons, give every page its fully vowelled `spoken` copy. With several exams, write the lessons in order as one series, so later parts build on earlier ones instead of repeating them.
+7. Glossary: once an exam's questions (and lesson) are written, give it a `glossary` of its hard words and terms (see "Glossary" in rules.md).
 
 ## 3b. Copy mode (`"mode": "copy"`)
 
@@ -58,6 +59,7 @@ The material is photos or screenshots of a real exam (for example last year's mi
 - Types: multiple choice becomes `mcq`, true/false becomes `tf`, complete/fill-in becomes `fill`, and define/explain/essay becomes `written`. If `copyFormat` is `"mcq"`, turn non-MCQ questions into `mcq` and write the wrong options following rules.md.
 - Answers: solve every question yourself, from the material (or from your knowledge of the subject if the material doesn't cover it). Ignore any answers marked or written on the paper (ticks, circles, a student's writing): the photos are often a student's paper, and their answers can be wrong. Don't spend time reading the marks.
 - Give every question a short explanation. Written questions get a model answer as long as `answerLength` says (rules.md), unless the paper gives one.
+- Glossary: add one, as in generate mode (step 7).
 - Lesson: if the request has `lesson`, add one after copying the questions (see "How to write lessons" in rules.md). It teaches the topics the exam's questions cover, so the student can learn them first and then answer every question. The material is usually only the exam itself, so teach from well-established knowledge of the subject, plus any course material the request lists. Teach each topic as a whole instead of answering the questions one by one. Check that every question can be answered from the lesson.
 
 ## 3c. Edit mode (`"mode": "edit"`)

@@ -46,6 +46,25 @@
       }
     ]
   },
+  "glossary": [
+    { "term": "Renaissance", "definition": "The European revival of learning and the arts, from about the 14th to the 17th century, that looked back to ancient Greece and Rome." },
+    { "term": "humanism", "forms": ["humanist"], "definition": "A Renaissance outlook that values human ability, knowledge and creativity." },
+    { "term": "Elizabethan era", "forms": ["Elizabethan"], "definition": "The period of Queen Elizabeth I’s reign (1558–1603), a golden age of English poetry and drama." },
+    { "term": "Edmund Spenser", "forms": ["Spenser"], "definition": "Elizabethan poet, author of “The Faerie Queene” and the sonnet sequence “Amoretti”." },
+    { "term": "Philip Sidney", "forms": ["Sidney"], "definition": "Elizabethan courtier and poet, author of the sonnet sequence “Astrophil and Stella”." },
+    { "term": "classical literature", "forms": ["classical"], "definition": "The writings of ancient Greece and Rome, which Renaissance poets studied and imitated." },
+    { "term": "metaphysical poetry", "forms": ["metaphysical"], "definition": "Poetry of the late 16th and 17th centuries that treats love, faith and the soul through clever arguments and surprising comparisons." },
+    { "term": "John Donne", "forms": ["Donne"], "definition": "English poet and the leading figure of metaphysical poetry." },
+    { "term": "conceit", "definition": "A surprising, extended comparison between two very different things, worked out with clever reasoning." },
+    { "term": "extended metaphor", "definition": "A metaphor that is developed over several lines or through a whole poem instead of a single phrase." },
+    { "term": "courtly love", "definition": "A tradition in which a lover worships a noble, perfect lady who stays out of his reach." },
+    { "term": "idealized", "definition": "Shown as more perfect than it really is." },
+    { "term": "unattainable", "forms": ["unreachable"], "definition": "Impossible to win or reach; a beloved who will never return the lover’s feelings." },
+    { "term": "Petrarchan", "definition": "In the style of the Italian poet Petrarch, whose love sonnets praise an idealized, distant beloved." },
+    { "term": "pastoral", "definition": "Poetry that idealizes the simple life of shepherds and the countryside." },
+    { "term": "Reformation", "forms": ["Protestant Reformation"], "definition": "The 16th-century religious movement that broke from the Catholic Church and created Protestant churches." },
+    { "term": "Anne Bradstreet", "forms": ["Bradstreet"], "definition": "Early American Puritan poet whose work deals with religious themes." }
+  ],
   "questions": [
     {
       "id": "q1",

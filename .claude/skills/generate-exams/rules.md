@@ -112,3 +112,11 @@ The lessons form a series, one per exam, so together they cover the material onc
 - Each part teaches only its own exam's topics.
 - Background that several parts need is taught once, in the first part that needs it. Later parts recall it in one line, e.g. "Recall from Part 1: …", instead of teaching it again.
 - With `scope: "full"`, every exam covers the same topics: write one lesson in the first exam and no lesson in the others.
+
+# Glossary
+
+Every exam gets a `glossary` (format.md): the words and terms in its lesson and questions that a student might not understand. The app underlines them, and tapping one shows the definition.
+
+- Pick terms specific to the subject (pastoral, conceit, volta, iambic pentameter, المنادى المضاف), uncommon or old words, foreign words, and names a student may not know. Not everyday words, and not a word the same sentence already explains. Usually 5–20 per exam, more for a long lesson.
+- `definition`: what the word means as it's used here, in the context of this lesson, in plain words and in the exam's language. One or two short sentences. Don't just repeat the lesson's sentence, and don't make it the answer to a question: write it as a definition.
+- Only words that actually appear in the lesson or the questions; list other forms that appear in `forms`.

@@ -2,6 +2,7 @@
 // quality checks run in scripts/validate.ts after Claude writes an exam.
 // Quality checks are deliberately light: they only catch answers you could guess from the options.
 import { pageSpeech } from './markdown.ts'
+import { findTerms } from './glossary.ts'
 import type { Exam, LessonCheck, Question } from './schema.ts'
 import { normalize, visible, visibleLength } from './text.ts'
 
@@ -107,6 +108,34 @@ export function qualityIssues(exam: Exam): Issue[] {
   for (const q of mcqs) positional(q.options, `q ${q.id}`)
   exam.lesson?.pages.forEach((page, i) => page.check?.type === 'mcq' && positional(page.check.options, `lesson page ${i + 1} check`))
 
+  // Glossary: every exam has one, each term once, and each term appears somewhere (or it's never underlined).
+  if (!exam.glossary?.length) issues.push({ level: 'warning', where: 'exam', message: 'no glossary (see "Glossary" in format.md)' })
+  else {
+    const texts = examTexts(exam)
+    const terms = new Set<string>()
+    for (const g of exam.glossary) {
+      if (terms.has(normalize(g.term))) issues.push({ level: 'error', where: 'glossary', message: `"${g.term}" is listed twice` })
+      terms.add(normalize(g.term))
+      if (!texts.some((t) => findTerms(t, [g]).length))
+        issues.push({ level: 'warning', where: 'glossary', message: `"${g.term}" never appears in the lesson or questions, so it's never underlined (add the form that appears to "forms")` })
+    }
+  }
+
+  // Every blank gets a clue, and a clue must not contain its answer.
+  for (const q of exam.questions) {
+    if (q.type !== 'fill') continue
+    if (!q.hints?.length) {
+      issues.push({ level: 'warning', where: `q ${q.id}`, message: 'no hints (one clue per blank, see format.md)' })
+      continue
+    }
+    q.hints.forEach((hint, i) => {
+      const accepted = q.answers[i] === undefined ? [] : [q.answers[i]].flat()
+      const words = ` ${normalize(hint)} `
+      const given = accepted.find((a) => normalize(a) && words.includes(` ${normalize(a)} `))
+      if (given) issues.push({ level: 'error', where: `q ${q.id}`, message: `hint ${i + 1} gives away the answer ("${given}")` })
+    })
+  }
+
   // Copied exams are the professor's wording and imported ones are old data: leave their lengths alone.
   if (exam.kind === 'copied' || exam.kind === 'imported') return issues
 
@@ -149,20 +178,16 @@ export function qualityIssues(exam: Exam): Issue[] {
   for (const q of exam.questions)
     if (!q.explanation?.trim()) issues.push({ level: 'warning', where: `q ${q.id}`, message: 'no explanation' })
 
-  // Every blank gets a clue, and a clue must not contain its answer.
-  for (const q of exam.questions) {
-    if (q.type !== 'fill') continue
-    if (!q.hints?.length) {
-      issues.push({ level: 'warning', where: `q ${q.id}`, message: 'no hints (one clue per blank, see format.md)' })
-      continue
-    }
-    q.hints.forEach((hint, i) => {
-      const accepted = q.answers[i] === undefined ? [] : [q.answers[i]].flat()
-      const words = ` ${normalize(hint)} `
-      const given = accepted.find((a) => normalize(a) && words.includes(` ${normalize(a)} `))
-      if (given) issues.push({ level: 'error', where: `q ${q.id}`, message: `hint ${i + 1} gives away the answer ("${given}")` })
-    })
-  }
-
   return issues
+}
+
+/** Every text a student reads in the exam: the lesson (with its quick checks) and the questions. */
+function examTexts(exam: Exam): string[] {
+  const ofQuestion = (q: Question | LessonCheck) => [
+    q.question,
+    q.explanation ?? '',
+    ...(q.type === 'mcq' ? q.options : []),
+    ...(q.type === 'written' ? [q.modelAnswer, ...(q.keyPoints ?? [])] : []),
+  ]
+  return [...(exam.lesson?.pages.flatMap((p) => [p.title, p.body, ...(p.check ? ofQuestion(p.check) : [])]) ?? []), ...exam.questions.flatMap(ofQuestion)]
 }

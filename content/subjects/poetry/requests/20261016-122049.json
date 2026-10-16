@@ -1,0 +1,17 @@
+{
+  "status": "done",
+  "completedAt": "2026-10-16T15:22:50+03:00",
+  "result": {
+    "exams": ["2026-10-16-spenser-sonnet-75-amoretti"],
+    "notes": "Added a glossary of 24 terms; nothing else changed."
+  },
+  "notes": "Add a glossary to this exam (see \"Glossary\" in rules.md and format.md): the hard words and terms that appear in its lesson and questions, each with a short definition in the context of this lesson, in the exam's language. Change nothing else: the questions, lesson, answers and explanations stay exactly as they are.",
+  "createdAt": "2026-10-16T12:20:49.831Z",
+  "model": "sonnet",
+  "effort": "high",
+  "mode": "edit",
+  "exam": "2026-10-16-spenser-sonnet-75-amoretti",
+  "material": [
+    "2026-10-16/Lecture 2 (Poetry 2).pdf"
+  ]
+}

@@ -104,6 +104,14 @@ export const LessonSchema = z.object({
   pages: z.array(LessonPageSchema).min(1),
 })
 
+/** A word or term a student may not know, explained in the exam's context; the app underlines it (never read aloud). */
+export const GlossaryEntrySchema = z.object({
+  term: text,
+  /** Other forms of the term in the text to underline too (inflections, with or without ال). */
+  forms: z.array(text).optional(),
+  definition: text,
+})
+
 export const ExamSchema = z.object({
   title: text,
   icon: z.string().optional(),
@@ -116,6 +124,8 @@ export const ExamSchema = z.object({
   description: z.string().optional(),
   lesson: LessonSchema.optional(),
   questions: z.array(QuestionSchema).min(1),
+  /** Hard words and terms in the lesson and questions, with their definitions. */
+  glossary: z.array(GlossaryEntrySchema).optional(),
   /** Attached by the server from the audio folder (never written in exam files). */
   audio: ExamAudioSchema.optional(),
 })
@@ -194,6 +204,7 @@ export type ExamAudio = z.infer<typeof ExamAudioSchema>
 /** A voice on the local voice server (GET /api/voices there). */
 export type Voice = { id: string; language: string; label: string; speakers: string[] }
 export type Exam = z.infer<typeof ExamSchema>
+export type GlossaryEntry = z.infer<typeof GlossaryEntrySchema>
 export type Subject = z.infer<typeof SubjectSchema>
 export type ExamRequest = z.infer<typeof RequestSchema>
 

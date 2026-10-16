@@ -47,6 +47,26 @@
       }
     ]
   },
+  "glossary": [
+    { "term": "sonnet", "definition": "A 14-line poem in iambic pentameter with a fixed rhyme pattern." },
+    { "term": "iambic pentameter", "definition": "A line of ten syllables made of five pairs, each an unstressed syllable followed by a stressed one." },
+    { "term": "rhyme scheme", "forms": ["rhyme pattern"], "definition": "The pattern of end rhymes in a poem, written with letters: lines that share a letter rhyme with each other." },
+    { "term": "courtly poets", "forms": ["courtly poet", "courtly"], "definition": "Poets who wrote at the royal court of the Tudor period, here Wyatt and Howard." },
+    { "term": "Dante Alighieri", "forms": ["Dante"], "definition": "A great medieval Italian poet who is named as one of the two early masters of the sonnet." },
+    { "term": "Petrarch", "forms": ["Francesco Petrarch"], "definition": "A 14th-century Italian poet whose sonnets shaped the form and inspired English poets." },
+    { "term": "Petrarchan", "definition": "In the style of Petrarch: the Italian sonnet form made of an octave and a sestet." },
+    { "term": "Shakespearean", "definition": "In the style of Shakespeare: the English sonnet form made of three quatrains and a couplet." },
+    { "term": "Spenserian", "definition": "In the style of Edmund Spenser: an English-type sonnet whose quatrains are linked by shared rhymes." },
+    { "term": "Elizabethan", "definition": "Belonging to the age of Queen Elizabeth I (late 16th century); the lecture names an Elizabethan sonnet as a fourth type." },
+    { "term": "stanza", "definition": "A group of lines in a poem, separated from the next group, like a paragraph in prose." },
+    { "term": "octave", "forms": ["octet"], "definition": "The first eight lines of a Petrarchan sonnet." },
+    { "term": "sestet", "definition": "The last six lines of a Petrarchan sonnet." },
+    { "term": "quatrain", "definition": "A group of four lines." },
+    { "term": "couplet", "definition": "Two rhyming lines, here the final two lines of an English sonnet." },
+    { "term": "interlocking", "forms": ["interlock"], "definition": "Linking stanzas by carrying a rhyme sound from one into the next." },
+    { "term": "pivotal", "definition": "Of central importance, because the poem's meaning turns on it." },
+    { "term": "Amoretti 75", "definition": "A sonnet by Edmund Spenser, the lecture's example of the Spenserian sonnet." }
+  ],
   "questions": [
     {
       "id": "q1",
