@@ -1,6 +1,6 @@
 import { useEffect, useRef, type ReactNode } from 'react'
 import { Link } from 'react-router'
-import { ArrowRight, BookOpen, Flame, RotateCcw, Timer, Trophy, Wrench } from 'lucide-react'
+import { ArrowRight, BookOpen, Flame, RotateCcw, SkipForward, Timer, Trophy, Wrench } from 'lucide-react'
 import { Badge, Button, Card, ProgressBar, Ring, buttonClass, useCountUp } from '../../components/ui.tsx'
 import { confetti } from '../../lib/confetti.ts'
 import { useCatalog } from '../../lib/data.tsx'
@@ -22,7 +22,9 @@ export default function Results({ exam, session, subject, examId, onRestart }: P
   const { catalog } = useCatalog()
   const subj = catalog?.subjects.find((s) => s.slug === subject)
   const byId = new Map(exam.questions.map((q) => [q.id, q]))
-  const total = session.order.length
+  // Skipped questions are left out of the score, the categories and the mistakes.
+  const skipped = new Set(session.skipped ?? [])
+  const total = session.order.length - skipped.size
   const points = sessionPoints(session)
   const pct = percent(points, total)
   const shown = useCountUp(pct)
@@ -51,6 +53,7 @@ export default function Results({ exam, session, subject, examId, onRestart }: P
 
   const categories = new Map<string, { points: number; total: number }>()
   for (const id of session.order) {
+    if (skipped.has(id)) continue
     const q = byId.get(id)
     if (!q) continue
     const name = q.category || 'General'
@@ -60,7 +63,10 @@ export default function Results({ exam, session, subject, examId, onRestart }: P
     categories.set(name, c)
   }
 
-  const mistakes = session.order.map((id) => byId.get(id)).filter((q): q is Question => !!q && (session.results[q.id]?.points ?? 0) < 1)
+  const mistakes = session.order
+    .filter((id) => !skipped.has(id))
+    .map((id) => byId.get(id))
+    .filter((q): q is Question => !!q && (session.results[q.id]?.points ?? 0) < 1)
   const recent = history.slice(-6).reverse()
   const lesson = exam.lesson
   const nextPart =
@@ -85,7 +91,7 @@ export default function Results({ exam, session, subject, examId, onRestart }: P
           <h1 className="mt-5 animate-pop text-[1.75rem] font-bold tracking-tight [animation-delay:250ms]">{band.title}</h1>
           <p className="mx-auto mt-1.5 max-w-sm text-muted">{band.line}</p>
           {/* Open with a win: what you improved, not only what you missed. */}
-          {(newBest || fixed > 0) && (
+          {(newBest || fixed > 0 || skipped.size > 0) && (
             <div className="mt-3 flex flex-wrap justify-center gap-2">
               {newBest && (
                 <Badge tone="gold" className="animate-pop px-3 py-1 text-sm [animation-delay:450ms]">
@@ -95,6 +101,11 @@ export default function Results({ exam, session, subject, examId, onRestart }: P
               {fixed > 0 && (
                 <Badge tone="good" className="animate-pop px-3 py-1 text-sm [animation-delay:550ms]">
                   <Wrench className="size-4" /> {fixed} fixed on the second try
+                </Badge>
+              )}
+              {skipped.size > 0 && (
+                <Badge className="animate-pop px-3 py-1 text-sm [animation-delay:650ms]">
+                  <SkipForward className="size-4" /> {skipped.size} skipped
                 </Badge>
               )}
             </div>

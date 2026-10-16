@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState, type CSSProperties } from 'react'
 import { Link, useLocation, useParams } from 'react-router'
-import { ArrowRight, AudioLines, BookOpen, Check, Ellipsis, Flag, Flame, Gauge, Headphones, ListOrdered, RotateCcw, Shuffle, Volume2, VolumeX, X } from 'lucide-react'
+import { ArrowRight, AudioLines, BookOpen, Check, Ellipsis, Flag, Flame, Gauge, Headphones, ListOrdered, RotateCcw, Shuffle, SkipForward, Volume2, VolumeX, X } from 'lucide-react'
 import { Menu, MenuItem, useUi } from '../components/overlays.tsx'
 import { Button, Empty, ProgressBar, Spinner, cx } from '../components/ui.tsx'
 import { api, isLocal } from '../lib/api.ts'
@@ -77,7 +77,7 @@ export default function QuizPage() {
   const update = useCallback(
     (next: Session) => {
       setSession(next)
-      if (Object.keys(next.results).length || next.current || next.finishedAt) saveSession(slug, examId, next)
+      if (Object.keys(next.results).length || next.current || next.finishedAt || next.skipped?.length) saveSession(slug, examId, next)
     },
     [slug, examId],
   )
@@ -123,27 +123,55 @@ export default function QuizPage() {
     [exam, player, slug, examId],
   )
 
-  const next = useCallback(() => {
-    if (!session || !exam) return
-    window.scrollTo({ top: 0 })
-    player.stop()
-    let upcoming: Session
-    if (session.index < list.length - 1) upcoming = { ...session, index: session.index + 1, current: null }
-    else if (session.phase === 'main' && session.review.length) upcoming = { ...session, phase: 'review', index: 0, current: null }
-    else {
-      const finishedAt = new Date().toISOString()
-      addHistory(slug, examId, { at: finishedAt, points: sessionPoints(session), total: session.order.length })
-      return update({ ...session, current: null, finishedAt })
+  /** Moves on from `from`: to the next question, into the review round, or to the results. */
+  const advance = useCallback(
+    (from: Session) => {
+      if (!exam) return
+      window.scrollTo({ top: 0 })
+      player.stop()
+      const asked = from.phase === 'main' ? from.order : from.review
+      let upcoming: Session
+      if (from.index < asked.length - 1) upcoming = { ...from, index: from.index + 1, current: null }
+      else if (from.phase === 'main' && from.review.length) upcoming = { ...from, phase: 'review', index: 0, current: null }
+      else {
+        const finishedAt = new Date().toISOString()
+        // Skipped questions are left out of the score.
+        addHistory(slug, examId, { at: finishedAt, points: sessionPoints(from), total: from.order.length - (from.skipped?.length ?? 0) })
+        return update({ ...from, current: null, finishedAt })
+      }
+      update(upcoming)
+      if (autoRead) {
+        const ids = upcoming.phase === 'main' ? upcoming.order : upcoming.review
+        readQuestion(
+          exam.questions.find((q) => q.id === ids[upcoming.index]),
+          upcoming,
+        )
+      }
+    },
+    [exam, slug, examId, update, player, autoRead, readQuestion],
+  )
+  const next = useCallback(() => session && advance(session), [session, advance])
+
+  /** Skips the question on screen. In the first pass it's set aside: not asked again, and left out of the score. */
+  const skip = useCallback(() => {
+    if (!session || session.current || session.finishedAt) return
+    const id = (session.phase === 'main' ? session.order : session.review)[session.index]
+    advance(session.phase === 'main' ? { ...session, skipped: [...(session.skipped ?? []), id] } : session)
+  }, [session, advance])
+
+  // S skips (not while typing an answer).
+  useEffect(() => {
+    if (!session || session.current || session.finishedAt) return
+    const onKey = (e: KeyboardEvent) => {
+      const el = document.activeElement
+      if (e.key.toLowerCase() !== 's' || e.ctrlKey || e.metaKey || e.altKey || el instanceof HTMLInputElement || el instanceof HTMLTextAreaElement) return
+      if (document.querySelector('dialog[open]')) return
+      e.preventDefault()
+      skip()
     }
-    update(upcoming)
-    if (autoRead) {
-      const ids = upcoming.phase === 'main' ? upcoming.order : upcoming.review
-      readQuestion(
-        exam.questions.find((q) => q.id === ids[upcoming.index]),
-        upcoming,
-      )
-    }
-  }, [session, exam, list.length, slug, examId, update, player, autoRead, readQuestion])
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [session, skip])
 
   // Fetch the audio of this question and the next one ahead, so reading starts without waiting.
   useEffect(() => {
@@ -446,11 +474,19 @@ export default function QuizPage() {
           loading={questionSrc && player.src === questionSrc && player.playing && player.loading ? lastRead : null}
           onRead={questionSrc ? () => readQuestion(question, session) : undefined}
           onReadExplanation={questionClip && explanationSteps(question, questionClip, exam.lang).length ? () => readExplanation(question) : undefined}
+          glossary={exam.glossary}
           onReadAnswer={questionClip && explanationSteps(question, questionClip, exam.lang).some((s) => s.mark === MODEL_ANSWER) ? () => readAnswer(question) : undefined}
         />
       </div>
 
-      {!session.current && <p className="mt-4 hidden text-center text-xs text-muted sm:block">Keys: 1–4 or T / F to answer · Enter to continue</p>}
+      {!session.current && (
+        <div className="mt-4 flex items-center gap-3">
+          <p className="hidden text-xs text-muted sm:block">Keys: 1–4 or T / F to answer · S to skip · Enter to continue</p>
+          <Button variant="ghost" size="sm" className="ms-auto" onClick={skip} title="Skip this question">
+            Skip <SkipForward className="size-4" />
+          </Button>
+        </div>
+      )}
 
       {session.current && (
         <div className="fixed inset-x-0 bottom-0 z-20 animate-sheet border-t border-line/70 bg-bg/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-md">

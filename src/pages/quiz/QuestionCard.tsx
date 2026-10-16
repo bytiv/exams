@@ -1,11 +1,12 @@
 import { Fragment, useEffect, useState } from 'react'
 import { AudioLines, BookOpen, Check, CircleCheck, CircleX, Eye, Info, Lightbulb, Volume2, X } from 'lucide-react'
+import { Glossed, GlossaryScope } from '../../components/Glossed.tsx'
 import { Badge, Button, Spinner, cx, inputClass } from '../../components/ui.tsx'
 import { BLANK } from '../../lib/checks.ts'
 import { gradeFill } from '../../lib/grading.ts'
 import { praiseFor } from '../../lib/praise.ts'
 import type { Attempt } from '../../lib/progress.ts'
-import type { Fill, Lang, Mcq, Question, Tf, Written } from '../../lib/schema.ts'
+import type { Fill, GlossaryEntry, Lang, Mcq, Question, Tf, Written } from '../../lib/schema.ts'
 import { visible } from '../../lib/text.ts'
 import { EXPLANATION, MODEL_ANSWER, OPTION_KEYS } from '../../lib/speech.ts'
 
@@ -30,6 +31,8 @@ type Props = {
   loading?: 'question' | 'explanation' | 'answer' | null
   /** Local only: show the fully vowelled text the voice reads instead (Arabic). */
   vowelled?: boolean
+  /** The exam's hard words: underlined once the question is answered (so a definition never gives an answer away). */
+  glossary?: GlossaryEntry[]
 }
 
 /** Text as shown, or its vowelled spoken copy when `vowelled` is on. */
@@ -45,69 +48,77 @@ const typingInField = () => {
 
 /** Renders one question; `dir="auto"` blocks let Arabic content flow right-to-left inside the English UI. */
 export default function QuestionCard(props: Props) {
-  const { question: q, attempt, reviewing, reading, onRead, vowelled, loading } = props
+  const { question: q, attempt, reviewing, reading, onRead, vowelled, loading, glossary } = props
   const level = q.difficulty ? DIFFICULTY[q.difficulty] : 0
+  // In reading order. A written question's model answer is already out once it's shown, so it underlines right away.
+  const glossable = [
+    ...(attempt ? [shownText(q, vowelled)] : []),
+    ...(q.type === 'written' ? [q.modelAnswer, ...(q.keyPoints ?? [])] : []),
+    ...(attempt && q.explanation ? [q.explanation] : []),
+  ]
   return (
-    <div className="space-y-6">
-      {(q.category || level > 0 || reviewing || onRead) && (
-        <div className="flex flex-wrap items-center gap-2">
-          {q.category && (
-            <Badge tone="accent">
-              <span dir="auto">{q.category}</span>
-            </Badge>
-          )}
-          {level > 0 && (
-            <span className="inline-flex items-center gap-1 text-xs font-medium capitalize text-muted" title={`${q.difficulty} question`}>
-              {[1, 2, 3].map((i) => (
-                <span key={i} className={cx('size-1.5 rounded-full', i <= level ? 'bg-accent' : 'bg-line')} />
-              ))}
-              <span className="ms-0.5">{q.difficulty}</span>
-            </span>
-          )}
-          {reviewing && <Badge tone="warn">Second try · doesn't change your score</Badge>}
-          {onRead && (
-            <button
-              onClick={onRead}
-              className={cx(
-                'ms-auto grid size-9 place-items-center rounded-full transition active:scale-90',
-                (reading != null && reading < EXPLANATION) || loading === 'question' ? 'bg-accent text-white' : 'bg-sunken text-muted hover:text-ink',
-              )}
-              aria-label="Read the question aloud"
-              title="Read it aloud"
-            >
-              {loading === 'question' ? (
-                <Spinner className="size-4" />
-              ) : reading != null && reading < EXPLANATION ? (
-                <AudioLines className="size-4 animate-pulse" />
-              ) : (
-                <Volume2 className="size-4" />
-              )}
-            </button>
-          )}
-        </div>
-      )}
+    <GlossaryScope glossary={glossary} texts={glossable}>
+      <div className="space-y-6">
+        {(q.category || level > 0 || reviewing || onRead) && (
+          <div className="flex flex-wrap items-center gap-2">
+            {q.category && (
+              <Badge tone="accent">
+                <span dir="auto">{q.category}</span>
+              </Badge>
+            )}
+            {level > 0 && (
+              <span className="inline-flex items-center gap-1 text-xs font-medium capitalize text-muted" title={`${q.difficulty} question`}>
+                {[1, 2, 3].map((i) => (
+                  <span key={i} className={cx('size-1.5 rounded-full', i <= level ? 'bg-accent' : 'bg-line')} />
+                ))}
+                <span className="ms-0.5">{q.difficulty}</span>
+              </span>
+            )}
+            {reviewing && <Badge tone="warn">Second try · doesn't change your score</Badge>}
+            {onRead && (
+              <button
+                onClick={onRead}
+                className={cx(
+                  'ms-auto grid size-9 place-items-center rounded-full transition active:scale-90',
+                  (reading != null && reading < EXPLANATION) || loading === 'question' ? 'bg-accent text-white' : 'bg-sunken text-muted hover:text-ink',
+                )}
+                aria-label="Read the question aloud"
+                title="Read it aloud"
+              >
+                {loading === 'question' ? (
+                  <Spinner className="size-4" />
+                ) : reading != null && reading < EXPLANATION ? (
+                  <AudioLines className="size-4 animate-pulse" />
+                ) : (
+                  <Volume2 className="size-4" />
+                )}
+              </button>
+            )}
+          </div>
+        )}
 
-      {q.type !== 'fill' && (
-        <p
-          dir="auto"
-          onClick={onRead}
-          className={cx(
-            'whitespace-pre-line text-[1.3rem] font-semibold leading-snug tracking-tight sm:text-2xl sm:leading-snug',
-            onRead && 'cursor-pointer',
-            reading === 0 && READING,
-          )}
-        >
-          {shownText(q, vowelled)}
-        </p>
-      )}
+        {q.type !== 'fill' && (
+          <p
+            dir="auto"
+            onClick={onRead}
+            className={cx(
+              'whitespace-pre-line text-[1.3rem] font-semibold leading-snug tracking-tight sm:text-2xl sm:leading-snug',
+              onRead && 'cursor-pointer',
+              reading === 0 && READING,
+            )}
+          >
+            <Glossed text={shownText(q, vowelled)} />
+          </p>
+        )}
 
-      {q.type === 'mcq' && <McqBody {...props} question={q} />}
-      {q.type === 'tf' && <TfBody {...props} question={q} />}
-      {q.type === 'fill' && <FillBody {...props} question={q} />}
-      {q.type === 'written' && <WrittenBody {...props} question={q} />}
+        {q.type === 'mcq' && <McqBody {...props} question={q} />}
+        {q.type === 'tf' && <TfBody {...props} question={q} />}
+        {q.type === 'fill' && <FillBody {...props} question={q} />}
+        {q.type === 'written' && <WrittenBody {...props} question={q} />}
 
-      {attempt && <Feedback question={q} attempt={attempt} reading={reading} onRead={props.onReadExplanation} loading={loading === 'explanation'} />}
-    </div>
+        {attempt && <Feedback question={q} attempt={attempt} reading={reading} onRead={props.onReadExplanation} loading={loading === 'explanation'} />}
+      </div>
+    </GlossaryScope>
   )
 }
 
@@ -386,7 +397,7 @@ function WrittenBody({ question: q, attempt, onAnswer, reading, onReadAnswer, lo
             onClick={onReadAnswer}
             className={cx('whitespace-pre-line leading-relaxed', onReadAnswer && 'cursor-pointer', reading === MODEL_ANSWER && READING)}
           >
-            {q.modelAnswer}
+            <Glossed text={q.modelAnswer} />
           </div>
           {q.keyPoints?.length ? (
             <>
@@ -395,7 +406,9 @@ function WrittenBody({ question: q, attempt, onAnswer, reading, onReadAnswer, lo
                 {q.keyPoints.map((p) => (
                   <li key={p} className="flex gap-2">
                     <CircleCheck className="mt-0.5 size-4 shrink-0 text-accent" />
-                    <span>{p}</span>
+                    <span>
+                      <Glossed text={p} />
+                    </span>
                   </li>
                 ))}
               </ul>
@@ -474,7 +487,7 @@ function Feedback({
       )}
       {q.explanation && (
         <p dir="auto" onClick={onRead} className={cx('whitespace-pre-line leading-relaxed', onRead && 'cursor-pointer', reading === EXPLANATION && READING)}>
-          {q.explanation}
+          <Glossed text={q.explanation} />
         </p>
       )}
       {q.topic && attempt.points < 1 && (

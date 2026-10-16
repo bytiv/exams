@@ -83,7 +83,7 @@ export default function ExamSheet({ subject, exam, onClose }: { subject: Subject
           status={
             status.state === 'progress' ? (
               <Badge tone="accent">
-                {status.answered} of {status.total} answered
+                {status.answered} of {status.total} done
               </Badge>
             ) : best !== null ? (
               <Badge tone={best >= 80 ? 'good' : best >= 60 ? 'warn' : 'bad'}>Best {best}%</Badge>

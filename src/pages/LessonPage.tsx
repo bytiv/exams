@@ -305,7 +305,7 @@ export default function LessonPage() {
           )}
         </header>
 
-        <Markdown text={shown.body} firstSeg={1} listening={marks} className="lesson-text" />
+        <Markdown text={shown.body} firstSeg={1} listening={marks} className="lesson-text" glossary={exam.glossary} />
 
         {check && (
           <section className="space-y-4 rounded-3xl border border-line bg-surface p-5 shadow-soft sm:p-6">

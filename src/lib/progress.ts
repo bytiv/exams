@@ -28,6 +28,8 @@ export type Session = {
   shuffled?: boolean
   /** Missed questions you got right on the second try (shown as a win on the results screen). */
   fixed?: string[]
+  /** Questions skipped in the first pass: not asked again, and left out of the score. */
+  skipped?: string[]
   startedAt: string
   updatedAt: string
   finishedAt?: string
@@ -207,6 +209,7 @@ export function reconcile(session: Session, exam: Exam): Session {
     review,
     optionOrder,
     results: Object.fromEntries(Object.entries(session.results).filter(([id]) => byId.has(id))),
+    skipped: session.skipped?.filter((id) => byId.has(id)),
     index: Math.min(session.index, list.length - 1),
     current: session.index < list.length ? session.current : null,
   }
@@ -235,8 +238,8 @@ export type ExamStatus =
 /** For exam lists: in progress, best score, or not taken. */
 export function examStatus(subject: string, exam: string, questionCount: number): ExamStatus {
   const session = loadSession(subject, exam)
-  if (session && !session.finishedAt && (Object.keys(session.results).length || session.current))
-    return { state: 'progress', answered: Object.keys(session.results).length, total: questionCount }
+  if (session && !session.finishedAt && (Object.keys(session.results).length || session.current || session.skipped?.length))
+    return { state: 'progress', answered: Object.keys(session.results).length + (session.skipped?.length ?? 0), total: questionCount }
   const history = loadHistory(subject, exam)
   if (!history.length) return { state: 'new' }
   const pct = (h: HistoryEntry) => (h.total ? Math.round((h.points / h.total) * 100) : 0)
