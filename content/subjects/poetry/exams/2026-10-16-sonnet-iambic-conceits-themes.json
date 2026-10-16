@@ -1,0 +1,183 @@
+{
+  "title": "Lecture 1: Sonnet, Iambic Pentameter, Conceits and Themes",
+  "icon": "📜",
+  "section": "Regular",
+  "lang": "en",
+  "createdAt": "2026-10-16T03:31:48+03:00",
+  "kind": "generated",
+  "request": "20261016-002253",
+  "lesson": {
+    "part": 1,
+    "parts": 2,
+    "pages": [
+      {
+        "title": "The Sonnet Form",
+        "body": "The 16th and 17th centuries were a period of **significant literary innovation and transition**, especially in English poetry.\n\nThe **sonnet** was an immensely popular form in the 16th century, especially in two types:\n\n- **Petrarchan** sonnet: the **Italian** form\n- **Shakespearean** sonnet: the **English** form\n\nThe 16th century developed the **English sonnet**, a **14-line poem**. It was introduced by poets like **Sir Thomas Wyatt** and **Henry Howard, Earl of Surrey**, and later used famously by **William Shakespeare**."
+      },
+      {
+        "title": "Iambic Pentameter",
+        "body": "**Iambic pentameter** is a metrical pattern of **ten syllables per line**.\n\n- Each line has **five pairs** of syllables.\n- Each pair is an **unstressed** syllable followed by a **stressed** one.\n- So a line has five unstressed and five stressed syllables, and sounds like this: *da-DUM da-DUM da-DUM da-DUM da-DUM*.\n\nMany poets of the 16th century used it, and it became a **standard form in English poetry**.",
+        "check": {
+          "type": "mcq",
+          "question": "How many syllables does one line of iambic pentameter have?",
+          "options": ["Eight", "Ten", "Twelve", "Fourteen"],
+          "correctAnswer": 1,
+          "explanation": "Iambic pentameter is a metrical pattern of ten syllables per line, made of five pairs."
+        }
+      },
+      {
+        "title": "Conceits",
+        "body": "A **conceit** is an **extended metaphor**, often **elaborate and intellectual** in nature. It is more than a passing image: the poet keeps developing the comparison.\n\n**Metaphysical conceits** were commonly used in this period.\n\n- Example: **“The Flea”** by **John Donne**"
+      },
+      {
+        "title": "Pastoral, Religious and Political Themes",
+        "body": "### Pastoral themes\n\nThe **pastoral** tradition **idealizes rural life**. It was prominent in 16th-century poetry.\n\n- Example: **“The Passionate Shepherd to His Love”** by **Christopher Marlowe**\n\n### Religious and political themes\n\nGiven the **religious turmoil** of the time, many poets explored religious themes, including the **Protestant Reformation**.\n\n- Example: **“Upon the Burning of Our House”** by **Anne Bradstreet**",
+        "check": {
+          "type": "mcq",
+          "question": "Which poet wrote the pastoral poem “The Passionate Shepherd to His Love”?",
+          "options": ["John Donne", "Anne Bradstreet", "Christopher Marlowe", "Sir Thomas Wyatt"],
+          "correctAnswer": 2,
+          "explanation": "Christopher Marlowe wrote it, and the lecture gives it as its example of the pastoral tradition."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "fill",
+      "question": "The English sonnet developed in the 16th century is a poem of ___ lines.",
+      "answers": [["14", "fourteen"]],
+      "category": "Sonnet form",
+      "topic": "Length of the English sonnet",
+      "difficulty": "easy",
+      "explanation": "The 16th century developed the English sonnet, a 14-line poem. It was later used famously by William Shakespeare.",
+      "source": "Lecture 1 (Poetry 2).pdf p.6"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "According to the lecture, which poets introduced the English sonnet?",
+      "options": [
+        "Edmund Spenser and Philip Sidney",
+        "John Donne and Christopher Marlowe",
+        "Thomas Wyatt and Henry Howard",
+        "William Shakespeare and Anne Bradstreet"
+      ],
+      "correctAnswer": 2,
+      "category": "Sonnet form",
+      "topic": "Poets who introduced the sonnet",
+      "difficulty": "easy",
+      "explanation": "The lecture says the sonnet was introduced by poets like Sir Thomas Wyatt and Henry Howard, Earl of Surrey. William Shakespeare came later and used it famously, so he is not one of the poets who introduced it.",
+      "source": "Lecture 1 (Poetry 2).pdf p.6"
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "question": "The Petrarchan sonnet is the English form, and the Shakespearean sonnet is the Italian form.",
+      "answer": false,
+      "category": "Sonnet form",
+      "topic": "Petrarchan and Shakespearean sonnets",
+      "difficulty": "medium",
+      "explanation": "It is the other way round. The Petrarchan sonnet is the Italian form and the Shakespearean sonnet is the English form. Both were especially popular in the 16th century.",
+      "source": "Lecture 1 (Poetry 2).pdf p.6"
+    },
+    {
+      "id": "q4",
+      "type": "tf",
+      "question": "In iambic pentameter, each pair of syllables is an unstressed syllable followed by a stressed one.",
+      "answer": true,
+      "category": "Iambic pentameter",
+      "topic": "Pattern of iambic pentameter",
+      "difficulty": "medium",
+      "explanation": "A line of iambic pentameter is made of five pairs of unstressed and stressed syllables, in that order. A stressed syllable followed by an unstressed one would be the reverse pattern.",
+      "source": "Lecture 1 (Poetry 2).pdf p.6"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "A poet writes an English sonnet entirely in iambic pentameter. How many syllables does the whole poem have?",
+      "options": ["70", "100", "140", "168"],
+      "correctAnswer": 2,
+      "category": "Iambic pentameter",
+      "topic": "Syllables in a sonnet",
+      "difficulty": "hard",
+      "explanation": "The English sonnet has 14 lines, and every line of iambic pentameter has ten syllables, so the poem has 14 × 10 = 140 syllables. The tempting answer 70 counts only the five pairs in each line.",
+      "source": "Lecture 1 (Poetry 2).pdf p.6"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "How does the lecture describe conceits?",
+      "options": [
+        "Idealized descriptions of rural life and its people",
+        "Extended metaphors, often elaborate and intellectual",
+        "Metrical patterns of ten syllables per line",
+        "Poems of fourteen lines in the Italian or English form"
+      ],
+      "correctAnswer": 1,
+      "category": "Conceits",
+      "topic": "Definition of a conceit",
+      "difficulty": "medium",
+      "explanation": "The lecture describes conceits as extended metaphors that are often elaborate and intellectual in nature. The other options describe the pastoral tradition, iambic pentameter and the sonnet.",
+      "source": "Lecture 1 (Poetry 2).pdf p.7"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "A poet compares the speaker’s mind to a clock. Over several lines, the poem works out the comparison point by point, with a clever argument at each step. Which feature of 16th-century poetry does this show?",
+      "options": ["Pastoral themes", "Sonnet form", "Religious themes", "Conceits"],
+      "correctAnswer": 3,
+      "category": "Conceits",
+      "topic": "Recognizing a conceit",
+      "difficulty": "hard",
+      "explanation": "A metaphor that is extended over several lines and worked out in an elaborate, intellectual way is a conceit. Nothing in the description points to rural life or religion, and a sonnet is defined by its 14 lines, not by how a metaphor is developed.",
+      "source": "Lecture 1 (Poetry 2).pdf p.7"
+    },
+    {
+      "id": "q8",
+      "type": "fill",
+      "question": "The pastoral tradition, which idealizes ___ life, was prominent in 16th-century poetry.",
+      "answers": [["rural", "country"]],
+      "category": "Themes",
+      "topic": "Pastoral tradition",
+      "difficulty": "easy",
+      "explanation": "The pastoral tradition idealizes rural life, and it was prominent in 16th-century poetry.",
+      "source": "Lecture 1 (Poetry 2).pdf p.7"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "According to the lecture, what led many poets of the period to explore religious themes?",
+      "options": [
+        "The growing popularity of the Petrarchan and Shakespearean sonnet forms",
+        "The revived interest in Greek and Roman classical literature and its ideas",
+        "The religious turmoil of the time, including the Protestant Reformation",
+        "The rise of elaborate and intellectual conceits among the metaphysical poets"
+      ],
+      "correctAnswer": 2,
+      "category": "Themes",
+      "topic": "Religious and political themes",
+      "difficulty": "medium",
+      "explanation": "The lecture says that, given the religious turmoil of the time, many poets explored religious themes, including the Protestant Reformation. The other options are real features of the period, but the lecture does not link them to religious themes.",
+      "source": "Lecture 1 (Poetry 2).pdf p.7"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Which poet is correctly matched with the feature that his or her poem illustrates in the lecture?",
+      "options": [
+        "Christopher Marlowe: conceits",
+        "Anne Bradstreet: religious themes",
+        "John Donne: pastoral themes",
+        "Christopher Marlowe: religious themes"
+      ],
+      "correctAnswer": 1,
+      "category": "Themes",
+      "topic": "Example poems and their features",
+      "difficulty": "hard",
+      "explanation": "The lecture gives Anne Bradstreet’s “Upon the Burning of Our House” as its example of religious themes. Marlowe’s “The Passionate Shepherd to His Love” illustrates the pastoral tradition, and Donne’s “The Flea” illustrates conceits.",
+      "source": "Lecture 1 (Poetry 2).pdf p.7"
+    }
+  ]
+}

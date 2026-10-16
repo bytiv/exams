@@ -1,0 +1,39 @@
+{
+  "status": "done",
+  "mode": "generate",
+  "material": [
+    "2026-10-16"
+  ],
+  "section": "Regular",
+  "exams": 2,
+  "questionsPerExam": 10,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "tf",
+    "fill"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "medium",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "kokoro:af_heart",
+    "speaker": null
+  },
+  "avoidExams": [],
+  "notes": "",
+  "createdAt": "2026-10-16T00:22:53.149Z",
+  "completedAt": "2026-10-16T03:36:24+03:00",
+  "result": {
+    "exams": [
+      "2026-10-16-sonnet-iambic-conceits-themes",
+      "2026-10-16-humanism-metaphysical-courtly-love"
+    ],
+    "notes": "The lecture names its example poems (The Flea, The Passionate Shepherd to His Love, Upon the Burning of Our House) but does not quote them, so no question analyzes actual lines of verse. The hard questions use reasoning and new example descriptions instead."
+  },
+  "audioDone": true
+}

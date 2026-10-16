@@ -1,0 +1,182 @@
+{
+  "title": "Lecture 1: Humanism, Metaphysical Poetry and Courtly Love",
+  "icon": "💌",
+  "section": "Regular",
+  "lang": "en",
+  "createdAt": "2026-10-16T03:31:48+03:00",
+  "kind": "generated",
+  "request": "20261016-002253",
+  "lesson": {
+    "part": 2,
+    "parts": 2,
+    "pages": [
+      {
+        "title": "Humanism and the Renaissance",
+        "body": "Influenced by the **Renaissance**, poets often celebrated **human potential, knowledge, and creativity**.\n\n- The **Elizabethan era** was an important stage in the development of English poetry.\n- It also **connected to the Renaissance tradition**.\n- Its **major poets** included **Edmund Spenser** and **Philip Sidney**."
+      },
+      {
+        "title": "Italian and Classical Influences",
+        "body": "Two traditions mattered to the poets of this age.\n\n| Tradition | Effect on the poets |\n|---|---|\n| **Italian literature** | It influenced them, while they developed a **unique English style** |\n| **Greek and Roman classical literature** | They **revived interest** in it, and **classical themes, forms, and ideas** became popular |",
+        "check": {
+          "type": "mcq",
+          "question": "When poets revived interest in Greek and Roman literature, what became popular?",
+          "options": [
+            "Idealized descriptions of rural life",
+            "Classical themes, forms, and ideas",
+            "Religious themes about the Reformation",
+            "Extended metaphors called conceits"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The lecture says classical themes, forms, and ideas became popular as poets revived interest in Greek and Roman classical literature."
+        }
+      },
+      {
+        "title": "Metaphysical Poetry",
+        "body": "**Metaphysical poetry** emerged at the **end of the 16th century** and continued into the **17th century**.\n\n- It focused on **intellectual ideas, philosophy, and complex arguments**.\n- **John Donne** became a major metaphysical poet.\n- It used unusual comparisons called **conceits**.\n\nRecall from Part 1: a **conceit** is an extended metaphor, often elaborate and intellectual.",
+        "check": {
+          "type": "tf",
+          "question": "Metaphysical poets used unusual comparisons called conceits.",
+          "answer": true,
+          "explanation": "Conceits are the unusual comparisons of metaphysical poetry, and John Donne became a major metaphysical poet."
+        }
+      },
+      {
+        "title": "Courtly Love",
+        "body": "**Courtly love** explored **idealized and often unreachable love**.\n\n- The lover is presented as **devoted to an unattainable beloved**.\n- It was **influenced by Petrarchan traditions**.\n\nRecall from Part 1: the **Petrarchan** sonnet is the Italian form."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "fill",
+      "question": "The lecture names Edmund ___ and Philip ___ among the major poets of the Elizabethan era.",
+      "answers": ["Spenser", "Sidney"],
+      "category": "Humanism and Renaissance",
+      "topic": "Major Elizabethan poets",
+      "difficulty": "easy",
+      "explanation": "The lecture names Edmund Spenser and Philip Sidney among the major poets of the Elizabethan era, which it calls an important stage in the development of English poetry.",
+      "source": "Lecture 1 (Poetry 2).pdf p.8"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "According to the lecture, what did poets influenced by the Renaissance often celebrate?",
+      "options": [
+        "Faith, humility, and devotion to God",
+        "Human potential, knowledge, and creativity",
+        "The simple pleasures of country life and nature",
+        "Order, tradition, and obedience to authority"
+      ],
+      "correctAnswer": 1,
+      "category": "Humanism and Renaissance",
+      "topic": "Humanism",
+      "difficulty": "easy",
+      "explanation": "The lecture says poets influenced by the Renaissance often celebrated human potential, knowledge, and creativity. Country life is the concern of the pastoral tradition, and faith belongs to religious themes.",
+      "source": "Lecture 1 (Poetry 2).pdf p.8"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "Which statement about Renaissance poets and the Italian and classical traditions matches the lecture?",
+      "options": [
+        "They were influenced by Italian literature and revived interest in Greek and Roman literature",
+        "They were influenced by Greek and Roman literature and revived interest in Italian literature",
+        "They were influenced by French literature and revived interest in Greek and Roman literature",
+        "They were influenced by Italian literature and lost interest in Greek and Roman literature"
+      ],
+      "correctAnswer": 0,
+      "category": "Humanism and Renaissance",
+      "topic": "Italian influence and classical revival",
+      "difficulty": "hard",
+      "explanation": "The lecture says poets developed a unique English style while being influenced by Italian literature, and that they revived interest in Greek and Roman classical literature. The tempting mistake is to swap the two: Greek and Roman literature was revived, not Italian.",
+      "source": "Lecture 1 (Poetry 2).pdf p.8"
+    },
+    {
+      "id": "q4",
+      "type": "tf",
+      "question": "The Elizabethan era was cut off from the Renaissance tradition.",
+      "answer": false,
+      "category": "Humanism and Renaissance",
+      "topic": "Elizabethan era and the Renaissance",
+      "difficulty": "medium",
+      "explanation": "The Elizabethan era was an important stage in the development of English poetry, and the lecture says it connected to the Renaissance tradition rather than standing apart from it.",
+      "source": "Lecture 1 (Poetry 2).pdf p.8"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "What did metaphysical poetry focus on?",
+      "options": [
+        "Idealized rural life and the countryside",
+        "Religious turmoil and the Protestant Reformation",
+        "Human potential and the revival of classical learning",
+        "Intellectual ideas, philosophy, and complex arguments"
+      ],
+      "correctAnswer": 3,
+      "category": "Metaphysical poetry",
+      "topic": "Focus of metaphysical poetry",
+      "difficulty": "medium",
+      "explanation": "Metaphysical poetry focused on intellectual ideas, philosophy, and complex arguments. Idealized rural life belongs to the pastoral tradition, religious turmoil to religious themes, and human potential to humanism.",
+      "source": "Lecture 1 (Poetry 2).pdf p.9"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "Which poet became a major metaphysical poet, according to the lecture?",
+      "options": ["Edmund Spenser", "Anne Bradstreet", "Philip Sidney", "John Donne"],
+      "correctAnswer": 3,
+      "category": "Metaphysical poetry",
+      "topic": "John Donne",
+      "difficulty": "easy",
+      "explanation": "John Donne became a major metaphysical poet. Spenser and Sidney are named as major poets of the Elizabethan era, and Anne Bradstreet is the lecture’s example for religious themes.",
+      "source": "Lecture 1 (Poetry 2).pdf p.9"
+    },
+    {
+      "id": "q7",
+      "type": "fill",
+      "question": "Metaphysical poetry emerged at the end of the ___ century and continued into the 17th century.",
+      "answers": [["16th", "sixteenth"]],
+      "category": "Metaphysical poetry",
+      "topic": "When metaphysical poetry emerged",
+      "difficulty": "easy",
+      "explanation": "The lecture says metaphysical poetry emerged at the end of the 16th century and continued into the 17th century.",
+      "source": "Lecture 1 (Poetry 2).pdf p.9"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "In a poem, the speaker serves a noble lady with complete devotion and praises her as perfect, though he knows she will never return his love. Which feature of the period’s poetry does this show?",
+      "options": ["Metaphysical poetry", "Humanism", "Courtly love", "Pastoral themes"],
+      "correctAnswer": 2,
+      "category": "Courtly love",
+      "topic": "Recognizing courtly love",
+      "difficulty": "hard",
+      "explanation": "A lover devoted to a beloved he cannot win is the idealized, unreachable love of courtly love. Metaphysical poetry would build intellectual arguments instead, humanism celebrates human potential, and pastoral themes idealize rural life.",
+      "source": "Lecture 1 (Poetry 2).pdf p.9"
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "question": "Courtly love poetry was influenced by Petrarchan traditions.",
+      "answer": true,
+      "category": "Courtly love",
+      "topic": "Petrarchan influence",
+      "difficulty": "medium",
+      "explanation": "The lecture says courtly love, with its idealized and often unreachable love, was influenced by Petrarchan traditions. The Petrarchan sonnet is the Italian form.",
+      "source": "Lecture 1 (Poetry 2).pdf p.9"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "A poem begins with an unexpected comparison between a lover’s soul and a mirror, then follows a chain of clever reasoning to prove a point about love and the soul. Which feature of the period’s poetry does it show?",
+      "options": ["Courtly love", "Pastoral themes", "Humanism", "Metaphysical poetry"],
+      "correctAnswer": 3,
+      "category": "Metaphysical poetry",
+      "topic": "Recognizing metaphysical poetry",
+      "difficulty": "hard",
+      "explanation": "An unusual comparison (a conceit) followed by a chain of clever reasoning about the soul matches metaphysical poetry, which focused on intellectual ideas, philosophy, and complex arguments. Courtly love would instead show a lover devoted to an unattainable beloved.",
+      "source": "Lecture 1 (Poetry 2).pdf p.9"
+    }
+  ]
+}
