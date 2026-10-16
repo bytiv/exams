@@ -1,5 +1,6 @@
 // Dialogs (confirm / prompt), toasts, and a small dropdown menu.
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
+import { createPortal } from 'react-dom'
 import { CircleAlert, CircleCheck, X } from 'lucide-react'
 import { Button, cx, inputClass } from './ui.tsx'
 
@@ -183,44 +184,72 @@ export function Dialog({
   )
 }
 
+/**
+ * A dropdown of actions. It's drawn on top of the whole page (a portal), so cards that have their own layer
+ * (animations, hover lifts) can't cover it, and it opens upward when there's no room below.
+ */
 export function Menu({ trigger, children }: { trigger: ReactNode; children: ReactNode }) {
-  const [open, setOpen] = useState(false)
-  const ref = useRef<HTMLDivElement>(null)
+  const [place, setPlace] = useState<{ right: number; top?: number; bottom?: number } | null>(null)
+  const button = useRef<HTMLButtonElement>(null)
+  const panel = useRef<HTMLDivElement>(null)
+  const open = place !== null
   useEffect(() => {
     if (!open) return
-    const onDown = (e: MouseEvent) => !ref.current?.contains(e.target as Node) && setOpen(false)
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false)
+    const close = () => setPlace(null)
+    const onDown = (e: Event) => !panel.current?.contains(e.target as Node) && !button.current?.contains(e.target as Node) && close()
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && close()
     document.addEventListener('mousedown', onDown)
+    document.addEventListener('touchstart', onDown)
     document.addEventListener('keydown', onKey)
+    window.addEventListener('scroll', close, true)
+    window.addEventListener('resize', close)
     return () => {
       document.removeEventListener('mousedown', onDown)
+      document.removeEventListener('touchstart', onDown)
       document.removeEventListener('keydown', onKey)
+      window.removeEventListener('scroll', close, true)
+      window.removeEventListener('resize', close)
     }
   }, [open])
+  const toggle = () => {
+    if (open || !button.current) return setPlace(null)
+    const r = button.current.getBoundingClientRect()
+    const right = Math.max(8, innerWidth - r.right)
+    setPlace(innerHeight - r.bottom < 280 && r.top > 280 ? { right, bottom: innerHeight - r.top + 6 } : { right, top: r.bottom + 6 })
+  }
   return (
-    <div ref={ref} className="relative" onClick={(e) => e.preventDefault()}>
+    <div className="relative" onClick={(e) => e.preventDefault()}>
       <button
+        ref={button}
         onClick={(e) => {
           e.preventDefault()
           e.stopPropagation()
-          setOpen((o) => !o)
+          toggle()
         }}
         className="rounded-full p-2 text-muted transition hover:bg-sunken hover:text-ink active:scale-90"
         aria-label="Actions"
+        aria-expanded={open}
       >
         {trigger}
       </button>
-      {open && (
-        <div
-          className="absolute end-0 top-full z-30 mt-1.5 min-w-52 origin-top-right animate-[menu_0.22s_var(--ease-out-expo)] rounded-2xl border border-line bg-surface p-1.5 shadow-lift"
-          onClick={(e) => {
-            e.stopPropagation()
-            setOpen(false)
-          }}
-        >
-          {children}
-        </div>
-      )}
+      {place &&
+        createPortal(
+          <div
+            ref={panel}
+            style={place}
+            className={cx(
+              'fixed z-50 min-w-52 animate-[menu_0.22s_var(--ease-out-expo)] rounded-2xl border border-line bg-surface p-1.5 text-ink shadow-lift',
+              place.bottom !== undefined ? 'origin-bottom-right' : 'origin-top-right',
+            )}
+            onClick={(e) => {
+              e.stopPropagation()
+              setPlace(null)
+            }}
+          >
+            {children}
+          </div>,
+          document.body,
+        )}
     </div>
   )
 }
