@@ -33,7 +33,7 @@ export function startGenerate(target?: string, effort = 'high', model = 'opus') 
   const prompt = target ? `/generate-exams ${target}` : '/generate-exams'
   const proc = spawn(
     'claude',
-    ['-p', prompt, '--model', model, '--effort', effort, '--permission-mode', 'acceptEdits', '--output-format', 'stream-json', '--verbose'],
+    ['-p', prompt, '--model', model, '--effort', effort, '--permission-mode', 'acceptEdits', '--output-format', 'stream-json', '--verbose', '--include-partial-messages'],
     { cwd: P.root, env: process.env, stdio: ['ignore', 'pipe', 'pipe'] },
   )
   const current: Run = { proc, target, log: [`$ claude -p "${prompt}" --model ${model} --effort ${effort}`], startedAt: new Date().toISOString() }
@@ -47,11 +47,12 @@ export function startGenerate(target?: string, effort = 'high', model = 'opus') 
   }
 
   let buffer = ''
+  const thinking: Thinking = {}
   proc.stdout?.on('data', (chunk) => {
     buffer += chunk
     let i
     while ((i = buffer.indexOf('\n')) >= 0) {
-      handleEvent(buffer.slice(0, i), push)
+      handleEvent(buffer.slice(0, i), push, current.log, thinking)
       buffer = buffer.slice(i + 1)
     }
   })
@@ -71,13 +72,31 @@ export function stopGenerate() {
   if (run && !run.endedAt) run.proc.kill('SIGTERM')
 }
 
-function handleEvent(line: string, push: (s: string) => void) {
+/** The "Thinking…" line of the main agent's open thinking block: "Thought for …" when it ends, dropped if it was short. */
+type Thinking = { index?: number; line?: number; since?: number }
+
+function handleEvent(line: string, push: (s: string) => void, log: string[], thinking: Thinking) {
   if (!line.trim()) return
   let ev
   try {
     ev = JSON.parse(line)
   } catch {
     return push(line)
+  }
+  if (ev.type === 'stream_event') {
+    // Partial messages, used only to show long silent thinking (high efforts can think for minutes).
+    const e = ev.event ?? {}
+    if (ev.parent_tool_use_id) return
+    if (e.type === 'content_block_start' && e.content_block?.type === 'thinking') {
+      push('Thinking…')
+      Object.assign(thinking, { index: e.index, line: log.length - 1, since: Date.now() })
+    } else if (e.type === 'content_block_stop' && e.index === thinking.index && thinking.line !== undefined) {
+      const secs = Math.round((Date.now() - thinking.since!) / 1000)
+      if (secs < 10) log.splice(thinking.line, 1)
+      else log[thinking.line] = `Thought for ${secs >= 60 ? `${Math.floor(secs / 60)}m ${secs % 60}s` : `${secs}s`}`
+      thinking.index = thinking.line = undefined
+    }
+    return
   }
   if (ev.type === 'system' && ev.subtype === 'init') push(`Claude Code started (${ev.model ?? 'model'})`)
   else if (ev.type === 'assistant') {

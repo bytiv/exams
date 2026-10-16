@@ -21,7 +21,8 @@ For each request, read `content/subjects/<subject>/subject.json` and the request
 
 Only what `material` lists. A folder name (`2026-10-16`) means everything in `content/subjects/<subject>/material/<folder>/` (including subfolders); a path (`2026-10-16/Lecture 1.pdf`) means only that file. A batch may have a hidden `.title` file: that's the user's name for the material (e.g. "Lecture 5"). Use it as context, e.g. in exam titles.
 
-- Images: read each one. Photos of screens, projector slides and handwriting are normal. Skip anything you can't read with confidence.
+- Images: read each one. Photos of screens, projector slides and handwriting are normal. Skip anything you can't read with confidence. To make out small marks (circled or ticked answers, handwriting), crop and enlarge that part, then read the crop:
+  `identify "<file>"` for the size, then `mkdir -p .cache/crops && convert "<file>" -crop <w>x<h>+<x>+<y> -resize 200% .cache/crops/<short-name>.png`
 - PDFs: read them. Arabic PDFs exported from Word often have a broken text layer (`عمى` for `على`, `ىو` for `هو`). If the text looks garbled, render the pages and read the images instead:
   `mkdir -p .cache/pages && pdftoppm -r 100 -png "<file>" .cache/pages/<short-name>`
 - `.pptx` / `.docx`: `node scripts/extract-text.mjs "<file>"`

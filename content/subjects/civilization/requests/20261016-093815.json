@@ -1,0 +1,35 @@
+{
+  "status": "done",
+  "completedAt": "2026-10-16T12:48:12+03:00",
+  "result": {
+    "exams": [
+      "2026-10-16-midterm-2025-2026-copied"
+    ],
+    "notes": "The paper has 15 items, not 20: 8 multiple-choice questions, 5 short-note concepts (the paper asks for any 4 of the 5) and 2 essay questions (answer 1 of the 2). I copied all of them in order, with the paper's 3 options per multiple-choice question, and fixed three typos ('Galelei', 'ElizabethI', 'introducedProtestantism'). The pen marks on the photo were too small to read with confidence, and several sit on options that are factually wrong (e.g. Socrates for the Poetics), so I solved every question myself. All answers and model answers are Claude's, from the trashed Lecture 1 notes and general knowledge: please check Q2 (Guardians) and the written answers against your lecture notes."
+  },
+  "notes": "",
+  "createdAt": "2026-10-16T09:38:15.657Z",
+  "audio": {
+    "lesson": false,
+    "questions": true,
+    "voice": "kokoro:af_heart",
+    "speaker": null
+  },
+  "mode": "copy",
+  "material": [
+    "2026-10-16"
+  ],
+  "section": "Midterm",
+  "exams": 1,
+  "questionsPerExam": 20,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "avoidExams": [],
+  "audioDone": true
+}
