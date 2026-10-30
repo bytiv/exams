@@ -44,6 +44,7 @@ The goal is questions that test understanding of the material, where the right a
   - `short`: only the key points, in 2–3 sentences: about 40 words (an essay question, about 80).
   - `medium`: what a good student writes in the exam: about 60 words for a definition or short note, about 120 for an essay question.
   - `long`: a full, detailed answer: about 120 words for a short note, about 250 for an essay question.
+  - `answerWords` (`{ "min": 50, "max": 80 }`): when the request has it, it replaces `answerLength`. Every model answer is between `min` and `max` words, whatever the question type: count the words. Don't write a question that asks for a length outside that range (such as "in 2–3 sentences" when the range is 150–200 words).
 - `keyPoints` lists the 3–6 points a grader would check.
 
 ## Difficulty

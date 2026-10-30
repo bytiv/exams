@@ -1,0 +1,212 @@
+{
+  "title": "Joseph Andrews, Seduction Scene (Book I, Chapter 5)",
+  "icon": "🌹",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-10-30T17:38:30+02:00",
+  "kind": "generated",
+  "request": "20261030-152415",
+  "glossary": [
+    { "term": "seduction", "forms": ["seduce", "seduced"], "definition": "Winning someone over to a sexual relationship by charm, flattery or pressure." },
+    { "term": "irony", "forms": ["ironic", "ironically"], "definition": "Saying or showing one thing while the truth is the opposite, so the reader sees the gap between the two." },
+    { "term": "narrator", "definition": "The voice that tells the story and comments on it." },
+    { "term": "hypocrisy", "forms": ["hypocritical"], "definition": "Pretending to be more virtuous, kind or sincere than one really is." },
+    { "term": "disconsolate", "definition": "Deeply unhappy and unable to be comforted. The narrator uses the word ironically for Lady Booby." },
+    { "term": "affected", "definition": "Put on for show; not natural or sincere." },
+    { "term": "surprize", "definition": "The old spelling of “surprise”." },
+    { "term": "impudence", "definition": "Rude boldness; a lack of respect for people of higher rank." },
+    { "term": "honour", "definition": "Here, a lady’s good name, above all her reputation for chastity." },
+    { "term": "purity", "forms": ["pure"], "definition": "Here, chastity and moral innocence: the quality the chapter title praises in Joseph." },
+    { "term": "mistress", "definition": "Here, the woman who employs servants and heads the household." },
+    { "term": "character", "definition": "Here, a written report on a servant’s conduct from his employer, which he needed to find a new post." },
+    { "term": "reversal of roles", "definition": "When people take the opposite of their usual parts. Here the lady of rank pursues and the young man resists." },
+    { "term": "hypothetical case", "definition": "An imagined situation used as an example, such as “Suppose a lady should happen to like you”." },
+    { "term": "flattery", "definition": "Excessive praise given to win someone’s favour." },
+    { "term": "Fame", "definition": "In the opening sentence, rumour pictured as a person who blows a trumpet to spread news through the town." },
+    { "term": "brazen", "definition": "Made of brass; here, loud and shameless." }
+  ],
+  "lesson": {
+    "part": 1,
+    "parts": 3,
+    "pages": [
+      {
+        "title": "What the midterm asks",
+        "body": "Dr. Heba chose the **three most important scenes** of *Joseph Andrews*. The exam has **one question** from them, but you must study **all three**.\n\n| Scene | Where | Related assignment |\n|---|---|---|\n| **Seduction Scene** | Book I, Chapter 5 | Assignment 2 (Theme of Seduction) |\n| **Coach Scene** | Book I, Chapter 12 | Assignment 2 (Coach Theme) |\n| **Court Scene** | Book II, Chapter 11 | Assignment 5 |\n\n- **The task**: **analyze** the scene or **comment** on it, using the method practised in class. The class messages do not describe that method.\n- **No marked passages**: you find and highlight the important parts yourself, then use them in your answer.\n- **Likely structure** (inferred from Assignment 2, not stated by Dr. Heba): **comment** on the scene, **analyze** it, and explain its **significance** in the novel.",
+        "check": {
+          "type": "tf",
+          "question": "The exam will ask one question on each of the three scenes.",
+          "answer": false,
+          "explanation": "Only one question from the three scenes will appear, and you do not know which scene it will be. That is why all three must be studied."
+        }
+      },
+      {
+        "title": "The setting: a widow in bed",
+        "body": "The chapter title is “The death of Sir Thomas Booby, with the affectionate and mournful behaviour of his widow, and the great purity of Joseph Andrews”.\n\n- **Sir Thomas Booby dies.** His death ends the “agreeable walks” that would soon have made **Fame** blow “her brazen trumpet through the town”: the narrator jokes that they would soon have been the talk of the town.\n- **Lady Booby shuts herself in**, “as closely as if she herself had been attacked by some violent disease”. For six days she admits only **Mrs Slipslop** and **three female friends**, for cards.\n- **On the seventh day** she orders **Joey** to bring up her **tea-kettle**. She is **in bed**.\n\nShe keeps calling him the familiar **Joey**, while the narrator says that “for a good reason” he will now call him **JOSEPH**.\n\n### Irony in the title\n\nThe title promises a **mournful widow** and a **pure young man**. The scene shows a widow who, a week after her husband’s death, calls a young servant to her while she is in bed. The narrator’s words (“disconsolate lady”) say one thing and her behaviour shows another. This gap between words and truth is **irony**.",
+        "check": {
+          "type": "mcq",
+          "question": "Why is the chapter title ironic?",
+          "options": [
+            "It promises a mourning widow, but she soon pursues a young servant",
+            "It announces Sir Thomas’s death, but he is still alive at the end",
+            "It praises Joseph’s purity, but the scene shows him giving in",
+            "It describes a household in mourning, but the scene is a card party"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The title promises the widow’s “affectionate and mournful behaviour”, but a week after her husband’s death she is trying to seduce a servant. The gap between the words and the events is the irony. Joseph’s purity is not ironic: the scene confirms it."
+        }
+      },
+      {
+        "title": "Lady Booby’s method",
+        "body": "Lady Booby never says what she wants. She **hints, asks questions and invents cases**, so she can deny her meaning later.\n\n| Step | What she says or does |\n|---|---|\n| **Touch** | “having accidentally laid her hand on his” |\n| **Love talk** | asks if he has “ever been in love” and who is “the happy girl” |\n| **Flattery** | “you handsome fellows”; “without vanity, I may pretend to some charms” |\n| **Hypothetical case** | “Suppose a lady should happen to like you… if you had been born her equal” |\n| **Secrecy** | “Can you keep a secret, my Joey?” |\n| **Display** | she “discovered one of the whitest necks that ever was seen” |\n| **Pretended alarm** | “La!” she says “in an affected surprize”, then: “I have trusted myself with a man alone, naked in bed” |\n\nThe narrator shows that these moves are **acted**: the hand is laid “accidentally”, and the surprise is “affected”.\n\n> Must not my reputation be then in your power? Would you not then be my master?\n\nHere she turns the situation round: if she yielded, the **servant would hold power over the lady**.",
+        "check": {
+          "type": "mcq",
+          "question": "Lady Booby says: “Suppose a lady should happen to like you…”. What is she doing?",
+          "options": [
+            "Using an imaginary lady to hint at her own feelings without admitting them",
+            "Warning Joseph about a lady of the household who is secretly in love with him",
+            "Asking Joseph to carry a message of love from another lady to her admirer",
+            "Telling Joseph a story about how she first fell in love with Sir Thomas"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The imaginary lady is a cover. Lady Booby can hint that a lady might “prefer you to all your sex” while keeping the chance to deny that she means herself. The same trick runs through her other questions."
+        }
+      },
+      {
+        "title": "Joseph’s purity, and her anger",
+        "body": "Joseph answers every hint **literally and humbly**.\n\n| Lady Booby | Joseph |\n|---|---|\n| asks who the “happy girl” is | “all the women he had ever seen were equally indifferent to him” |\n| “Suppose a lady should happen to like you…” | “Ladies! madam… I never had the impudence to think of any that deserve that name” |\n| shows him her neck | he “blushed” |\n| “suppose you should have any wicked intentions upon my honour” | he “never had the least evil design against her” |\n| asks if she would “willingly suffer” him | “I don’t understand you, madam” |\n\nHe would “rather die a thousand deaths” than give her any reason to suspect him. This is the **great purity** of the title.\n\n### Her anger\n\nWhen her hints fail, Lady Booby attacks: “you are either a fool, or pretend to be so… your pretended innocence cannot impose on me.” The title answers her: the narrator vouches for Joseph’s purity, so his innocence is real.\n\nJoseph says he has always been “a dutiful servant both to you and my master.” She cries “O thou villain!”, asks why he mentioned “that dear man”, bursts into tears and orders him away. Joseph leaves “in a most disconsolate condition” and writes a letter, which the next chapter gives."
+      },
+      {
+        "title": "What the scene shows",
+        "body": "| Idea | Evidence in the scene |\n|---|---|\n| **Reversal of roles**: the lady of rank pursues, the young man resists | Lady Booby makes every move; Joseph blushes, protests and retreats |\n| **Class and power**: a servant depends on his mistress | “if you was to turn me away, I might have that character of you”; “Would you not then be my master?” |\n| **Hypocrisy**: grief and honour used as masks | “an affected surprize”; she calls Joseph “villain” for naming “that dear man”, her husband |\n| **Irony**: the narrator says the opposite of what is true | “accidentally”, “disconsolate lady”, “affectionate and mournful behaviour” |\n\n### Significance in the novel\n\n**Seduction** is one of the two themes of Assignment 2. Here it is turned **upside down**: the tempter is a rich widow, and the person tempted is a servant who keeps his purity. The scene shows Joseph as a man of virtue under pressure, and the narrator’s irony makes the lady’s grief and honour look false. Joseph leaves “in a most disconsolate condition”, and the next chapter gives his letter."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Which event begins Chapter 5 and sets the scene in motion?",
+      "options": [
+        "The death of Sir Thomas Booby, which leaves his widow shut up in her house",
+        "Lady Booby’s own serious illness, which keeps her in bed for six days",
+        "Joseph’s departure from the house after an argument with Sir Thomas",
+        "The arrival of Lady Booby’s relatives, who take charge of the household"
+      ],
+      "correctAnswer": 0,
+      "category": "Setting and title",
+      "topic": "The opening of Chapter 5",
+      "difficulty": "easy",
+      "explanation": "Sir Thomas Booby’s death ends the “agreeable walks” and leaves his “disconsolate lady” confined to her house. She is shut in “as closely as if she herself had been attacked by some violent disease”, but she is not ill: that is only a comparison.",
+      "source": "joseph_andrews_brief.md, Scene 1 (Book I, Chapter 5)"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "The narrator says Lady Booby “accidentally laid her hand on his”. What does the word “accidentally” suggest?",
+      "options": [
+        "The touch is deliberate, a first move in her plan to seduce Joseph",
+        "The touch is a genuine slip, which she hopes Joseph will not notice",
+        "The touch is meant to comfort Joseph, who is also grieving for Sir Thomas",
+        "The touch is a habit of kindness that she shows to all her servants"
+      ],
+      "correctAnswer": 0,
+      "category": "Lady Booby’s method",
+      "topic": "The word “accidentally”",
+      "difficulty": "medium",
+      "explanation": "The narrator’s irony tells the reader that the touch is not an accident: it is the first step of her approach. She asks about love straight afterwards, so neither a careless slip nor a comforting gesture fits the scene.",
+      "source": "joseph_andrews_brief.md, Scene 1 (Book I, Chapter 5)"
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "question": "When Lady Booby asks who the “happy girl” is, Joseph admits that he is in love with someone.",
+      "answer": false,
+      "category": "Joseph’s purity",
+      "topic": "Joseph’s answer about love",
+      "difficulty": "easy",
+      "explanation": "Joseph answers that “all the women he had ever seen were equally indifferent to him”. Lady Booby does not believe him: she calls him “a general lover” and says he is only being secretive.",
+      "source": "joseph_andrews_brief.md, Scene 1 (Book I, Chapter 5)"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "Lady Booby cries “La!” “in an affected surprize” and says she has “trusted myself with a man alone, naked in bed”. What is she really doing?",
+      "options": [
+        "Pretending to be alarmed for her honour, to draw Joseph further into the talk",
+        "Warning Joseph that Sir Thomas’s friends would punish him if he came closer",
+        "Realising her mistake and getting ready to send Joseph out of the room at once",
+        "Testing whether Joseph would tell Mrs Slipslop what he has just seen"
+      ],
+      "correctAnswer": 0,
+      "category": "Lady Booby’s method",
+      "topic": "Pretended alarm",
+      "difficulty": "easy",
+      "explanation": "“Affected” means put on for show, so her alarm is acted. She herself created the situation, and her pretended fear for her honour keeps Joseph talking about “wicked intentions”. She sends him away only later, when her hints have failed.",
+      "source": "joseph_andrews_brief.md, Scene 1 (Book I, Chapter 5)"
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "Lady Booby asks: “Must not my ___ be then in your power? Would you not then be my ___?”",
+      "answers": [["reputation", "honour"], ["master"]],
+      "hints": ["What other people think of a lady’s good name", "The person who gives orders to a servant"],
+      "category": "Class and power",
+      "topic": "Power reversed by seduction",
+      "difficulty": "medium",
+      "explanation": "If she yielded, Joseph could ruin her reputation by telling, so she says he would be her “master”. A servant would then hold power over his mistress, which turns the normal order of rank upside down.",
+      "source": "joseph_andrews_brief.md, Scene 1 (Book I, Chapter 5)"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "Lady Booby says Joseph is “either a fool, or pretend to be so”. How does the chapter title answer her?",
+      "options": [
+        "The narrator vouches for him: “great purity” means his innocence is real",
+        "The narrator agrees with her: the title hints that his innocence is only a pose",
+        "The narrator stays neutral: the title leaves readers to judge his motives",
+        "The narrator blames him: the title mocks his purity as foolish stubbornness"
+      ],
+      "correctAnswer": 0,
+      "category": "Joseph’s purity",
+      "topic": "Fool or pretender?",
+      "difficulty": "medium",
+      "explanation": "The title names Joseph’s “great purity”, so the narrator vouches for him against the lady’s claim of “pretended innocence”. The narrator’s irony is aimed at the lady, not at Joseph.",
+      "source": "joseph_andrews_brief.md, Scene 1 (Book I, Chapter 5)"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Joseph says he has always been “a dutiful servant both to you and my master”. Lady Booby cries “O thou villain!” and weeps. Which reading of her reaction best fits the narrator’s irony?",
+      "options": [
+        "A convenient show of grief that turns her failed advance into blame for Joseph",
+        "Proof that her grief for Sir Thomas is deeper than she had let Joseph see",
+        "A fair rebuke, because Joseph has insulted the memory of her dead husband",
+        "A sign that she has changed her mind and now wants to protect Joseph"
+      ],
+      "correctAnswer": 0,
+      "category": "Irony and hypocrisy",
+      "topic": "The “villain” outburst",
+      "difficulty": "hard",
+      "explanation": "Her tears arrive just when her hints have failed, and she uses her husband’s name to put the blame on Joseph, who has only called himself a faithful servant. Joseph has not insulted Sir Thomas, and her grief did not stop her from sending for him a week after the death. The narrator’s irony turns her mourning into a mask.",
+      "source": "joseph_andrews_brief.md, Scene 1 (Book I, Chapter 5)"
+    },
+    {
+      "id": "q8",
+      "type": "written",
+      "question": "Comment on and analyze the Seduction Scene (Book I, Chapter 5), then explain its significance in the novel. Write 5–6 sentences and use at least two short quotations from the scene.",
+      "modelAnswer": "In Book I, Chapter 5, the widowed Lady Booby tries to seduce her young servant Joseph, but never speaks plainly. She lays her hand on his “accidentally”, asks if he has been in love, imagines a lady who might favour him “if you had been born her equal”, and shows “an affected surprize” at being “alone, naked in bed” with him. Joseph answers with blushes and literal replies (“I don’t understand you, madam”), so his purity stays untouched. When he mentions “my master”, she calls him “villain” and weeps, using her dead husband as a mask. The scene reverses the usual roles, mocks upper-class hypocrisy through the narrator’s irony, and makes seduction a theme of the novel, with Joseph’s purity set against it.",
+      "keyPoints": [
+        "Lady Booby, the widow, pursues Joseph through hints, touch, questions and pretended alarm (“accidentally”, “an affected surprize”)",
+        "Class and power: mistress and servant (“if you had been born her equal”, “Would you not then be my master?”)",
+        "Joseph resists through innocence and humility (“I don’t understand you, madam”), showing the “great purity” of the title",
+        "Hypocrisy and irony: her sudden grief and anger at the mention of “my master” turn mourning into a mask",
+        "Significance: the usual roles are reversed, upper-class hypocrisy is mocked, and seduction becomes a theme of the novel"
+      ],
+      "category": "Analysis and significance",
+      "topic": "Analyzing the Seduction Scene",
+      "difficulty": "hard",
+      "explanation": "A full answer follows the likely structure: comment on what happens, analyze how it is done (her hints, his literal replies, the narrator’s irony), then say why the scene matters. Short quotations from the scene are the evidence.",
+      "source": "joseph_andrews_brief.md, Scene 1 (Book I, Chapter 5) and section 4 (likely answer structure)"
+    }
+  ]
+}

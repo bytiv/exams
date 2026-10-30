@@ -189,9 +189,12 @@ function start(work: Work): Run {
   const model = work.model ?? state.defaults.model
   const effort = work.effort ?? state.defaults.effort
   const prompt = `/generate-exams ${work.key}`
+  // The project settings (allowed commands, the exam-check hook) are passed in directly, so runs get them even in a
+  // folder Claude Code hasn't been told to trust (e.g. after the app moves).
+  const settings = path.join(P.root, '.claude', 'settings.json')
   const proc = spawn(
     'claude',
-    ['-p', prompt, '--model', model, '--effort', effort, '--permission-mode', 'acceptEdits', '--output-format', 'stream-json', '--verbose', '--include-partial-messages'],
+    ['-p', prompt, '--model', model, '--effort', effort, '--permission-mode', 'acceptEdits', '--settings', settings, '--output-format', 'stream-json', '--verbose', '--include-partial-messages'],
     { cwd: P.root, env: process.env, stdio: ['ignore', 'pipe', 'pipe'] },
   )
   const run: Run = { ...work, model, effort, proc, log: [`$ claude -p "${prompt}" --model ${model} --effort ${effort}`], startedAt: new Date().toISOString() }

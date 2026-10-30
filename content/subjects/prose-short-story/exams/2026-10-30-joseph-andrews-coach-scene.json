@@ -1,0 +1,229 @@
+{
+  "title": "Joseph Andrews, Coach Scene (Book I, Chapter 12)",
+  "icon": "🐎",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-10-30T17:38:30+02:00",
+  "kind": "generated",
+  "request": "20261030-152415",
+  "glossary": [
+    { "term": "stage-coach", "definition": "A horse-drawn coach that carried paying passengers on a fixed route, stopping at inns." },
+    { "term": "postillion", "definition": "A man who rides one of the horses pulling a coach and helps guide the team." },
+    { "term": "greatcoat", "definition": "A heavy overcoat." },
+    { "term": "man of wit", "definition": "Here, a man who thinks himself clever and amusing. The narrator uses the phrase ironically." },
+    { "term": "indicted", "definition": "Formally accused of a crime." },
+    { "term": "peril", "definition": "Danger. “At his peril” means he would suffer for it if he did." },
+    { "term": "lest", "definition": "For fear that." },
+    { "term": "modesty", "forms": ["modest"], "definition": "Here, a sense of decency about being seen undressed." },
+    { "term": "squeamish", "definition": "Easily shocked or offended; here, fussy about what is proper." },
+    { "term": "Pamela", "definition": "The heroine of Samuel Richardson’s novel Pamela, a servant girl admired for resisting her master’s advances. Here she stands for model virtue." },
+    { "term": "dram", "definition": "A small drink of strong alcohol." },
+    { "term": "Nantes", "definition": "A French brandy named after the city of Nantes." },
+    { "term": "Hungary-water", "definition": "An old scented water, made from rosemary, used as a perfume." },
+    { "term": "highwayman", "forms": ["highwaymen"], "definition": "A robber who attacks travellers on the road." },
+    { "term": "durst", "definition": "An old form of “dared”." },
+    { "term": "jargon", "definition": "The special words of a profession, hard for outsiders to follow." },
+    { "term": "conveyance", "definition": "In law, the transfer of property from one person to another." },
+    { "term": "writ of entry", "definition": "An old legal order used to recover land." },
+    { "term": "heirs in tail", "definition": "People who inherit an estate in a fixed line of descent. The lawyer uses the phrase as a joke about having children." },
+    { "term": "ejectment", "definition": "A legal action to remove someone from land. In the joke, it means being turned out." },
+    { "term": "hostler", "definition": "A man who looks after the horses at an inn." },
+    { "term": "surgeon", "definition": "In this period, a doctor who treated wounds and injuries." },
+    { "term": "wench", "definition": "An old word for a young woman, especially a servant. It sounds rude today." },
+    { "term": "reckoning", "definition": "An old word for the bill at an inn." },
+    { "term": "footman", "definition": "A male servant who attends a rich person." },
+    { "term": "shilling", "definition": "A small British silver coin worth twelve pence." },
+    { "term": "transported", "definition": "Sent abroad as a convict to a distant colony, as a punishment." },
+    { "term": "hen-roost", "definition": "A shed where hens sleep. Stealing from one was a petty theft." },
+    { "term": "hypocrisy", "forms": ["hypocritical"], "definition": "Pretending to be more virtuous, kind or sincere than one really is." },
+    { "term": "irony", "forms": ["ironic", "ironically"], "definition": "Saying or showing one thing while the truth is the opposite, so the reader sees the gap between the two." }
+  ],
+  "lesson": {
+    "part": 2,
+    "parts": 3,
+    "pages": [
+      {
+        "title": "The Coach Theme and the road",
+        "body": "**Recall from Part 1**: the exam asks you to analyze or comment on one scene, using passages you highlight yourself.\n\n**Book I, Chapter 12** is the scene for Assignment 2’s **Coach Theme**: the coach, which brought **all three classes of society** together in one place. Its title is “Containing many surprizing adventures which Joseph Andrews met with on the road, scarce credible to those who have never travelled in a stage-coach”.\n\n### Before the coach comes\n\nJoseph, walking on toward Fanny, is stopped by **two robbers** who take his money and demand his clothes. He fights back and is knocked senseless. They beat him until they think he is dead, **strip him entirely naked**, throw him into a ditch and leave.\n\n### Who is in the scene\n\n- **The lady**, a passenger\n- **The old gentleman**, who thinks himself witty (“the man of wit”)\n- **The young lawyer**, “a young man who belonged to the law”\n- **The coachman**, **the postillion** and **the lady’s footman**\n\nEach must decide what to do about a naked, bleeding man. The coach becomes a small copy of society."
+      },
+      {
+        "title": "Excuses for not helping",
+        "body": "The postillion hears Joseph groan and stops the horses. The others soon find reasons of their own not to help.\n\n| Person | What they say | What drives them |\n|---|---|---|\n| **Coachman** | “we are confounded late, and have no time to look after dead men” | his schedule; later he wants “a shilling for his carriage” |\n| **Lady** | “a naked man! Dear coachman, drive on and leave him” | she would “rather stay in that place to all eternity than ride with a naked man” |\n| **Old gentleman** | “let us make all the haste imaginable, or we shall be robbed too” | fear for himself |\n| **Lawyer** | save the man “for their own sakes” | fear of blame if Joseph dies |\n\nThe lady at first “called eagerly to the coachman to stop”, but cries “drive on and leave him” on hearing of “a naked man”.\n\nThe lawyer’s argument is legal, not kind: if Joseph dies, the passengers “might be called to some account for his murder”. He backs it with threats: a coachman who refuses Joseph does so “at his peril”, and if Joseph dies he “should be indicted for his murder”.\n\nThe coachman gives way only when he is “partly alarmed by the threats of the one, and partly by the promises of the other, and being perhaps a little moved with compassion”. Compassion comes last, and only “perhaps”.",
+        "check": {
+          "type": "mcq",
+          "question": "The narrator says the coachman agreed, “being perhaps a little moved with compassion”. What does the word “perhaps” suggest?",
+          "options": [
+            "Compassion was the weakest of the coachman’s reasons for agreeing",
+            "The coachman felt deep pity but tried hard to hide it from the others",
+            "Compassion was the main reason the coachman gave way in the end",
+            "The coachman had no reason to agree except the lawyer’s threat"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The narrator lists the lawyer’s threats and the old gentleman’s promise of beer first, and puts compassion last, with “perhaps a little”. So compassion is the weakest of his motives."
+        }
+      },
+      {
+        "title": "The greatcoat: the first real charity",
+        "body": "Joseph will not enter the coach unless he is **covered**: “so perfectly modest was this young man; such mighty effects had the spotless example of the amiable **Pamela**, and the excellent sermons of **Mr Adams**, wrought upon him”. The lady meanwhile “held the sticks of her fan before her eyes”.\n\nNo one will lend a coat:\n\n- the **gentlemen** say they are cold, and the man of wit says with a laugh that “charity began at home”\n- the **coachman**, who has “two greatcoats spread under him”, refuses “lest they should be made bloody”\n- the **lady’s footman** refuses for the same reason, and the lady approves\n\nJoseph “must have perished” unless the **postillion** had “voluntarily stript off a greatcoat, his only garment”. He swears “that he would rather ride in his shirt all his life than suffer a fellow-creature to lie in so miserable a condition”, and the passengers rebuke him for the oath.\n\n### The irony\n\nThe first person to act out of charity is a low-ranking servant, later “transported for robbing a hen-roost”. The respectable people talk of decency and charity and give nothing.",
+        "check": {
+          "type": "tf",
+          "question": "Joseph agrees to enter the coach as he is, because he is desperate for warmth.",
+          "answer": false,
+          "explanation": "Joseph refuses “to enter, unless he was furnished with sufficient covering to prevent giving the least offence to decency”. The narrator credits his modesty to the “spotless example of the amiable Pamela” and to Mr Adams’s sermons."
+        }
+      },
+      {
+        "title": "Hypocrisy exposed: the lady and the lawyer",
+        "body": "The man of wit asks the lady for “a dram” to warm Joseph. She answers “with some resentment” that she “never tasted any such thing”.\n\nThen a **robber** stops the coach and demands the passengers’ money, which they “readily gave”. The lady, “in her fright”, hands over her **little silver bottle**. The robber drinks her health and declares it held “some of the best **Nantes**” (a French brandy). She later says it was “the mistake of her maid”, who should have filled it with **Hungary-water** (a scented water).\n\nHer refinement is a **pose**, and one detail exposes it.\n\n### The lawyer\n\n- After the robbers leave, he says that “if it had been daylight” and he “could have come at his pistols” he “would not have submitted to the robbery”.\n- He claims he has often met highwaymen and “none ever durst attack him”, and that he gave up his money easily only because he was “more afraid for the lady than for himself”.\n- He makes “very pretty jests” in legal terms about Joseph and the lady being alone: a “conveyance”, a “writ of entry” to “create heirs in tail”, a “settlement” with no danger of “ejectment”. The narrator calls it “an inundation of the like gibberish”.\n\nThe lawyer is a **boaster** who gave in at once and now uses his profession’s jargon to show off.",
+        "check": {
+          "type": "mcq",
+          "question": "The narrator calls the lawyer’s jests about a “conveyance” and “heirs in tail” “gibberish”. What is the lawyer doing?",
+          "options": [
+            "Turning legal jargon into jokes to show off, instead of helping Joseph",
+            "Giving Joseph serious advice about how to get his stolen money back",
+            "Explaining to the lady how the robbers could be brought to trial",
+            "Warning the passengers that Joseph may be one of the robbers himself"
+          ],
+          "correctAnswer": 0,
+          "explanation": "His jokes use the language of his profession and are aimed at Joseph and the lady being alone. The narrator’s word “gibberish” shows they are empty show, not help."
+        }
+      },
+      {
+        "title": "The inn: kindness and cruelty",
+        "body": "The coach stops at an inn where only a **servant-maid**, Betty, is up. She is “a good-natured wench, and not so squeamish as the lady had been”: she builds up the fire, finds Joseph a hostler’s greatcoat and prepares his bed. The coachman calls up a **surgeon**, then hurries his passengers away.\n\n### The Tow-wouses\n\nAt dawn **Mr Tow-wouse**, the innkeeper, orders Betty to take Joseph one of his own shirts, “to lend a poor naked man”. His wife, **Mrs Tow-wouse**, is furious:\n\n| She says | It shows |\n|---|---|\n| “Touch one if you dare” | she threatens Betty |\n| “where’s his money to pay his reckoning?” | she thinks of payment, not of Joseph’s suffering |\n| “common charity teaches us to provide for ourselves and our families” | she turns “charity” into self-interest |\n\nMr Tow-wouse protests that “common charity won’t suffer you to do that”, but he gives way at once: “you know I never contradict you”.\n\nSo the low-ranking maid is the one who helps, and the innkeeper’s wife thinks first of her purse."
+      },
+      {
+        "title": "What the scene shows",
+        "body": "**Recall from Part 1**: the narrator’s irony says one thing and shows another.\n\n| Idea | Evidence |\n|---|---|\n| **One sufferer tests every class** | lady, gentlemen, lawyer, coachman, postillion, footman, maid, innkeepers |\n| **Self-interest hides behind good words** | “for their own sakes”; “charity began at home”; “common charity teaches us to provide for ourselves” |\n| **Rank does not mean kindness** | the postillion and Betty help freely; the lady, the gentlemen and Mrs Tow-wouse hold back |\n| **Hypocrisy** | the lady’s “never tasted any such thing” and her silver bottle; the lawyer’s boast about his pistols |\n| **Irony** | “the man of wit”, “very pretty jests”, “a good-natured wench” |\n\n### Significance in the novel\n\nAssignment 2 treats the coach as the place where **all three classes** meet. The scene shows what they are like: the respectable put **decency, safety, money and the law** before a suffering man, while the lowest-ranking give real help. Fielding uses the coach to expose the hypocrisy of the respectable, whose talk of decency and charity hides fear and self-interest."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "In Assignment 2, the “Coach Theme” rests on which idea about the stage-coach?",
+      "options": [
+        "It brings all three classes of society together in one place",
+        "It carries Joseph away from the dangers of the road to safety",
+        "It shows that travelling together makes strangers kind to each other",
+        "It keeps the rich passengers apart from the poorer ones"
+      ],
+      "correctAnswer": 0,
+      "category": "The Coach Theme",
+      "topic": "What the Coach Theme means",
+      "difficulty": "easy",
+      "explanation": "Assignment 2 describes the coach as the place that “brought all three classes of society together in one place”. That is why Joseph’s plight tests the lady, the gentlemen, the lawyer and the servants side by side. The coach does not carry him to safety, and the passengers are not kind to each other.",
+      "source": "joseph_andrews_brief.md, Scene 2 (Book I, Chapter 12) and section 3 (Assignment 2)"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "The lawyer says it is “advisable to save the poor creature’s life, for their own sakes”. What is his real motive?",
+      "options": [
+        "Fear of being blamed if Joseph dies after they have passed him by",
+        "Simple pity for a man who has been robbed and beaten almost to death",
+        "A wish to impress the lady by acting with a gentleman’s courage",
+        "A professional duty to catch the robbers and bring them to justice"
+      ],
+      "correctAnswer": 0,
+      "category": "The passengers’ motives",
+      "topic": "The lawyer’s motive",
+      "difficulty": "medium",
+      "explanation": "The lawyer reasons that if Joseph died, the passengers “might be called to some account for his murder”, so saving him protects them. His argument is about self-protection, not pity. The narrator confirms it: he “was afraid of some mischief happening to himself”.",
+      "source": "joseph_andrews_brief.md, Scene 2 (Book I, Chapter 12)"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "Joseph is saved from the cold only when one person strips off his own greatcoat. Why is this act ironic?",
+      "options": [
+        "A low-ranking servant, later transported for theft, gives freely where the respectable refuse",
+        "The respectable lawyer, who had argued for helping Joseph, finally gives a coat as well",
+        "The coachman, who first refused to stop, is shamed into giving one of his two coats",
+        "The old gentleman, who joked that charity began at home, gives up his coat to impress the lady"
+      ],
+      "correctAnswer": 0,
+      "category": "Charity and hypocrisy",
+      "topic": "The postillion’s greatcoat",
+      "difficulty": "hard",
+      "explanation": "The postillion, a servant, gives “his only garment” and swears he would “rather ride in his shirt all his life” than let a fellow-creature suffer. He is later “transported for robbing a hen-roost”, yet the gentlemen, the coachman and the lady’s footman all refuse a coat. The respectable are uncharitable, and the one who ends as a thief is kind.",
+      "source": "joseph_andrews_brief.md, Scene 2 (Book I, Chapter 12)"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "The lady says she “never tasted any such thing” as a dram, but a robber finds “some of the best Nantes” in her silver bottle. What does the episode expose?",
+      "options": [
+        "Hypocrisy: she poses as refined, yet her bottle holds brandy",
+        "Cowardice: she hands over her bottle in terror while the men resist",
+        "Honesty: she admits at once that her bottle holds brandy, not perfume",
+        "Carelessness: she never checked what her maid put in the bottle"
+      ],
+      "correctAnswer": 0,
+      "category": "Charity and hypocrisy",
+      "topic": "The lady’s silver bottle",
+      "difficulty": "hard",
+      "explanation": "The lady tells the man of wit that she “never tasted any such thing” as a dram, yet the robber drinks from her bottle and calls it “some of the best Nantes”. Her excuse that her maid should have filled it with Hungary-water only protects her pose. The men also gave up their money, so cowardice is not the point.",
+      "source": "joseph_andrews_brief.md, Scene 2 (Book I, Chapter 12)"
+    },
+    {
+      "id": "q5",
+      "type": "tf",
+      "question": "After the robbers leave, the lawyer says he would not have given up his money if it had been daylight and he could have reached his pistols.",
+      "answer": true,
+      "category": "Charity and hypocrisy",
+      "topic": "The lawyer’s boast",
+      "difficulty": "easy",
+      "explanation": "The lawyer boasts that he “would not have submitted to the robbery” if he “could have come at his pistols”, and that “none ever durst attack him”. In fact the passengers, he included, “readily gave” their money, so the narrator shows him to be a boaster.",
+      "source": "joseph_andrews_brief.md, Scene 2 (Book I, Chapter 12)"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "The maid Betty is “a good-natured wench, and not so squeamish as the lady had been”. What does this comparison suggest?",
+      "options": [
+        "The kindest person here is a servant, while the lady’s fine manners hide unkindness",
+        "Servants are careless of decency, which is why the lady was right to refuse Joseph",
+        "The lady’s squeamishness was sensible, and Betty is too soft-hearted to judge well",
+        "Betty helps Joseph only because she hopes the coachman will reward her for it"
+      ],
+      "correctAnswer": 0,
+      "category": "The inn",
+      "topic": "Betty and the lady",
+      "difficulty": "medium",
+      "explanation": "The narrator sets Betty’s ready kindness against the lady’s “squeamish” refusal to ride with a naked man. Here the lowest-ranking people help and the genteel hold back, so rank and manners are no guide to charity. The narrator’s tone approves of Betty and does not criticise her.",
+      "source": "joseph_andrews_brief.md, Scene 2 (Book I, Chapter 12)"
+    },
+    {
+      "id": "q7",
+      "type": "fill",
+      "question": "Mrs Tow-wouse refuses to lend Joseph a ___ and asks where his money will come from to pay his ___.",
+      "answers": [["shirt"], ["reckoning", "bill"]],
+      "hints": ["A garment worn next to the skin, which her husband sends Betty to fetch", "An old word for what a guest owes the innkeeper when he leaves"],
+      "category": "The inn",
+      "topic": "Mrs Tow-wouse and charity",
+      "difficulty": "medium",
+      "explanation": "Mrs Tow-wouse threatens Betty for fetching a shirt for “a poor naked man” and asks, “where’s his money to pay his reckoning?” She thinks of payment, not of Joseph’s suffering, and calls her selfishness “common charity”.",
+      "source": "joseph_andrews_brief.md, Scene 2 (Book I, Chapter 12)"
+    },
+    {
+      "id": "q8",
+      "type": "written",
+      "question": "Comment on and analyze the Coach Scene (Book I, Chapter 12), then explain its significance in the novel. Write 5–6 sentences and use at least two short quotations from the scene.",
+      "modelAnswer": "In Book I, Chapter 12, the robbed and naked Joseph lies in a ditch, and the stage-coach brings people of different classes together to test them. The coachman cares about time and money, the lady about decency (“drive on and leave him”), the old gentleman about his own safety, and the lawyer helps only “for their own sakes”. The first real charity comes from the postillion, a low-ranking servant who strips off his only greatcoat. The narrator’s irony exposes hypocrisy: the lady who “never tasted” a dram carries brandy, and the boastful lawyer gives up his money at once. At the inn, Betty helps, while Mrs Tow-wouse puts her purse before “common charity”. The scene shows that rank and respectability do not make people kind.",
+      "keyPoints": [
+        "The Coach Theme: the coach brings all three classes together, and Joseph’s plight tests each of them",
+        "Self-interest drives the passengers (the lawyer’s “for their own sakes”, the coachman’s time and money)",
+        "The first real charity comes from low-ranking people: the postillion’s greatcoat and Betty’s help",
+        "Hypocrisy and irony: the lady’s silver bottle, the lawyer’s boasts and jargon, Mrs Tow-wouse’s “common charity”",
+        "Significance: rank and respectability do not mean kindness, and the narrator’s irony exposes the respectable"
+      ],
+      "category": "Analysis and significance",
+      "topic": "Analyzing the Coach Scene",
+      "difficulty": "hard",
+      "explanation": "A full answer follows the likely structure: comment on what happens, analyze how it is done (the contrasting reactions and the narrator’s irony), then say why the scene matters. Short quotations from the scene are the evidence.",
+      "source": "joseph_andrews_brief.md, Scene 2 (Book I, Chapter 12) and section 4 (likely answer structure)"
+    }
+  ]
+}

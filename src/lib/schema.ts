@@ -24,10 +24,12 @@ const questionBase = {
   /** Set from the app when a question looks wrong; the next generation run fixes it. */
   flag: z.object({ reason: z.string(), at: z.string() }).optional(),
   /**
-   * What the voice reads instead of the question, options, explanation (and model answer): for Arabic, the same text with full tashkeel.
+   * What the voice reads instead of the question, options, explanation (and model answer and key points): for Arabic, the same text with full tashkeel.
    * Never shown (only through "View tashkeel" locally).
    */
-  spoken: z.object({ question: text, options: z.array(text).optional(), explanation: text.optional(), modelAnswer: text.optional() }).optional(),
+  spoken: z
+    .object({ question: text, options: z.array(text).optional(), explanation: text.optional(), modelAnswer: text.optional(), keyPoints: z.array(text).optional() })
+    .optional(),
 }
 
 export const McqSchema = z.object({
@@ -173,6 +175,11 @@ export const GenerateRequestSchema = z.object({
   lesson: z.enum(LESSON_LENGTHS).optional(),
   /** How long written questions' model answers are. Missing = medium. */
   answerLength: z.enum(ANSWER_LENGTHS).optional(),
+  /** A word range for every model answer, chosen in the app instead of `answerLength`. */
+  answerWords: z
+    .object({ min: z.number().int().min(1).max(2000), max: z.number().int().min(1).max(2000) })
+    .refine((w) => w.min <= w.max, 'min must not be more than max')
+    .optional(),
   /** Ids of existing exams whose questions must not be repeated. Missing = every exam in the subject. */
   avoidExams: z.array(z.string()).optional(),
 })

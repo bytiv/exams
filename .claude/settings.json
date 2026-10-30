@@ -15,7 +15,12 @@
       "Bash(identify:*)",
       "Bash(mkdir -p .cache:*)",
       "Bash(date:*)",
-      "Bash(ls:*)"
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(head:*)",
+      "Bash(tail:*)",
+      "Bash(wc:*)",
+      "Bash(grep:*)"
     ]
   },
   "hooks": {

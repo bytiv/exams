@@ -93,6 +93,8 @@ export function qualityIssues(exam: Exam): Issue[] {
       else if (q.type === 'mcq' && !q.spoken.options) issues.push({ level: 'error', where, message: '"spoken" needs the options too' })
       else if (q.explanation && !q.spoken.explanation) issues.push({ level: 'error', where, message: '"spoken" needs the explanation too' })
       else if (q.type === 'written' && !q.spoken.modelAnswer) issues.push({ level: 'error', where, message: '"spoken" needs the model answer too' })
+      else if (q.type === 'written' && q.keyPoints?.length && q.spoken.keyPoints?.length !== q.keyPoints.length)
+        issues.push({ level: 'error', where, message: '"spoken" needs the key points too, one for each' })
     }
     exam.lesson?.pages.forEach((page, i) => {
       if (!page.spoken)

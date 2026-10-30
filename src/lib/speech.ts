@@ -26,19 +26,27 @@ const WORDS: Record<Lang, { labels: string[]; tf: string; blank: string; truth: 
   fr: { labels: OPTION_KEYS.fr.map((k) => `Réponse ${k}`), tf: 'Vrai ou faux ?', blank: 'blanc', truth: ["L'affirmation est fausse.", "L'affirmation est vraie."] },
 }
 
-/** Marks for what's read after answering: the explanation, and a written question's model answer. */
+/** Marks for what's read after answering: the explanation, a written question's model answer, and its key points (KEY_POINT + n). */
 export const EXPLANATION = 1000
 export const MODEL_ANSWER = 1001
+export const KEY_POINT = 1100
+
+/** The model answer or one of its key points: what the answer's ▶ reads. */
+export const isAnswerMark = (mark: number | null | undefined) => mark === MODEL_ANSWER || (mark != null && mark >= KEY_POINT)
 
 /** How many segments come before the part that's read after answering. */
 const askedCount = (q: Question | LessonCheck) => (q.type === 'mcq' ? 1 + q.options.length ** 2 : q.type === 'tf' ? 2 : 1)
 
-/** Read after answering: a written question's model answer, then the explanation (true/false first says which it is). */
+/** Read after answering: a written question's model answer and key points, then the explanation (true/false first says which it is). */
 function afterSpeech(q: Question | LessonCheck, lang: Lang): (Segment & { mark: number })[] {
   const w = WORDS[lang]
   const out: (Segment & { mark: number })[] = []
   const add = (text: string, mark: number) => sentences(text).forEach((s) => out.push({ text: sentence(speech(s.text)), pause: 0.35, mark }))
-  if (q.type === 'written') add(q.spoken?.modelAnswer ?? q.modelAnswer, MODEL_ANSWER)
+  if (q.type === 'written') {
+    add(q.spoken?.modelAnswer ?? q.modelAnswer, MODEL_ANSWER)
+    const points = q.spoken?.keyPoints?.length === q.keyPoints?.length ? q.spoken?.keyPoints : q.keyPoints
+    points?.forEach((p, i) => add(p, KEY_POINT + i))
+  }
   const why = q.spoken?.explanation ?? q.explanation
   if (q.type === 'tf') add(`${w.truth[Number(q.answer)]} ${why ?? ''}`, EXPLANATION)
   else if (why) add(why, EXPLANATION)

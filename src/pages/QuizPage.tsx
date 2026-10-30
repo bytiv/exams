@@ -25,7 +25,7 @@ import {
   type Session,
 } from '../lib/progress.ts'
 import type { Exam, Question } from '../lib/schema.ts'
-import { MODEL_ANSWER, explanationSteps, questionSteps } from '../lib/speech.ts'
+import { MODEL_ANSWER, explanationSteps, isAnswerMark, questionSteps } from '../lib/speech.ts'
 import AudioSheet from './lesson/AudioSheet.tsx'
 import SpeedSheet, { formatSpeed } from './lesson/SpeedSheet.tsx'
 import LessonIntro from './quiz/LessonIntro.tsx'
@@ -111,11 +111,11 @@ export default function QuizPage() {
     [exam, player, slug, examId],
   )
 
-  /** Reads only a written question's model answer, as soon as it's shown. */
+  /** Reads only a written question's model answer and its key points, as soon as they're shown. */
   const readAnswer = useCallback(
     (q: Question) => {
       const clip = exam?.audio?.questions?.[q.id]
-      const steps = clip && exam ? explanationSteps(q, clip, exam.lang).filter((s) => s.mark === MODEL_ANSWER) : []
+      const steps = clip && exam ? explanationSteps(q, clip, exam.lang).filter((s) => isAnswerMark(s.mark)) : []
       if (!clip || !steps.length) return
       setLastRead('answer')
       player.playSteps(audioUrl(slug, examId, clip), steps)

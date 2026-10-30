@@ -1,0 +1,44 @@
+{
+  "status": "done",
+  "notes": "",
+  "createdAt": "2026-10-30T15:24:15.548Z",
+  "completedAt": "2026-10-30T17:49:33+02:00",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "kokoro:af_heart",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "max",
+  "mode": "generate",
+  "material": [
+    "2026-10-30/joseph_andrews_brief.md"
+  ],
+  "section": "Midterm",
+  "exams": 3,
+  "questionsPerExam": 8,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "written",
+    "fill",
+    "tf"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "medium",
+  "answerLength": "medium",
+  "avoidExams": [],
+  "result": {
+    "exams": [
+      "2026-10-30-joseph-andrews-seduction-scene",
+      "2026-10-30-joseph-andrews-coach-scene",
+      "2026-10-30-joseph-andrews-court-scene"
+    ],
+    "notes": "The brief gives the three scene texts but no analysis from Dr. Heba, so the lessons' readings (irony, role reversal, hypocrisy, satire) are my close reading of the passages, and the answer structure (comment, analyze, significance) is the brief's own inference: check both against what Dr. Heba taught in class. No questions cover Assignments 3 and 4 (the parsons, Fanny), because the brief does not say they are examined. Glossary definitions for old words, legal terms and Pamela come from general knowledge, not from the brief."
+  },
+  "audioDone": true
+}

@@ -16,8 +16,9 @@ type Settings = {
   types: QuestionType[]
   lesson: boolean
   lessonLength: LessonLength
-  /** How long written questions' model answers are. */
-  answerLength: AnswerLength
+  /** How long written questions' model answers are: a preset, or `custom` for the word range in `answerWords`. */
+  answerLength: AnswerLength | 'custom'
+  answerWords: { min: number; max: number }
   /** Audio recorded after the exam is written: none, the lesson, the questions, or both. */
   audio: 'none' | 'lesson' | 'questions' | 'both'
 }
@@ -35,6 +36,7 @@ function loadSettings(subject: SubjectSummary): Settings {
     lesson: false,
     lessonLength: 'medium',
     answerLength: 'medium',
+    answerWords: { min: 40, max: 80 },
     audio: 'none',
   }
   try {
@@ -47,7 +49,8 @@ function loadSettings(subject: SubjectSummary): Settings {
       types: saved.types?.length ? saved.types : base.types,
       lesson: saved.lesson ?? base.lesson,
       lessonLength: LESSON_LENGTHS.includes(saved.lessonLength) ? saved.lessonLength : base.lessonLength,
-      answerLength: ANSWER_LENGTHS.includes(saved.answerLength) ? saved.answerLength : base.answerLength,
+      answerLength: [...ANSWER_LENGTHS, 'custom'].includes(saved.answerLength) ? saved.answerLength : base.answerLength,
+      answerWords: Number.isInteger(saved.answerWords?.min) && Number.isInteger(saved.answerWords?.max) ? saved.answerWords : base.answerWords,
       audio: ['none', 'lesson', 'questions', 'both'].includes(saved.audio) ? saved.audio : base.audio,
     }
   } catch {
@@ -159,9 +162,12 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
         material.unshift(name)
       }
       localStorage.setItem(storageKey(subject.slug), JSON.stringify(settings))
-      const { lesson, lessonLength, ...counts } = settings
+      const { lesson, lessonLength, answerLength, answerWords, ...counts } = settings
+      const custom = answerLength === 'custom'
       const { id } = await api.createRequest(subject.slug, {
         ...counts,
+        answerLength: custom ? undefined : answerLength,
+        answerWords: custom ? { min: Math.min(answerWords.min, answerWords.max), max: Math.max(answerWords.min, answerWords.max) } : undefined,
         mode: copy ? 'copy' : 'generate',
         material,
         avoidExams: copy ? [] : avoidList,
@@ -472,9 +478,19 @@ export default function NewExamSheet({ subject, onClose, onStarted }: { subject:
             <Segmented
               value={settings.answerLength}
               onChange={(v) => set('answerLength', v)}
-              options={ANSWER_LENGTHS.map((l) => ({ value: l, label: ANSWER_LABELS[l] }))}
+              options={[...ANSWER_LENGTHS.map((l) => ({ value: l, label: ANSWER_LABELS[l] })), { value: 'custom' as const, label: 'Custom' }]}
             />
-            <p className="text-xs text-muted">{ANSWER_HINTS[settings.answerLength]}</p>
+            {settings.answerLength === 'custom' ? (
+              <div className="flex flex-wrap items-center gap-2 text-sm">
+                From
+                <NumberField value={settings.answerWords.min} min={5} max={1000} onChange={(v) => set('answerWords', { ...settings.answerWords, min: v })} />
+                to
+                <NumberField value={settings.answerWords.max} min={5} max={1000} onChange={(v) => set('answerWords', { ...settings.answerWords, max: v })} />
+                words
+              </div>
+            ) : (
+              <p className="text-xs text-muted">{ANSWER_HINTS[settings.answerLength]}</p>
+            )}
           </div>
         )}
 

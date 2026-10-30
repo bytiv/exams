@@ -8,7 +8,7 @@ import { praiseFor } from '../../lib/praise.ts'
 import type { Attempt } from '../../lib/progress.ts'
 import type { Fill, GlossaryEntry, Lang, Mcq, Question, Tf, Written } from '../../lib/schema.ts'
 import { visible } from '../../lib/text.ts'
-import { EXPLANATION, MODEL_ANSWER, OPTION_KEYS } from '../../lib/speech.ts'
+import { EXPLANATION, KEY_POINT, MODEL_ANSWER, OPTION_KEYS, isAnswerMark } from '../../lib/speech.ts'
 
 type Props = {
   question: Question
@@ -383,12 +383,12 @@ function WrittenBody({ question: q, attempt, onAnswer, reading, onReadAnswer, lo
                 onClick={onReadAnswer}
                 className={cx(
                   'ms-auto grid size-9 shrink-0 place-items-center rounded-full transition active:scale-90',
-                  reading === MODEL_ANSWER || loading === 'answer' ? 'bg-accent text-white' : 'bg-surface/70 text-muted hover:text-ink',
+                  isAnswerMark(reading) || loading === 'answer' ? 'bg-accent text-white' : 'bg-surface/70 text-muted hover:text-ink',
                 )}
                 aria-label="Read the model answer aloud"
                 title="Read it aloud"
               >
-                {loading === 'answer' ? <Spinner className="size-4" /> : reading === MODEL_ANSWER ? <AudioLines className="size-4 animate-pulse" /> : <Volume2 className="size-4" />}
+                {loading === 'answer' ? <Spinner className="size-4" /> : isAnswerMark(reading) ? <AudioLines className="size-4 animate-pulse" /> : <Volume2 className="size-4" />}
               </button>
             )}
           </div>
@@ -403,8 +403,8 @@ function WrittenBody({ question: q, attempt, onAnswer, reading, onReadAnswer, lo
             <>
               <div className="pt-1 text-xs font-semibold uppercase tracking-wider text-muted">Key points</div>
               <ul dir="auto" className="space-y-1.5">
-                {q.keyPoints.map((p) => (
-                  <li key={p} className="flex gap-2">
+                {q.keyPoints.map((p, i) => (
+                  <li key={p} className={cx('flex gap-2', reading === KEY_POINT + i && READING)}>
                     <CircleCheck className="mt-0.5 size-4 shrink-0 text-accent" />
                     <span>
                       <Glossed text={p} />
@@ -451,7 +451,7 @@ function Feedback({
 }) {
   // Self-graded written answers already show everything unless there's an explanation, a source or audio.
   if (q.type === 'written' && !q.explanation && !q.topic && !q.source && !onRead) return null
-  const explaining = reading === EXPLANATION || reading === MODEL_ANSWER
+  const explaining = reading === EXPLANATION || isAnswerMark(reading)
   const tone = attempt.points >= 1 ? 'good' : attempt.points > 0 ? 'warn' : 'bad'
   const Icon = tone === 'good' ? CircleCheck : tone === 'warn' ? Info : CircleX
   return (

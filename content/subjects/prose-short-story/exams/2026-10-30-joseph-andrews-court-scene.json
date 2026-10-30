@@ -1,0 +1,231 @@
+{
+  "title": "Joseph Andrews, Court Scene (Book II, Chapter 11)",
+  "icon": "⚖️",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-10-30T17:38:30+02:00",
+  "kind": "generated",
+  "request": "20261030-152415",
+  "glossary": [
+    { "term": "justice", "definition": "Short for justice of the peace: a local magistrate, often a country gentleman, who examined people accused of crimes." },
+    { "term": "assizes", "forms": ["assize", "size"], "definition": "The court sessions held in each county to try serious crimes. “Size” is the justice’s short form." },
+    { "term": "mittimus", "definition": "A warrant ordering a prisoner to be sent to gaol." },
+    { "term": "gaol", "definition": "The old spelling of “jail”." },
+    { "term": "deposition", "definition": "A witness’s statement made under oath and written down." },
+    { "term": "perjury", "definition": "Lying under oath in a court or before a magistrate." },
+    { "term": "ignoramus", "definition": "Latin for “we do not know”. In old law, a grand jury wrote it on an accusation it found unsupported, so the case ended. The word now also means an ignorant person." },
+    { "term": "cassock", "definition": "A long black robe worn by a clergyman." },
+    { "term": "cyphers", "forms": ["cypher"], "definition": "The old spelling of “ciphers”: writing in secret code." },
+    { "term": "Aeschylus", "definition": "An ancient Greek writer of tragic plays." },
+    { "term": "catechism", "definition": "A set of questions and answers used to teach the basics of the Christian faith." },
+    { "term": "fathers", "definition": "Here, the early Christian writers known as the Church Fathers. The parson pretends the book is one of their works." },
+    { "term": "antiquity", "definition": "An ancient object or work." },
+    { "term": "squire", "definition": "A country gentleman who owns land and has local standing." },
+    { "term": "parson", "definition": "A clergyman in charge of a parish, the area served by one church." },
+    { "term": "clerk", "definition": "Here, the justice’s assistant, who writes the legal papers. A parish clerk is a church official who helps lead the singing." },
+    { "term": "bail", "definition": "Money or a pledge given so that an accused person can go free until the trial." },
+    { "term": "bind over", "forms": ["bind them all over"], "definition": "To order someone by law to behave well or to appear in court, under threat of a penalty." },
+    { "term": "litigious", "definition": "Fond of quarrelling and going to law." },
+    { "term": "regaling", "definition": "Feasting and drinking merrily." },
+    { "term": "discernment", "definition": "Good judgement; the ability to see the truth of a matter." },
+    { "term": "magistrate", "definition": "An official, such as a justice of the peace, who judges minor crimes." },
+    { "term": "divine", "definition": "Here, a clergyman." },
+    { "term": "mirth", "definition": "Merry laughter and high spirits." },
+    { "term": "fox-chase", "definition": "A hunt in which riders and hounds chase a fox across the countryside." },
+    { "term": "impertinent", "definition": "Rude and disrespectful, especially toward someone of higher rank." },
+    { "term": "banter", "definition": "Here, to mock or trick someone." },
+    { "term": "apprehending", "forms": ["apprehend", "apprehended"], "definition": "Arresting." },
+    { "term": "privily", "definition": "Secretly." },
+    { "term": "satire", "definition": "Writing that mocks people’s faults, such as foolishness or corruption, in order to criticize them." },
+    { "term": "irony", "forms": ["ironic", "ironically"], "definition": "Saying or showing one thing while the truth is the opposite, so the reader sees the gap between the two." }
+  ],
+  "lesson": {
+    "part": 3,
+    "parts": 3,
+    "pages": [
+      {
+        "title": "A trial as entertainment",
+        "body": "**Recall from Part 1**: the exam asks you to analyze or comment on one scene, using passages you highlight yourself.\n\n**Book II, Chapter 11** is the scene for Assignment 5 (*analyze the court scene*). Its title is “What happened to them while before the justice. A chapter very full of learning”.\n\n**Who is on trial**: **Parson Adams** and **Fanny**, brought in as robbers. A man who “pretended to be robbed” has accused them. The men who caught them are so busy arguing over “the division of the reward for apprehending these innocent people” that they hardly listen to them.\n\n### The justice\n\n- He has “just returned from a fox-chase” and has not finished his dinner.\n- He has the prisoners taken “into the stable”, where servants and neighbours “flocked together to see them”.\n- He is “in the height of his mirth and his cups” and expects “good sport in their examination”.\n- He reviles the prisoners and promises they will be “made examples of at the ensuing assizes”. He takes the depositions only when his clerk reminds him, and lights his pipe meanwhile.\n\nHis company jokes at Fanny’s expense and mocks Adams’s cassock: “What have we here, a parson?”"
+      },
+      {
+        "title": "No regard for the evidence",
+        "body": "The justice swears the witnesses “without reading a syllable” and orders his clerk to make the **mittimus**: the warrant that sends a prisoner to gaol.\n\n| Adams | The justice |\n|---|---|\n| “He hoped he should not be condemned unheard.” | “we are not trying you now; I shall only commit you to gaol” |\n| “Is it no punishment, sir, for an innocent man to lie several months in gaol?” | “What signifies all you can say?”; “is it not here in black and white against you?” |\n| asks to be heard before the mittimus is signed | calls him “a very impertinent fellow to take up so much of my time” |\n\nThe justice says Adams can prove his innocence at the assizes, where he “will be found *ignoramus*” and so “no harm done”.\n\n### The suspicious book\n\nAmong the things found on Adams are a penknife and a book that the clerk thinks is written in “cyphers”. The justice at once suspects that Adams “may be in a plot against the Government” and orders: “Produce the book.”",
+        "check": {
+          "type": "mcq",
+          "question": "What does Adams mean when he hopes he will not be “condemned unheard”?",
+          "options": [
+            "That he will not be punished before he has been allowed to speak in his defence",
+            "That he will not be punished in secret, with no one told of the verdict",
+            "That he will not be punished by a justice who does not know the law",
+            "That he will not be punished without any witnesses being called against him"
+          ],
+          "correctAnswer": 0,
+          "explanation": "“Unheard” means that nobody has listened to him. Adams asks to be heard before the mittimus is signed, but the justice says what he says does not matter, since the case is “in black and white”."
+        }
+      },
+      {
+        "title": "False learning: the Aeschylus episode",
+        "body": "Adams says the book is a manuscript of **Aeschylus**, an ancient Greek writer. Nobody in the court can recognise it:\n\n- the clerk: “an outlandish name”\n- the justice: “A fictitious name rather, I believe”, and of the page, “’tis all writing”\n- a guest says it “looked very much like Greek”, but he has not seen any for “a very long time”\n\nSo they call on **the parson of the parish**, who takes the book, “putting on his spectacles and gravity together”. First he says it is Greek, “a very fine piece of antiquity”, stolen from the clergyman whose cassock Adams wears. Then he declares it “a manuscript of one of the fathers”, beginning with “the catechism in Greek”, and pretends to read its first words as “What’s your name?”\n\nThe justice asks Adams his name, and Adams answers: “It is Aeschylus, and I will maintain it.” The justice takes this for a false name: “make Mr Aeschylus his mittimus. I will teach you to banter me with a false name.”\n\nThe parson later hands the book back “without saying a word”. Adams “plainly discerned his ignorance” but will not **expose** it.\n\n### The irony of the title\n\n“A chapter very full of learning”: the men who pose as learned are ignorant, and the one real scholar is treated as a criminal.",
+        "check": {
+          "type": "mcq",
+          "question": "The parson of the parish takes the book, “putting on his spectacles and gravity together”. What does this suggest about him?",
+          "options": [
+            "He acts the part of a serious scholar for his audience",
+            "He is short-sighted and needs glasses to see the page",
+            "He is a respected scholar who reads Greek with ease",
+            "He is afraid of being blamed if he gets it wrong"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Putting on “gravity” like a pair of spectacles shows that he is playing the part of a learned man. He cannot read Greek, so he invents what the book says."
+        }
+      },
+      {
+        "title": "The squire: rank decides",
+        "body": "One of the company asks Adams whether he knows **Lady Booby**. Adams recognises the speaker: “O squire! are you there?” The squire tells the justice:\n\n> Mr Adams is a clergyman, as he appears, and a gentleman of a very good character.\n\nThe justice changes at once.\n\n| Before the squire speaks | After |\n|---|---|\n| the sworn depositions are enough to commit both prisoners | “if he is a gentleman… I don’t desire to commit him, not I” |\n| Adams is “a very impertinent fellow” | “give the gentleman a glass to wet his whistle” |\n| he will not hear Adams | he lets Adams tell his whole story, and believes “every syllable” on his “bare affirmation, notwithstanding the depositions on oath to the contrary” |\n\nHe boasts, “Nobody can say I have committed a gentleman since I have been in the commission”, yet at first he would “commit the woman by herself, and take your bail for the gentleman”.\n\nThe witness who accused them, seeing how matters were going, has “privily withdrawn”. The justice flies into a passion and tells the captors to find “the fellow who was guilty of perjury” within two days, or he will “bind them all over to their good behaviour”. Adams is asked to sit down and take a glass with him."
+      },
+      {
+        "title": "The quarrel over the reward, and the exit",
+        "body": "Outside, the men who arrested Adams and Fanny have been “regaling” on the justice’s strong beer. They fall to “cuffing each other”, quarrelling over “to whom, if Adams had been convicted, the greater share of the reward for apprehending him had belonged”. The justice stops the fray. Everyone laughs except **Adams**, who groans at “so litigious a temper in men”.\n\nHe tells a story. Three young men competed to be parish clerk, and Adams gave the place to “him who had the happiest knack at setting a psalm” (leading the singing). The two who lost argued about their own skill, first disturbing the church and then fighting. The quarrel ended only when the clerk died and Adams promoted one of them. His lesson: it is folly to grow “warm in disputes in which neither party is interested”.\n\nThe justice then praises his own “nice discernment”. Adams argues that, “in strictness of law”, the justice ought to have committed him, and the justice “as vehemently” says he ought not.\n\n### The exit\n\nFanny hears that a young fellow is going to the inn where the stage-coach carrying **Joseph** has stopped. She sends for Adams, and he goes with her. The narrator ends: “the law seemed shamefully to intend to set a magistrate and a divine together by the ears.”",
+        "check": {
+          "type": "tf",
+          "question": "Adams argues that the justice ought to have committed him.",
+          "answer": true,
+          "explanation": "The two dispute “whether he ought not, in strictness of law, to have committed him, the said Adams”: Adams says yes and the justice says no. The comic quarrel ends only when Fanny calls Adams away."
+        }
+      },
+      {
+        "title": "What the scene shows",
+        "body": "**Recall from Part 2**: the lawyer’s threats and jargon already showed the law serving self-interest.\n\n| Idea | Evidence |\n|---|---|\n| **The trial as sport** | the fox-chase, “good sport”, jokes at Fanny, the mocked cassock |\n| **No regard for evidence** | witnesses sworn “without reading a syllable”; “black and white”; “condemned unheard” |\n| **Rank over proof** | the squire’s word outweighs “the depositions on oath” |\n| **False learning** | “cyphers”, “fictitious name”, the parson’s “spectacles and gravity” |\n| **Greed** | the fight over the reward for convicting innocent people |\n| **Irony** | “A chapter very full of learning”; the closing line about “the law” |\n\n### Significance in the novel\n\nAssignment 5 asks you to analyze this scene. A court should protect the innocent, but here it is a farce: the justice is careless, the learned are ignorant, and the captors care only about the reward. Adams, honest and learned, is freed by a gentleman’s word, not by the truth. Fielding uses **satire** to criticize careless, class-biased law and false learning, and the pretending parson adds a jab at the clergy, while Adams’s goodness stays untouched."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "In what state is the justice when the prisoners are brought before him?",
+      "options": [
+        "Cheerful and drinking, expecting “good sport” from the examination",
+        "Tired after a long day in court and eager to finish the cases quickly",
+        "Anxious to be fair, and well prepared with the charges he has read",
+        "Furious about a robbery on his own land and set on punishing the thieves"
+      ],
+      "correctAnswer": 0,
+      "category": "The justice",
+      "topic": "The justice at the start of the hearing",
+      "difficulty": "easy",
+      "explanation": "The justice has not finished his dinner and is “in the height of his mirth and his cups”. He tells his company they “should have good sport in their examination”, so the hearing is entertainment, not a careful search for the truth. He does talk angrily about highway robberies, but only as part of the show.",
+      "source": "joseph_andrews_brief.md, Scene 3 (Book II, Chapter 11)"
+    },
+    {
+      "id": "q2",
+      "type": "fill",
+      "question": "The justice, just back from a ___, orders his clerk to make the ___ for Adams.",
+      "answers": [["fox-chase", "fox chase", "fox hunt", "fox-hunt"], ["mittimus"]],
+      "hints": ["A country sport in which riders and hounds follow an animal across the fields", "The warrant that sends a prisoner to gaol"],
+      "category": "The justice",
+      "topic": "The justice and the mittimus",
+      "difficulty": "easy",
+      "explanation": "The justice has “just returned from a fox-chase”, which shows where his mind is, and he orders his clerk to “make the mittimus”, the warrant that would send Adams to gaol. Both details show a man more interested in his pleasures than in the case.",
+      "source": "joseph_andrews_brief.md, Scene 3 (Book II, Chapter 11)"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "The justice swears the witnesses “without reading a syllable” and orders the mittimus. What does this show?",
+      "options": [
+        "He has already decided they are guilty and pays no attention to the evidence",
+        "He trusts his clerk to check every statement before anything is signed",
+        "He is following the usual procedure for a case with several witnesses",
+        "He wants to finish quickly so that Adams can be heard without delay"
+      ],
+      "correctAnswer": 0,
+      "category": "Procedure and evidence",
+      "topic": "Depositions that are never read",
+      "difficulty": "medium",
+      "explanation": "A justice should read the sworn statements before he signs a warrant. This one mocks the prisoners before any evidence is taken, signs without reading, and answers Adams’s plea with “is it not here in black and white against you?”. His mind was made up in advance, so he is neither following procedure nor trying to hear Adams.",
+      "source": "joseph_andrews_brief.md, Scene 3 (Book II, Chapter 11)"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "The chapter is titled “A chapter very full of learning”. How is the title ironic?",
+      "options": [
+        "The men who seem learned cannot recognise Greek, while the true scholar is a suspect",
+        "The chapter is full of Greek and Latin that ordinary readers are not meant to follow",
+        "Adams wins his freedom by showing off his learning in front of the whole court",
+        "The justice proves his learning by studying the depositions in great detail"
+      ],
+      "correctAnswer": 0,
+      "category": "Learning and ignorance",
+      "topic": "The irony of the chapter title",
+      "difficulty": "hard",
+      "explanation": "The justice, the clerk and the parson of the parish call Aeschylus an “outlandish” and “fictitious” name and take Greek for “cyphers”, while Adams, the real scholar, is treated as a criminal. Latin verses do appear in the chapter, but that is not what the title mocks.",
+      "source": "joseph_andrews_brief.md, Scene 3 (Book II, Chapter 11)"
+    },
+    {
+      "id": "q5",
+      "type": "tf",
+      "question": "Adams publicly shows that the parson of the parish cannot read Greek.",
+      "answer": false,
+      "category": "Learning and ignorance",
+      "topic": "Adams’s tact",
+      "difficulty": "easy",
+      "explanation": "The parson hands the manuscript back “without saying a word”, and Adams, who “plainly discerned his ignorance”, will not “expose it”. His tact and kindness contrast with the pride of the learned men who mock him.",
+      "source": "joseph_andrews_brief.md, Scene 3 (Book II, Chapter 11)"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "What makes the justice change his mind about Adams?",
+      "options": [
+        "The squire’s word that Adams is a gentleman and a clergyman of good character",
+        "Adams’s proof that his book is a real manuscript of Aeschylus, not a code",
+        "The sudden disappearance of the witness who had sworn against the prisoners",
+        "Adams’s long story, which persuades the justice by its honesty and detail"
+      ],
+      "correctAnswer": 0,
+      "category": "Rank and bias",
+      "topic": "The squire’s word",
+      "difficulty": "hard",
+      "explanation": "The justice says “if he is a gentleman, and you are sure he is innocent, I don’t desire to commit him”. He then believes Adams’s story “on his bare affirmation, notwithstanding the depositions on oath to the contrary”. The witness slips away only after the squire has turned matters round, and the story is believed because of what the squire said.",
+      "source": "joseph_andrews_brief.md, Scene 3 (Book II, Chapter 11)"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "The men who arrested Adams and Fanny come to blows over “the greater share of the reward”. What does this add to the scene?",
+      "options": [
+        "It shows that the reward system gives people a reason to convict, even the innocent",
+        "It is simple comic relief with no link to the way the law works in the scene",
+        "It shows that the justice cannot keep order even in his own house",
+        "It shows how guilty the captors feel about arresting an innocent clergyman"
+      ],
+      "correctAnswer": 0,
+      "category": "Greed and satire",
+      "topic": "The fight over the reward",
+      "difficulty": "medium",
+      "explanation": "The captors were already arguing about “the division of the reward for apprehending these innocent people”, and now they fight over who would have earned most “if Adams had been convicted”. Their quarrel shows that money is a motive for convicting people, innocent or not. The justice stops the fight easily, and the captors show no guilt.",
+      "source": "joseph_andrews_brief.md, Scene 3 (Book II, Chapter 11)"
+    },
+    {
+      "id": "q8",
+      "type": "written",
+      "question": "Comment on and analyze the Court Scene (Book II, Chapter 11), then explain its significance in the novel. Write 5–6 sentences and use at least two short quotations from the scene.",
+      "modelAnswer": "In Book II, Chapter 11, Adams and Fanny, wrongly accused as robbers, are brought before a justice of the peace who has just come from a fox-chase and expects “good sport”. He swears the witnesses “without reading a syllable”, orders a mittimus, ignores Adams’s plea not to be “condemned unheard”, and takes the manuscript of Aeschylus for “cyphers” while an ignorant parson pretends to read it. He drops the case only when the squire vouches that Adams is “a gentleman”, so rank, not evidence, decides. The captors then fight over the reward. Through irony (“A chapter very full of learning”), the scene satirizes careless, class-biased law and false learning, while Adams stays honest and good-hearted.",
+      "keyPoints": [
+        "The justice treats the trial as sport (the fox-chase, “good sport”) and jokes at Fanny’s expense and about the cassock",
+        "He ignores the evidence: witnesses sworn “without reading a syllable”, the mittimus, Adams “condemned unheard”",
+        "False learning: Aeschylus is dismissed as a “fictitious name” and Greek taken for “cyphers”, and the parson pretends to read it, so the title is ironic",
+        "Rank outweighs proof: the squire’s word that Adams is a gentleman changes the justice’s mind",
+        "Greed and absurdity: the fight over the reward, and the closing line about the law setting a magistrate and a divine “by the ears”",
+        "Significance: satire of careless, class-biased law, false learning and the clergy, with Adams’s goodness untouched"
+      ],
+      "category": "Analysis and significance",
+      "topic": "Analyzing the Court Scene",
+      "difficulty": "hard",
+      "explanation": "A full answer follows the likely structure: comment on what happens, analyze how it is done (the justice’s conduct, the Aeschylus episode, the squire, and the narrator’s irony), then say why the scene matters. Short quotations from the scene are the evidence.",
+      "source": "joseph_andrews_brief.md, Scene 3 (Book II, Chapter 11) and section 4 (likely answer structure)"
+    }
+  ]
+}
