@@ -44,7 +44,7 @@ export const INLINE = /(\*\*[^*\n]+?\*\*|\*[^*\s\n][^*\n]*?\*)/g
 const startsBlock = (line: string) => HEADING.test(line) || QUOTE.test(line) || ITEM.test(line) || ROW.test(line)
 const cells = (line: string) => line.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim())
 
-export type Lang = 'ar' | 'en'
+export type Lang = 'ar' | 'en' | 'fr'
 
 /** Ordinal words for numbered Arabic lists, fully vowelled. */
 const ORDINALS_AR = ['أَوَّلًا', 'ثَانِيًا', 'ثَالِثًا', 'رَابِعًا', 'خَامِسًا', 'سَادِسًا', 'سَابِعًا', 'ثَامِنًا', 'تَاسِعًا', 'عَاشِرًا']

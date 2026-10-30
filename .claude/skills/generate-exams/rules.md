@@ -19,7 +19,7 @@ The goal is questions that test understanding of the material, where the right a
 - Don't use options that break when shuffled: "all of the above", "none of the above", "both A and B", "جميع ما سبق", "كل ما سبق", "لا شيء مما سبق".
 - Avoid these other giveaways:
   - absolute words (only, always, never, فقط، دائمًا، أبدًا) that appear only in wrong options
-  - grammar that fits only the correct option (a/an in English; gender or number agreement with the question in Arabic)
+  - grammar that fits only the correct option (a/an in English; le/la/l'/les or agreement in French; gender or number agreement with the question in Arabic)
   - a key word from the question that is repeated only in the correct option
   - the correct option being the only "textbook-sounding" or hedged one
 - Negative questions ("Which is NOT…", "أيٌّ مما يأتي ليس…"): at most 1 in 10. Write NOT in capitals in English, or put the negation word in «» in Arabic.
@@ -67,6 +67,7 @@ The goal is questions that test understanding of the material, where the right a
 - Arabic: Modern Standard Arabic. Add tashkeel wherever it matters for the answer. In grammar/إعراب questions, fully vowel the words being tested. Elsewhere use normal spelling.
 - Arabic questions also get a `spoken` copy (format.md) with full tashkeel on every word of the question and options, vowelled by meaning in context, so the voice reads them correctly. Change nothing else.
 - English: clear and simple. Keep terms exactly as the material uses them.
+- French: clear, standard French with correct accents (é, è, à, ç…) and French punctuation spacing (a space before ? ! : ;). Keep terms exactly as the material uses them.
 - Don't mix languages within an exam, except for technical terms.
 
 # How to write lessons

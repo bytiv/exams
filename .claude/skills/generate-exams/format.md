@@ -20,7 +20,7 @@ Path: `content/subjects/<subject>/exams/<YYYY-MM-DD>-<slug>.json`. The file name
 ```
 
 - `section`: from the request.
-- `lang`: `ar` or `en` (the request's `language`). The app shows `ar` right to left.
+- `lang`: `ar`, `en` or `fr` (the request's `language`). The app shows `ar` right to left.
 - `kind`: `generated`, or `copied` for exams copied from photos.
 - `request`: the request id (its file name without `.json`).
 - `icon`: one emoji that fits the topic.
@@ -128,8 +128,8 @@ Path: `content/subjects/<subject>/requests/<id>.json`
 - `mode`: `generate`, `copy` or `edit`. An edit request has only `exam` (the exam's id), `material` (what the exam was made from) and `notes` (what to change); see SKILL.md 3c.
 - `material`: what to read under `material/`: folder names (everything in the folder) or `<folder>/<file>` paths (just that file)
 - `section`
-- `language`: `ar` or `en`
-- `explanationLanguage`: `same`, `ar` or `en`
+- `language`: `ar`, `en` or `fr`
+- `explanationLanguage`: `same`, `ar`, `en` or `fr`
 - `notes`: free text from the user. Follow it.
 - Generate mode: `exams`, `questionsPerExam`, `difficulty` (`easy`, `medium`, `hard` or `mixed`), `types` (any of `mcq`, `tf`, `fill`, `written`), `scope` (`split` or `full`)
 - `avoidExams`: ids of existing exams whose questions must not be repeated (see step 3 in SKILL.md). Missing means every exam in the subject; an empty list means don't check.

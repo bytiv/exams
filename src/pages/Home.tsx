@@ -303,7 +303,7 @@ function NewSubjectDialog({ count, onClose }: { count: number; onClose: () => vo
         )}
         <Field label="Exams are mostly in">
           <div>
-            <Segmented value={lang} onChange={setLang} options={[{ value: 'en', label: 'English' }, { value: 'ar', label: 'Arabic' }]} />
+            <Segmented value={lang} onChange={setLang} options={[{ value: 'en', label: 'English' }, { value: 'ar', label: 'Arabic' }, { value: 'fr', label: 'French' }]} />
           </div>
         </Field>
         <Button type="submit" variant="primary" size="lg" className="w-full" disabled={!name.trim() || !slug || saving}>

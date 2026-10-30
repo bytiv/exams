@@ -8,7 +8,7 @@ import { api } from '../../lib/api.ts'
 import type { AudioClip, ExamAudio, Lang, Voice } from '../../lib/schema.ts'
 import VoicePicker, { describeVoice } from './VoicePicker.tsx'
 
-export const LANGUAGE: Record<Lang, string> = { ar: 'Arabic', en: 'English' }
+export const LANGUAGE: Record<Lang, string> = { ar: 'Arabic', en: 'English', fr: 'French' }
 
 // The last voice is remembered per lesson language, so Arabic and English lessons each keep their own.
 export const remember = (key: string, value?: string) => {

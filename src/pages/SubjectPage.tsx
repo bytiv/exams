@@ -152,7 +152,7 @@ function SubjectSettings({ subject, onClose }: { subject: SubjectSummary; onClos
         </Field>
         <Field label="Main language">
           <div>
-            <Segmented value={lang} onChange={setLang} options={[{ value: 'en', label: 'English' }, { value: 'ar', label: 'Arabic' }]} />
+            <Segmented value={lang} onChange={setLang} options={[{ value: 'en', label: 'English' }, { value: 'ar', label: 'Arabic' }, { value: 'fr', label: 'French' }]} />
           </div>
         </Field>
         <Field label="Sections" hint="Renaming a section moves its exams along. Exams in a removed section show under “Other”.">

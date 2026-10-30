@@ -12,6 +12,7 @@ import type { AudioClip, Lang, LessonCheck, Question } from './schema.ts'
 export const OPTION_KEYS: Record<Lang, string[]> = {
   en: ['A', 'B', 'C', 'D', 'E', 'F'],
   ar: ['أ', 'ب', 'ج', 'د', 'هـ', 'و'],
+  fr: ['A', 'B', 'C', 'D', 'E', 'F'],
 }
 
 const WORDS: Record<Lang, { labels: string[]; tf: string; blank: string; truth: [string, string] }> = {
@@ -22,6 +23,7 @@ const WORDS: Record<Lang, { labels: string[]; tf: string; blank: string; truth: 
     blank: 'فَرَاغٌ',
     truth: ['الْعِبَارَةُ خَاطِئَةٌ.', 'الْعِبَارَةُ صَحِيحَةٌ.'],
   },
+  fr: { labels: OPTION_KEYS.fr.map((k) => `Réponse ${k}`), tf: 'Vrai ou faux ?', blank: 'blanc', truth: ["L'affirmation est fausse.", "L'affirmation est vraie."] },
 }
 
 /** Marks for what's read after answering: the explanation, and a written question's model answer. */

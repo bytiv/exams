@@ -3,7 +3,7 @@
 // The generate-exams skill documents the same format in .claude/skills/generate-exams/format.md.
 import { z } from 'zod'
 
-export const LANGS = ['ar', 'en'] as const
+export const LANGS = ['ar', 'en', 'fr'] as const
 export const DIFFICULTIES = ['easy', 'medium', 'hard'] as const
 export const QUESTION_TYPES = ['mcq', 'tf', 'fill', 'written'] as const
 export const LESSON_LENGTHS = ['brief', 'medium', 'detailed'] as const
@@ -165,7 +165,7 @@ export const GenerateRequestSchema = z.object({
   questionsPerExam: z.number().int().min(1).max(100),
   difficulty: z.enum(['easy', 'medium', 'hard', 'mixed']),
   language: z.enum(LANGS),
-  explanationLanguage: z.enum(['same', 'ar', 'en']),
+  explanationLanguage: z.enum(['same', ...LANGS]),
   types: z.array(z.enum(QUESTION_TYPES)).min(1),
   scope: z.enum(['split', 'full']),
   copyFormat: z.enum(['original', 'mcq']),

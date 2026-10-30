@@ -1,0 +1,43 @@
+{
+  "status": "done",
+  "notes": "",
+  "createdAt": "2026-10-30T13:21:14.487Z",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "ar_JO-kareem-medium",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "xhigh",
+  "mode": "generate",
+  "material": [
+    "2026-10-30"
+  ],
+  "section": "Midterm",
+  "exams": 3,
+  "questionsPerExam": 12,
+  "difficulty": "mixed",
+  "language": "ar",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "tf",
+    "fill"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "brief",
+  "answerLength": "medium",
+  "avoidExams": [],
+  "completedAt": "2026-10-30T15:41:00+02:00",
+  "result": {
+    "exams": [
+      "2026-10-30-coptic-architecture",
+      "2026-10-30-coptic-icons",
+      "2026-10-30-coptic-textiles"
+    ],
+    "notes": "Split by topic: architecture, icons, and textiles (materials and techniques, importance, symbolism). The source lists the third main part of a Coptic church as «المنارة» (a tower), which may be a slip for «الصحن» (the nave); the lesson repeats it as written and no question tests that part. The English technique names (Double Weft, Tapestry…) are only in the glossary, not in the lesson text, so the voice doesn't read them."
+  },
+  "audioDone": true
+}

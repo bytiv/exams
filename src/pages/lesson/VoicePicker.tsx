@@ -5,7 +5,7 @@ import { Check, ChevronDown, Pause, Play } from 'lucide-react'
 import { cx } from '../../components/ui.tsx'
 import type { Voice } from '../../lib/schema.ts'
 
-const ACCENTS: Record<string, string> = { a: 'American', b: 'British', en_US: 'American', en_GB: 'British' }
+const ACCENTS: Record<string, string> = { a: 'American', b: 'British', f: 'French', en_US: 'American', en_GB: 'British', fr_FR: 'French' }
 const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 
 /** A readable name for a voice, e.g. `Emma` with `British · Female · Natural`. */
