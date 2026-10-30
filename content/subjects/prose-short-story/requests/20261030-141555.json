@@ -1,0 +1,43 @@
+{
+  "status": "done",
+  "notes": "",
+  "createdAt": "2026-10-30T14:15:55.715Z",
+  "completedAt": "2026-10-30T16:34:18+02:00",
+  "result": {
+    "exams": [
+      "2026-10-30-crusoe-quote-1-chapter-1",
+      "2026-10-30-crusoe-quote-2-chapter-2"
+    ],
+    "notes": "Your material only has the exam format, the two quotes and the two answer templates, so both exams are built from the quotes alone: one per quote, each with its own 5-page lesson (Part 1 and Part 2). Crusoe’s character is covered only as far as the two quotes show it (traits, conflicts and relationships in each exam, and development in Part 2). The character analysis from Chapter 3 up to the footprint chapter is not covered, because the material has no facts about it. Add your lecture notes or those chapters as material and generate again to cover it."
+  },
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "kokoro:af_heart",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "max",
+  "mode": "generate",
+  "material": [
+    "2026-10-30"
+  ],
+  "section": "Midterm",
+  "exams": 2,
+  "questionsPerExam": 12,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "written",
+    "fill",
+    "tf"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "medium",
+  "answerLength": "short",
+  "avoidExams": [],
+  "audioDone": true
+}

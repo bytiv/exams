@@ -1,0 +1,278 @@
+{
+  "title": "Robinson Crusoe, Quote 1 (Chapter 1): Going to sea against his father’s will",
+  "icon": "⚓",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-10-30T16:32:00+02:00",
+  "kind": "generated",
+  "request": "20261030-141555",
+  "glossary": [
+    { "term": "addressee", "definition": "The person or audience a speaker is talking to. A narrator may have no addressee inside the story." },
+    { "term": "paraphrase", "definition": "To say a text again in your own, simpler words while keeping its meaning." },
+    { "term": "theme", "definition": "A central idea that a text keeps returning to, such as disobedience or fate." },
+    { "term": "retrospective narrator", "definition": "A narrator who tells the story after it has happened, looking back and already knowing the outcome." },
+    { "term": "foreshadowing", "definition": "A hint early in a story about trouble or events that will come later." },
+    { "term": "internal conflict", "definition": "A struggle inside a character’s mind, such as a strong desire against a sense of duty." },
+    { "term": "external conflict", "definition": "A struggle between a character and an outside force, such as other people, society or nature." },
+    { "term": "filial duty", "definition": "The duty of a son or daughter to respect and obey their parents." },
+    { "term": "headstrong", "definition": "Determined to do what one wants and unwilling to listen to advice." },
+    { "term": "ancient", "definition": "Here, very old (an older use of the word)." },
+    { "term": "competent", "definition": "Here, adequate or sufficient, not outstanding." },
+    { "term": "house-education", "definition": "Teaching received at home, from parents or a tutor, rather than at a school." },
+    { "term": "country free school", "definition": "A local school in the countryside that did not charge fees." },
+    { "term": "designed", "definition": "Here, intended or planned (as in “designed me for the law”: planned that I would follow it)." },
+    { "term": "inclination", "definition": "A natural leaning towards something, or a strong wish to do it." },
+    { "term": "nay", "definition": "An old word meaning “no, rather”: it replaces the word before it with a stronger one." },
+    { "term": "entreaties", "forms": ["entreaty"], "definition": "Earnest, begging requests." },
+    { "term": "persuasions", "forms": ["persuasion"], "definition": "Attempts to convince someone to change their mind." },
+    { "term": "fatal", "definition": "Here, doomed or fated: bound to lead to disaster." },
+    { "term": "propensity", "definition": "A natural tendency to act in a certain way." },
+    { "term": "befall", "definition": "To happen to someone, usually something bad." }
+  ],
+  "lesson": {
+    "part": 1,
+    "parts": 2,
+    "pages": [
+      {
+        "title": "The quote analysis template",
+        "body": "A quote analysis answers **six points**, in this order:\n\n| Point | What to write |\n|---|---|\n| **1. Speaker and addressee** | Who is speaking, and whether anyone is spoken to |\n| **2. Paraphrase** | The quote in your own words |\n| **3. What gives rise to it** | The event or situation behind the quote |\n| **4. Main themes** | Each theme, with the **reason** you chose it for this quote |\n| **5. Character analysis** | The speaker and the addressee, as the quote shows them |\n| **6. Conflict** | **Internal** or **external**, with evidence |\n\nA character analysis of Crusoe has four parts:\n\n- **Traits**, each with evidence from the novel\n- **Development**, with an example\n- **Conflicts**, internal or external, with evidence\n- **Relationships**: what they were like and what they became",
+        "check": {
+          "type": "mcq",
+          "question": "After naming a main theme, what must a quote analysis add?",
+          "options": [
+            "The reason that theme fits this quote",
+            "A quotation from another chapter with the same theme",
+            "The author’s own opinion about the theme",
+            "A comparison with the other quote"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The template asks you to state the reason for choosing each theme for this quote, so every theme needs evidence from the quote itself."
+        }
+      },
+      {
+        "title": "Quote 1: speaker and addressee",
+        "body": "> My father, who was very ancient, had given me a competent share of learning, as far as house-education and a country free school generally go, and designed me for the law; but I would be satisfied with nothing but going to sea; and my inclination to this led me so strongly against the will, nay, the commands of my father, and against all the entreaties and persuasions of my mother and other friends, that there seemed to be something fatal in that propensity of nature, tending directly to the life of misery which was to befall me.\n\n- **Speaker**: **Robinson Crusoe**, telling his own story in the first person (“my father”, “me”).\n- **Addressee**: **none inside the story**. He talks *about* his father, mother and friends, not *to* them. He tells his story to the **reader**.\n- **Looking back**: Crusoe is a **retrospective narrator**. “The life of misery which was to befall me” shows that he already knows how his adventures ended, so the phrase is a hint of trouble to come, called **foreshadowing**."
+      },
+      {
+        "title": "Quote 1: paraphrase and what gives rise to it",
+        "body": "### Paraphrase\n\nMy very old father had given me a fair education, at home and at a local free school, and meant me to become a lawyer. But I wanted nothing except to go to sea. This urge was so strong that I went against my father’s wishes, and even his orders, and against the pleading of my mother and friends. It seemed there was something doomed in my nature, leading me straight to the unhappy life that was going to come upon me.\n\n### Key words\n\n- **ancient**: very old\n- **competent**: adequate, enough\n- **designed me for**: planned that I should follow\n- **entreaties** and **persuasions**: begging and arguing\n- **propensity**: natural tendency\n- **fatal**: doomed, bound to end in disaster\n- **befall**: happen to\n\n### What gives rise to the quote\n\nThe quote comes from the **clash between two plans for Crusoe’s life**: his father’s plan, **the law**, and his own wish, **the sea**. It is the opening of the story.",
+        "check": {
+          "type": "tf",
+          "question": "In the quote, a “competent share of learning” means that Crusoe received an outstanding education.",
+          "answer": false,
+          "explanation": "“Competent” here means adequate or enough. The father gave Crusoe a decent education, as far as house-education and a country free school go, but the quote does not call it outstanding."
+        }
+      },
+      {
+        "title": "Quote 1: themes and their reasons",
+        "body": "Name each theme and give the **reason** from the quote.\n\n| Theme | Reason from the quote |\n|---|---|\n| **Disobedience** to parents (**filial duty**) | He goes “against the will, nay, the commands of my father” and against his mother’s “entreaties” |\n| **Fate** | He sees “something fatal in that propensity of nature”: his wish feels like an inborn, fated drive leading to “the life of misery which was to befall me” |\n| **The pull of adventure** | “I would be satisfied with nothing but going to sea” |\n\n**Nay** corrects “will” into the stronger “commands”: his father did not just hope, he gave orders. This makes the disobedience more serious.\n\nThe storm and Crusoe’s fear are not themes of this quote. They belong to Quote 2.",
+        "check": {
+          "type": "mcq",
+          "question": "Which words from Quote 1 are the best reason for choosing disobedience as a theme?",
+          "options": [
+            "“against the will, nay, the commands of my father”",
+            "“a competent share of learning”",
+            "“the life of misery which was to befall me”",
+            "“something fatal in that propensity of nature”"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Going against his father’s will and commands is the act of disobedience itself. The other lines support other ideas: education, misery to come, and fate."
+        }
+      },
+      {
+        "title": "Quote 1: characters and conflict",
+        "body": "### Character analysis\n\n| Who | What the quote shows |\n|---|---|\n| **Crusoe** (the speaker) | **Headstrong** and **determined** (“nothing but going to sea”), **adventurous**, **disobedient**; he later sees his choice as the road to misery |\n| **His father** (not addressed) | **Old**; careful about his son’s education and career; uses his **authority** (“commands”) |\n| **His mother and friends** | **Caring**: they plead and persuade, but cannot stop him |\n\nBecause there is no addressee, the analysis centres on Crusoe.\n\n### Conflict\n\n- **External conflict**: Crusoe against his **father, mother and friends**, who all oppose his wish.\n- **Internal conflict**: his strong **inclination** against his duty. He feels driven by “something fatal” in his own nature."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Quote 1 begins “My father, who was very ancient…”. Who is the speaker, and who is the addressee?",
+      "options": [
+        "Crusoe, who is answering his father’s plan for him; his father is the addressee",
+        "Crusoe, who tells his life story to the reader; no character is addressed",
+        "Crusoe’s father, who is advising his son on a career; Crusoe is the addressee",
+        "Crusoe’s mother, who is pleading with her son to stay; Crusoe is the addressee"
+      ],
+      "correctAnswer": 1,
+      "category": "Speaker and addressee",
+      "topic": "Speaker and addressee of Quote 1",
+      "difficulty": "easy",
+      "explanation": "Crusoe is the first-person speaker, and he talks about his father and mother, not to them. No character in the story is addressed; his audience is the reader. His father is the person he describes, not the person he speaks to.",
+      "source": "midterm.txt, Quote 1 (Chapter 1) and analysis template"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "Crusoe writes of “the life of misery which was to befall me”. What does this phrase show about the speaker?",
+      "options": [
+        "He is a young man who fears the hardships his father has warned him about",
+        "He is a sailor describing the misery he is suffering at that very moment",
+        "He is an older narrator who already knows that his choice led to suffering",
+        "He is a son who blames his mother’s pleading for the unhappiness to come"
+      ],
+      "correctAnswer": 2,
+      "category": "Speaker and addressee",
+      "topic": "Retrospective narrator and foreshadowing",
+      "difficulty": "hard",
+      "explanation": "“Was to befall me” looks forward from a point in the past, so Crusoe is telling the story after it happened and already knows the outcome. This hint of trouble to come is foreshadowing. He is not yet suffering when he makes his choice, and he does not blame his mother.",
+      "source": "midterm.txt, Quote 1 (Chapter 1)"
+    },
+    {
+      "id": "q3",
+      "type": "fill",
+      "question": "In Quote 1, Crusoe’s father had designed him for ___, but Crusoe would be satisfied with nothing but going to ___.",
+      "answers": [["the law", "law", "a legal career", "legal career"], ["sea", "the sea"]],
+      "hints": ["The profession of a barrister or a judge", "The wide stretch of salt water that ships sail across"],
+      "category": "Paraphrase and context",
+      "topic": "The father’s plan and Crusoe’s wish",
+      "difficulty": "easy",
+      "explanation": "The quote says the father “designed me for the law”, while Crusoe “would be satisfied with nothing but going to sea”. This clash between his father’s plan and his own wish is what the whole quote is about.",
+      "source": "midterm.txt, Quote 1 (Chapter 1)"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "In “against the will, nay, the commands of my father”, what does the word “nay” do?",
+      "options": [
+        "It adds a second reason: his father also gave in once Crusoe insisted",
+        "It introduces a new speaker: his mother now disagrees with his father",
+        "It softens “commands” to a weaker word: his father made a gentle suggestion",
+        "It corrects “will” to a stronger word: his father gave orders, not just a wish"
+      ],
+      "correctAnswer": 3,
+      "category": "Paraphrase and context",
+      "topic": "The word “nay”",
+      "difficulty": "medium",
+      "explanation": "“Nay” means “no, rather”: it replaces the first word with a stronger one. Crusoe’s father did not simply hope he would stay; he gave orders, which makes the disobedience more serious. It does not soften “commands”, it strengthens it.",
+      "source": "midterm.txt, Quote 1 (Chapter 1)"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "What gives rise to Quote 1?",
+      "options": [
+        "His father’s plan for him to study law, which clashes with his wish to go to sea",
+        "A violent storm at sea that makes him regret choosing a sailor’s life",
+        "His mother’s and friends’ pleading finally convincing him to give up all thoughts of the sea",
+        "The end of his schooling, which leaves him free to choose any career he likes"
+      ],
+      "correctAnswer": 0,
+      "category": "Paraphrase and context",
+      "topic": "What gives rise to Quote 1",
+      "difficulty": "medium",
+      "explanation": "The quote grows out of the clash between two plans for Crusoe’s life: his father designed him for the law, but he wanted only the sea. The storm belongs to Quote 2, and his mother and friends failed to change his mind.",
+      "source": "midterm.txt, Quote 1 (Chapter 1) and analysis template"
+    },
+    {
+      "id": "q6",
+      "type": "written",
+      "question": "Paraphrase Quote 1 in your own words (3–4 sentences): “My father, who was very ancient, had given me a competent share of learning, as far as house-education and a country free school generally go, and designed me for the law; but I would be satisfied with nothing but going to sea; and my inclination to this led me so strongly against the will, nay, the commands of my father, and against all the entreaties and persuasions of my mother and other friends, that there seemed to be something fatal in that propensity of nature, tending directly to the life of misery which was to befall me.”",
+      "modelAnswer": "My very old father had given me a fair education and meant me to become a lawyer, but I wanted nothing except to go to sea. This urge was so strong that I defied my father’s wishes and even his orders, and ignored the pleading of my mother and friends. It seemed that something doomed in my own nature was leading me straight to the unhappy life that awaited me.",
+      "keyPoints": [
+        "The father is very old and gave Crusoe an adequate education",
+        "He planned a career in the law for Crusoe",
+        "Crusoe wanted nothing except to go to sea",
+        "He went against his father’s will and commands, and against his mother’s and friends’ pleading",
+        "He felt something fated in his nature, leading to a life of misery"
+      ],
+      "category": "Paraphrase and context",
+      "topic": "Paraphrasing Quote 1",
+      "difficulty": "hard",
+      "explanation": "A good paraphrase keeps every idea of the quote in order: the education, the plan for the law, the wish for the sea, the opposition of his family, and the sense of fate. It uses simpler words, such as “old” for “ancient” and “pleading” for “entreaties and persuasions”.",
+      "source": "midterm.txt, Quote 1 (Chapter 1) and analysis template"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Which of these themes is NOT supported by Quote 1?",
+      "options": [
+        "Man against nature, shown in a violent storm",
+        "Disobedience to parental authority and advice",
+        "The power of fate over a person’s choices",
+        "The pull of adventure and the open sea"
+      ],
+      "correctAnswer": 0,
+      "category": "Themes",
+      "topic": "Themes of Quote 1",
+      "difficulty": "medium",
+      "explanation": "Quote 1 shows disobedience (“against the will, nay, the commands of my father”), fate (“something fatal in that propensity of nature”) and the pull of adventure (“nothing but going to sea”). The storm and Crusoe’s fear belong to Quote 2.",
+      "source": "midterm.txt, Quote 1 (Chapter 1) and analysis template"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "What does “something fatal in that propensity of nature” suggest about how Crusoe sees his wish to go to sea?",
+      "options": [
+        "That it was a carefully reasoned plan that promised wealth and a safe future",
+        "That it was a harmless hobby that his father wrongly treated as dangerous",
+        "That it was a habit picked up from his friends that he could easily have dropped",
+        "That it was an inborn, almost fated drive that was bound to end badly"
+      ],
+      "correctAnswer": 3,
+      "category": "Themes",
+      "topic": "Fate in Quote 1",
+      "difficulty": "hard",
+      "explanation": "“Propensity of nature” means a natural tendency, and “fatal” means doomed or fated. Crusoe describes his wish as an inborn drive that seemed bound to end in “the life of misery”, which supports the theme of fate. It was not a reasoned plan, and his friends tried to stop him rather than encourage him.",
+      "source": "midterm.txt, Quote 1 (Chapter 1) and analysis template"
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "question": "In Quote 1, Crusoe’s mother and friends support his wish to go to sea, even though his father opposes it.",
+      "answer": false,
+      "category": "Characters",
+      "topic": "Crusoe’s mother and friends",
+      "difficulty": "easy",
+      "explanation": "Crusoe went “against all the entreaties and persuasions of my mother and other friends”, so they also tried to stop him. His father, mother and friends were all on the same side, against Crusoe’s wish.",
+      "source": "midterm.txt, Quote 1 (Chapter 1)"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Which description of Crusoe is best supported by Quote 1?",
+      "options": [
+        "A dutiful son who obeys his father but secretly longs for the sea",
+        "A headstrong young man who follows his own wish against all advice",
+        "A cautious student who gives up the sea after his mother’s pleading",
+        "An indecisive young man torn evenly between the law and the sea"
+      ],
+      "correctAnswer": 1,
+      "category": "Characters",
+      "topic": "Crusoe’s traits in Quote 1",
+      "difficulty": "medium",
+      "explanation": "Crusoe would be satisfied with “nothing but going to sea” and went against his father’s “commands” and his mother’s “entreaties”, so he is headstrong. He does not obey, he does not give in to pleading, and he is not undecided.",
+      "source": "midterm.txt, Quote 1 (Chapter 1) and character template"
+    },
+    {
+      "id": "q11",
+      "type": "tf",
+      "question": "In Quote 1, Crusoe’s struggle against the wishes of his father, mother and friends is an external conflict.",
+      "answer": true,
+      "category": "Conflict",
+      "topic": "External conflict in Quote 1",
+      "difficulty": "easy",
+      "explanation": "An external conflict is a struggle between a character and an outside force or person. Here Crusoe’s wish clashes with the will and commands of his father and the entreaties of his mother and friends.",
+      "source": "midterm.txt, Quote 1 (Chapter 1) and analysis template"
+    },
+    {
+      "id": "q12",
+      "type": "written",
+      "question": "Describe the external conflict and the internal conflict that Crusoe faces in Quote 1, with evidence from the quote (2–3 sentences).",
+      "modelAnswer": "The external conflict is with his father, mother and friends, who oppose his going to sea: he acts “against the will, nay, the commands of my father”. The internal conflict is between his strong inclination and his duty to obey; he feels driven by “something fatal” in his nature.",
+      "keyPoints": [
+        "External conflict: Crusoe against his father, mother and friends",
+        "Evidence: “against the will, nay, the commands of my father” or “entreaties and persuasions”",
+        "Internal conflict: his inclination for the sea against his duty to obey",
+        "Evidence: “something fatal in that propensity of nature”"
+      ],
+      "category": "Conflict",
+      "topic": "Internal and external conflict in Quote 1",
+      "difficulty": "hard",
+      "explanation": "The template asks whether the conflict is internal or external, with evidence. Here both appear: the clash with his family is external, while the pull of his own inclination against his duty is internal.",
+      "source": "midterm.txt, Quote 1 (Chapter 1) and analysis template"
+    }
+  ]
+}
