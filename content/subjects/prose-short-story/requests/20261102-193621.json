@@ -1,0 +1,43 @@
+{
+  "status": "done",
+  "notes": "use language that is a bit easier like not the ancient book language, try to have a friendlier language so I can write on it and not have to memorize complex old novel terms/words, but at the same time do not get rid of all the important ancient words, some are a must in this novel.",
+  "createdAt": "2026-11-02T19:36:21.628Z",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "kokoro:af_heart",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "max",
+  "mode": "copy",
+  "material": [
+    "2026-10-30/midterm-exam-previous year1.png",
+    "2026-10-30/midterm-exam-previous year.png"
+  ],
+  "section": "Midterm",
+  "exams": 3,
+  "questionsPerExam": 8,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "written",
+    "fill",
+    "tf"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "medium",
+  "answerLength": "medium",
+  "avoidExams": [],
+  "completedAt": "2026-11-02T21:55:05+02:00",
+  "result": {
+    "exams": [
+      "2026-11-02-midterm-2025-2026-copied"
+    ],
+    "notes": "The paper is one exam, so this is one file with 9 questions in paper order: both choices of each 'answer ONE' essay, and the 5 true/false statements (the request's 3 exams x 8 questions doesn't apply to a copy). I solved every question myself and ignored the marks written on the paper. The 11-page lesson uses plain, friendly English and keeps the old words that matter (Providence, desolate, repined, unthankful, contraries), each explained simply. It is taught from general knowledge of the subject, because only the two exam photos were selected as material. The paper's header says 'Final Exam' (Novel 2, Fall 2025/2026); it is filed under Midterm as requested."
+  },
+  "audioDone": true
+}

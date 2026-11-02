@@ -1,0 +1,278 @@
+{
+  "title": "Midterm 2025/2026 (copied)",
+  "icon": "📖",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-11-02T21:51:08+02:00",
+  "kind": "copied",
+  "request": "20261102-193621",
+  "glossary": [
+    { "term": "Restoration", "definition": "The return of the monarchy to England in 1660, when Charles II became king again after years without a king." },
+    { "term": "Puritan", "definition": "A strict Protestant who wanted a plain, serious way of life and worship. The Puritans ran England under Cromwell and closed the theatres." },
+    { "term": "Oliver Cromwell", "forms": ["Cromwell"], "definition": "The Puritan leader who ruled England in the 1650s, after the king was executed." },
+    { "term": "Commonwealth", "definition": "The years from 1649 to 1660 when England had no king and was ruled by Parliament and then by Cromwell." },
+    { "term": "epistolary", "definition": "Told through letters, and sometimes diaries or journals." },
+    { "term": "memoir", "definition": "A person's own account of their life, written after the events." },
+    { "term": "Pamela", "definition": "Samuel Richardson's 1740 novel, told in letters, about a servant girl who resists her master's attempts to seduce her." },
+    { "term": "seduce", "forms": ["seduced", "seduction"], "definition": "To lead someone into a sexual relationship by charm or pressure." },
+    { "term": "individualism", "definition": "The belief in the value and independence of the single person: their own mind, choices and effort." },
+    { "term": "parody", "definition": "A funny imitation that makes fun of another work." },
+    { "term": "satire", "forms": ["satirical"], "definition": "Writing that makes fun of people's faults, such as vanity and greed, to show what is wrong with society." },
+    { "term": "footman", "forms": ["footmen"], "definition": "A male servant in a rich house, who answered the door, waited at table and ran errands." },
+    { "term": "virtuous", "definition": "Morally good; in Joseph's case, he stays pure and refuses to be seduced." },
+    { "term": "Cervantes", "definition": "Miguel de Cervantes, the Spanish writer who wrote Don Quixote." },
+    { "term": "Don Quixote", "definition": "The hero of Cervantes' Spanish novel: a kind, foolish old man who thinks he is a knight from old stories and gets into trouble." },
+    { "term": "comic epic poem in prose", "definition": "Fielding's name for his novel: a long, funny adventure story about ordinary people, told in prose instead of verse." },
+    { "term": "affectation", "definition": "Pretending to be what you are not, or showing off. For Fielding, this is what makes people ridiculous." },
+    { "term": "vanity", "definition": "Too much pride in your looks, rank or cleverness, and a wish to impress others." },
+    { "term": "hypocrisy", "forms": ["hypocritical", "hypocrite"], "definition": "Pretending to be better or more virtuous than you really are." },
+    { "term": "parson", "definition": "A clergyman who serves a village church." },
+    { "term": "Aeschylus", "definition": "An ancient Greek writer of tragic plays." },
+    { "term": "charity", "definition": "Kindness and generosity towards people in need." },
+    { "term": "Justices of the Peace", "forms": ["Justice of the Peace"], "definition": "Local officials who acted as judges in everyday cases, often without legal training." },
+    { "term": "postilion", "definition": "A rider on one of the horses that pull a coach, who helps to guide it." },
+    { "term": "middle station", "definition": "The comfortable middle rank of society, which Crusoe's father calls the safest and happiest." },
+    { "term": "Sallee", "definition": "A port in Morocco (now spelled Salé) whose pirates raided ships and made their crews slaves." },
+    { "term": "planter", "definition": "A person who owns and runs a plantation, a large farm growing crops such as sugar or tobacco." },
+    { "term": "mutineers", "forms": ["mutineer", "mutiny"], "definition": "Sailors who rebel against their captain and try to take over a ship." },
+    { "term": "original sin", "definition": "Here, Crusoe's first big wrong: disobeying his father and going to sea. The phrase comes from the first sin of Adam and Eve in the Bible." },
+    { "term": "Providence", "definition": "God's care and control over everything that happens." },
+    { "term": "desolate", "definition": "Empty, deserted and lonely." },
+    { "term": "solitary", "definition": "Alone, with no other people." },
+    { "term": "league", "definition": "An old measure of distance, about three miles." },
+    { "term": "desert", "definition": "Here, an empty, uninhabited place (the old meaning), not a sandy desert." },
+    { "term": "whither", "definition": "An old word meaning \"to where\"." },
+    { "term": "reproached", "forms": ["reproach"], "definition": "Blamed or scolded." },
+    { "term": "unthankful", "definition": "Ungrateful; not thankful for what you have." },
+    { "term": "repined", "forms": ["repine", "repining"], "definition": "Complained; felt unhappy about one's situation." },
+    { "term": "contraries", "definition": "Opposites." },
+    { "term": "the want of it", "definition": "An old way of saying \"the lack of it\": not having something." },
+    { "term": "spiritual autobiography", "definition": "A life story that shows a person's journey from sin to repentance and faith. It was a common Puritan form." }
+  ],
+  "lesson": {
+    "pages": [
+      {
+        "title": "The Restoration Age",
+        "body": "The **Restoration** is the return of the **monarchy** to England. In **1660**, **Charles II** became king again.\n\nBefore that, England had no king for about eleven years. King Charles I was executed in 1649, and the **Puritans** under **Oliver Cromwell** ran the country. This time is called the **Commonwealth**. The Puritans were strict: they closed the theatres and disliked fun and show.\n\nWhen the king came back, life loosened up:\n\n- the **theatres reopened**, with witty, lively comedies\n- the royal court became fashionable and playful\n- the **Restoration Age** lasted until about **1700**\n\nEasy way to remember it: the **Restoration** is when **the king came back**."
+      },
+      {
+        "title": "The English novel is born",
+        "body": "The **novel** is a long story in prose about ordinary people, written so that it feels real. In England it appeared in the **18th century** (the 1700s). In the next century, the 1800s, it became the **main form of literature**.\n\nThe early novelists and their books:\n\n| Writer | Book |\n|---|---|\n| **Daniel Defoe** | *Robinson Crusoe* (1719) |\n| **Samuel Richardson** | *Pamela* (1740) |\n| **Henry Fielding** | *Joseph Andrews* (1742) and *Tom Jones* (1749) |\n\n### Why did it appear then?\n\n- A growing **middle class** had money, free time and the skill to read. They wanted stories about people like themselves.\n- Newspapers and magazines spread the habit of reading.\n- People cared more about **real life** and the **individual** than about old tales of knights and kings.",
+        "check": {
+          "type": "mcq",
+          "question": "Which group's growth in the 1700s created many new readers for novels?",
+          "options": ["The middle class", "The nobility", "The clergy", "The farm workers"],
+          "correctAnswer": 0,
+          "explanation": "The middle class now had money, free time and the skill to read, and it wanted stories about people like itself. The nobility were already readers, so they did not create a new audience."
+        }
+      },
+      {
+        "title": "The epistolary novel",
+        "body": "**Epistolary** comes from a Greek word for a **letter**. An **epistolary novel** tells its story through **letters**, and sometimes through **diaries** or journals too.\n\n- The reader feels very close to the writer, because we read their thoughts and feelings in their own words, as events happen.\n- The famous early example is Richardson's *Pamela* (1740). A young servant girl writes letters about her master's attempts to **seduce** her.\n\nDon't mix it up with *Robinson Crusoe*. It is not told in letters: Crusoe tells his own life story afterwards, like a **memoir**.",
+        "check": {
+          "type": "mcq",
+          "question": "Which of these early novels is told mainly through letters?",
+          "options": ["Pamela", "Robinson Crusoe", "Joseph Andrews", "Tom Jones"],
+          "correctAnswer": 0,
+          "explanation": "Pamela is made up of a servant girl's letters. Robinson Crusoe is Crusoe's own life story told afterwards, while Joseph Andrews and Tom Jones are told by a narrator."
+        }
+      },
+      {
+        "title": "Individualism",
+        "body": "**Individualism** is the idea that every person is an **independent individual**: free to think, choose and act for themselves, and responsible for their own life, instead of being just a part of a group, a family or a church.\n\nThis idea grew strong in the 1700s, for two reasons:\n\n- **Puritan and Protestant belief**: each person answers to God personally and must follow their own conscience.\n- **Trade and business**: people worked for themselves and tried to get ahead by their own effort.\n\nIt matters for the novel, because a novel puts **one person's experience** at the centre. *Robinson Crusoe* is the classic example. Crusoe goes his own way against his father's advice, and later survives alone on an island by his own work and thinking."
+      },
+      {
+        "title": "Joseph Andrews at a glance",
+        "body": "*Joseph Andrews* (1742) is by **Henry Fielding**. Its full title also names Joseph's friend, **Mr. Abraham Adams**.\n\n**How it began.** Fielding started it as a **parody** (a funny imitation) of Richardson's *Pamela*. In *Pamela*, a maid resists her master. Here, **Joseph**, Pamela's brother, is a **footman** (a male servant) who resists the lady he works for, **Lady Booby**.\n\n**What it is.** Fielding called it a **comic epic poem in prose**: a long, funny adventure story about ordinary people, told in prose instead of verse. He also followed the manner of Cervantes' *Don Quixote*.\n\n### Main characters\n\n- **Joseph Andrews**: a handsome, honest, virtuous young footman\n- **Lady Booby**: his rich, vain employer, a widow\n- **Parson Adams**: a kind, poor, absent-minded village clergyman\n- **Fanny Goodwill**: the country girl Joseph loves\n\n### The story in short\n\nJoseph refuses Lady Booby in London and is fired. He sets out for home to find Fanny. On the road he is robbed and beaten, and he meets Parson Adams. The two travel on together through inns, coaches and country houses, with many comic adventures. In the end it comes out that Joseph and Fanny are not brother and sister, and they marry.",
+        "check": {
+          "type": "tf",
+          "question": "Fielding began Joseph Andrews as a funny imitation of Robinson Crusoe.",
+          "answer": false,
+          "explanation": "It began as a parody of Richardson's Pamela: Joseph, a footman, resists his employer just as Pamela, a maid, resisted hers. Robinson Crusoe is by Defoe."
+        }
+      },
+      {
+        "title": "Joseph Andrews and life in London",
+        "body": "*Joseph Andrews* is a **satire**: a story that makes fun of people's faults to show what is wrong with society. It starts in **London**, in a rich lady's house, and then follows the roads and inns of England. The journey lets Fielding show many kinds of people.\n\nFielding says that the **ridiculous** (what deserves to be laughed at) comes from **affectation**: pretending to be something you are not. It has two causes: **vanity** (wanting to look better than you are) and **hypocrisy** (pretending to be good).\n\n### What the book shows\n\n- **Vain, hypocritical rich people.** Lady Booby pretends to be respectable, but she tries to seduce her young footman. When he says no, she fires him.\n- **Servants who copy their betters.** Her maid, Mrs. Slipslop, also chases Joseph and shows off with big words that she uses wrongly.\n- **Greedy or careless clergymen.** Parson Trulliber cares about his pigs and his money. Parson Barnabas cares about his drink.\n- **Unfair law.** Local judges (Justices of the Peace) and lawyers are shown as ignorant, greedy or ready to punish the innocent.\n- **No charity.** Rich stagecoach passengers hesitate to help the beaten, naked Joseph. Only a poor postilion shows real pity.\n- **Money and class** decide how people are treated.\n\n### What it praises\n\n**Honesty, kindness and a good heart**: Joseph, Fanny and Parson Adams.",
+        "check": {
+          "type": "mcq",
+          "question": "Fielding says that affectation comes from vanity or from what?",
+          "options": ["Hypocrisy", "Greed", "Poverty", "Ignorance"],
+          "correctAnswer": 0,
+          "explanation": "Fielding says affectation, the source of the ridiculous, comes from vanity or hypocrisy. Greed, poverty and ignorance appear in the book, but he does not name them as the cause of affectation."
+        }
+      },
+      {
+        "title": "Parson Adams",
+        "body": "**Parson Adams** is Joseph's friend and a poor village clergyman. He is the **real hero** of the book: Fielding began with a joke about *Pamela*, but Adams grew into its heart.\n\n### What he is like\n\n- **Kind and generous**, though poor: he helps anyone in trouble.\n- **Brave**: he fights to protect Joseph and Fanny.\n- **Learned**: he loves ancient Greek books and carries Aeschylus with him.\n- **Innocent**: Fielding says he knows as little about the world as a newborn baby. He is forgetful and easy to trick, which makes him funny.\n\n### Why his role matters\n\n1. **Moral centre.** He is the model of **Christian charity**: he practises what he preaches.\n2. **Contrast.** Next to greedy, lazy clergymen like Trulliber and Barnabas, he shows what a true clergyman should be.\n3. **Comedy.** He is an English **Don Quixote**: a good man who gets into funny trouble.\n4. **Mirror.** His innocence makes other people's selfishness and hypocrisy easy to see.\n5. **Guide.** He travels with Joseph and Fanny and protects them until they can marry.",
+        "check": {
+          "type": "tf",
+          "question": "Fielding makes Parson Adams a hypocrite, like Parson Trulliber.",
+          "answer": false,
+          "explanation": "Trulliber is the hypocrite: he is greedy and refuses to help. Adams is the opposite, a kind and honest clergyman who really practises Christian charity, even though he is naive."
+        }
+      },
+      {
+        "title": "Robinson Crusoe: the story",
+        "body": "*Robinson Crusoe* (1719) is by **Daniel Defoe**. Crusoe tells his own life story in the first person, like a true memoir.\n\n1. **Home.** His father begs him to choose the safe **middle station** of life. Crusoe wants adventure and **runs away to sea**.\n2. **Slavery.** Pirates from **Sallee**, in Morocco, capture his ship. Their **captain makes Crusoe his slave**. After two years he escapes in a small boat.\n3. **Brazil.** A Portuguese captain rescues him. Crusoe becomes a rich **planter**, but then joins a voyage to buy slaves in Africa.\n4. **Shipwreck.** A storm wrecks the ship. Crusoe is the **only survivor** and lives on a deserted island for **28 years**.\n5. **Friday.** Crusoe saves a man from **cannibals** and calls him **Friday**, after the day he saved him. Friday promises to serve him for ever. Crusoe teaches him English and Christianity, and Friday calls him \"Master\".\n6. **Home again.** Crusoe and Friday help an English captain win his ship back from **mutineers**, and they sail home. Crusoe finds that he is rich.\n\n### Two different kinds of slavery\n\n- **Crusoe** is the slave of the **pirate captain** for two years, and then escapes.\n- **Friday** was a prisoner of cannibals, never of the pirates. After Crusoe saves him he becomes **Crusoe's servant**, and Crusoe acts as his master: he names him, teaches him and gives the orders."
+      },
+      {
+        "title": "Crusoe: character and change",
+        "body": "Crusoe changes a lot. Follow the stages in order, and give one event as proof for each.\n\n| Stage | What Crusoe is like | Proof |\n|---|---|---|\n| **Young man at home** | restless, headstrong, ambitious | ignores his father and runs away to sea, which the novel treats as his **original sin** |\n| **Slave and planter** | brave, clever, practical, but still restless | escapes the pirates, gets rich in Brazil, then risks it all on another voyage |\n| **Early island days** | frightened and in despair, then practical | calls it the **Island of Despair**, and lists the good and the bad in his situation |\n| **Self-reliant worker** | hard-working, organised, inventive | builds a home, farms, tames goats, makes tools, keeps a calendar and a journal |\n| **Believer** | humble, patient, thankful | a fever and a dream, then the Bible: he repents and sees **Providence** at work |\n| **Master of the island** | confident, in charge, but kind to Friday | rules like a king and teaches Friday English and Christianity |\n| **Going home** | wiser and rich | helps the English captain, sails to England and finds that his Brazil plantation has made him rich |\n\n**In one line:** a restless, disobedient young man becomes a thankful, wise, self-reliant man who trusts Providence.",
+        "check": {
+          "type": "mcq",
+          "question": "What was the turning point in Crusoe's religious change on the island?",
+          "options": ["A serious fever and reading the Bible", "Meeting Friday and teaching him English", "His escape from the pirates of Sallee", "His success as a planter in Brazil"],
+          "correctAnswer": 0,
+          "explanation": "Crusoe fell seriously ill, had a frightening dream and then began to read the Bible, which made him repent and trust God. The pirates, Brazil and Friday belong to other stages of his life."
+        }
+      },
+      {
+        "title": "The quotation: what it says",
+        "body": "**Where it comes from.** Crusoe tries to sail his small boat round the island, but a strong current carries him out into the open sea. He fears he will never see land again.\n\n### In plain words\n\n- All my earlier troubles were **nothing** next to being swept out onto the vast ocean, with no land for a thousand **leagues** (about three thousand miles).\n- Now I saw how easily **Providence** (God's control over events) can make the worst situation worse.\n- My **desolate** (empty and lonely), **solitary** (alone) island now looked like the **most pleasant place in the world**. All I wanted was to be back there.\n- I stretched out my hands to it and cried: \"O **happy desert**, where am I going?\" Here **desert** means an empty, uninhabited place, and **whither** means \"to where\".\n- I blamed myself for being **unthankful** and for having **repined** (complained) about my lonely life. Now I would give anything to be back on shore!\n- **The lesson:** we never see our true situation until we see its **contraries** (opposites), and we only learn the value of what we have when we lack it: \"the want of it\"."
+      },
+      {
+        "title": "The quotation: ideas to write about",
+        "body": "A good comment on a quotation has three steps: the **situation** (who is speaking and what has just happened), the **meaning** (in your own words) and the **ideas** (themes, and what it shows about the character).\n\nThe main ideas in this passage:\n\n- **Providence.** Crusoe believes God controls events. Things can always get worse, and God can change them.\n- **Gratitude.** The island he once hated now looks like a happy place. He sees that he was **unthankful** for what he had.\n- **Regret.** He blames himself (\"I reproached myself\") for having **repined** at his lonely life.\n- **Experience.** He learns the lesson by living through something worse: we value things only through their **contraries**, or when we lose them.\n- **Growth.** The restless, complaining young Crusoe is now a humbler, wiser and more thankful man. This fits the pattern of the whole novel: sin, punishment, repentance and rescue, like a Puritan **spiritual autobiography** (a life story of sin, repentance and faith).\n- **A lesson for everyone.** The last sentence turns Crusoe's own experience into a general truth about people.\n\n**Tip for the exam:** keep the old words that matter (Providence, repined, desolate, unthankful, contraries) and put everything else in your own simple words.",
+        "check": {
+          "type": "mcq",
+          "question": "What does \"repined\" mean in the words \"how I had repined at my solitary condition\"?",
+          "options": ["Complained", "Boasted", "Prayed", "Wandered"],
+          "correctAnswer": 0,
+          "explanation": "To repine is to complain or feel unhappy about your situation. Crusoe now regrets how much he used to complain about his lonely life on the island."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "written",
+      "question": "What light does Joseph Andrews throw on life in contemporary London?",
+      "modelAnswer": "Joseph Andrews is Fielding's satire of life in 18th-century London and England. He shows the rich as vain and hypocritical. Lady Booby pretends to be respectable, but she tries to seduce her young footman, Joseph, and fires him when he refuses. Fielding calls this pretending \"affectation\" and says it comes from vanity or hypocrisy. The book also shows greedy clergymen like Parson Trulliber, unfair judges and lawyers, and selfish coach passengers who hesitate to help the wounded Joseph. Money and class decide how people are treated, and the journey from London into the country lets Fielding show many kinds of people. Against all this, Fielding puts good-hearted people such as Joseph, Fanny and Parson Adams, who stand for honesty, kindness and charity.",
+      "keyPoints": [
+        "A satire of 18th-century society, starting in London",
+        "The rich are vain and hypocritical: Lady Booby (affectation, from vanity or hypocrisy)",
+        "Institutions fail: greedy clergymen (Trulliber, Barnabas) and unfair law",
+        "No charity: selfish coach passengers, and money and class decide how people are treated",
+        "The contrast: the honesty and kindness of Joseph, Fanny and Parson Adams"
+      ],
+      "category": "Joseph Andrews",
+      "topic": "Joseph Andrews: society and life in London",
+      "difficulty": "medium",
+      "explanation": "Start by saying that the novel is a satire of 18th-century society, then give two or three examples, and finish with what Fielding praises instead. On the paper you chose one of the two Joseph Andrews essays (30 marks).",
+      "source": "midterm-exam-previous year.png, I-1-a"
+    },
+    {
+      "id": "q2",
+      "type": "written",
+      "question": "Discuss the significance of Parson Adams' role in Joseph Andrews.",
+      "modelAnswer": "Parson Adams is the moral heart of Joseph Andrews and its real hero. He is a poor but kind, brave and honest village clergyman who practises what he preaches: he helps people in trouble and fights to protect Joseph and Fanny. Next to greedy, lazy clergymen like Parson Trulliber, he shows what a true Christian should be. He is also so innocent and forgetful that he is easily tricked. This makes him funny, like Don Quixote, and it shows how selfish and hypocritical other people are. He guides Joseph and Fanny until they can marry. Fielding began by making fun of Pamela, but Adams gives the book its warmth and its message of Christian charity.",
+      "keyPoints": [
+        "The moral centre: Christian charity in action",
+        "A contrast to hypocritical, greedy clergymen (Trulliber, Barnabas)",
+        "A comic Don Quixote figure: innocent, forgetful and easily tricked",
+        "His innocence shows up other people's selfishness and hypocrisy",
+        "Guides and protects Joseph and Fanny, and becomes the real hero of the book"
+      ],
+      "category": "Joseph Andrews",
+      "topic": "Parson Adams' role",
+      "difficulty": "medium",
+      "explanation": "Say first what Adams is like (kind, brave, innocent), then explain why he matters: he is the moral centre, a contrast to bad clergymen, a source of comedy and a guide for Joseph. On the paper you chose one of the two Joseph Andrews essays (30 marks).",
+      "source": "midterm-exam-previous year.png, I-1-b"
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "question": "The Restoration Age refers to the restoration of the Roman Empire.",
+      "answer": false,
+      "category": "Background to the novel",
+      "topic": "The Restoration (1660)",
+      "difficulty": "easy",
+      "explanation": "The Restoration Age is named after the return of the monarchy in 1660, when Charles II became king again after the Puritan years under Cromwell. It has nothing to do with Rome: the word \"restoration\" may make you think of an empire, but what was restored was the English king and his court.",
+      "source": "midterm-exam-previous year.png, II-1-a"
+    },
+    {
+      "id": "q4",
+      "type": "tf",
+      "question": "The usual form of an epistolary novel is letters or diaries.",
+      "answer": true,
+      "category": "Background to the novel",
+      "topic": "The epistolary novel",
+      "difficulty": "easy",
+      "explanation": "\"Epistolary\" comes from a Greek word for a letter. An epistolary novel tells its story through letters, and sometimes through diaries or journals too. Richardson's Pamela is the famous early example, and it is not the same as a memoir told afterwards, like Crusoe's.",
+      "source": "midterm-exam-previous year.png, II-1-b"
+    },
+    {
+      "id": "q5",
+      "type": "tf",
+      "question": "The English novel appeared during the 16th century as a literary genre which would later dominate the entire literary scenery.",
+      "answer": false,
+      "category": "Background to the novel",
+      "topic": "When the English novel appeared",
+      "difficulty": "easy",
+      "explanation": "The English novel appeared in the 18th century, not the 16th: Defoe's Robinson Crusoe came out in 1719, Richardson's Pamela in 1740 and Fielding's Joseph Andrews in 1742. The rest of the sentence is right, because the novel later became the main form of literature. Only the century is wrong.",
+      "source": "midterm-exam-previous year.png, II-1-c"
+    },
+    {
+      "id": "q6",
+      "type": "tf",
+      "question": "Both Robinson Crusoe and Friday were enslaved by the Captain of the pirates.",
+      "answer": false,
+      "category": "Robinson Crusoe",
+      "topic": "Crusoe, the pirates and Friday",
+      "difficulty": "medium",
+      "explanation": "Only Crusoe was enslaved by the pirate captain, and he escaped after two years. Friday was never held by the pirates: he was a prisoner of cannibals until Crusoe saved him, and then he became Crusoe's servant. It is easy to mix up the two masters, because Friday does end up serving someone.",
+      "source": "midterm-exam-previous year.png, II-1-d"
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "question": "Individualism stressed that every individual is independent from other individuals.",
+      "answer": true,
+      "category": "Background to the novel",
+      "topic": "Individualism",
+      "difficulty": "medium",
+      "explanation": "Individualism puts the individual first: each person is independent, free to think and choose for themselves, and responsible for their own life. This does not mean people never need each other; it means that each person's own mind and choices count. Crusoe shows it: he follows his own wishes against his father's advice and later survives alone on the island by his own work.",
+      "source": "midterm-exam-previous year.png, II-1-e"
+    },
+    {
+      "id": "q8",
+      "type": "written",
+      "question": "Robinson Crusoe as a main character, in Daniel Defoe's Robinson Crusoe, experiences several important events which influence his way of thinking. Analyze his character and trace the development in Crusoe's personality throughout the novel.",
+      "modelAnswer": "At the start, Crusoe is restless, headstrong and ambitious. He ignores his father's advice to stay in the safe middle station of life and runs away to sea, which the novel treats as his original sin. Slavery with pirates, a shipwreck and years alone teach him a lot. On the island he first despairs, then becomes practical and self-reliant: he builds a home, farms, tames goats and keeps a calendar. A fever and the Bible turn him to God, and he repents and trusts Providence. He becomes thankful, patient and wise, and he rules the island like a master and teaches Friday. By the end he is a calm, religious and successful man, very different from the reckless young runaway.",
+      "keyPoints": [
+        "Young Crusoe: restless, headstrong and ambitious; he disobeys his father (original sin)",
+        "Hardships (pirate slavery, shipwreck) show his courage and cleverness",
+        "On the island he moves from despair to self-reliance, work and order",
+        "Spiritual change: a fever, the Bible, repentance and trust in Providence",
+        "Master of the island: leadership, and his relationship with Friday",
+        "He ends wise, thankful and successful"
+      ],
+      "category": "Robinson Crusoe",
+      "topic": "Crusoe's character and development",
+      "difficulty": "hard",
+      "explanation": "Take Crusoe's life in stages (young man, slave and planter, early island days, self-reliant worker, believer, master of the island) and give one event as proof for each change. On the paper you chose one of the two Robinson Crusoe essays (25 marks).",
+      "source": "midterm-exam-previous year1.png, II-2-a"
+    },
+    {
+      "id": "q9",
+      "type": "written",
+      "question": "Comment on the following quotation:\n\n\"But what was all this to being driven into the vast ocean, where, to be sure, there was no shore, no mainland or island, for a thousand leagues at least? And now I saw how easy it was for the Providence of God to make the most miserable condition mankind could be in worse. Now I looked back upon my desolate solitary island as the most pleasant place in the world, and all the happiness my heart could wish for was to be but there again. I stretched out my hands to it, with eager wishes. 'O happy desert!' said I, 'whither am I going?' Then I reproached myself with unthankful temper and how I had repined at my solitary condition; and now what would I give to be on shore there again! Thus we never see the true state of our condition till it is illustrated to us by its contraries; nor know how to value what we enjoy, but by the want of it.\"",
+      "modelAnswer": "Crusoe says this when a strong current sweeps his small boat out to sea, away from his island. Facing the huge, empty ocean, he sees how easily Providence can make a bad situation worse. Suddenly the island he thought of as desolate looks like the most pleasant place in the world: \"O happy desert!\" He blames himself for being unthankful and for having repined (complained) about his solitary life. The last sentence gives the lesson: we only learn the true value of what we have through its contraries (opposites), or when we lose it. So the passage is about gratitude, regret and learning from experience, and it shows how much Crusoe has grown.",
+      "keyPoints": [
+        "Situation: a strong current carries Crusoe's boat out to sea, away from his island",
+        "Providence: God can easily make a bad situation worse",
+        "Gratitude: the island he thought of as desolate now looks like a happy, pleasant place",
+        "Regret: he blames himself for being unthankful and for repining at his solitary life",
+        "Experience: we see the true value of what we have only through its contraries, or when we lose it",
+        "Growth: Crusoe has changed from complaining to thankful, wiser and more religious"
+      ],
+      "category": "Robinson Crusoe",
+      "topic": "Quotation: Providence, gratitude and experience",
+      "difficulty": "hard",
+      "explanation": "Use three steps: the situation (Crusoe is swept out to sea in his boat), the meaning in your own words, and the ideas (Providence, gratitude, regret, experience and growth). On the paper you chose one of the two Robinson Crusoe essays (25 marks).",
+      "source": "midterm-exam-previous year1.png, II-2-b"
+    }
+  ]
+}
