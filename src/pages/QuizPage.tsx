@@ -25,7 +25,7 @@ import {
   type Session,
 } from '../lib/progress.ts'
 import type { Exam, Question } from '../lib/schema.ts'
-import { MODEL_ANSWER, explanationSteps, isAnswerMark, questionSteps } from '../lib/speech.ts'
+import { explanationSteps, isAnswerMark, isExplanationMark, questionSteps, stepsFrom } from '../lib/speech.ts'
 import AudioSheet from './lesson/AudioSheet.tsx'
 import SpeedSheet, { formatSpeed } from './lesson/SpeedSheet.tsx'
 import LessonIntro from './quiz/LessonIntro.tsx'
@@ -99,26 +99,26 @@ export default function QuizPage() {
     [exam, player, slug, examId],
   )
 
-  /** Reads the explanation (a written question's model answer first), after answering. */
+  /** Reads only the explanation after answering (a written question's model answer has its own ▶); from a tapped sentence on, if given. */
   const readExplanation = useCallback(
-    (q: Question) => {
+    (q: Question, from?: number) => {
       const clip = exam?.audio?.questions?.[q.id]
-      const steps = clip && exam ? explanationSteps(q, clip, exam.lang) : []
+      const steps = clip && exam ? explanationSteps(q, clip, exam.lang).filter((s) => isExplanationMark(s.mark)) : []
       if (!clip || !steps.length) return
       setLastRead('explanation')
-      player.playSteps(audioUrl(slug, examId, clip), steps)
+      player.playSteps(audioUrl(slug, examId, clip), stepsFrom(steps, from))
     },
     [exam, player, slug, examId],
   )
 
-  /** Reads only a written question's model answer and its key points, as soon as they're shown. */
+  /** Reads only a written question's model answer and its key points, as soon as they're shown; from a tapped sentence on, if given. */
   const readAnswer = useCallback(
-    (q: Question) => {
+    (q: Question, from?: number) => {
       const clip = exam?.audio?.questions?.[q.id]
       const steps = clip && exam ? explanationSteps(q, clip, exam.lang).filter((s) => isAnswerMark(s.mark)) : []
       if (!clip || !steps.length) return
       setLastRead('answer')
-      player.playSteps(audioUrl(slug, examId, clip), steps)
+      player.playSteps(audioUrl(slug, examId, clip), stepsFrom(steps, from))
     },
     [exam, player, slug, examId],
   )
@@ -473,9 +473,9 @@ export default function QuizPage() {
           reading={questionSrc && player.src === questionSrc ? player.active : null}
           loading={questionSrc && player.src === questionSrc && player.playing && player.loading ? lastRead : null}
           onRead={questionSrc ? () => readQuestion(question, session) : undefined}
-          onReadExplanation={questionClip && explanationSteps(question, questionClip, exam.lang).length ? () => readExplanation(question) : undefined}
+          onReadExplanation={questionClip && explanationSteps(question, questionClip, exam.lang).some((s) => isExplanationMark(s.mark)) ? (from) => readExplanation(question, from) : undefined}
           glossary={exam.glossary}
-          onReadAnswer={questionClip && explanationSteps(question, questionClip, exam.lang).some((s) => s.mark === MODEL_ANSWER) ? () => readAnswer(question) : undefined}
+          onReadAnswer={questionClip && explanationSteps(question, questionClip, exam.lang).some((s) => isAnswerMark(s.mark)) ? (from) => readAnswer(question, from) : undefined}
         />
       </div>
 

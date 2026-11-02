@@ -3,7 +3,7 @@
 // ("Option A: The Renaissance." / «الْخِيَارُ أَلِفْ: يَا.»). Options are shuffled on screen, so the recording
 // holds the question and then every option with every label (position × option); the player picks, for each
 // position, the option shown there, with a pause between options. The end of the recording is what's read after
-// answering: the explanation (and a written question's model answer).
+// answering, sentence by sentence: the explanation (and a written question's model answer and key points).
 import { BLANK } from './checks.ts'
 import { sentence, sentences, speech, type Segment } from './markdown.ts'
 import type { AudioClip, Lang, LessonCheck, Question } from './schema.ts'
@@ -26,13 +26,20 @@ const WORDS: Record<Lang, { labels: string[]; tf: string; blank: string; truth: 
   fr: { labels: OPTION_KEYS.fr.map((k) => `Réponse ${k}`), tf: 'Vrai ou faux ?', blank: 'blanc', truth: ["L'affirmation est fausse.", "L'affirmation est vraie."] },
 }
 
-/** Marks for what's read after answering: the explanation, a written question's model answer, and its key points (KEY_POINT + n). */
+/**
+ * Marks for what's read after answering, one per sentence, so the screen can highlight it and jump to it: sentence n
+ * of the explanation is EXPLANATION + n (true/false starts with "The statement is true.", so its explanation is
+ * EXPLANATION + 1 on), of a written question's model answer MODEL_ANSWER + n, and of key point i keyPointMark(i) + n.
+ */
 export const EXPLANATION = 1000
-export const MODEL_ANSWER = 1001
-export const KEY_POINT = 1100
+export const MODEL_ANSWER = 2000
+const KEY_POINT = 3000
+export const keyPointMark = (i: number) => KEY_POINT + 100 * i
 
-/** The model answer or one of its key points: what the answer's ▶ reads. */
-export const isAnswerMark = (mark: number | null | undefined) => mark === MODEL_ANSWER || (mark != null && mark >= KEY_POINT)
+/** A sentence of the explanation. */
+export const isExplanationMark = (mark: number | null | undefined) => mark != null && mark >= EXPLANATION && mark < MODEL_ANSWER
+/** A sentence of the model answer or its key points: what the answer's ▶ reads. */
+export const isAnswerMark = (mark: number | null | undefined) => mark != null && mark >= MODEL_ANSWER
 
 /** How many segments come before the part that's read after answering. */
 const askedCount = (q: Question | LessonCheck) => (q.type === 'mcq' ? 1 + q.options.length ** 2 : q.type === 'tf' ? 2 : 1)
@@ -41,11 +48,11 @@ const askedCount = (q: Question | LessonCheck) => (q.type === 'mcq' ? 1 + q.opti
 function afterSpeech(q: Question | LessonCheck, lang: Lang): (Segment & { mark: number })[] {
   const w = WORDS[lang]
   const out: (Segment & { mark: number })[] = []
-  const add = (text: string, mark: number) => sentences(text).forEach((s) => out.push({ text: sentence(speech(s.text)), pause: 0.35, mark }))
+  const add = (text: string, mark: number) => sentences(text).forEach((s, n) => out.push({ text: sentence(speech(s.text)), pause: 0.35, mark: mark + n }))
   if (q.type === 'written') {
     add(q.spoken?.modelAnswer ?? q.modelAnswer, MODEL_ANSWER)
     const points = q.spoken?.keyPoints?.length === q.keyPoints?.length ? q.spoken?.keyPoints : q.keyPoints
-    points?.forEach((p, i) => add(p, KEY_POINT + i))
+    points?.forEach((p, i) => add(p, keyPointMark(i)))
   }
   const why = q.spoken?.explanation ?? q.explanation
   if (q.type === 'tf') add(`${w.truth[Number(q.answer)]} ${why ?? ''}`, EXPLANATION)
@@ -88,4 +95,10 @@ export function explanationSteps(q: Question | LessonCheck, clip: AudioClip, lan
   if (clip.starts.length !== first + marks.length) return []
   const part = (i: number) => ({ from: clip.starts[i], to: clip.ends?.[i] ?? (clip.starts[i + 1] ?? clip.duration) - 0.25 })
   return marks.map((mark, i) => ({ ...part(first + i), mark, gap: 0.35 }))
+}
+
+/** The steps from the one that reads `mark` on (a tapped sentence); all of them when `mark` isn't given or isn't there. */
+export function stepsFrom(steps: Step[], mark?: number): Step[] {
+  const i = mark == null ? -1 : steps.findIndex((s) => s.mark === mark)
+  return i > 0 ? steps.slice(i) : steps
 }

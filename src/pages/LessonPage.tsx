@@ -9,7 +9,7 @@ import { Button, Empty, Spinner, cx } from '../components/ui.tsx'
 import { api, isLocal } from '../lib/api.ts'
 import { useCatalog, fetchExam } from '../lib/data.tsx'
 import { audioUrl, preload, usePlayer } from '../lib/player.ts'
-import { explanationSteps, questionSteps } from '../lib/speech.ts'
+import { explanationSteps, questionSteps, stepsFrom } from '../lib/speech.ts'
 import { cheer } from '../lib/feedback.ts'
 import { accentOf } from '../lib/format.ts'
 import { loadLesson, recordActivity, saveLesson, shuffle, type Attempt } from '../lib/progress.ts'
@@ -333,10 +333,10 @@ export default function LessonPage() {
               }
               onReadExplanation={
                 checkSrc && checkClip && explanationSteps(check, checkClip, exam.lang).length
-                  ? () => {
+                  ? (from) => {
                       listening.current = false
                       setCheckPart('explanation')
-                      player.playSteps(checkSrc, explanationSteps(check, checkClip, exam.lang))
+                      player.playSteps(checkSrc, stepsFrom(explanationSteps(check, checkClip, exam.lang), from))
                     }
                   : undefined
               }

@@ -40,7 +40,7 @@ Every question has:
 - `explanation`
 - `source`: where in the material, e.g. `"المساء لإيليا.pdf p.1"` or `"notes photo 3"`
 
-**Arabic exams: every question also has `spoken`**, the text the app's voice reads aloud, with full tashkeel on every word: `{ "question": "…", "options": ["…", "…", "…", "…"], "explanation": "…" }`. `options` is for multiple choice only, in the same order. Written questions also get `"modelAnswer"`, and `"keyPoints"` (one per key point, in order) when they have key points. It's never shown (the question keeps its normal tashkeel). Keep it identical apart from the tashkeel, including every `___` blank. The checker compares them. Write numbers and years as fully vowelled words (the voice garbles digits). Quick checks in Arabic lessons get the same `spoken` field.
+**Arabic exams: every question also has `spoken`**, the text the app's voice reads aloud, with full tashkeel on every word: `{ "question": "…", "options": ["…", "…", "…", "…"], "explanation": "…" }`. `options` is for multiple choice only, in the same order. Written questions also get `"modelAnswer"`, and `"keyPoints"` (one per key point, in order) when they have key points. It's never shown (the question keeps its normal tashkeel). Keep it identical apart from the tashkeel, including every `___` blank and the same sentences and punctuation (the app highlights what's read after answering sentence by sentence). The checker compares them. Write numbers and years as fully vowelled words (the voice garbles digits). Quick checks in Arabic lessons get the same `spoken` field.
 
 ### Multiple choice
 

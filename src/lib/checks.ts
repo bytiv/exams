@@ -1,7 +1,7 @@
 // Checks on a parsed exam. Structure checks run everywhere (the build fails on them);
 // quality checks run in scripts/validate.ts after Claude writes an exam.
 // Quality checks are deliberately light: they only catch answers you could guess from the options.
-import { pageSpeech } from './markdown.ts'
+import { pageSpeech, sentences } from './markdown.ts'
 import { findTerms } from './glossary.ts'
 import type { Exam, LessonCheck, Question } from './schema.ts'
 import { normalize, visible, visibleLength } from './text.ts'
@@ -73,6 +73,17 @@ function answerIssues(q: Question | LessonCheck, where: string): Issue[] {
     if (q.type === 'mcq' && q.spoken.options && q.spoken.options.length !== q.options.length)
       issues.push({ level: 'error', where, message: `spoken has ${q.spoken.options.length} option(s) but the question has ${q.options.length}` })
     if (countBlanks(q.spoken.question) !== countBlanks(q.question)) issues.push({ level: 'error', where, message: 'spoken question has a different number of ___ blanks' })
+    // What's read after answering is highlighted sentence by sentence, so it must split into the same sentences.
+    const sameSentences = (what: string, shown: string | undefined, spoken: string | undefined) => {
+      const [a, b] = [shown, spoken].map((t) => (t ? sentences(t).length : 0))
+      if (shown && spoken && a !== b)
+        issues.push({ level: 'error', where, message: `spoken ${what} has ${b} sentence(s) but the shown one has ${a}; keep the same sentences and punctuation, only add tashkeel` })
+    }
+    sameSentences('explanation', q.explanation, q.spoken.explanation)
+    if (q.type === 'written') {
+      sameSentences('model answer', q.modelAnswer, q.spoken.modelAnswer)
+      q.keyPoints?.forEach((p, i) => sameSentences(`key point ${i + 1}`, p, q.spoken?.keyPoints?.[i]))
+    }
   }
   return issues
 }

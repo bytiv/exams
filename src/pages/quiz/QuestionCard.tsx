@@ -1,14 +1,16 @@
 import { Fragment, useEffect, useState } from 'react'
 import { AudioLines, BookOpen, Check, CircleCheck, CircleX, Eye, Info, Lightbulb, Volume2, X } from 'lucide-react'
 import { Glossed, GlossaryScope } from '../../components/Glossed.tsx'
+import { Seg } from '../../components/Markdown.tsx'
 import { Badge, Button, Spinner, cx, inputClass } from '../../components/ui.tsx'
 import { BLANK } from '../../lib/checks.ts'
 import { gradeFill } from '../../lib/grading.ts'
+import { sentences } from '../../lib/markdown.ts'
 import { praiseFor } from '../../lib/praise.ts'
 import type { Attempt } from '../../lib/progress.ts'
 import type { Fill, GlossaryEntry, Lang, Mcq, Question, Tf, Written } from '../../lib/schema.ts'
 import { visible } from '../../lib/text.ts'
-import { EXPLANATION, KEY_POINT, MODEL_ANSWER, OPTION_KEYS, isAnswerMark } from '../../lib/speech.ts'
+import { EXPLANATION, MODEL_ANSWER, OPTION_KEYS, isAnswerMark, isExplanationMark, keyPointMark } from '../../lib/speech.ts'
 
 type Props = {
   question: Question
@@ -23,10 +25,10 @@ type Props = {
   reading?: number | null
   /** Reads the question aloud (only when it has audio). */
   onRead?: () => void
-  /** Reads the explanation (and a written question's model answer) aloud, after answering. */
-  onReadExplanation?: () => void
-  /** Reads a written question's model answer aloud, once it's shown. */
-  onReadAnswer?: () => void
+  /** Reads the explanation aloud, after answering: from the tapped sentence's mark on, if given. */
+  onReadExplanation?: (from?: number) => void
+  /** Reads a written question's model answer and key points aloud, once they're shown: from the tapped sentence's mark on, if given. */
+  onReadAnswer?: (from?: number) => void
   /** Which part's audio is loading (a spinner shows on its read button). */
   loading?: 'question' | 'explanation' | 'answer' | null
   /** Local only: show the fully vowelled text the voice reads instead (Arabic). */
@@ -50,11 +52,12 @@ const typingInField = () => {
 export default function QuestionCard(props: Props) {
   const { question: q, attempt, reviewing, reading, onRead, vowelled, loading, glossary } = props
   const level = q.difficulty ? DIFFICULTY[q.difficulty] : 0
-  // In reading order. A written question's model answer is already out once it's shown, so it underlines right away.
+  // In reading order, the model answer, key points and explanation sentence by sentence (as <Sentences> shows them).
+  // A written question's model answer is already out once it's shown, so it underlines right away.
   const glossable = [
     ...(attempt ? [shownText(q, vowelled)] : []),
-    ...(q.type === 'written' ? [q.modelAnswer, ...(q.keyPoints ?? [])] : []),
-    ...(attempt && q.explanation ? [q.explanation] : []),
+    ...(q.type === 'written' ? [q.modelAnswer, ...(q.keyPoints ?? [])].flatMap(sentenceTexts) : []),
+    ...(attempt && q.explanation ? sentenceTexts(q.explanation) : []),
   ]
   return (
     <GlossaryScope glossary={glossary} texts={glossable}>
@@ -380,7 +383,7 @@ function WrittenBody({ question: q, attempt, onAnswer, reading, onReadAnswer, lo
             <div className="text-xs font-semibold uppercase tracking-wider text-muted">Model answer</div>
             {onReadAnswer && (
               <button
-                onClick={onReadAnswer}
+                onClick={() => onReadAnswer()}
                 className={cx(
                   'ms-auto grid size-9 shrink-0 place-items-center rounded-full transition active:scale-90',
                   isAnswerMark(reading) || loading === 'answer' ? 'bg-accent text-white' : 'bg-surface/70 text-muted hover:text-ink',
@@ -392,22 +395,18 @@ function WrittenBody({ question: q, attempt, onAnswer, reading, onReadAnswer, lo
               </button>
             )}
           </div>
-          <div
-            dir="auto"
-            onClick={onReadAnswer}
-            className={cx('whitespace-pre-line leading-relaxed', onReadAnswer && 'cursor-pointer', reading === MODEL_ANSWER && READING)}
-          >
-            <Glossed text={q.modelAnswer} />
+          <div dir="auto" className="whitespace-pre-line leading-relaxed">
+            <Sentences text={q.modelAnswer} mark={MODEL_ANSWER} reading={reading} onRead={onReadAnswer} />
           </div>
           {q.keyPoints?.length ? (
             <>
               <div className="pt-1 text-xs font-semibold uppercase tracking-wider text-muted">Key points</div>
               <ul dir="auto" className="space-y-1.5">
                 {q.keyPoints.map((p, i) => (
-                  <li key={p} className={cx('flex gap-2', reading === KEY_POINT + i && READING)}>
+                  <li key={p} className="flex gap-2">
                     <CircleCheck className="mt-0.5 size-4 shrink-0 text-accent" />
                     <span>
-                      <Glossed text={p} />
+                      <Sentences text={p} mark={keyPointMark(i)} reading={reading} onRead={onReadAnswer} />
                     </span>
                   </li>
                 ))}
@@ -436,6 +435,23 @@ function WrittenBody({ question: q, attempt, onAnswer, reading, onReadAnswer, lo
   )
 }
 
+const sentenceTexts = (text: string) => sentences(text).map((s) => s.text)
+
+/**
+ * Text read after answering, one sentence at a time as the voice reads it (sentence n has mark `mark` + n, see
+ * src/lib/speech.ts): the one being read is highlighted, and tapping one reads on from there.
+ */
+function Sentences({ text, mark, reading, onRead }: { text: string; mark: number; reading?: number | null; onRead?: (from: number) => void }) {
+  return sentences(text).map((s, n) => (
+    <Fragment key={n}>
+      {n > 0 && (s.br ? '\n' : ' ')}
+      <Seg n={mark + n} listening={{ active: reading ?? null, onSeek: onRead }}>
+        <Glossed text={s.text} />
+      </Seg>
+    </Fragment>
+  ))
+}
+
 function Feedback({
   question: q,
   attempt,
@@ -446,12 +462,12 @@ function Feedback({
   question: Question
   attempt: Attempt
   reading?: number | null
-  onRead?: () => void
+  onRead?: (from?: number) => void
   loading?: boolean
 }) {
   // Self-graded written answers already show everything unless there's an explanation, a source or audio.
   if (q.type === 'written' && !q.explanation && !q.topic && !q.source && !onRead) return null
-  const explaining = reading === EXPLANATION || isAnswerMark(reading)
+  const explaining = isExplanationMark(reading)
   const tone = attempt.points >= 1 ? 'good' : attempt.points > 0 ? 'warn' : 'bad'
   const Icon = tone === 'good' ? CircleCheck : tone === 'warn' ? Info : CircleX
   return (
@@ -468,7 +484,7 @@ function Feedback({
         <Icon className="size-5 shrink-0 animate-pop" strokeWidth={2.5} /> {praiseFor(q.id, attempt.points)}
         {onRead && (
           <button
-            onClick={onRead}
+            onClick={() => onRead()}
             className={cx(
               'ms-auto grid size-9 shrink-0 place-items-center rounded-full transition active:scale-90',
               explaining || loading ? 'bg-accent text-white' : 'bg-surface/70 text-muted hover:text-ink',
@@ -486,8 +502,8 @@ function Feedback({
         </div>
       )}
       {q.explanation && (
-        <p dir="auto" onClick={onRead} className={cx('whitespace-pre-line leading-relaxed', onRead && 'cursor-pointer', reading === EXPLANATION && READING)}>
-          <Glossed text={q.explanation} />
+        <p dir="auto" className="whitespace-pre-line leading-relaxed">
+          <Sentences text={q.explanation} mark={EXPLANATION + (q.type === 'tf' ? 1 : 0)} reading={reading} onRead={onRead} />
         </p>
       )}
       {q.topic && attempt.points < 1 && (
