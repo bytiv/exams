@@ -1,0 +1,247 @@
+{
+  "title": "Lecture 3: “Sonnet 75”, Poetic Devices",
+  "icon": "🔎",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-11-04T00:24:00+02:00",
+  "kind": "generated",
+  "request": "20261103-215934",
+  "glossary": [
+    { "term": "simile", "definition": "A figure of speech that compares two different things using “like” or “as”." },
+    { "term": "personification", "definition": "Giving human qualities or actions to something that is not human." },
+    { "term": "predator", "definition": "An animal that hunts and kills other animals for food." },
+    { "term": "antanaclasis", "definition": "A kind of pun: a word is repeated, but means something different the second time." },
+    { "term": "pun", "definition": "A play on words that uses a word with more than one meaning, for a clever or funny effect." },
+    { "term": "futile", "definition": "Having no chance of success; useless." },
+    { "term": "polyptoton", "definition": "Repeating words that come from the same root, in different forms, close together." },
+    { "term": "root", "definition": "The basic part of a word that related words grow from: “child” is the root of “childhood”." },
+    { "term": "alliteration", "definition": "Repeating the same first sound, usually a consonant, in nearby words." },
+    { "term": "consonance", "definition": "Repeating the same or similar consonant sounds in nearby words." },
+    { "term": "sibilance", "definition": "A repeated hissing sound, such as /s/." },
+    { "term": "assonance", "definition": "Repeating the same or similar vowel sounds in nearby words." },
+    { "term": "parallelism", "definition": "Using the same grammatical pattern in neighbouring lines or phrases, to balance ideas." },
+    { "term": "mortal", "definition": "Certain to die at some time." },
+    { "term": "immortalize", "definition": "To make someone or something live on for ever, for example through fame." },
+    { "term": "dost", "definition": "An old form of “do”: “thou dost” means “you do”." },
+    { "term": "assay", "definition": "An old word meaning “to try” or “to attempt”." },
+    { "term": "eke", "definition": "An old word meaning “also”." },
+    { "term": "strand", "definition": "The shore or beach." },
+    { "term": "tide", "definition": "The regular rising and falling of the sea." },
+    { "term": "decay", "definition": "To rot and waste away slowly." },
+    { "term": "eternize", "definition": "To make something eternal, so that it lasts for ever." }
+  ],
+  "lesson": {
+    "part": 4,
+    "parts": 5,
+    "pages": [
+      {
+        "title": "Simile and personification",
+        "body": "### Simile (lines 7–8)\n\nA **simile** is a comparison between two unlike things using the words **“like”** or **“as”**. It describes by revealing a similarity between the two.\n\n> For I myself shall like to this decay,\n> And eke my name be wiped out likewise.\n\nThe beloved **compares her mortality to her name being washed away** from the sand by the waves. Just as the waves erase her name, **time will erase her life, beauty and memory**.\n\n**Main idea:** the simile stresses the **temporary nature of human life** and the **destructive power of time**.\n\n### Personification (line 4)\n\n**Personification** gives **human traits, emotions, actions or intentions** to non-human things, such as animals, objects, weather or abstract ideas.\n\n> But came the tide, and made my pains his prey.\n\nThe **tide** is cast as a **hunter or predator** that seeks to devour the speaker’s “pains”, his attempts to make his beloved eternally famous. The tide **symbolizes time itself**. So **time is the villain**, which lets the speaker, and the poetry he writes, become the **hero**: a **warrior standing up to a hungry monster**.",
+        "check": {
+          "type": "tf",
+          "question": "In “Sonnet 75”, the personified tide symbolizes the beloved.",
+          "answer": false,
+          "explanation": "The tide symbolizes time itself, cast as a hunter or predator. The beloved is the one who speaks in lines 5–8."
+        }
+      },
+      {
+        "title": "Antanaclasis and polyptoton",
+        "body": "### Antanaclasis (line 5)\n\n**Antanaclasis** is a figure of speech and a type of **pun**: a single word or phrase is **repeated**, but its **meaning shifts** on the second use.\n\n> “Vain man,” said she, “that dost in vain assay,”\n\n- First “vain”: **proud or excessively confident**.\n- Second “vain”: **useless, unsuccessful or futile**.\n\nThe beloved criticizes his **pride** and his **useless attempts** to preserve her name. The device gives a **playful, clever tone**, stresses the speaker’s **excessive confidence** and the **futility** of his attempts, and makes the poem more memorable through wordplay.\n\n### Polyptoton\n\n**Polyptoton** repeats **words from the same root** in **different forms** (grammatical forms, tenses, parts of speech) close together. It highlights the conflict between **mortality and immortality**.\n\n- “**mortal**” and “**immortalize**” (line 6)\n- “**like**” and “**likewise**” (lines 7–8)\n- “**live**” and “**life**” (line 14)\n\n**Do not mix them up:** antanaclasis repeats the **same word** with a **different meaning**; polyptoton repeats the **same root** in **different forms**.",
+        "check": {
+          "type": "mcq",
+          "question": "Which statement correctly separates antanaclasis from polyptoton?",
+          "options": [
+            "Antanaclasis repeats a word with a new meaning; polyptoton repeats a root in new forms",
+            "Antanaclasis repeats a root in new forms; polyptoton repeats a word with a new meaning",
+            "Antanaclasis repeats first sounds; polyptoton repeats vowel sounds",
+            "Antanaclasis repeats a sentence pattern; polyptoton repeats a first sound"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Antanaclasis is a pun: the same word returns with a different meaning (“vain” as proud, then “vain” as useless). Polyptoton repeats words from the same root in different forms, such as “live” and “life”."
+        }
+      },
+      {
+        "title": "Alliteration and consonance",
+        "body": "### Alliteration\n\n**Alliteration** is a device where two or more neighbouring or close-by words repeat the **same initial sound**, usually a consonant.\n\n- “**w**aves”, “**w**ashed”, “a**w**ay” (line 2): the repeated **/w/** creates a rhythmic effect that **imitates the continuous movement of ocean waves**, symbolizing the destructive power of time.\n- “**d**evise / To **d**ie in **d**ust”: the **/d/** stresses the speaker’s **firm rejection of mortality** as the final fate of his beloved’s memory.\n- “**v**erse” and “**v**irtues” (line 11): the **/v/** connects **poetry** with the beloved’s **virtues**.\n- “**l**ove” and “**l**ife” (line 14): the **/l/** emphasizes the connection between **love and eternal life**.\n\n### Consonance\n\n**Consonance** is the repetition of identical or similar **consonant sounds in nearby words**.\n\n- **Sibilance** (lines 5–7): the repeated **/s/** sounds create a **playful, teasing tone** that reflects the beloved’s **witty criticism** of the speaker’s attempts.\n- **Hard /k/ sounds**: “like”, “decay” and “eke” create a **sharp, forceful sound** that stresses her belief in the **inevitability of death**.\n- **Line 11**, “My verse your virtues rare shall eternize”: the repeated **/v/** and **/r/** sounds enhance its **musical quality** and reinforce the speaker’s **confidence** in poetry’s power."
+      },
+      {
+        "title": "Assonance and parallelism",
+        "body": "### Assonance\n\n**Assonance** repeats identical or similar **vowel sounds** within nearby words or stressed syllables. It works alongside consonance and alliteration to **form connections between words**, add to the **musicality** of the poem and **draw attention to certain ideas**.\n\n- The first half of the poem is filled with the **long /ay/ sound**: “day”, “name”, “came”, “waves”, “away”, “made”, “pains”, “prey”, “vain”. It creates a very noticeable **rhythm** and evokes the **insistent pull of the tides**, connecting this pull, which symbolizes the passage of time, to the speaker’s “vain” attempts.\n- Later, in lines 7–10, the **long /i/ sound** fills the lines with a feeling of **inescapable rhythm and emphasis**: “I myself”, “like”, “my”, “likewise”, “devise”, “die”.\n\n### Parallelism\n\n**Parallelism** is the use of **matching grammatical structures, words or phrases** to balance ideas of equal importance. In “Sonnet 75” it appears in lines 2 and 4, which both begin **“But came the”**:\n\n> But came the waves and washed it away:\n> But came the tide, and made my pains his prey.\n\nThe repetition **symbolizes the relentless passage of time** and shows that human efforts to preserve memories are **constantly threatened by mortality**: despite the speaker’s repeated attempts, the waves keep erasing his writing.",
+        "check": {
+          "type": "tf",
+          "question": "The long /i/ sound in “like”, “my” and “die” (lines 7–10) is an example of consonance.",
+          "answer": false,
+          "explanation": "Repeated vowel sounds are assonance. Consonance repeats consonant sounds in nearby words."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "In “‘Vain man,’ said she, ‘that dost in vain assay,’” the word “vain” appears twice, first meaning proud and then meaning useless. Which device is this?",
+      "options": [
+        "Polyptoton",
+        "Personification",
+        "Antanaclasis",
+        "Parallelism"
+      ],
+      "correctAnswer": 2,
+      "category": "Wordplay and repetition",
+      "topic": "Antanaclasis",
+      "difficulty": "medium",
+      "explanation": "Antanaclasis is a type of pun in which a word is repeated but its meaning changes: the first “vain” means proud or excessively confident, and the second means useless or futile. Polyptoton, the tempting alternative, repeats words from the same root in different forms, whereas here the very same word returns with a new meaning.",
+      "source": "Lecture 3, slides 9–10 (antanaclasis)"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "In “But came the tide, and made my pains his prey,” the tide is treated as a hunter that seizes its prey. Which device is this?",
+      "options": [
+        "Simile",
+        "Antanaclasis",
+        "Assonance",
+        "Personification"
+      ],
+      "correctAnswer": 3,
+      "category": "Figures of speech",
+      "topic": "Personification: the tide",
+      "difficulty": "easy",
+      "explanation": "Personification gives human traits, actions or intentions to a non-human thing. Here the tide is cast as a hunter or predator that seeks to devour the speaker’s “pains”, and it symbolizes time itself. A simile would use “like” or “as”, and no such word appears in the line.",
+      "source": "Lecture 3, slides 26–28 (personification)"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "Which of these word groups from “Sonnet 75” is an example of polyptoton?",
+      "options": [
+        "“waves”, “washed” and “away”",
+        "“vain” and “vain” in line 5",
+        "“day” and “away” in lines 1–2",
+        "“mortal” and “immortalize”"
+      ],
+      "correctAnswer": 3,
+      "category": "Wordplay and repetition",
+      "topic": "Polyptoton",
+      "difficulty": "medium",
+      "explanation": "Polyptoton repeats words from the same root in different forms: “mortal” and “immortalize” (line 6) share a root and set mortality against immortality. “Waves”, “washed” and “away” repeat a first sound (alliteration), the two “vain”s are one word with two meanings (antanaclasis), and “day” and “away” share only a vowel sound.",
+      "source": "Lecture 3, slides 11–13 (polyptoton)"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "In lines 7–8, “For I myself shall like to this decay, / And eke my name be wiped out likewise,” the beloved compares her own death to her name being washed from the sand. Which device is this?",
+      "options": [
+        "Personification",
+        "Simile",
+        "Parallelism",
+        "Consonance"
+      ],
+      "correctAnswer": 1,
+      "category": "Figures of speech",
+      "topic": "Simile",
+      "difficulty": "easy",
+      "explanation": "A simile compares two unlike things. The lecture finds one in lines 7–8, where the beloved compares her mortality to her name being washed away: just as the waves erase her name, time will erase her life, beauty and memory. It stresses the temporary nature of human life and the destructive power of time.",
+      "source": "Lecture 3, slide 8 (simile)"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "Lines 2 and 4 both begin “But came the…” (“But came the waves…”, “But came the tide…”). Which device is this, and what does it stress?",
+      "options": [
+        "Polyptoton: the clash of mortality and immortality",
+        "Alliteration: the sound of the waves breaking",
+        "Antanaclasis: the speaker’s excessive confidence",
+        "Parallelism: the relentless passage of time"
+      ],
+      "correctAnswer": 3,
+      "category": "Sound and structure",
+      "topic": "Parallelism",
+      "difficulty": "medium",
+      "explanation": "Repeating a matching grammatical structure is parallelism. The lecture says the repetition of “But came the” symbolizes the relentless passage of time and shows that the speaker’s repeated efforts keep being erased. The /w/ alliteration does imitate the waves, but it works on sounds in line 2, not on the repeated sentence pattern.",
+      "source": "Lecture 3, slides 23–25 (parallelism)"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "Which sound is repeated, creating assonance, in “One day I wrote her name upon the strand, / But came the waves and washed it away”?",
+      "options": [
+        "The long /i/ sound, as in I, my, like and die",
+        "The long /o/ sound, as in “wrote” and “so”",
+        "The long /ay/ sound, as in day, name and came",
+        "The /w/ sound, as in waves, washed and away"
+      ],
+      "correctAnswer": 2,
+      "category": "Sound and structure",
+      "topic": "Assonance",
+      "difficulty": "hard",
+      "explanation": "Assonance repeats vowel sounds in nearby words. The first half of the poem is filled with the long /ay/ sound (day, name, came, waves, away, made, pains, prey, vain), which creates a noticeable rhythm and evokes the insistent pull of the tides. The long /i/ sound comes later, in lines 7–10; the repeated /w/ is a consonant sound, so it is alliteration, not assonance; and the long /o/ appears only once in these two lines.",
+      "source": "Lecture 3, slides 20–22 (assonance)"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "In lines 5–7, the repeated /s/ sounds (sibilance) are an example of consonance. What effect do they create?",
+      "options": [
+        "A harsh, angry tone that shows the beloved’s contempt for the speaker",
+        "A playful, teasing tone that shows the beloved’s witty criticism",
+        "A soothing, hopeful tone that shows she is about to accept his plan",
+        "A sad, quiet tone that shows she is grieving for the lost name"
+      ],
+      "correctAnswer": 1,
+      "category": "Sound and structure",
+      "topic": "Consonance: sibilance",
+      "difficulty": "hard",
+      "explanation": "The lecture says the sibilance in lines 5–7 creates a playful, teasing tone that reflects the beloved’s witty criticism of the speaker’s attempts to immortalize her. She mocks him lightly rather than angrily, and she does not accept his plan.",
+      "source": "Lecture 3, slide 14 (consonance: sibilance)"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "Which words create the sharp, forceful /k/ sounds (consonance) that stress the beloved’s belief in the inevitability of death?",
+      "options": [
+        "“waves”, “washed” and “away”",
+        "“verse”, “virtues” and “eternize”",
+        "“like”, “decay” and “eke”",
+        "“love”, “live” and “life”"
+      ],
+      "correctAnswer": 2,
+      "category": "Sound and structure",
+      "topic": "Consonance: hard /k/ sounds",
+      "difficulty": "medium",
+      "explanation": "Hard /k/ sounds appear in “like”, “decay” and “eke” (lines 7–8): they create a sharp, forceful sound that stresses the beloved’s belief in the inevitability of death. “Waves”, “washed” and “away” repeat /w/, “verse” and “virtues” repeat /v/, and “love”, “live” and “life” repeat /l/.",
+      "source": "Lecture 3, slide 15 (consonance: hard /k/ sounds)"
+    },
+    {
+      "id": "q9",
+      "type": "fill",
+      "question": "Repeating the same first sound in close-by words, as with the /w/ of “waves”, “washed” and “away”, is called ___; here it imitates the continuous movement of ocean waves and so symbolizes the destructive power of ___.",
+      "answers": [["alliteration"], ["time", "the passage of time"]],
+      "hints": ["Not assonance or consonance: this device is about the very first sound of each word", "What the tide stands for in the poem"],
+      "category": "Sound and structure",
+      "topic": "Alliteration",
+      "difficulty": "easy",
+      "explanation": "Repeating the same initial sound in nearby words is alliteration. The repeated /w/ of “waves”, “washed” and “away” (line 2) imitates the continuous movement of the waves, symbolizing the destructive power of time.",
+      "source": "Lecture 3, slide 17 (alliteration)"
+    },
+    {
+      "id": "q10",
+      "type": "written",
+      "question": "Explain how personification and polyptoton help to express the main theme of “Sonnet 75”, the immortalizing power of poetry (5–6 sentences).",
+      "modelAnswer": "Personification and polyptoton both support the theme that poetry can immortalize. Personification casts the tide as a hunter that makes the speaker’s “pains” its prey. The tide symbolizes time, so time becomes the villain and the poet, with his poetry, the hero: a warrior standing up to a hungry monster. Polyptoton sets related words against each other: “mortal” and “immortalize” (line 6), and “live” and “life” (line 14). It highlights the conflict between mortality and immortality and reinforces the claim that poetry can preserve love and memory beyond death. Together, the two devices show time as a real enemy and poetry as the force strong enough to defeat it.",
+      "keyPoints": [
+        "Personification: the tide is a hunter or predator that devours the speaker’s “pains” (line 4)",
+        "The tide symbolizes time: time is the villain, and the poet and his poetry the hero, a warrior against a hungry monster",
+        "Polyptoton: “mortal” and “immortalize” (line 6), “live” and “life” (line 14)",
+        "Polyptoton highlights the conflict between mortality and immortality",
+        "Both devices reinforce the theme that poetry can preserve love and memory beyond death"
+      ],
+      "category": "Devices and theme",
+      "topic": "How devices support the theme",
+      "difficulty": "hard",
+      "explanation": "A full answer explains what each device does in the poem (the tide as a predator and time as the villain; related words that set mortality against immortality) and links each one to the theme of poetry’s power over death.",
+      "source": "Lecture 3, slides 5–7 (theme), 11–13 (polyptoton), 26–28 (personification)"
+    }
+  ]
+}

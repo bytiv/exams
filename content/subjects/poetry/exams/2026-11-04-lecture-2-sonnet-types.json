@@ -1,0 +1,232 @@
+{
+  "title": "Lecture 2: The Sonnet, Its Types and Characteristics",
+  "icon": "✒️",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-11-04T00:19:00+02:00",
+  "kind": "generated",
+  "request": "20261103-215934",
+  "glossary": [
+    { "term": "sonnet", "definition": "A short poem of fourteen lines that follows a set rhyme pattern." },
+    { "term": "iambic pentameter", "definition": "A rhythm of ten syllables to a line: an unstressed beat and a stressed beat, repeated five times." },
+    { "term": "rhyme scheme", "definition": "The pattern of end rhymes in a poem, written with letters: in ABAB, lines 1 and 3 rhyme and lines 2 and 4 rhyme." },
+    { "term": "stanza", "definition": "A group of lines in a poem, like a paragraph in prose." },
+    { "term": "Petrarchan", "definition": "In the style of the Italian sonnet, named after the Italian poet Petrarch." },
+    { "term": "octave", "definition": "A group of eight lines: the first part of a Petrarchan sonnet." },
+    { "term": "sestet", "definition": "A group of six lines: the second part of a Petrarchan sonnet." },
+    { "term": "quatrain", "definition": "A group of four lines." },
+    { "term": "couplet", "definition": "Two rhyming lines, usually at the end of a poem." },
+    { "term": "pivotal", "definition": "Very important in changing or deciding what comes next; the pivot is the point something turns on." },
+    { "term": "Spenserian", "definition": "In the style of Edmund Spenser’s sonnets." },
+    { "term": "interlocking", "forms": ["interlocked", "interlock"], "definition": "Linked together: here, a rhyme sound from one quatrain returns in the next." },
+    { "term": "Amoretti", "definition": "Spenser’s sequence of sonnets about his courtship; the title is Italian for “little loves”." },
+    { "term": "cycle", "definition": "A group of poems on one subject, written to be read together." },
+    { "term": "immortalize", "definition": "To make someone or something live on for ever, for example through fame." },
+    { "term": "courtly poets", "definition": "Poets of the royal court, whose polished poems about love were written for other courtiers." },
+    { "term": "Elizabethan", "definition": "Belonging to the reign of Queen Elizabeth I, from 1558 to 1603." }
+  ],
+  "lesson": {
+    "part": 2,
+    "parts": 5,
+    "pages": [
+      {
+        "title": "What is the sonnet?",
+        "body": "The **sonnet** is a poem of **fourteen lines** of **iambic pentameter** that follows a **strict rhyme pattern**. (Recall from Part 1: iambic pentameter is ten syllables per line, in five pairs of unstressed and stressed syllables.)\n\n- It **originated in Italy in the 13th century**.\n- It was used by two Italian masters: **Dante Alighieri** and **Francesco Petrarch**.\n\n### The English poets\n\nEnglish poets were influenced by that Italian style.\n\n- **Sir Thomas Wyatt** translated Petrarch’s works into English and wrote poetry using **Petrarchan sonnets**.\n- **Henry Howard** modified the Italian sonnet and introduced the **English sonnet**.\n\nBoth poets were called **“courtly poets”**.\n\n### Four types\n\nThe lecture names four types of sonnet: the **Petrarchan (Italian)**, the **Shakespearean (English)**, the **Spenserian** and the **Elizabethan**. It explains the first three in detail.",
+        "check": {
+          "type": "mcq",
+          "question": "Which poet translated Petrarch’s works into English and wrote poetry using Petrarchan sonnets?",
+          "options": [
+            "Sir Thomas Wyatt",
+            "Edmund Spenser",
+            "Dante Alighieri",
+            "William Shakespeare"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Wyatt translated Petrarch into English and used the Petrarchan form. Howard modified the Italian sonnet into the English sonnet, and Dante was one of the Italian masters of the form."
+        }
+      },
+      {
+        "title": "The Petrarchan sonnet",
+        "body": "The Petrarchan sonnet is divided into **two stanzas**:\n\n| Part | Lines | What it does |\n|---|---|---|\n| **Octave** | 8 | Introduces a **problem, situation or emotional state** |\n| **Sestet** | 6 | Provides a **resolution or commentary** on the situation |\n\n### Rhyme scheme\n\nThe typical rhyme scheme can vary, but the **octave** rhymes **ABBAABBA**. The **sestet** varies, with common patterns **CDECDE**, **CDCDCD** or **CDDCEE**.\n\nPetrarch’s **“Sonnet 28”** is an excellent example of a Petrarchan sonnet."
+      },
+      {
+        "title": "The Shakespearean sonnet",
+        "body": "The Shakespearean (English) sonnet consists of **three quatrains** (each 4 lines) and a **couplet** (the final 2 lines).\n\n- The three quatrains **develop different aspects of a theme or argument**.\n- The couplet plays a **pivotal role**: it offers a **conclusion, twist or resolution**.\n\nThe rhyme scheme is typically **ABABCDCDEFEFGG**: the first and third lines rhyme together, as do the second and fourth, and so on.\n\nThe lecture’s example is **“Sonnet 18”** (“Shall I compare thee to a summer’s day?”) by **William Shakespeare**.\n\n### Petrarchan or Shakespearean?\n\nBoth have 14 lines of iambic pentameter and a strict rhyme pattern.\n\n| | Petrarchan | Shakespearean |\n|---|---|---|\n| **Stanzas** | Octave (8) + sestet (6) | Three quatrains (4 each) + couplet (2) |\n| **Rhyme scheme** | ABBAABBA + CDECDE, CDCDCD or CDDCEE | ABABCDCDEFEFGG |\n| **Movement** | The octave states a problem; the sestet resolves it | The quatrains develop the argument; the couplet concludes it |\n| **Example** | Petrarch’s Sonnet 28 | Shakespeare’s Sonnet 18 |",
+        "check": {
+          "type": "tf",
+          "question": "In the first quatrain of a Shakespearean sonnet (ABAB), the first and third lines rhyme together.",
+          "answer": true,
+          "explanation": "In ABAB the two A lines (lines 1 and 3) rhyme with each other, and the two B lines (lines 2 and 4) rhyme with each other."
+        }
+      },
+      {
+        "title": "The Spenserian sonnet",
+        "body": "The **Spenserian sonnet** is a **14-line** poem developed by **Edmund Spenser** in his **“Amoretti 75”**. It keeps the English form (three quatrains and a final couplet) but varies it by **interlocking the three quatrains**: **ABAB BCBC CDCD EE**.\n\n| | Shakespearean | Spenserian |\n|---|---|---|\n| **Rhyme scheme** | ABAB CDCD EFEF GG | ABAB BCBC CDCD EE |\n| **Quatrains** | Each has its own new rhymes | Interlocked: a rhyme from each carries into the next |\n\n### “Sonnet 75”\n\n“Sonnet 75”, also called “Amoretti 75”, was published by Spenser in **1595** as part of **“Amoretti”**, a **cycle of 89 sonnets** that recounted Spenser’s **courtship and marriage** to his **second wife, Elizabeth Boyle**.\n\nThe poem explores the **power of poetry to immortalize** its subjects: the sonnet itself gives Boyle’s name a kind of **eternal life**."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Where and when did the sonnet originate?",
+      "options": [
+        "In England, in the 16th century",
+        "In Italy, in the 13th century",
+        "In England, in the 13th century",
+        "In Italy, in the 16th century"
+      ],
+      "correctAnswer": 1,
+      "category": "Origins of the sonnet",
+      "topic": "Origin of the sonnet",
+      "difficulty": "easy",
+      "explanation": "The sonnet originated in Italy in the 13th century and was used by two Italian masters, Dante Alighieri and Francesco Petrarch. The 16th century is when English poets such as Wyatt and Howard, influenced by that style, developed the English sonnet.",
+      "source": "Lecture 2, slide 5 (What is the sonnet?)"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "How is a Petrarchan sonnet divided, and what does each part do?",
+      "options": [
+        "A sestet that introduces a problem, then an octave that resolves it",
+        "An octave that introduces a problem, then a sestet that resolves it",
+        "Three quatrains that develop an argument, then a couplet that ends it",
+        "Two equal stanzas of seven lines: the first asks, the second answers"
+      ],
+      "correctAnswer": 1,
+      "category": "Petrarchan sonnet",
+      "topic": "Octave and sestet",
+      "difficulty": "easy",
+      "explanation": "The Petrarchan sonnet has two stanzas: the octave (8 lines) introduces a problem, situation or emotional state, and the sestet (6 lines) provides a resolution or commentary. Three quatrains and a couplet describe the Shakespearean sonnet instead.",
+      "source": "Lecture 2, slide 7 (The Petrarchan sonnet)"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "Which poet modified the Italian sonnet and so introduced the English sonnet?",
+      "options": [
+        "Sir Thomas Wyatt",
+        "Henry Howard",
+        "Edmund Spenser",
+        "Francesco Petrarch"
+      ],
+      "correctAnswer": 1,
+      "category": "Origins of the sonnet",
+      "topic": "Wyatt and Howard",
+      "difficulty": "easy",
+      "explanation": "Henry Howard modified the Italian sonnet and introduced the English sonnet. Sir Thomas Wyatt is the tempting answer: he translated Petrarch’s works into English and wrote Petrarchan sonnets, rather than changing the form. Spenser later developed his own interlocking form, and Petrarch was one of the Italian masters.",
+      "source": "Lecture 2, slide 5 (What is the sonnet?)"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "What role does the final couplet play in a Shakespearean sonnet?",
+      "options": [
+        "It introduces a problem that the three quatrains then solve",
+        "It repeats the rhyme sounds used in the first quatrain",
+        "It links the three quatrains by interlocking their rhymes",
+        "It offers a conclusion, twist or resolution to the argument"
+      ],
+      "correctAnswer": 3,
+      "category": "Shakespearean sonnet",
+      "topic": "Role of the couplet",
+      "difficulty": "medium",
+      "explanation": "In a Shakespearean sonnet the three quatrains develop different aspects of a theme or argument, and the couplet plays a pivotal role: it offers a conclusion, twist or resolution. Introducing a problem is the job of the Petrarchan octave, and interlocking quatrains belong to the Spenserian sonnet.",
+      "source": "Lecture 2, slide 8 (The Shakespearean sonnet)"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "A 14-line poem in iambic pentameter rhymes ABAB BCBC CDCD EE. Which type of sonnet is it, and what is distinctive about it?",
+      "options": [
+        "Shakespearean: each quatrain has its own new rhymes",
+        "Petrarchan: the octave and the sestet use different rhyme patterns",
+        "Spenserian: the three quatrains are interlocked by shared rhymes",
+        "Shakespearean: the final couplet repeats the rhyme of the third quatrain"
+      ],
+      "correctAnswer": 2,
+      "category": "Spenserian sonnet",
+      "topic": "Spenserian rhyme scheme",
+      "difficulty": "hard",
+      "explanation": "ABAB BCBC CDCD EE is the Spenserian scheme, developed by Spenser in “Amoretti 75”: the quatrains are interlocked because a rhyme from each quatrain returns in the next. A Shakespearean sonnet rhymes ABAB CDCD EFEF GG, with new rhymes in each quatrain, and a Petrarchan sonnet is built on an octave and a sestet, not on three quatrains.",
+      "source": "Lecture 2, slide 9 (The Spenserian sonnet)"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "What do the Shakespearean and Spenserian sonnets have in common that the Petrarchan sonnet does not?",
+      "options": [
+        "An octave followed by a sestet",
+        "A rhyme scheme that interlocks the quatrains",
+        "Three quatrains followed by a final couplet",
+        "A rhyme scheme that begins ABBAABBA"
+      ],
+      "correctAnswer": 2,
+      "category": "Comparing sonnets",
+      "topic": "Shakespearean and Spenserian forms",
+      "difficulty": "hard",
+      "explanation": "Both English forms are built from three quatrains and a final couplet (ABAB CDCD EFEF GG and ABAB BCBC CDCD EE). The octave and sestet, and a scheme beginning ABBAABBA, belong to the Petrarchan sonnet, and only the Spenserian sonnet interlocks its quatrains.",
+      "source": "Lecture 2, slides 7–9 (the three types)"
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "question": "Spenser’s “Amoretti” is a cycle of 89 sonnets that recounts his courtship and marriage to his first wife, Elizabeth Boyle.",
+      "answer": false,
+      "category": "Spenserian sonnet",
+      "topic": "Amoretti",
+      "difficulty": "medium",
+      "explanation": "“Amoretti” does recount Spenser’s courtship and marriage to Elizabeth Boyle, but she was his second wife, not his first. “Sonnet 75” was published as part of it in 1595.",
+      "source": "Lecture 2, slide 9 (The Spenserian sonnet)"
+    },
+    {
+      "id": "q8",
+      "type": "fill",
+      "question": "The rhyme scheme of the Petrarchan octave is ___, whereas the ___ can vary, with common patterns such as CDECDE, CDCDCD or CDDCEE.",
+      "answers": [["ABBAABBA", "ABBA ABBA"], ["sestet"]],
+      "hints": ["Eight lines that use only two rhyme sounds, with the first rhyme enclosing the second", "The six lines that follow the octave"],
+      "category": "Petrarchan sonnet",
+      "topic": "Petrarchan rhyme scheme",
+      "difficulty": "easy",
+      "explanation": "The octave of a Petrarchan sonnet rhymes ABBAABBA, while the sestet varies, with common patterns CDECDE, CDCDCD or CDDCEE.",
+      "source": "Lecture 2, slide 7 (The Petrarchan sonnet)"
+    },
+    {
+      "id": "q9",
+      "type": "written",
+      "question": "Compare the Shakespearean sonnet and the Petrarchan sonnet (5–6 sentences).",
+      "modelAnswer": "Both are 14-line poems in iambic pentameter with a strict rhyme pattern, but they are built differently. The Petrarchan (Italian) sonnet has an octave of eight lines followed by a sestet of six. The octave, rhymed ABBAABBA, introduces a problem, situation or emotional state; the sestet, rhymed CDECDE, CDCDCD or CDDCEE, gives a resolution or commentary. The Shakespearean (English) sonnet has three quatrains and a final couplet, rhymed ABABCDCDEFEFGG. Its quatrains develop different aspects of a theme or argument, and the couplet plays a pivotal role by offering a conclusion, twist or resolution. So the Petrarchan sonnet moves from problem to resolution in two parts, while the Shakespearean builds its argument over three quatrains and ends with the couplet; Petrarch’s Sonnet 28 and Shakespeare’s Sonnet 18 are their examples.",
+      "keyPoints": [
+        "Both: 14 lines of iambic pentameter with a strict rhyme pattern",
+        "Petrarchan: an octave (8 lines) followed by a sestet (6 lines)",
+        "Petrarchan: the octave (ABBAABBA) introduces a problem; the sestet (CDECDE, CDCDCD or CDDCEE) resolves it",
+        "Shakespearean: three quatrains followed by a couplet",
+        "Shakespearean: ABABCDCDEFEFGG; the quatrains develop different aspects of a theme or argument",
+        "Shakespearean: the couplet offers a conclusion, twist or resolution"
+      ],
+      "category": "Comparing sonnets",
+      "topic": "Petrarchan versus Shakespearean sonnet",
+      "difficulty": "hard",
+      "explanation": "A full answer gives the shared features first, then contrasts the structure (octave and sestet against three quatrains and a couplet), the rhyme schemes, and the way each form moves from problem to resolution.",
+      "source": "Lecture 2, slides 7–8 (Petrarchan and Shakespearean sonnets)"
+    },
+    {
+      "id": "q10",
+      "type": "written",
+      "question": "Write a short note on the Spenserian sonnet (3–4 sentences).",
+      "modelAnswer": "The Spenserian sonnet is a 14-line poem developed by Edmund Spenser in “Amoretti 75”. It varies the English form by interlocking the three quatrains, so the rhyme scheme is ABAB BCBC CDCD EE. “Sonnet 75” was published in 1595 as part of “Amoretti”, a cycle of 89 sonnets about Spenser’s courtship and marriage to Elizabeth Boyle, and it explores the power of poetry to immortalize its subject.",
+      "keyPoints": [
+        "A 14-line poem developed by Edmund Spenser in “Amoretti 75”",
+        "Varies the English form by interlocking the three quatrains",
+        "Rhyme scheme ABAB BCBC CDCD EE",
+        "“Sonnet 75” was published in 1595 in “Amoretti”, a cycle of 89 sonnets about his courtship and marriage to Elizabeth Boyle",
+        "It explores the power of poetry to immortalize its subjects"
+      ],
+      "category": "Spenserian sonnet",
+      "topic": "Spenserian sonnet",
+      "difficulty": "medium",
+      "explanation": "A full answer names Spenser and “Amoretti 75”, explains what is distinctive about the form (interlocked quatrains, ABAB BCBC CDCD EE), and adds the background of the sequence and its theme.",
+      "source": "Lecture 2, slide 9 (The Spenserian sonnet)"
+    }
+  ]
+}

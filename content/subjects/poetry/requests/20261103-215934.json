@@ -1,0 +1,46 @@
+{
+  "status": "done",
+  "completedAt": "2026-11-04T00:50:33+02:00",
+  "notes": "listen this is the professor note on how the exam will come, thus in the questions you will create make sure to include them on each lecture or where appropriate alongside the info of the lectures you know?\n\" \n\"آخر محاضرة مش داخلة معانا في الامتحان\n\nالامتحان متقسم لجزئين:\n\nاولا Multiple Choice (MCQ)\n\nالدكتورة قالت إن الأسئلة هتكون عن الـ Poetic Devices وممكن مثلًا مثلا -تجيب Line من قصيدة وتسأل عن الـ Poetic Devices الموجودة في  أو تذكر Poetic Device وتطلب مننا نحددها أو نختار الإجابة المناسبة\n\n ثانيًا: Short Notes\n\nممكن ييجي سؤال عن Theme معين أو يطلب مننا نتكلم عن الـ Themes الموجودة في Poem معينة\n\nوممكن كمان ييجي Comparison between two Sonnets زي مثلًا:\nCompare between the Shakespearean Sonnet and the Petrarchan Sonnet. \"",
+  "createdAt": "2026-11-03T21:59:34.110Z",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "kokoro:af_heart",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "max",
+  "mode": "generate",
+  "material": [
+    "2026-10-16"
+  ],
+  "section": "Midterm",
+  "exams": 5,
+  "questionsPerExam": 10,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "tf",
+    "fill",
+    "written"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "medium",
+  "answerLength": "medium",
+  "avoidExams": [],
+  "result": {
+    "exams": [
+      "2026-11-04-lecture-1-16th-17th-century-features",
+      "2026-11-04-lecture-2-sonnet-types",
+      "2026-11-04-lecture-2-3-sonnet-75-meaning-theme",
+      "2026-11-04-lecture-3-sonnet-75-poetic-devices",
+      "2026-11-04-lecture-4-sonnet-29"
+    ],
+    "notes": "Lecture 5 (Astrophil and Stella) is left out, as your professor said it is not on the exam. The exams follow the lessons in order as Parts 1–5: Lectures 2 and 3 are split into sonnet types, the meaning and theme of Sonnet 75, and its poetic devices. The device questions (name the device in a line, or find the line that shows it) are mostly in Parts 4 and 5, and every exam ends with short-note questions, mostly on themes or on comparing sonnets."
+  },
+  "audioDone": true
+}

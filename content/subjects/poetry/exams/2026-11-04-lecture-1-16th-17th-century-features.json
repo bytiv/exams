@@ -1,0 +1,225 @@
+{
+  "title": "Lecture 1: Features of 16th and 17th Century Poetry",
+  "icon": "📜",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-11-04T00:17:00+02:00",
+  "kind": "generated",
+  "request": "20261103-215934",
+  "glossary": [
+    { "term": "sonnet", "definition": "A short poem of fourteen lines that follows a set rhyme pattern." },
+    { "term": "Petrarchan", "definition": "In the style of the Italian sonnet, named after the Italian poet Petrarch." },
+    { "term": "iambic pentameter", "definition": "A rhythm of ten syllables to a line: an unstressed beat and a stressed beat, repeated five times." },
+    { "term": "syllable", "definition": "One unit of sound in a word: “po-et-ry” has three." },
+    { "term": "stressed", "forms": ["unstressed"], "definition": "A stressed syllable is said with more force than an unstressed one, as the second syllable of “be-LONG”." },
+    { "term": "conceit", "definition": "A clever, surprising comparison between two very different things, developed at length." },
+    { "term": "extended metaphor", "definition": "A comparison that is carried on over several lines instead of a single phrase." },
+    { "term": "metaphysical", "definition": "Concerned with deep ideas about life, love and the universe; here, the style of poets such as Donne." },
+    { "term": "pastoral", "definition": "Poetry about country life, often about shepherds, that pictures it as simple and happy." },
+    { "term": "idealize", "forms": ["idealized"], "definition": "To show something as better and more perfect than it really is." },
+    { "term": "Protestant Reformation", "definition": "The 16th-century religious movement in Europe that split the Protestant churches from the Roman Catholic Church." },
+    { "term": "humanism", "definition": "A Renaissance way of thinking that values human ability, learning and creativity." },
+    { "term": "Renaissance", "definition": "The “rebirth” of learning and the arts in Europe, inspired by ancient Greece and Rome." },
+    { "term": "Elizabethan", "definition": "Belonging to the reign of Queen Elizabeth I, from 1558 to 1603." },
+    { "term": "courtly love", "definition": "A tradition of poetry about devoted, idealized love for a lady who is hard or impossible to win." },
+    { "term": "unattainable", "definition": "Impossible to reach or win." },
+    { "term": "classical", "definition": "Relating to ancient Greece and Rome." },
+    { "term": "turmoil", "definition": "A state of confusion, conflict and disturbance." }
+  ],
+  "lesson": {
+    "part": 1,
+    "parts": 5,
+    "pages": [
+      {
+        "title": "The sonnet and iambic pentameter",
+        "body": "The 16th and 17th centuries were a period of **great literary innovation and transition**, especially in English poetry.\n\n### Sonnet form\n\nThe **sonnet** was immensely popular in the 16th century, especially the **Petrarchan (Italian)** and **Shakespearean (English)** forms.\n\n- The 16th century developed the **English sonnet**, a poem of **14 lines**.\n- It was introduced by poets like **Sir Thomas Wyatt** and **Henry Howard, Earl of Surrey**.\n- It was later used famously by **William Shakespeare**.\n\n### Iambic pentameter\n\nMany poets used **iambic pentameter**: a metrical pattern of **ten syllables** per line, made of **five pairs** of **unstressed and stressed** syllables. It became a **standard form** in English poetry.\n\nTake the first line of Spenser’s “Sonnet 75”: “One day I wrote her name upon the strand”. It has ten syllables, and the stress falls on **day**, **wrote**, **name**, **-pon** and **strand**: five pairs."
+      },
+      {
+        "title": "Conceits and metaphysical poetry",
+        "body": "### Conceits\n\nMetaphysical **conceits** were commonly used. A conceit is an **extended metaphor**, often **elaborate and intellectual** in nature.\n\nExample: **“The Flea”** by **John Donne**.\n\n### Metaphysical poetry\n\n- It **emerged at the end of the 16th century** and continued into the **17th century**.\n- It focused on **intellectual ideas, philosophy and complex arguments**.\n- **John Donne** became a major metaphysical poet.\n- It used **unusual comparisons called conceits**.\n\nTogether, these make the typical metaphysical poem: a **complex argument** carried by an **unusual, extended comparison**.",
+        "check": {
+          "type": "tf",
+          "question": "Metaphysical poetry focused mainly on the simple pleasures of country life.",
+          "answer": false,
+          "explanation": "Metaphysical poetry focused on intellectual ideas, philosophy and complex arguments. Idealizing country life is the pastoral tradition."
+        }
+      },
+      {
+        "title": "Pastoral, religious and political themes",
+        "body": "### Pastoral themes\n\nThe **pastoral** tradition **idealizes rural life** and was prominent in 16th-century poetry.\n\nExample: **“The Passionate Shepherd to His Love”** by **Christopher Marlowe**.\n\n### Religious and political themes\n\nGiven the **religious turmoil** of the time, many poets explored religious themes, including the **Protestant Reformation**.\n\nExample: **“Upon the Burning of Our House”** by **Anne Bradstreet**."
+      },
+      {
+        "title": "Humanism, the Renaissance and courtly love",
+        "body": "### Humanism and the Renaissance\n\nInfluenced by the **Renaissance**, poets often celebrated **human potential, knowledge and creativity** (**humanism**).\n\n- The **Elizabethan era** was an important stage in the development of English poetry. It connected to the Renaissance tradition.\n- Poets developed a **unique English style** while being influenced by **Italian literature**.\n- **Edmund Spenser** and **Philip Sidney** were major poets of the age.\n- Poets revived interest in **Greek and Roman classical literature**, so classical themes, forms and ideas became popular.\n\n### Courtly love\n\nCourtly love explored **idealized and often unreachable love**, influenced by **Petrarchan** traditions. It presented the lover as **devoted to an unattainable beloved**.",
+        "check": {
+          "type": "tf",
+          "question": "Renaissance poets revived interest in Greek and Roman classical literature.",
+          "answer": true,
+          "explanation": "Poets turned back to Greek and Roman literature, so classical themes, forms and ideas became popular in English poetry."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Sonnet 75 begins with the line “One day I wrote her name upon the strand”. Which description of this line fits iambic pentameter?",
+      "options": [
+        "Eight syllables, in four pairs of unstressed and stressed syllables",
+        "Twelve syllables, in six pairs of unstressed and stressed syllables",
+        "Ten syllables, in five pairs of unstressed and stressed syllables",
+        "Ten syllables, with no fixed pattern of stressed syllables"
+      ],
+      "correctAnswer": 2,
+      "category": "Sonnet form and metre",
+      "topic": "Iambic pentameter",
+      "difficulty": "medium",
+      "explanation": "The lecture defines iambic pentameter as a metrical pattern of ten syllables per line, made of five pairs of unstressed and stressed syllables. This line has ten syllables (one-day-I-wrote-her-name-u-pon-the-strand), with the stress on day, wrote, name, -pon and strand. Eight or twelve syllables would make four or six pairs, not five.",
+      "source": "Lecture 1, slide 6 (iambic pentameter); Lecture 2, slide 10 (Sonnet 75)"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "According to the lecture, the sonnet was introduced into English poetry by poets like…",
+      "options": [
+        "Edmund Spenser and Philip Sidney",
+        "John Donne and Christopher Marlowe",
+        "Sir Thomas Wyatt and Henry Howard",
+        "William Shakespeare and Anne Bradstreet"
+      ],
+      "correctAnswer": 2,
+      "category": "Sonnet form and metre",
+      "topic": "Poets who introduced the sonnet",
+      "difficulty": "easy",
+      "explanation": "The lecture says the English sonnet was introduced by poets like Sir Thomas Wyatt and Henry Howard, Earl of Surrey, and was used famously by Shakespeare later. Spenser and Sidney are listed as major Elizabethan poets, and Donne as a major metaphysical poet.",
+      "source": "Lecture 1, slide 6 (sonnet form)"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "Christopher Marlowe’s “The Passionate Shepherd to His Love” is the lecture’s example of which feature of 16th-century poetry?",
+      "options": [
+        "Metaphysical conceits",
+        "Pastoral themes",
+        "Religious and political themes",
+        "Humanism and the Renaissance"
+      ],
+      "correctAnswer": 1,
+      "category": "Themes",
+      "topic": "Pastoral themes",
+      "difficulty": "easy",
+      "explanation": "The pastoral tradition idealizes rural life, and the lecture gives Marlowe’s poem about a shepherd as its example. Donne’s “The Flea” is the example of conceits, and Anne Bradstreet’s “Upon the Burning of Our House” is the example of religious and political themes.",
+      "source": "Lecture 1, slide 7 (pastoral themes)"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "A 16th-century poem praises human talent, learning and creativity. Which influence does it show most clearly?",
+      "options": [
+        "The Protestant Reformation, through its religious themes",
+        "The pastoral tradition, through its rural ideals",
+        "The Renaissance, through its humanism",
+        "Courtly love, through its devoted lover"
+      ],
+      "correctAnswer": 2,
+      "category": "Renaissance and humanism",
+      "topic": "Humanism and the Renaissance",
+      "difficulty": "medium",
+      "explanation": "Influenced by the Renaissance, poets often celebrated human potential, knowledge and creativity: this is humanism. The Reformation brought religious themes, the pastoral tradition idealized rural life, and courtly love dealt with a lover devoted to an unattainable beloved.",
+      "source": "Lecture 1, slide 8 (humanism and the Renaissance)"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "A 16th-century poem praises a lady as perfect and shows her admirer suffering because she will never return his love. Which feature of the period’s poetry does it show most clearly?",
+      "options": [
+        "Pastoral poetry",
+        "Metaphysical poetry",
+        "Religious poetry",
+        "Courtly love poetry"
+      ],
+      "correctAnswer": 3,
+      "category": "Courtly love",
+      "topic": "Courtly love",
+      "difficulty": "hard",
+      "explanation": "Courtly love explored idealized and often unreachable love, and presented the lover as devoted to an unattainable beloved. A perfect lady who never returns her admirer’s love fits it exactly. Pastoral poems idealize rural life, metaphysical poems argue complex ideas, and religious poems deal with faith and the Reformation.",
+      "source": "Lecture 1, slide 9 (courtly love)"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "A 17th-century poem argues, step by step, that two lovers’ souls stay joined even when they are apart. It proves the point by comparing them to two very different things, and develops that comparison through the whole poem. Which feature does it show most clearly?",
+      "options": [
+        "A pastoral idealization",
+        "A courtly love convention",
+        "A metaphysical conceit",
+        "A humanist celebration"
+      ],
+      "correctAnswer": 2,
+      "category": "Conceits and metaphysical poetry",
+      "topic": "Metaphysical conceits",
+      "difficulty": "hard",
+      "explanation": "A metaphysical conceit is an extended metaphor, often elaborate and intellectual: here, an unusual comparison developed across the poem to prove a complex idea. Courtly love would show a lover devoted to an unattainable beloved, which this poem does not, and pastoral poems idealize rural life.",
+      "source": "Lecture 1, slides 7 and 9 (conceits, metaphysical poetry)"
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "question": "The poets of the Elizabethan era developed a unique English style while being influenced by Italian literature.",
+      "answer": true,
+      "category": "Renaissance and humanism",
+      "topic": "Elizabethan poets and Italian influence",
+      "difficulty": "medium",
+      "explanation": "The lecture says the Elizabethan era connected to the Renaissance tradition: poets developed a unique English style while being influenced by Italian literature. They did not copy Italian models, and they did not ignore them.",
+      "source": "Lecture 1, slide 8 (humanism and the Renaissance)"
+    },
+    {
+      "id": "q8",
+      "type": "fill",
+      "question": "Given the religious turmoil of the time, many poets explored religious themes, including the Protestant ___.",
+      "answers": [["Reformation", "the Reformation"]],
+      "hints": ["The 16th-century movement that split Western Christianity and created the Protestant churches"],
+      "category": "Themes",
+      "topic": "Religious themes and the Reformation",
+      "difficulty": "easy",
+      "explanation": "The lecture links the religious themes of the period to the religious turmoil of the time, including the Protestant Reformation. Its example is Anne Bradstreet’s “Upon the Burning of Our House”.",
+      "source": "Lecture 1, slide 7 (religious and political themes)"
+    },
+    {
+      "id": "q9",
+      "type": "written",
+      "question": "Write a short note on metaphysical poetry and the conceit (3–4 sentences).",
+      "modelAnswer": "Metaphysical poetry emerged at the end of the 16th century and continued into the 17th century. It focused on intellectual ideas, philosophy and complex arguments, and John Donne became its major poet. Its characteristic device is the conceit, an unusual comparison or extended metaphor that is elaborate and intellectual in nature, as in Donne’s “The Flea”.",
+      "keyPoints": [
+        "Emerged at the end of the 16th century and continued into the 17th century",
+        "Focused on intellectual ideas, philosophy and complex arguments",
+        "John Donne is a major metaphysical poet",
+        "Used unusual comparisons called conceits: extended metaphors that are elaborate and intellectual",
+        "Example: “The Flea” by John Donne"
+      ],
+      "category": "Conceits and metaphysical poetry",
+      "topic": "Metaphysical poetry and conceits",
+      "difficulty": "medium",
+      "explanation": "A full answer places metaphysical poetry in time, says what it was about (ideas, philosophy, complex arguments), names Donne, and explains the conceit as an extended, elaborate and intellectual comparison, with “The Flea” as the example.",
+      "source": "Lecture 1, slides 7 and 9 (conceits, metaphysical poetry)"
+    },
+    {
+      "id": "q10",
+      "type": "written",
+      "question": "Write a short note on the main themes of 16th and 17th century poetry, with an example for each (5–6 sentences).",
+      "modelAnswer": "Four main themes run through the poetry of the 16th and 17th centuries. Pastoral themes idealize rural life, as in Christopher Marlowe’s “The Passionate Shepherd to His Love”. Religious and political themes respond to the religious turmoil of the time, including the Protestant Reformation, as in Anne Bradstreet’s “Upon the Burning of Our House”. Humanism, influenced by the Renaissance, celebrates human potential, knowledge and creativity, and revives Greek and Roman classical ideas; Spenser and Sidney were major poets of this Elizabethan age. Finally, courtly love explores an idealized and often unreachable love, in which the lover is devoted to an unattainable beloved, following Petrarchan traditions.",
+      "keyPoints": [
+        "Pastoral themes idealize rural life (Marlowe, “The Passionate Shepherd to His Love”)",
+        "Religious and political themes answer the religious turmoil and the Protestant Reformation (Bradstreet, “Upon the Burning of Our House”)",
+        "Humanism and the Renaissance: poets celebrate human potential, knowledge and creativity and revive Greek and Roman classical ideas (Spenser, Sidney)",
+        "Courtly love: idealized, often unreachable love, in which the lover is devoted to an unattainable beloved (Petrarchan influence)"
+      ],
+      "category": "Themes",
+      "topic": "Main themes of the period",
+      "difficulty": "hard",
+      "explanation": "A full answer names each theme, says what it means in one clause and gives the lecture’s example or poets for it. The four themes are pastoral, religious and political, humanism and the Renaissance, and courtly love.",
+      "source": "Lecture 1, slides 7–9"
+    }
+  ]
+}

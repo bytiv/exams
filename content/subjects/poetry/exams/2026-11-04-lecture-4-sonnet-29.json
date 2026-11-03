@@ -1,0 +1,266 @@
+{
+  "title": "Lecture 4: “Sonnet 29”, Analysis, Devices and Themes",
+  "icon": "🐦",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-11-04T00:26:00+02:00",
+  "kind": "generated",
+  "request": "20261103-215934",
+  "glossary": [
+    { "term": "beweep", "definition": "An old word meaning “to weep over” or “to mourn”." },
+    { "term": "outcast", "definition": "A person who is rejected by others and pushed out of society." },
+    { "term": "bootless", "definition": "An old word meaning “useless”: bringing no profit or result." },
+    { "term": "haply", "definition": "An old word meaning “perhaps” or “by chance”." },
+    { "term": "sullen", "definition": "Gloomy and unwilling to be cheerful." },
+    { "term": "scope", "definition": "Here, the range of a person’s power, skill and opportunities." },
+    { "term": "scorn", "definition": "To refuse something proudly, because it seems beneath you." },
+    { "term": "featured", "definition": "Having good features, that is, good looks." },
+    { "term": "lark", "definition": "A small wild bird that sings as it rises into the sky." },
+    { "term": "hymns", "forms": ["hymn"], "definition": "Religious songs of praise." },
+    { "term": "volta", "definition": "The turn in a sonnet: the point where the argument or mood changes." },
+    { "term": "quatrain", "definition": "A group of four lines." },
+    { "term": "heroic couplet", "definition": "A pair of rhyming lines of iambic pentameter; here it closes the sonnet." },
+    { "term": "conditional clause", "definition": "A part of a sentence that sets a condition, often opened by “when” or “if”." },
+    { "term": "synecdoche", "definition": "A figure of speech in which a part stands for the whole, as “hands” can stand for workers." },
+    { "term": "auditory imagery", "definition": "Descriptive language that makes the reader imagine sounds, or the lack of them." },
+    { "term": "symbol", "definition": "Something that stands for an idea, such as a dove for peace." },
+    { "term": "simile", "definition": "A figure of speech that compares two different things using “like” or “as”." },
+    { "term": "enjambment", "definition": "A sentence that runs on from one line of a poem into the next without a pause or punctuation." },
+    { "term": "alliteration", "definition": "Repeating the same first sound, usually a consonant, in nearby words." },
+    { "term": "despondency", "definition": "A low mood in which a person has lost hope and energy." },
+    { "term": "compensation", "definition": "Something that makes up for a loss, an injury or a disappointment." },
+    { "term": "prosperous", "definition": "Rich and successful." },
+    { "term": "inextricably", "definition": "In a way that cannot be separated or untangled." },
+    { "term": "ecstasy", "definition": "A state of overwhelming joy." }
+  ],
+  "lesson": {
+    "part": 5,
+    "parts": 5,
+    "pages": [
+      {
+        "title": "“Sonnet 29”: the poem and its background",
+        "body": "**“Sonnet 29”** is a love poem by **William Shakespeare**. It was most likely written in the **1590s**, though it was not published until **1609**. It is traditionally believed to have been written **for a young man**.\n\nUnlike some of Shakespeare’s love poems, which are concerned with physical beauty and erotic desire, “Sonnet 29” is about **the power of love to positively affect one’s mindset**: love offers **compensation for the injuries and setbacks** one endures in life.\n\n> When, in disgrace with fortune and men’s eyes,\n> I all alone beweep my outcast state,\n> And trouble deaf heaven with my bootless cries,\n> And look upon myself and curse my fate,\n> Wishing me like to one more rich in hope,\n> Featured like him, like him with friends possessed,\n> Desiring this man’s art and that man’s scope,\n> With what I most enjoy contented least;\n> Yet in these thoughts myself almost despising,\n> Haply I think on thee, and then my state,\n> (Like to the lark at break of day arising\n> From sullen earth) sings hymns at heaven’s gate;\n> For thy sweet love remembered such wealth brings\n> That then I scorn to change my state with kings.\n\n### One sentence\n\nThe only full stop comes at the end of line 14: the poem is **one extended sentence**. It divides into a **conditional clause** (opened by “When”, it lists a series of circumstances) and a **main clause** (it explains what happens in those circumstances).",
+        "check": {
+          "type": "tf",
+          "question": "“Sonnet 29” is made of several separate sentences, one for each quatrain.",
+          "answer": false,
+          "explanation": "The only full stop comes at the end of line 14, so the poem is one extended sentence: a conditional clause opened by “When”, then a main clause."
+        }
+      },
+      {
+        "title": "Structure of the poem and the volta",
+        "body": "| Lines | What happens |\n|---|---|\n| **1–4** | **Despair and despondency**: he is “in disgrace”, “all alone”, an “outcast”. His prayers to “deaf heaven” are **“bootless”** (useless), so he curses his fate. |\n| **5–8** | **Envy**: he wishes to be “rich in hope” and to have friends, and envies what other men have (“this man’s art and that man’s scope”). |\n| **9–12** | **The volta**: “Yet”: he thinks of his beloved, and his mood rises like a lark at break of day. |\n| **13–14** | **The couplet**: the love he shares is enough wealth; he scorns to change his state with kings. |\n\n### The volta\n\n(Recall from Part 3: the volta is the turn in a sonnet.) A volta, or **poetic shift**, typically marks a **change in topic, idea or sentiment**. Many sonnets begin by posing a question or a problem, and the volta marks an attempt to answer or solve it.\n\n- In “Sonnet 29” the **last six lines** begin the volta, marked by the transition word **“Yet”** (line 9). The tone shifts from **hopeless to grateful**.\n- In English sonnets the volta typically occurs **sometime before the final couplet**. Words such as **“yet”** and **“but”** help identify it.\n- After it, key words such as **“haply”**, **“arising”** and **“sings”** (lines 10–12) show his **change in attitude**.\n\n**Rhyme scheme:** ABAB CDCD EFEF GG."
+      },
+      {
+        "title": "Poetic devices in “Sonnet 29”",
+        "body": "(Recall from Part 4: a **simile** compares two unlike things using “like” or “as”, and **alliteration** repeats the same first sound in nearby words.)\n\n| Device | Where | What it does |\n|---|---|---|\n| **Synecdoche** | “men’s eyes” (line 1) | The eyes **stand for people’s judgment** of him: other people, and their opinion, enter the poem. |\n| **Auditory imagery** | “deaf heaven” (line 3) | Expresses his **isolation**: even heaven does not hear his sadness. |\n| **Alliteration** | “Haply I think on thee, and then my state” (line 10) | The strong **“th” sound** (think, thee, then) brings a **beat**, almost like a **heartbeat**: the beloved is close to his heart. |\n| **Simile** | “Like to the lark at break of day arising” (line 11) | Compares his state to a **lark rising** at sunrise: a sign of **hope** and **freedom**, and a renewed sense that things are not as bleak as they seem. |\n| **Symbol** | The **lark**, a wild bird | A traditional **symbol of hope** (also of peace and freedom). It rises freely, as his mind is freed from the cage of despair and loneliness. |\n| **Enjambment** | “…arising / From sullen earth” (lines 11–12) | The thought **runs on** past the line end **without punctuation**. It pushes the reader forward, like a **cliff-hanger**, and mirrors the push to continue in life. |\n| **Heroic couplet** | Lines 13–14 | Its unified structure and end rhyme **unify his hope and gratitude**, and stress that his “wealth” is **more bountiful than royalty’s**. |",
+        "check": {
+          "type": "tf",
+          "question": "Enjambment is the pause created by a full stop at the end of a line.",
+          "answer": false,
+          "explanation": "Enjambment is the opposite: a thought that does not end at the end of the line but continues onto the next line without punctuation."
+        }
+      },
+      {
+        "title": "Theme 1: self-pity, isolation and despair",
+        "body": "- “Sonnet 29” is, in part, a poem about **isolation, envy and despair**. In the first eight lines the speaker lists **anxieties and injuries**, comparing himself negatively to more **prosperous**, successful and beautiful people.\n- His **sense of self-worth depends on others**: his social status and his emotional life are **inextricably** braided together, which, the poem argues, breeds only **further isolation and discontent**.\n- He opens with **“when”**, a conditional structure: he is not responding to one particular event but reflecting on something that happens to him **often**. He often feels like an outcast.\n- Each complaint places him **in relation to other people**: he notes his “disgrace” in “men’s eyes”, wishes he were “featured like him”, and envies “this man’s art and that man’s scope”. The poem implies that **comparison is an unwise endeavor** that results mainly in **self-pity**.\n- Self-pity, in turn, **separates him further** from others: he is “all alone” and resents those “with friends possessed”. He also describes other people in **competitive terms**: he wants more power, money and influence than they have.",
+        "check": {
+          "type": "mcq",
+          "question": "What does the opening word “When” show about the speaker’s despair?",
+          "options": [
+            "It is a state he often falls into, not a reaction to one event",
+            "It is a reaction to one catastrophe, such as a bankruptcy",
+            "It is caused by a quarrel with his beloved",
+            "It is caused by fear of what the readers will think"
+          ],
+          "correctAnswer": 0,
+          "explanation": "“When” is a conditional structure that frames the list of misfortunes. He is not responding to a specific event but reflecting on something that happens to him often."
+        }
+      },
+      {
+        "title": "Theme 2: love and wealth",
+        "body": "- “Sonnet 29” is not just about despair: it is about the way **love comforts, soothes and repairs** the many injuries one endures in life. After the bitter opening eight lines, the speaker reflects on the love he shares with his **beloved**.\n- Thinking of his beloved **transforms his mood**, to something close to **ecstasy**: he compares it to exalted, almost **religious music** that breaks free of the “sullen earth” and rises to heaven. His love **radically improves his mood and self-esteem**.\n- Love is **compensation** for his misfortunes: he may not have the **wealth or political standing** he covets, but love gives him **a different form of riches**.\n- His **economic and political words** reinforce the idea of love as wealth: “in disgrace with fortune”, “rich in hope”, “that man’s scope”.\n- In the couplet he calls love **“wealth”**, so satisfying that he would not give it up for anything, even to be a king. The poem **contrasts love with wealth and status**: love stands outside those pursuits and offers **an alternate path to happiness**, a system of values that does not breed despair and anxiety.",
+        "check": {
+          "type": "tf",
+          "question": "In the couplet the speaker says he would gladly trade his state for a king’s.",
+          "answer": false,
+          "explanation": "He says the opposite: the wealth that his beloved’s love brings is so great that he scorns to change his state with kings."
+        }
+      },
+      {
+        "title": "“Sonnet 29” and “Sonnet 75” side by side",
+        "body": "(Recall from Parts 2–4 for “Sonnet 75”.)\n\n| | “Sonnet 29” | “Sonnet 75” |\n|---|---|---|\n| **Poet** | William Shakespeare | Edmund Spenser |\n| **Type** | Shakespearean sonnet | Spenserian sonnet |\n| **Rhyme scheme** | ABAB CDCD EFEF GG | ABAB BCBC CDCD EE |\n| **Volta** | “Yet”, line 9: despair turns to hope and gratitude | “Not so”, after line 8: the speaker answers the beloved |\n| **Main theme** | The power of love to lift the mind and outweigh wealth and status | The immortalizing power of poetry |\n| **Ending** | Heroic couplet: love is wealth beyond a king’s | Couplet: love will live and be renewed through the poem |"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "In “Like to the lark at break of day arising” (line 11), the speaker compares his state to a lark rising at sunrise. Which device is this?",
+      "options": [
+        "Synecdoche",
+        "Enjambment",
+        "Simile",
+        "Alliteration"
+      ],
+      "correctAnswer": 2,
+      "category": "Poetic devices",
+      "topic": "Simile: the lark",
+      "difficulty": "easy",
+      "explanation": "A simile is a comparison between two unlike things using “like” or “as”. Here the speaker likens his lifted spirits to a lark rising at daybreak, a sign of hope, freedom and a renewed sense that things are not as bleak as they seem.",
+      "source": "Lecture 4, slides 25–26 (simile)"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "In “When, in disgrace with fortune and men’s eyes,” which device does the phrase “men’s eyes” show?",
+      "options": [
+        "Personification",
+        "Synecdoche",
+        "Simile",
+        "Enjambment"
+      ],
+      "correctAnswer": 1,
+      "category": "Poetic devices",
+      "topic": "Synecdoche: “men’s eyes”",
+      "difficulty": "medium",
+      "explanation": "Synecdoche uses a part to stand for the whole: the eyes stand in for the fact that people are judging him, which brings other people and their judgment into the poem. It is not a comparison with “like” or “as”, so it is not a simile.",
+      "source": "Lecture 4, slide 8 (analysis of lines 1–4)"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "In “And trouble deaf heaven with my bootless cries,” what does the speaker’s auditory imagery express?",
+      "options": [
+        "His anger: he shouts at heaven for punishing him",
+        "His envy: he hears other men praised more than himself",
+        "His isolation: even heaven does not hear his sadness",
+        "His gratitude: he sings to heaven for his good luck"
+      ],
+      "correctAnswer": 2,
+      "category": "Poetic devices",
+      "topic": "Auditory imagery: “deaf heaven”",
+      "difficulty": "medium",
+      "explanation": "The lecture says the speaker uses auditory imagery to express his isolation: “deaf heaven” does not even hear his sadness, and his cries are “bootless”, or useless. The singing and the gratitude come later, after the volta.",
+      "source": "Lecture 4, slides 9 and 12 (analysis)"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "Line 11 ends with “arising” and the thought runs on into line 12, “From sullen earth) sings hymns at heaven’s gate”, without punctuation. What effect does this enjambment create?",
+      "options": [
+        "It slows the poem down, so that the reader pauses on the lark’s song",
+        "It marks the volta, where the speaker’s despair turns into gratitude",
+        "It closes the third quatrain with a complete thought before the couplet",
+        "It pushes the reader forward, like a cliff-hanger, into the next line"
+      ],
+      "correctAnswer": 3,
+      "category": "Poetic devices",
+      "topic": "Enjambment: lines 11–12",
+      "difficulty": "hard",
+      "explanation": "Enjambment is a thought that continues onto the next line without punctuation. It pushes the reader forward, much like a cliff-hanger at the end of a movie, and mirrors the push to continue in life that the speaker feels when thinking of his beloved. The quatrain ends with an incomplete idea, which drives the reader to the final couplet; the volta came earlier, at “Yet” in line 9.",
+      "source": "Lecture 4, slide 27 (enjambment)"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "Which word marks the volta of “Sonnet 29”, and what shift does it signal?",
+      "options": [
+        "“When” (line 1): calm turns to despair and shame",
+        "“Wishing” (line 5): hope turns to envy of other men",
+        "“For” (line 13): gratitude turns to doubt and fear",
+        "“Yet” (line 9): despair and isolation turn to hope"
+      ],
+      "correctAnswer": 3,
+      "category": "Structure and volta",
+      "topic": "The volta of Sonnet 29",
+      "difficulty": "easy",
+      "explanation": "“Yet” in line 9 is the transition word that marks the volta: the last six lines begin the turn, and the tone shifts from despair and isolation to hope and gratitude. “When” opens the poem’s conditional clause, and words such as “yet” and “but” are the ones that help identify a volta.",
+      "source": "Lecture 4, slides 13 and 16 (volta)"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "“Haply I think on thee, and then my state” (line 10) alliterates on a strong “th” sound. What does the lecture say this sound does?",
+      "options": [
+        "It adds a hissing sound that mocks the speaker’s self-pity and loneliness",
+        "It adds a harsh sound that stresses his anger at heaven for not listening",
+        "It adds a beat, like a heartbeat, that shows his beloved is close to his heart",
+        "It adds a drumming sound that imitates the lark rising into the morning sky"
+      ],
+      "correctAnswer": 2,
+      "category": "Poetic devices",
+      "topic": "Alliteration: line 10",
+      "difficulty": "hard",
+      "explanation": "In line 10 the strong “th” sound in think, thee and then brings a beat to the poem and strengthens the emotional sentiment, almost mimicking the pace of a heartbeat: the beloved is close to the speaker’s heart. The soft “h” that begins the line contrasts with it.",
+      "source": "Lecture 4, slide 24 (alliteration)"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Which line best supports the theme of love and wealth?",
+      "options": [
+        "“I all alone beweep my outcast state”",
+        "“And look upon myself and curse my fate”",
+        "“And trouble deaf heaven with my bootless cries”",
+        "“For thy sweet love remembered such wealth brings”"
+      ],
+      "correctAnswer": 3,
+      "category": "Themes",
+      "topic": "Theme: love and wealth",
+      "difficulty": "hard",
+      "explanation": "Line 13 calls the beloved’s love a kind of “wealth”, and line 14 adds that he would not trade his state even with a king’s. The other lines belong to the theme of self-pity, isolation and despair: his aloneness, his cursing of his own fate and his useless cries to heaven.",
+      "source": "Lecture 4, slides 21–23 (love and wealth)"
+    },
+    {
+      "id": "q8",
+      "type": "fill",
+      "question": "The lark in “Sonnet 29” is a traditional symbol of ___, and the poem ends with a ___ couplet.",
+      "answers": [["hope"], ["heroic"]],
+      "hints": ["The feeling of looking forward to something better", "A word meaning brave and noble, often used of epic poetry"],
+      "category": "Poetic devices",
+      "topic": "The lark as a symbol; the heroic couplet",
+      "difficulty": "easy",
+      "explanation": "The lark, a wild bird that rises freely into the morning sky, is a traditional symbol of hope. The last two lines form a heroic couplet: its unified structure and end rhyme unify the speaker’s hope and gratitude and stress that his “wealth” is more bountiful than royalty’s.",
+      "source": "Lecture 4, slides 13 and 15"
+    },
+    {
+      "id": "q9",
+      "type": "written",
+      "question": "Write a short note on the themes of “Sonnet 29” (5–6 sentences).",
+      "modelAnswer": "“Sonnet 29” has two main themes. The first is self-pity, isolation and despair. In the first eight lines the speaker feels “in disgrace” and “all alone”, envies more prosperous and successful men, and measures his worth by comparing himself with others; this comparison only deepens his self-pity and separates him from people. The second theme is love and wealth. After the volta at “Yet”, the thought of his beloved lifts him like a lark, and love becomes compensation for his misfortunes: in the couplet he calls it “wealth” so great that he scorns to change his state with kings. The poem thus contrasts love with wealth and status.",
+      "keyPoints": [
+        "Theme 1: self-pity, isolation and despair (the first eight lines)",
+        "He compares himself negatively with more prosperous, successful and beautiful people, so his self-worth depends on others",
+        "Self-pity separates him further from others (“all alone”, resents those “with friends possessed”)",
+        "Theme 2: love and wealth: after the volta, love comforts him and compensates for his misfortunes",
+        "In the couplet love is a “wealth” he would not trade even with a king: love is contrasted with wealth and status"
+      ],
+      "category": "Themes",
+      "topic": "Themes of Sonnet 29",
+      "difficulty": "medium",
+      "explanation": "A full answer names both themes, supports each with the poem’s words (“all alone”, “outcast”, “wealth”, “kings”) and shows the shift between them at the volta.",
+      "source": "Lecture 4, slides 17–23 (themes)"
+    },
+    {
+      "id": "q10",
+      "type": "written",
+      "question": "Compare “Sonnet 29” by Shakespeare and “Sonnet 75” by Spenser: their form, their volta and their themes (6–7 sentences).",
+      "modelAnswer": "Both are 14-line love sonnets in iambic pentameter that end in a couplet, but they differ in form, volta and theme. “Sonnet 29” is a Shakespearean sonnet, rhymed ABAB CDCD EFEF GG. “Sonnet 75” is Spenserian, rhymed ABAB BCBC CDCD EE, with interlocked quatrains. The volta of “Sonnet 29” is marked by “Yet” in line 9, where despair turns to hope and gratitude; in “Sonnet 75” it comes after line 8, when the speaker answers the beloved with “Not so”. In theme, “Sonnet 29” is about the power of love to lift one’s mindset and to outweigh wealth and status. “Sonnet 75” is about the immortalizing power of poetry, which can keep a beloved’s name and their love alive beyond death.",
+      "keyPoints": [
+        "Both: 14-line love sonnets in iambic pentameter that end in a couplet",
+        "Form: “Sonnet 29” (Shakespearean) rhymes ABAB CDCD EFEF GG; “Sonnet 75” (Spenserian) rhymes ABAB BCBC CDCD EE, with interlocked quatrains",
+        "Volta in “Sonnet 29”: “Yet” (line 9), from despair and isolation to hope and gratitude",
+        "Volta in “Sonnet 75”: after line 8, the speaker’s “Not so” answers the beloved",
+        "Theme of “Sonnet 29”: the power of love to lift the mindset and compensate for misfortune; love against wealth and status",
+        "Theme of “Sonnet 75”: the immortalizing power of poetry"
+      ],
+      "category": "Comparing the two sonnets",
+      "topic": "Sonnet 29 versus Sonnet 75",
+      "difficulty": "hard",
+      "explanation": "A full answer compares the three things the question names: the form (Shakespearean against Spenserian rhyme scheme), the volta (where it comes and what it turns) and the theme (love against wealth, poetry against death).",
+      "source": "Lecture 2, slides 8–9 and 14–18; Lecture 3, slides 5–7; Lecture 4, slides 16–28"
+    }
+  ]
+}
