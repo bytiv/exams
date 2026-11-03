@@ -1,0 +1,308 @@
+{
+  "title": "Le petit-déjeuner des Français : vocabulaire et expressions",
+  "icon": "🥐",
+  "section": "Regular",
+  "lang": "fr",
+  "createdAt": "2026-11-03T23:22:00+02:00",
+  "kind": "generated",
+  "request": "20261103-211427",
+  "lesson": {
+    "part": 1,
+    "parts": 3,
+    "pages": [
+      {
+        "title": "Les boissons du matin",
+        "body": "Le **petit-déjeuner** des Français est léger. Les adultes boivent du **café** ou du **café au lait**, dans **un bol** ou **une grande tasse**. Les enfants boivent du **chocolat chaud** ou du lait.\n\n| Mot ou expression | Sens | English |\n|---|---|---|\n| **un bol** | grand récipient rond, sans anse | bowl |\n| **une tasse** | récipient avec une anse | cup |\n| **assez fort** | au goût marqué, concentré | fairly strong |\n| **« jus de chaussette »** | expression familière : café trop léger, sans goût | weak, watery coffee |\n| **ajouter** | mettre en plus | to add |\n| **un sachet** | petit sac de thé qu'on plonge dans l'eau chaude | tea bag |\n| **élitiste** | réservé à un petit nombre de personnes | elitist |\n| **l'habitude** | **avoir l'habitude de** = faire régulièrement | to be used to, to usually do |\n| **accompagner** | aller avec, se boire ou se manger avec | to go with |\n| **le chocolat en poudre** | poudre qu'on mélange à du lait chaud | cocoa powder |",
+        "check": {
+          "type": "mcq",
+          "question": "Qu'est-ce qu'un thé « en sachet » ?",
+          "options": [
+            "Du thé dans de petits sacs qu'on plonge dans l'eau",
+            "Du thé en grandes feuilles qu'on mesure à la cuillère",
+            "Du thé glacé vendu en bouteille, prêt à boire",
+            "Du thé en poudre à mélanger avec du lait chaud"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Un sachet est un petit sac de thé qu'on plonge dans l'eau chaude (en anglais : tea bag). Le texte précise que c'est souvent ce thé-là que les Français boivent."
+        }
+      },
+      {
+        "title": "Le pain et ce qu'on met dessus",
+        "body": "En général, on mange **une tranche de pain** ou **une biscotte** avec du **beurre**, de la **confiture** ou du **miel**. Beaucoup de Français **trempent** leurs **tartines** dans leur bol.\n\n| Mot ou expression | Sens | English |\n|---|---|---|\n| **une tranche** | morceau fin coupé dans un pain (ou dans du jambon, du fromage…) | slice |\n| **une tartine** | tranche de pain avec du beurre ou de la confiture | slice of bread with spread |\n| **une biscotte** | tranche de pain très sèche et croustillante, vendue en paquet | rusk, crispbread |\n| **tremper** | plonger un aliment dans un liquide | to dip, to soak |\n| **la confiture** | fruits cuits avec du sucre | jam |\n| **le miel** | produit sucré fait par les abeilles | honey |\n| **les céréales** | flocons ou grains qu'on mange avec du lait | cereal |\n| **un yaourt**, **le fromage blanc** | produits laitiers frais | yogurt, fresh white cheese |"
+      },
+      {
+        "title": "Croissants, boulangerie et idées reçues",
+        "body": "**Contrairement à une idée reçue**, les Français ne mangent pas de croissants tous les matins : ces produits sont **chers** et **ça fait grossir**. On en achète plutôt le dimanche matin. Les gens **font la queue** à la **boulangerie** pour **rapporter** des croissants et du pain **frais** à toute la famille.\n\n| Mot ou expression | Sens | English |\n|---|---|---|\n| **un croissant**, **une brioche**, **un pain au chocolat** | pâtisseries sucrées, faites avec du beurre | croissant, soft sweet bun, chocolate pastry |\n| **un produit** | chose qu'on fabrique ou qu'on vend | product |\n| **cher** | qui coûte beaucoup d'argent | expensive |\n| **ça fait grossir** | ça fait prendre du poids | it's fattening |\n| **faire la queue** | attendre son tour, les uns derrière les autres | to queue, to stand in line |\n| **rapporter** | apporter chez soi ce qu'on a acheté | to bring back |\n| **frais** | qu'on vient de faire ou d'acheter | fresh |\n| **une idée reçue** | opinion répandue, souvent fausse | common misconception |\n| **contrairement à** | à l'opposé de, à la différence de | contrary to, unlike |",
+        "check": {
+          "type": "mcq",
+          "question": "Quel mot décrit du pain qu'on vient de faire ?",
+          "options": ["frais", "cher", "salé", "fort"],
+          "correctAnswer": 0,
+          "explanation": "« Frais » (fresh) se dit d'un produit qu'on vient de faire ou d'acheter. « Cher » parle du prix, « salé » du goût et « fort » d'une boisson concentrée."
+        }
+      },
+      {
+        "title": "Petits mots et expressions du texte",
+        "body": "| Mot ou expression | Sens | English |\n|---|---|---|\n| **de plus en plus** | le nombre ou la quantité augmente peu à peu | more and more |\n| **plutôt** | de préférence, plus souvent (≠ « plus tôt » = earlier) | rather, preferably |\n| **assez** | moyennement, un peu | fairly, quite |\n| **simplement** | sans rien d'autre | simply, just |\n| **d'ailleurs** | en outre, pour ajouter une information | besides, by the way |\n| **à part** | sauf, excepté | except, apart from |\n| **comme c'est le cas** | de la même manière que dans ce cas | as is the case |\n| **remarquer** | s'apercevoir de, constater | to notice |\n| **en général** | le plus souvent | usually, in general |\n| **bien sûr** | évidemment | of course |\n\n> Plus la queue est longue, plus la boulangerie est bonne.\n\n**plus … plus …** : quand le premier élément augmente, le second augmente aussi (*the more … the more …*).",
+        "check": {
+          "type": "mcq",
+          "question": "Que fait-on quand on « remarque » quelque chose ?",
+          "options": ["On s'en aperçoit", "On l'oublie vite", "On le critique", "On le répète"],
+          "correctAnswer": 0,
+          "explanation": "Remarquer, c'est s'apercevoir de quelque chose, le constater (en anglais : to notice). Dans le texte : « on remarque qu'il y a de plus en plus de Français qui boivent du thé »."
+        }
+      },
+      {
+        "title": "Sucré ou salé ? Les aliments du texte",
+        "body": "Les aliments cités dans le texte (il faut savoir **dresser la liste** de tous les **aliments**) :\n\n| Catégorie | Aliments |\n|---|---|\n| Boissons | le café, le café au lait, le thé, le chocolat chaud, le lait, le jus de fruit |\n| Pain et céréales | le pain, la tartine, la biscotte, les céréales |\n| À mettre sur le pain | le beurre, la confiture, le miel, le sucre |\n| Pâtisseries | le croissant, la brioche, le pain au chocolat |\n| Produits laitiers et fruits | le yaourt, le fromage blanc, un fruit |\n| **Salé** | les œufs, le bacon |\n\n- **sucré** (*sweet*) : qui contient du sucre.\n- **salé** (*salty, savoury*) : qui contient du sel. Le matin, les Français ne mangent presque rien de salé, **à part** les œufs et le bacon.\n- **dresser la liste** (*to draw up a list*) : écrire tous les éléments un par un."
+      }
+    ]
+  },
+  "glossary": [
+    { "term": "petit-déjeuner", "definition": "EN: breakfast. Le premier repas de la journée, le matin." },
+    { "term": "bol", "definition": "EN: bowl. Grand récipient rond sans anse, utilisé pour le café ou le lait." },
+    { "term": "tasse", "definition": "EN: cup. Petit récipient avec une anse pour boire une boisson chaude." },
+    { "term": "café au lait", "definition": "EN: coffee with milk. Du café mélangé à beaucoup de lait chaud." },
+    { "term": "assez fort", "forms": ["assez forte"], "definition": "EN: fairly strong. Un café « fort » est très concentré, avec un goût marqué." },
+    { "term": "jus de chaussette", "definition": "EN: weak, watery coffee (literally « sock juice »). Expression familière pour un café trop léger." },
+    { "term": "familière", "forms": ["familier"], "definition": "EN: informal, colloquial. Se dit d'un mot ou d'une expression qu'on emploie à l'oral, entre amis." },
+    { "term": "ajouter", "forms": ["ajoute", "ajoutent", "ajoutez"], "definition": "EN: to add. Mettre quelque chose en plus." },
+    { "term": "sachet", "definition": "EN: tea bag, small bag. Petit sac de thé qu'on plonge dans l'eau chaude." },
+    { "term": "élitiste", "definition": "EN: elitist, for a select few. Réservé à un petit nombre de personnes." },
+    { "term": "habitude", "definition": "EN: habit, custom. « Avoir l'habitude de » = faire quelque chose régulièrement (to be used to, to usually do something)." },
+    { "term": "accompagner", "forms": ["accompagne", "accompagnent", "accompagnez"], "definition": "EN: to go with, to accompany. Se manger ou se boire avec autre chose." },
+    { "term": "chocolat en poudre", "definition": "EN: cocoa powder, drinking chocolate. Poudre qu'on mélange à du lait chaud." },
+    { "term": "tranche", "definition": "EN: slice. Morceau fin coupé dans un pain, un jambon ou un fromage." },
+    { "term": "tartine", "definition": "EN: slice of bread with butter or jam. Tranche de pain qu'on mange au petit-déjeuner." },
+    { "term": "biscotte", "definition": "EN: rusk, crispbread. Tranche de pain très sèche et croustillante, vendue en paquet." },
+    { "term": "croustillante", "forms": ["croustillant", "croustillants", "croustillantes"], "definition": "EN: crunchy, crispy. Qui craque sous la dent." },
+    { "term": "tremper", "forms": ["trempe", "trempent", "trempez"], "definition": "EN: to dip, to soak. Plonger un aliment dans un liquide." },
+    { "term": "confiture", "definition": "EN: jam. Fruits cuits avec du sucre, qu'on étale sur le pain." },
+    { "term": "miel", "definition": "EN: honey. Produit sucré fabriqué par les abeilles." },
+    { "term": "céréales", "definition": "EN: breakfast cereal. Flocons ou grains qu'on mange avec du lait." },
+    { "term": "yaourt", "definition": "EN: yogurt. Produit laitier frais." },
+    { "term": "fromage blanc", "definition": "EN: fresh white cheese (like quark or soft cream cheese). Fromage frais, doux et crémeux." },
+    { "term": "croissant", "definition": "EN: croissant. Pâtisserie en forme de croissant de lune, faite avec beaucoup de beurre." },
+    { "term": "brioche", "definition": "EN: brioche, a soft sweet bun. Pain léger et sucré, fait avec du beurre et des œufs." },
+    { "term": "pain au chocolat", "forms": ["pains au chocolat"], "definition": "EN: chocolate pastry (like a croissant with chocolate inside). Pâtisserie rectangulaire fourrée au chocolat." },
+    { "term": "fourré", "forms": ["fourrée", "fourrés", "fourrées"], "definition": "EN: filled, stuffed. Qui a un autre aliment à l'intérieur." },
+    { "term": "cher", "forms": ["chère", "chères"], "definition": "EN: expensive. Qui coûte beaucoup d'argent (≠ bon marché, cheap)." },
+    { "term": "ça fait grossir", "definition": "EN: it's fattening, it makes you gain weight. Ça fait prendre du poids." },
+    { "term": "la queue", "forms": ["faire la queue", "font la queue", "fait la queue"], "definition": "EN: the queue, the line of waiting people (« faire la queue » = to queue up). Aussi : la queue d'un animal (tail)." },
+    { "term": "rapporter", "forms": ["rapporte", "rapportent", "rapportez"], "definition": "EN: to bring back (home). Apporter chez soi ce qu'on a acheté ailleurs." },
+    { "term": "boulangerie", "definition": "EN: bakery. Magasin où l'on achète le pain et les croissants." },
+    { "term": "frais", "forms": ["fraîche", "fraîches"], "definition": "EN: fresh. Qu'on vient de faire ou d'acheter, pas vieux." },
+    { "term": "idée reçue", "forms": ["idées reçues"], "definition": "EN: preconceived idea, common misconception. Opinion très répandue que beaucoup de gens croient, mais qui est souvent fausse." },
+    { "term": "contrairement à", "definition": "EN: contrary to, unlike. À l'opposé de, à la différence de." },
+    { "term": "produit", "definition": "EN: product. Chose qu'on fabrique ou qu'on vend." },
+    { "term": "de plus en plus", "definition": "EN: more and more. Le nombre ou la quantité augmente peu à peu." },
+    { "term": "plutôt", "definition": "EN: rather, preferably. De préférence. Ne pas confondre avec « plus tôt » (earlier)." },
+    { "term": "assez", "definition": "EN: fairly, quite. Moyennement, un peu." },
+    { "term": "simplement", "definition": "EN: simply, just. Sans rien d'autre." },
+    { "term": "d'ailleurs", "definition": "EN: besides, moreover, by the way. Sert à ajouter une information." },
+    { "term": "à part", "definition": "EN: except, apart from. Sauf, excepté." },
+    { "term": "comme c'est le cas", "definition": "EN: as is the case. De la même manière que dans la situation dont on parle." },
+    { "term": "remarquer", "forms": ["remarque", "remarquez", "remarquent"], "definition": "EN: to notice. S'apercevoir de quelque chose, le constater." },
+    { "term": "en général", "definition": "EN: usually, in general. Le plus souvent." },
+    { "term": "bien sûr", "definition": "EN: of course. Évidemment." },
+    { "term": "sucré", "forms": ["sucrée", "sucrées"], "definition": "EN: sweet. Qui contient du sucre." },
+    { "term": "salé", "forms": ["salée"], "definition": "EN: salty, savoury. Qui contient du sel ; le contraire de sucré." },
+    { "term": "aliment", "definition": "EN: food item. Tout ce qu'on mange ou qu'on boit pour se nourrir." },
+    { "term": "dresser la liste", "forms": ["dresser une liste"], "definition": "EN: to draw up a list. Écrire tous les éléments un par un." },
+    { "term": "s'allonger", "forms": ["s'allonge"], "definition": "EN: to get longer. Devenir plus long." },
+    { "term": "amer", "forms": ["amère"], "definition": "EN: bitter. Qui a un goût désagréable et fort, comme un café sans sucre très serré." },
+    { "term": "imbuvable", "forms": ["imbuvables"], "definition": "EN: undrinkable. Trop mauvais pour être bu." },
+    { "term": "réservé", "forms": ["réservée", "réservés", "réservées"], "definition": "EN: reserved, kept for. Destiné seulement à certaines personnes." },
+    { "term": "minorité", "definition": "EN: minority. Un petit nombre de personnes par rapport à l'ensemble." }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Que désigne l'expression familière « jus de chaussette » à propos du café ?",
+      "options": [
+        "Un café très léger, presque sans goût",
+        "Un café très amer, presque imbuvable",
+        "Un café servi dans un grand bol",
+        "Un café froid, resté trop longtemps dans la tasse"
+      ],
+      "correctAnswer": 0,
+      "category": "Boissons",
+      "topic": "L'expression « jus de chaussette »",
+      "difficulty": "easy",
+      "explanation": "Quand le café n'est pas fort, on dit familièrement que c'est du « jus de chaussette » : il est léger, presque sans goût (en anglais : weak, watery coffee). Ce n'est pas un café amer, c'est même le contraire d'un café très fort.",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.1"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "Qu'est-ce qu'une « biscotte » ?",
+      "options": [
+        "Un petit gâteau rond fourré à la confiture",
+        "Une tranche de pain très sèche et croustillante",
+        "Un biscuit au chocolat qu'on trempe dans le thé",
+        "Un pain mou qu'on achète frais le dimanche"
+      ],
+      "correctAnswer": 1,
+      "category": "Pain et accompagnements",
+      "topic": "Le mot « biscotte »",
+      "difficulty": "easy",
+      "explanation": "Une biscotte est une tranche de pain très sèche et croustillante, vendue en paquet (en anglais : rusk, crispbread). Malgré son nom, ce n'est pas un biscuit sucré : on la mange avec du beurre ou de la confiture, comme du pain.",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.1"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "Que veut dire le verbe « tremper » dans « Beaucoup de Français trempent leurs tartines dans leur bol de café » ?",
+      "options": [
+        "Plonger la tartine dans le liquide",
+        "Étaler du beurre sur la tartine",
+        "Couper la tartine en petits morceaux",
+        "Faire griller la tartine avant de la manger"
+      ],
+      "correctAnswer": 0,
+      "category": "Pain et accompagnements",
+      "topic": "Le verbe tremper",
+      "difficulty": "medium",
+      "explanation": "Tremper, c'est plonger un aliment dans un liquide (en anglais : to dip, to soak). Ici, on met la tartine dans le café ou le lait. Étaler, couper ou griller sont d'autres actions qu'on peut faire avec du pain, mais ne se disent pas « tremper ».",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.1"
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "Quand on coupe un morceau fin dans un pain, on obtient une ___ de pain.",
+      "answers": ["tranche"],
+      "hints": ["Le même mot s'emploie pour le jambon, le fromage ou le gâteau"],
+      "category": "Pain et accompagnements",
+      "topic": "Le mot tranche",
+      "difficulty": "easy",
+      "explanation": "Une tranche est un morceau fin et plat coupé dans un aliment (en anglais : slice). Dans le texte : « on mange une tranche de pain ou une biscotte avec du beurre ». Ne la confondez pas avec la tartine, qui est déjà une tranche avec du beurre ou de la confiture.",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.1"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "Que signifie « une idée reçue » dans « Contrairement à une idée reçue, les Français ne mangent pas de croissants tous les matins » ?",
+      "options": [
+        "Une opinion très répandue, mais souvent fausse",
+        "Une idée qu'un ami nous a envoyée récemment",
+        "Une règle officielle que tout le monde doit suivre",
+        "Une idée nouvelle apportée par un spécialiste"
+      ],
+      "correctAnswer": 0,
+      "category": "Expressions et mots de liaison",
+      "topic": "Idée reçue et contrairement à",
+      "difficulty": "medium",
+      "explanation": "Une idée reçue est une opinion que beaucoup de gens croient sans la vérifier, et qui est souvent fausse (en anglais : preconceived idea, misconception). « Contrairement à » annonce justement l'opposé : ici, les Français ne mangent pas des croissants tous les jours.",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.1"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "Dans « D'ailleurs, les Français font souvent la queue le dimanche matin », que signifie « d'ailleurs » ?",
+      "options": [
+        "En outre, pour ajouter une information",
+        "Dans un autre endroit, loin de la boulangerie",
+        "À cause de cela, par conséquent",
+        "Malgré cela, pourtant"
+      ],
+      "correctAnswer": 0,
+      "category": "Expressions et mots de liaison",
+      "topic": "Le connecteur d'ailleurs",
+      "difficulty": "medium",
+      "explanation": "« D'ailleurs » ajoute une information qui va dans le même sens (en anglais : besides, moreover). Le mot ressemble à « ailleurs » (elsewhere), mais ici il n'indique pas un lieu. « À cause de cela » exprimerait une conséquence et « malgré cela » une opposition.",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.1"
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "question": "« Rapporter des croissants à toute la famille », c'est les manger sur place, à la boulangerie.",
+      "answer": false,
+      "category": "Viennoiseries et boulangerie",
+      "topic": "Le verbe rapporter",
+      "difficulty": "easy",
+      "explanation": "Rapporter, c'est apporter chez soi ce qu'on a acheté ailleurs (en anglais : to bring back). Les Français font la queue à la boulangerie pour rapporter des croissants et du pain frais à la maison, ils ne les mangent pas sur place.",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.1"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "Le texte dit que « le thé reste un produit assez élitiste ». Que veut-on dire ?",
+      "options": [
+        "Peu de gens en boivent : il est réservé à une minorité",
+        "Tout le monde en boit chaque matin, dans toutes les familles",
+        "Il est surtout bu par les enfants, avec du lait",
+        "Il coûte moins cher que le café dans les supermarchés"
+      ],
+      "correctAnswer": 0,
+      "category": "Boissons",
+      "topic": "Le mot élitiste",
+      "difficulty": "hard",
+      "explanation": "Élitiste (elitist) se dit de ce qui est réservé à un petit nombre de personnes, une élite. Le texte l'explique : « on n'a pas l'habitude d'en boire » comme en Angleterre ou en Asie. Le thé n'est donc pas une boisson de tous les jours pour tout le monde.",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.1"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "Que veut dire « il y a de plus en plus de Français qui boivent du thé le matin » ?",
+      "options": [
+        "Le nombre de buveurs de thé augmente peu à peu",
+        "Les Français boivent plus de thé que de café",
+        "Les Français boivent de moins en moins de thé",
+        "Tous les Français boivent déjà du thé le matin"
+      ],
+      "correctAnswer": 0,
+      "category": "Expressions et mots de liaison",
+      "topic": "De plus en plus",
+      "difficulty": "hard",
+      "explanation": "« De plus en plus » exprime une augmentation progressive (en anglais : more and more). Ce n'est pas une comparaison avec le café : il ne dit pas que le thé dépasse le café. Le contraire serait « de moins en moins ».",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.1"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Dans « quand on en achète, c'est plutôt le dimanche matin », que signifie « plutôt » ?",
+      "options": [
+        "Le plus souvent, de préférence",
+        "Plus tôt dans la matinée",
+        "Plus tard dans la journée",
+        "Tous les dimanches, sans exception"
+      ],
+      "correctAnswer": 0,
+      "category": "Expressions et mots de liaison",
+      "topic": "Plutôt et plus tôt",
+      "difficulty": "hard",
+      "explanation": "« Plutôt » (en un mot) veut dire « de préférence, le plus souvent » (en anglais : rather). Il ne faut pas le confondre avec « plus tôt » (en deux mots), qui indique le moment (earlier). Il n'exprime pas non plus une règle sans exception.",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.1"
+    },
+    {
+      "id": "q11",
+      "type": "fill",
+      "question": "En général, on ne mange pas de choses ___ le matin, ___ les œufs et le bacon.",
+      "answers": [["salées", "salé", "salée", "salés"], ["à part", "sauf", "excepté", "hormis"]],
+      "hints": ["Le contraire de « sucrées »", "Sert à indiquer une exception"],
+      "category": "Expressions et mots de liaison",
+      "topic": "Salé et à part",
+      "difficulty": "medium",
+      "explanation": "Le matin, on mange sucré (le pain avec de la confiture, les céréales). Les seuls aliments salés sont les œufs et le bacon, introduits par « à part » (en anglais : except, apart from). « Salé » (salty, savoury) est le contraire de « sucré » (sweet).",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.1"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "Quelle phrase a le même sens que « Plus la queue est longue, plus la boulangerie est bonne » ?",
+      "options": [
+        "Quand la queue s'allonge, la boulangerie est meilleure",
+        "Quand la queue s'allonge, le pain devient plus cher",
+        "La boulangerie est bonne quand la queue est courte",
+        "Une longue queue montre que la boulangerie est mal organisée"
+      ],
+      "correctAnswer": 0,
+      "category": "Expressions et mots de liaison",
+      "topic": "La structure plus … plus …",
+      "difficulty": "hard",
+      "explanation": "La structure « plus … plus … » (the more … the more …) relie deux choses qui augmentent ensemble : plus la queue est longue, meilleure est la boulangerie. Le texte donne le conseil pratique de choisir une boulangerie où beaucoup de gens attendent.",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.1"
+    }
+  ]
+}

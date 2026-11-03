@@ -1,0 +1,280 @@
+{
+  "title": "Sports, culture et pronoms démonstratifs",
+  "icon": "🏃",
+  "section": "Regular",
+  "lang": "fr",
+  "createdAt": "2026-11-03T23:26:14+02:00",
+  "kind": "generated",
+  "request": "20261103-211427",
+  "lesson": {
+    "part": 3,
+    "parts": 3,
+    "pages": [
+      {
+        "title": "Les sports les plus pratiqués",
+        "body": "Les trois **pratiques sportives** les plus populaires en France sont **le vélo**, **la natation** et **la marche**. Elles sont **appréciées** **toutes générations confondues**, parce qu'elles sont faciles à **adapter** aux **possibilités** et aux **besoins** des gens.\n\n| Mot ou expression | Sens | English |\n|---|---|---|\n| **pratiquer** | faire régulièrement un sport ou une activité | to play, to practise |\n| **la marche** | se déplacer à pied | walking |\n| **la natation** | sport qu'on fait dans l'eau | swimming |\n| **toutes générations confondues** | tous les âges réunis, sans distinction | all age groups together |\n| **apprécié** | qu'on aime bien | liked, appreciated |\n| **nul besoin de** | il n'est pas nécessaire de | no need to |\n| **une licence** | carte officielle de membre d'une fédération sportive (≠ un diplôme) | sports federation membership card |\n| **une sortie à vélo** | promenade à bicyclette | bike ride |\n\n> Nul besoin de posséder une licence de la Fédération Française de Cyclisme pour faire une sortie à vélo !",
+        "check": {
+          "type": "mcq",
+          "question": "Que signifie « une sortie à vélo » ?",
+          "options": ["Une promenade à bicyclette", "Une course de voitures", "Un cours de natation", "Une marche à pied"],
+          "correctAnswer": 0,
+          "explanation": "Une sortie à vélo est une promenade à bicyclette (en anglais : a bike ride). La natation se fait dans l'eau, et la marche se fait à pied."
+        }
+      },
+      {
+        "title": "Sports collectifs et statistiques",
+        "body": "Les **sports collectifs** (le football, le rugby, le basket, le handball) sont très populaires à la télévision, mais ils sont **surtout** pratiqués par les jeunes. Ils **se classent après** le ski ou la **pêche**. **En effet**, **selon** l'INSEE, **15 %** de la population **pratiquerait** le ski et **10 %** le football.\n\n| Mot ou expression | Sens | English |\n|---|---|---|\n| **un sport collectif** | sport qu'on pratique en équipe | team sport |\n| **surtout** | principalement, avant tout | mainly, above all |\n| **se classer après** | avoir un rang inférieur à | to rank after |\n| **la proportion** | la part, le pourcentage | proportion, share |\n| **en effet** | sert à confirmer ce qui vient d'être dit | indeed |\n| **selon** | d'après | according to |\n| **la pêche** | activité qui consiste à attraper des poissons | fishing |\n| **pratiquerait** | conditionnel : l'information n'est pas certaine | would practise (reported, not certain) |\n\nL'**INSEE** est l'Institut national de la statistique et des études économiques (*the French national institute of statistics*).",
+        "check": {
+          "type": "tf",
+          "question": "Un sport collectif est un sport qu'on pratique en équipe, comme le football ou le rugby.",
+          "answer": true,
+          "explanation": "Les sports collectifs se jouent en équipe (en anglais : team sports) : football, rugby, basket, handball. La natation et la marche, au contraire, se pratiquent facilement seul."
+        }
+      },
+      {
+        "title": "Sorties et visites culturelles",
+        "body": "**Concernant** les sorties culturelles, les Français **plébiscitent** le cinéma, la visite de **monuments historiques** et les **expositions**. **Environ un quart** de la population **se rend** au musée une fois par an. **Viennent ensuite** les concerts, le théâtre et les **spectacles**. Le **cirque**, qui a beaucoup **évolué**, n'est plus aussi populaire qu'**autrefois** : **moins d'un Français sur dix** s'y rend une fois par an.\n\n| Mot ou expression | Sens | English |\n|---|---|---|\n| **concernant** | à propos de | concerning |\n| **plébisciter** | choisir en très grand nombre, approuver massivement | to favour overwhelmingly |\n| **un monument historique** | bâtiment ancien qu'on visite | historic monument |\n| **une exposition** | présentation d'œuvres d'art au public | exhibition |\n| **se rendre à** | aller à | to go to |\n| **environ** | à peu près | approximately |\n| **un quart** | 1/4, soit 25 % | a quarter |\n| **viennent ensuite** | puis, à la suite | come next |\n| **un spectacle** | représentation devant un public | show |\n| **le cirque** | spectacle avec des acrobates et des clowns | circus |\n| **autrefois** | dans le passé (≠ aujourd'hui) | in the past, formerly |\n| **moins d'un … sur dix** | moins de 10 % | fewer than one in ten |\n| **évoluer** | changer peu à peu | to evolve |",
+        "check": {
+          "type": "mcq",
+          "question": "Que signifie « autrefois » ?",
+          "options": ["Dans le passé", "Dans le futur", "Une autre fois, plus tard", "Encore une fois"],
+          "correctAnswer": 0,
+          "explanation": "« Autrefois » veut dire « dans le passé » (en anglais : formerly, in the past), le contraire de « aujourd'hui ». Il ne faut pas le confondre avec « une autre fois »."
+        }
+      },
+      {
+        "title": "Les pronoms démonstratifs : formes et emploi",
+        "body": "Les **pronoms démonstratifs** **reprennent** un nom déjà **mentionné**, pour **éviter la répétition**. Ils sont toujours suivis de la préposition **de**, de **-ci / -là**, ou d'un **pronom relatif** (qui, que, où…).\n\n| | Singulier | Pluriel |\n|---|---|---|\n| **Masculin** | **celui** | **ceux** |\n| **Féminin** | **celle** | **celles** |\n\nOn choisit la forme selon le **genre** et le **nombre** du nom remplacé.\n\n| Phrase de départ | Avec le pronom |\n|---|---|\n| Mon livre est sur la table. Le livre de Zaki est dans le sac. | Mon livre est sur la table, **celui** de Zaki est dans le sac. |\n| Voici deux robes ; cette robe-ci est courte, cette robe-là est longue. | Voici deux robes ; **celle-ci** est courte, **celle-là** est longue. |\n| Les bons élèves réussissent. Les élèves qui ne travaillent pas échoueront. | Les bons élèves réussissent, **ceux** qui ne travaillent pas échoueront. |\n| Voici des vestes ; les vestes que nous portons sont neuves. | Voici des vestes ; **celles** que nous portons sont neuves. |",
+        "check": {
+          "type": "mcq",
+          "question": "Quel pronom complète « Mes chaussures sont neuves, … de Paul sont vieilles » ?",
+          "options": ["celles", "celui", "celle", "ceux"],
+          "correctAnswer": 0,
+          "explanation": "« Chaussures » est un nom féminin pluriel : le pronom qui le remplace est « celles ». On le fait suivre de « de » : celles de Paul."
+        }
+      },
+      {
+        "title": "Les pronoms démonstratifs : exercices du cours",
+        "body": "**Remplacez les mots en gras par un pronom démonstratif**\n\n| Phrase de départ | Réponse |\n|---|---|\n| Voici deux crayons ; ce crayon-ci est rouge, ce crayon-là est noir. | Voici deux crayons ; **celui-ci** est rouge, **celui-là** est noir. |\n| Voici de belles cravates ; choisissez les cravates que vous préférez. | Voici de belles cravates ; choisissez **celles** que vous préférez. |\n| Mes pantalons sont noirs, les pantalons de Maha sont rouges. | Mes pantalons sont noirs, **ceux** de Maha sont rouges. |\n| Cet exercice est l'exercice que le professeur a expliqué hier. | Cet exercice est **celui** que le professeur a expliqué hier. |\n| Sonia a acheté une robe, la robe de l'an passé est étroite. | Sonia a acheté une robe, **celle** de l'an passé est étroite. |\n| Mon livre est neuf, le livre de Mona est vieux. | Mon livre est neuf, **celui** de Mona est vieux. |\n| Voici des livres, prenez les livres qui sont à droite. | Voici des livres, prenez **ceux** qui sont à droite. |\n| Vous voyez cette école ? C'est l'école où je fais mes études. | Vous voyez cette école ? C'est **celle** où je fais mes études. |"
+      }
+    ]
+  },
+  "glossary": [
+    { "term": "pratiques sportives", "forms": ["pratique sportive"], "definition": "EN: sports activities. Les sports et les activités physiques qu'on pratique." },
+    { "term": "pratiquer", "forms": ["pratique", "pratiquent", "pratiqués", "pratiqué", "pratiquerait"], "definition": "EN: to play (a sport), to practise. Faire régulièrement une activité." },
+    { "term": "vélo", "forms": ["à vélo"], "definition": "EN: bike, cycling. Bicyclette à deux roues." },
+    { "term": "natation", "definition": "EN: swimming. Sport qu'on fait dans l'eau." },
+    { "term": "marche", "definition": "EN: walking. Se déplacer à pied, d'un pas régulier." },
+    { "term": "toutes générations confondues", "definition": "EN: all age groups together. Tous les âges réunis, sans faire de distinction entre jeunes et personnes âgées." },
+    { "term": "génération", "forms": ["générations"], "definition": "EN: generation. Ensemble des personnes qui ont à peu près le même âge." },
+    { "term": "apprécié", "forms": ["appréciée", "appréciés", "appréciées"], "definition": "EN: liked, appreciated. Que les gens aiment bien." },
+    { "term": "adapter", "definition": "EN: to adapt, to adjust. Modifier quelque chose pour qu'il convienne à une situation." },
+    { "term": "possibilités", "forms": ["possibilité"], "definition": "EN: possibilities, means. Ce que les gens peuvent faire (temps, argent, forme physique)." },
+    { "term": "besoins", "forms": ["besoin"], "definition": "EN: needs. Ce qui est nécessaire pour quelqu'un." },
+    { "term": "nul besoin de", "definition": "EN: no need to. Il n'est pas nécessaire de." },
+    { "term": "licence", "definition": "EN: membership card (of a sports federation). Carte officielle qui permet de pratiquer un sport dans une fédération. Ici, ce n'est pas un diplôme." },
+    { "term": "posséder", "definition": "EN: to own, to have. Avoir à soi." },
+    { "term": "fédération", "forms": ["fédérations"], "definition": "EN: federation. Organisation qui réunit les clubs et les sportifs d'un même sport." },
+    { "term": "cyclisme", "definition": "EN: cycling. Le sport pratiqué à vélo." },
+    { "term": "sortie", "forms": ["sorties"], "definition": "EN: outing, trip. Promenade ou visite hors de chez soi." },
+    { "term": "sports collectifs", "forms": ["sport collectif"], "definition": "EN: team sports. Sports qu'on pratique en équipe, comme le football ou le rugby." },
+    { "term": "surtout", "definition": "EN: mainly, above all. Principalement, avant tout." },
+    { "term": "se classer", "forms": ["se classent"], "definition": "EN: to rank. Avoir une place dans une liste, selon l'importance." },
+    { "term": "proportion", "definition": "EN: proportion, share. La part d'un groupe dans l'ensemble, souvent en pourcentage." },
+    { "term": "en effet", "definition": "EN: indeed, as a matter of fact. Sert à confirmer ou expliquer ce qui vient d'être dit." },
+    { "term": "selon", "definition": "EN: according to. D'après." },
+    { "term": "INSEE", "definition": "EN: the French national institute of statistics. Organisme officiel qui compte la population et publie des chiffres." },
+    { "term": "pêche", "definition": "EN: fishing. Activité qui consiste à attraper des poissons." },
+    { "term": "ski", "definition": "EN: skiing. Sport de glisse sur la neige." },
+    { "term": "concernant", "definition": "EN: concerning, regarding. À propos de." },
+    { "term": "plébisciter", "forms": ["plébiscitent", "plébiscite"], "definition": "EN: to vote overwhelmingly for, to favour massively. Choisir ou approuver en très grand nombre." },
+    { "term": "monument historique", "forms": ["monuments historiques"], "definition": "EN: historic monument. Bâtiment ancien et important qu'on protège et qu'on visite." },
+    { "term": "exposition", "forms": ["expositions"], "definition": "EN: exhibition. Présentation d'œuvres d'art ou d'objets au public." },
+    { "term": "musée", "definition": "EN: museum. Lieu où l'on montre des œuvres d'art ou des objets anciens." },
+    { "term": "se rendre", "forms": ["se rend", "se rendent", "s'y rend"], "definition": "EN: to go (to a place). Aller dans un lieu." },
+    { "term": "environ", "definition": "EN: approximately, about. À peu près." },
+    { "term": "quart", "definition": "EN: quarter. Une des quatre parts égales d'un tout : 25 %." },
+    { "term": "viennent ensuite", "definition": "EN: come next. Puis, à la suite dans la liste." },
+    { "term": "spectacle", "forms": ["spectacles"], "definition": "EN: show, performance. Représentation devant un public." },
+    { "term": "cirque", "definition": "EN: circus. Spectacle avec des acrobates, des clowns et des animaux." },
+    { "term": "évoluer", "forms": ["évolué", "évolue"], "definition": "EN: to evolve, to change over time. Changer peu à peu." },
+    { "term": "autrefois", "definition": "EN: formerly, in the past. Dans le passé ; le contraire d'aujourd'hui." },
+    { "term": "pronom démonstratif", "forms": ["pronoms démonstratifs"], "definition": "EN: demonstrative pronoun (celui, celle, ceux, celles). Mot qui remplace un nom déjà mentionné : « celui de Zaki »." },
+    { "term": "reprendre", "forms": ["reprennent"], "definition": "EN: to replace, to pick up again. Ici, remplacer un mot déjà dit pour ne pas le répéter." },
+    { "term": "mentionné", "forms": ["mentionnée", "mentionnés"], "definition": "EN: mentioned. Déjà nommé dans la phrase ou le texte." },
+    { "term": "éviter la répétition", "definition": "EN: to avoid repetition. Ne pas redire le même mot." },
+    { "term": "préposition", "definition": "EN: preposition. Petit mot comme de, à, dans, qui relie deux mots." },
+    { "term": "pronom relatif", "forms": ["pronoms relatifs"], "definition": "EN: relative pronoun (qui, que, où…). Mot qui relie une phrase à un nom : « celui qui travaille »." },
+    { "term": "genre", "definition": "EN: gender. Masculin ou féminin." },
+    { "term": "nombre", "definition": "EN: number. Singulier ou pluriel." },
+    { "term": "cravate", "forms": ["cravates"], "definition": "EN: tie, necktie. Bande de tissu qu'on noue autour du cou avec une chemise." },
+    { "term": "pantalon", "forms": ["pantalons"], "definition": "EN: trousers, pants. Vêtement qui couvre les deux jambes." },
+    { "term": "veste", "forms": ["vestes"], "definition": "EN: jacket. Vêtement qu'on porte sur une chemise ou un pull." },
+    { "term": "crayon", "forms": ["crayons"], "definition": "EN: pencil. Objet pour écrire ou dessiner." },
+    { "term": "robe", "forms": ["robes"], "definition": "EN: dress. Vêtement féminin d'une seule pièce." },
+    { "term": "étroite", "forms": ["étroit", "étroits", "étroites"], "definition": "EN: narrow, tight. Pas assez large ; pour un vêtement, trop serré." },
+    { "term": "élève", "forms": ["élèves"], "definition": "EN: pupil, student. Personne qui suit des cours à l'école." },
+    { "term": "réussir", "forms": ["réussissent"], "definition": "EN: to succeed, to pass. Obtenir un bon résultat." },
+    { "term": "échouer", "forms": ["échoueront"], "definition": "EN: to fail. Ne pas réussir ; le contraire de réussir." },
+    { "term": "études", "definition": "EN: studies. Le temps passé à apprendre à l'école ou à l'université." },
+    { "term": "expliquer", "forms": ["expliqué"], "definition": "EN: to explain. Rendre quelque chose clair pour quelqu'un." },
+    { "term": "hier", "definition": "EN: yesterday. Le jour avant aujourd'hui." },
+    { "term": "chaussures", "forms": ["chaussure"], "definition": "EN: shoes. Ce qu'on porte aux pieds." },
+    { "term": "obligatoirement", "definition": "EN: necessarily, compulsorily. Sans pouvoir y échapper, par obligation." }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Les trois sports les plus pratiqués sont appréciés « toutes générations confondues ». Que signifie cette expression ?",
+      "options": [
+        "Tous les âges réunis, sans faire de distinction",
+        "Surtout les jeunes, plus que les personnes âgées",
+        "Les parents et les enfants d'une même famille",
+        "Les gens qui se trompent sur leur âge"
+      ],
+      "correctAnswer": 0,
+      "category": "Vocabulaire du sport",
+      "topic": "Toutes générations confondues",
+      "difficulty": "medium",
+      "explanation": "« Toutes générations confondues » veut dire que tous les âges sont réunis, sans distinction (en anglais : all age groups together). Le verbe « confondre » signifie ici « mélanger », et non « se tromper ».",
+      "source": "pratiques sportives texte.docx"
+    },
+    {
+      "id": "q2",
+      "type": "tf",
+      "question": "« Nul besoin de posséder une licence de la Fédération Française de Cyclisme » veut dire qu'il faut obligatoirement posséder cette licence.",
+      "answer": false,
+      "category": "Vocabulaire du sport",
+      "topic": "Nul besoin de et licence",
+      "difficulty": "medium",
+      "explanation": "« Nul besoin de » signifie « il n'est pas nécessaire de » (en anglais : no need to). La phrase dit donc le contraire : on peut faire une sortie à vélo sans licence. Ici, une licence est la carte de membre d'une fédération sportive, pas un diplôme.",
+      "source": "pratiques sportives texte.docx"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "Dans « Les Français plébiscitent le cinéma », que veut dire « plébiscitent » ?",
+      "options": [
+        "Ils le choisissent en très grand nombre",
+        "Ils le critiquent de plus en plus",
+        "Ils le découvrent pour la première fois",
+        "Ils le trouvent trop cher pour y aller"
+      ],
+      "correctAnswer": 0,
+      "category": "Vocabulaire de la culture",
+      "topic": "Le verbe plébisciter",
+      "difficulty": "hard",
+      "explanation": "Plébisciter, c'est approuver ou choisir massivement (en anglais : to vote overwhelmingly for, to favour). Le texte le dit pour les activités culturelles préférées des Français : le cinéma, les monuments historiques et les expositions. Ce n'est donc pas une critique.",
+      "source": "pratiques sportives texte.docx"
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "« Environ un quart » de la population va au musée une fois par an : un quart, c'est ___ pour cent.",
+      "answers": [["25", "vingt-cinq", "vingt cinq"]],
+      "hints": ["Cent divisé par quatre"],
+      "category": "Vocabulaire de la culture",
+      "topic": "Un quart et environ",
+      "difficulty": "easy",
+      "explanation": "Un quart (a quarter) est une des quatre parts égales d'un tout : 100 divisé par 4 = 25 %. « Environ » veut dire « à peu près » (approximately), donc le chiffre n'est pas exact.",
+      "source": "pratiques sportives texte.docx"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "Quel pronom complète « Mon livre est neuf, ___ de Mona est vieux. » ?",
+      "options": ["celui", "celle", "ceux", "celles"],
+      "correctAnswer": 0,
+      "category": "Pronoms démonstratifs",
+      "topic": "Celui, celle, ceux, celles",
+      "difficulty": "easy",
+      "explanation": "Le pronom remplace « le livre de Mona » : livre est un nom masculin singulier, donc « celui ». Le pronom démonstratif est ici suivi de la préposition « de » : celui de Mona.",
+      "source": "Pronoms Démonstratifs.docx"
+    },
+    {
+      "id": "q6",
+      "type": "fill",
+      "question": "Voici deux crayons ; ___-ci est rouge, ___-là est noir.",
+      "answers": ["celui", "celui"],
+      "hints": ["Il remplace « ce crayon-ci », un nom masculin singulier", "Il remplace « ce crayon-là », un nom masculin singulier"],
+      "category": "Pronoms démonstratifs",
+      "topic": "Celui-ci, celui-là",
+      "difficulty": "medium",
+      "explanation": "Pour comparer deux objets proches, on utilise le pronom démonstratif suivi de -ci (le plus proche) et de -là (l'autre). « Crayon » est masculin singulier : celui-ci est rouge, celui-là est noir.",
+      "source": "Pronoms Démonstratifs.docx"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Quel pronom complète « Voici de belles cravates ; choisissez ___ que vous préférez. » ?",
+      "options": ["celui", "celle", "ceux", "celles"],
+      "correctAnswer": 3,
+      "category": "Pronoms démonstratifs",
+      "topic": "Celui, celle, ceux, celles",
+      "difficulty": "easy",
+      "explanation": "Le pronom remplace « les cravates » : cravate est un nom féminin et il est ici au pluriel, donc « celles ». Il est suivi d'un pronom relatif (que) : celles que vous préférez.",
+      "source": "Pronoms Démonstratifs.docx"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "Quel pronom complète « Mes pantalons sont noirs, ___ de Maha sont rouges. » ?",
+      "options": ["celui", "celle", "ceux", "celles"],
+      "correctAnswer": 2,
+      "category": "Pronoms démonstratifs",
+      "topic": "Celui, celle, ceux, celles",
+      "difficulty": "hard",
+      "explanation": "Le pronom remplace « les pantalons de Maha » : pantalon est un nom masculin et il est au pluriel, donc « ceux ». Le prénom qui suit (Maha) n'influence pas la forme du pronom : c'est le nom remplacé (pantalons) qui décide du genre et du nombre.",
+      "source": "Pronoms Démonstratifs.docx"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "Quel pronom complète « Cet exercice est ___ que le professeur a expliqué hier. » ?",
+      "options": ["celui", "celle", "ceux", "celles"],
+      "correctAnswer": 0,
+      "category": "Pronoms démonstratifs",
+      "topic": "Celui, celle, ceux, celles",
+      "difficulty": "hard",
+      "explanation": "Le pronom remplace « l'exercice » : exercice est masculin singulier, donc « celui ». Il est suivi d'un pronom relatif (que) : celui que le professeur a expliqué hier. Le pronom démonstratif ne s'emploie jamais seul.",
+      "source": "Pronoms Démonstratifs.docx"
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "question": "Sonia a acheté une robe, ___ de l'an passé est étroite.",
+      "answers": ["celle"],
+      "hints": ["Il remplace « la robe », un nom féminin singulier"],
+      "category": "Pronoms démonstratifs",
+      "topic": "Celui, celle, ceux, celles",
+      "difficulty": "medium",
+      "explanation": "Le pronom remplace « la robe de l'an passé » : robe est féminin singulier, donc « celle ». Il est suivi de la préposition « de » : celle de l'an passé. Étroite (narrow, tight) s'accorde avec ce même nom féminin.",
+      "source": "Pronoms Démonstratifs.docx"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "Quel pronom complète « Voici des livres, prenez ___ qui sont à droite. » ?",
+      "options": ["celui", "celle", "ceux", "celles"],
+      "correctAnswer": 2,
+      "category": "Pronoms démonstratifs",
+      "topic": "Celui, celle, ceux, celles",
+      "difficulty": "easy",
+      "explanation": "Le pronom remplace « les livres » : livre est masculin et il est au pluriel, donc « ceux ». Il est suivi d'un pronom relatif (qui) : ceux qui sont à droite.",
+      "source": "Pronoms Démonstratifs.docx"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "Quel pronom complète « Vous voyez cette école ? C'est ___ où je fais mes études. » ?",
+      "options": ["celui", "celle", "ceux", "celles"],
+      "correctAnswer": 1,
+      "category": "Pronoms démonstratifs",
+      "topic": "Celui, celle, ceux, celles",
+      "difficulty": "hard",
+      "explanation": "Le pronom remplace « l'école » : école est un nom féminin singulier, donc « celle ». Il est suivi du pronom relatif « où » : celle où je fais mes études. Le « l' » de « l'école » ne montre pas le genre : il faut savoir qu'école est un nom féminin.",
+      "source": "Pronoms Démonstratifs.docx"
+    }
+  ]
+}

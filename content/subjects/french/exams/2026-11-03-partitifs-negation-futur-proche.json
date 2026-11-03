@@ -1,0 +1,268 @@
+{
+  "title": "Grammaire : articles partitifs, négation et futur proche",
+  "icon": "✏️",
+  "section": "Regular",
+  "lang": "fr",
+  "createdAt": "2026-11-03T23:26:14+02:00",
+  "kind": "generated",
+  "request": "20261103-211427",
+  "lesson": {
+    "part": 2,
+    "parts": 3,
+    "pages": [
+      {
+        "title": "Les articles partitifs : du, de la, de l'",
+        "body": "On emploie l'**article partitif** pour parler d'une quantité non précisée d'un aliment ou d'une boisson (*some*), avec des verbes comme **manger**, **boire**, **prendre**, **mettre** ou **acheter**.\n\n| Le nom est… | Article partitif | Exemple |\n|---|---|---|\n| masculin | **du** | du poisson, du beurre, du fromage |\n| féminin | **de la** | de la viande, de la confiture |\n| devant une voyelle | **de l'** | de l'eau |\n| pluriel | **des** | des céréales |\n\n**Dans le frigo, il y a** du poisson, du beurre, de l'eau, de la viande et du fromage.\n\n- **Boire** : du vin, du café, du thé, de l'eau.\n- **Manger** : du riz, du poisson, de la viande.\n\nRappel de la partie 1 : le beurre, la confiture, les céréales… sont des aliments qu'on met sur le pain ou qu'on mange avec du lait.",
+        "check": {
+          "type": "mcq",
+          "question": "Quel article complète « Je mange … riz. » ?",
+          "options": ["du", "de la", "de l'", "des"],
+          "correctAnswer": 0,
+          "explanation": "« Riz » est un nom masculin singulier qui commence par une consonne : on emploie donc l'article partitif « du » (je mange du riz)."
+        }
+      },
+      {
+        "title": "Aimer ou manger : le / la ou du / de la ?",
+        "body": "Avec **aimer**, on parle d'une chose en général : on emploie l'article défini (**le, la, l', les**). Avec **manger** ou **boire**, on parle d'une quantité : on emploie l'article partitif (**du, de la, de l', des**).\n\n| J'aime… | Alors… |\n|---|---|\n| J'aime **le** pain. | Alors, je mange **du** pain. |\n| Tu aimes **le** café. | Alors, tu bois **du** café. |\n| Il aime **la** viande. | Alors, il mange **de la** viande. |\n| Elle aime **le** thé. | Alors, elle boit **du** thé. |\n| Nous aimons **le** poisson. | Alors, nous mangeons **du** poisson. |\n| Vous aimez **le** riz. | Alors, vous mangez **du** riz. |\n| Ils aiment **le** fromage. | Alors, ils mangent **du** fromage. |"
+      },
+      {
+        "title": "La forme négative : ne … pas de",
+        "body": "À la forme négative, on entoure le verbe de **ne … pas** (**n'** devant une voyelle). Après **ne … pas**, les articles **du, de la, de l', des, un, une** deviennent **de** (**d'** devant une voyelle). Les articles définis **le, la, les** ne changent pas.\n\n| Phrase | Forme négative |\n|---|---|\n| Ils mangent des croissants tous les jours. | Ils **ne** mangent **pas de** croissants tous les jours. |\n| Il boit du café le soir. | Il **ne** boit **pas de** café le soir. |\n| Je mets de la confiture sur ma tartine. | Je **ne** mets **pas de** confiture sur ma tartine. |\n| Nous achetons un croissant. | Nous **n'**achetons **pas de** croissant. |\n| Je prends des céréales. | Je **ne** prends **pas de** céréales. |\n| J'aime beaucoup le thé. | Je **n'**aime **pas** beaucoup **le** thé. |\n\nDans la dernière phrase, **le** ne change pas : c'est un article défini, après le verbe **aimer**.",
+        "check": {
+          "type": "mcq",
+          "question": "Quelle est la forme négative de « Je mange du pain. » ?",
+          "options": ["Je ne mange pas de pain.", "Je ne mange pas du pain.", "Je mange ne pas de pain.", "Je ne mange de pas pain."],
+          "correctAnswer": 0,
+          "explanation": "On entoure le verbe de « ne … pas », et l'article partitif « du » devient « de » : je ne mange pas de pain."
+        }
+      },
+      {
+        "title": "Le futur proche : formation",
+        "body": "Le **futur proche** exprime une action qui va **se produire** très **bientôt**, ou une **intention**. Il se forme avec le verbe **aller** au présent, suivi de **l'infinitif** du verbe.\n\n> Sujet + **aller** (présent) + verbe à l'infinitif\n\n| Personne | aller | Exemple |\n|---|---|---|\n| Je | **vais** | Je vais manger. |\n| Tu | **vas** | Tu vas partir. |\n| Il / Elle / On | **va** | Il va étudier. |\n| Nous | **allons** | Nous allons faire du sport. |\n| Vous | **allez** | Vous allez étudier pour l'examen. |\n| Ils / Elles | **vont** | Ils vont manger ensemble ce soir. |",
+        "check": {
+          "type": "mcq",
+          "question": "Quelle forme du verbe « aller » s'emploie avec « tu » ?",
+          "options": ["vas", "va", "vais", "vont"],
+          "correctAnswer": 0,
+          "explanation": "Au présent : je vais, tu vas, il / elle / on va, nous allons, vous allez, ils / elles vont. Avec « tu », c'est « vas » : tu vas partir."
+        }
+      },
+      {
+        "title": "Le futur proche : exercices du cours",
+        "body": "**1. Complète avec le futur proche**\n\n| Phrase | Réponse |\n|---|---|\n| Nous … (aller) au cinéma ce soir. | Nous **allons** au cinéma ce soir. |\n| Elle … (regarder) un film. | Elle **va regarder** un film. |\n| Vous … (partir) en vacances demain ? | Vous **allez partir** en vacances demain ? |\n| Tu … (voir) ce match ? | Tu **vas voir** ce match ? |\n| Ils … (manger) ensemble ce soir. | Ils **vont manger** ensemble ce soir. |\n\nQuand le verbe est **aller** lui-même, on le conjugue simplement au présent : nous allons au cinéma.\n\n**2. Transforme au futur proche**\n\n| Présent | Futur proche |\n|---|---|\n| Je mange une pizza. | Je **vais manger** une pizza. |\n| Il travaille à l'école. | Il **va travailler** à l'école. |\n| Nous faisons du sport. | Nous **allons faire** du sport. |\n| Vous étudiez pour l'examen. | Vous **allez étudier** pour l'examen. |\n| Elles chantent à la fête. | Elles **vont chanter** à la fête. |"
+      }
+    ]
+  },
+  "glossary": [
+    { "term": "article partitif", "forms": ["articles partitifs", "partitif", "partitifs"], "definition": "EN: partitive article (du, de la, de l', des). Article qui indique une quantité non précisée, « un peu de »." },
+    { "term": "article défini", "forms": ["articles définis", "défini", "définis"], "definition": "EN: definite article (le, la, l', les). Article qui parle d'une chose précise ou d'une chose en général." },
+    { "term": "forme négative", "forms": ["négation"], "definition": "EN: negative form. Phrase qui dit que quelque chose n'est pas vrai ou n'a pas lieu, avec ne … pas." },
+    { "term": "infinitif", "definition": "EN: infinitive. Forme de base du verbe, qui ne change pas : manger, partir, étudier." },
+    { "term": "conjugué", "forms": ["conjugue", "conjuguer", "conjuguée"], "definition": "EN: conjugated. Verbe dont la forme change selon la personne et le temps (je vais, nous allons)." },
+    { "term": "voyelle", "forms": ["voyelles"], "definition": "EN: vowel. Les lettres a, e, i, o, u, y (devant elles, de la devient de l')." },
+    { "term": "consonne", "forms": ["consonnes"], "definition": "EN: consonant. Toutes les lettres qui ne sont pas des voyelles (b, c, d, f, g…)." },
+    { "term": "se produire", "forms": ["se produit"], "definition": "EN: to happen, to take place. Avoir lieu, arriver." },
+    { "term": "bientôt", "definition": "EN: soon. Dans très peu de temps." },
+    { "term": "intention", "definition": "EN: intention, plan. Ce qu'on a décidé de faire." },
+    { "term": "quantité", "definition": "EN: quantity, amount. Une certaine part de quelque chose, qu'on ne précise pas." },
+    { "term": "frigo", "definition": "EN: fridge. Appareil de la cuisine où l'on garde les aliments au froid." },
+    { "term": "poisson", "definition": "EN: fish. Animal qui vit dans l'eau, qu'on mange cuit ou cru." },
+    { "term": "beurre", "definition": "EN: butter. Matière grasse faite avec du lait, qu'on étale sur le pain." },
+    { "term": "viande", "definition": "EN: meat. Chair des animaux qu'on mange (bœuf, poulet…)." },
+    { "term": "fromage", "definition": "EN: cheese. Produit fait avec du lait caillé." },
+    { "term": "riz", "definition": "EN: rice. Céréale blanche qu'on mange cuite." },
+    { "term": "vin", "definition": "EN: wine. Boisson alcoolisée faite avec du raisin." },
+    { "term": "confiture", "definition": "EN: jam. Fruits cuits avec du sucre, qu'on étale sur le pain." },
+    { "term": "tartine", "definition": "EN: slice of bread with butter or jam." },
+    { "term": "croissant", "definition": "EN: croissant. Pâtisserie au beurre en forme de croissant de lune." },
+    { "term": "céréales", "definition": "EN: breakfast cereal. Flocons ou grains qu'on mange avec du lait." },
+    { "term": "mettre", "forms": ["mets", "met", "mettent", "mettez"], "definition": "EN: to put. Placer quelque chose quelque part (je mets de la confiture sur ma tartine)." },
+    { "term": "prendre", "forms": ["prends", "prend", "prenons", "prenez", "prennent"], "definition": "EN: to take, to have (food). Je prends des céréales = I have some cereal." },
+    { "term": "acheter", "forms": ["achète", "achètes", "achetons", "achetez", "achètent"], "definition": "EN: to buy. Obtenir quelque chose contre de l'argent." },
+    { "term": "boire", "forms": ["bois", "boit", "buvons", "buvez", "boivent"], "definition": "EN: to drink. Prendre un liquide par la bouche." },
+    { "term": "entourer", "forms": ["entoure"], "definition": "EN: to surround. Mettre autour : à la forme négative, ne … pas entoure le verbe." },
+    { "term": "ne … pas", "forms": ["ne … pas de"], "definition": "EN: not (negation). Les deux mots qui entourent le verbe à la forme négative." },
+    { "term": "tous les jours", "definition": "EN: every day. Chaque jour." },
+    { "term": "le soir", "forms": ["ce soir"], "definition": "EN: in the evening, tonight. À la fin de la journée." },
+    { "term": "demain", "definition": "EN: tomorrow. Le jour après aujourd'hui." },
+    { "term": "vacances", "definition": "EN: holidays, vacation. Période de repos sans travail ni école." },
+    { "term": "fête", "definition": "EN: party, celebration. Moment où l'on se retrouve pour s'amuser." },
+    { "term": "chanter", "forms": ["chante", "chantes", "chantons", "chantez", "chantent"], "definition": "EN: to sing. Faire de la musique avec sa voix." },
+    { "term": "étudier", "forms": ["étudie", "étudies", "étudions", "étudiez", "étudient"], "definition": "EN: to study. Apprendre en lisant et en travaillant." },
+    { "term": "examen", "definition": "EN: exam. Épreuve pour contrôler ce qu'on a appris." },
+    { "term": "regarder", "forms": ["regarde", "regardes", "regardons", "regardez", "regardent"], "definition": "EN: to watch, to look at." },
+    { "term": "partir", "forms": ["pars", "part", "partons", "partez", "partent"], "definition": "EN: to leave, to go away." },
+    { "term": "ensemble", "definition": "EN: together. Avec d'autres personnes, en même temps." },
+    { "term": "faire", "forms": ["fais", "fait", "faisons", "faites", "font"], "definition": "EN: to do, to make. Faire du sport = to play sport, to do sports." }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Quelle est la forme négative de « Il boit du café le soir. » ?",
+      "options": [
+        "Il ne boit pas de café le soir.",
+        "Il ne boit pas du café le soir.",
+        "Il boit pas de café le soir.",
+        "Il ne pas boit de café le soir."
+      ],
+      "correctAnswer": 0,
+      "category": "La forme négative",
+      "topic": "Du devient de après ne … pas",
+      "difficulty": "easy",
+      "explanation": "On entoure le verbe de « ne … pas », et l'article partitif « du » devient « de » après la négation : il ne boit pas de café. Dire « pas du café » est une erreur fréquente, et « boit pas » (sans « ne ») appartient à la langue parlée familière.",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.2, exercice 1"
+    },
+    {
+      "id": "q2",
+      "type": "tf",
+      "question": "La forme négative de « Nous achetons un croissant. » est « Nous n'achetons pas un croissant. »",
+      "answer": false,
+      "category": "La forme négative",
+      "topic": "Un devient de après ne … pas",
+      "difficulty": "medium",
+      "explanation": "À la forme négative, l'article « un » devient « de » : nous n'achetons pas de croissant. On écrit « n' » devant « achetons » parce que le verbe commence par une voyelle.",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.2, exercice 1"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "Quelle est la forme négative de « J'aime beaucoup le thé. » ?",
+      "options": [
+        "Je n'aime pas beaucoup le thé.",
+        "Je n'aime pas beaucoup du thé.",
+        "Je ne aime pas beaucoup le thé.",
+        "Je n'aime beaucoup pas le thé."
+      ],
+      "correctAnswer": 0,
+      "category": "La forme négative",
+      "topic": "L'article défini ne change pas",
+      "difficulty": "hard",
+      "explanation": "Après « aimer », on a un article défini (« le thé »), et les articles définis ne changent pas à la forme négative : je n'aime pas beaucoup le thé. Seuls du, de la, des, un et une deviennent « de ». Par ailleurs, « ne » devient « n' » devant « aime ».",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.2, exercice 1"
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "Dans le frigo, il y a ___ poisson et ___ beurre.",
+      "answers": ["du", "du"],
+      "hints": ["Poisson est un nom masculin", "Beurre est un nom masculin"],
+      "category": "Articles partitifs",
+      "topic": "Du, de la, de l' (le frigo)",
+      "difficulty": "easy",
+      "explanation": "Poisson et beurre sont des noms masculins qui commencent par une consonne, donc on emploie l'article partitif « du » : du poisson, du beurre. On dirait « de la » pour un nom féminin comme « viande ».",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.2, exercice 2"
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "Dans le frigo, il y a ___ eau, ___ viande et ___ fromage.",
+      "answers": [["de l'", "de l’"], "de la", "du"],
+      "hints": ["Eau commence par une voyelle", "Viande est un nom féminin", "Fromage est un nom masculin"],
+      "category": "Articles partitifs",
+      "topic": "Du, de la, de l' (le frigo)",
+      "difficulty": "medium",
+      "explanation": "Devant une voyelle (eau), l'article partitif devient « de l' ». Pour un nom féminin qui commence par une consonne (viande), on emploie « de la », et pour un nom masculin (fromage), « du ».",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.2, exercice 2"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "Quel article complète « Tu aimes le café. Alors, tu bois … café. » ?",
+      "options": ["du", "de la", "de l'", "des"],
+      "correctAnswer": 0,
+      "category": "Articles définis et partitifs",
+      "topic": "Aimer + le, boire + du",
+      "difficulty": "easy",
+      "explanation": "Après « aimer », on parle du café en général : « le café ». Après « boire », on parle d'une quantité de café : on emploie l'article partitif. « Café » est un nom masculin qui commence par une consonne, donc « du ».",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.2, exercice 4"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "Il mange de la viande et boit du thé.",
+        "Il mange du viande et boit de la thé.",
+        "Il mange de la viande et boit de la thé.",
+        "Il mange du viande et boit du thé."
+      ],
+      "correctAnswer": 0,
+      "category": "Articles partitifs",
+      "topic": "Choisir du ou de la selon le genre",
+      "difficulty": "hard",
+      "explanation": "« Viande » est féminin : de la viande. « Thé » est masculin : du thé. Il faut donc faire deux choix différents dans la même phrase, ce qui est la difficulté de cette question.",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.2, exercice 3"
+    },
+    {
+      "id": "q8",
+      "type": "fill",
+      "question": "Elle aime ___ viande. → Alors, elle mange ___ viande.",
+      "answers": ["la", "de la"],
+      "hints": ["Après aimer, on emploie l'article défini féminin", "Avec manger, on emploie l'article partitif féminin"],
+      "category": "Articles définis et partitifs",
+      "topic": "Aimer + la, manger + de la",
+      "difficulty": "hard",
+      "explanation": "Après « aimer », l'article est défini (la viande, en général). Après « manger », on parle d'une quantité, donc l'article est partitif : de la viande. Les deux articles contiennent « la » parce que viande est un nom féminin.",
+      "source": "les-francais-et-le-petit-dejeuner.pdf p.2, exercice 4"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "Comment forme-t-on le futur proche ?",
+      "options": [
+        "Aller au présent + un verbe à l'infinitif",
+        "Être au présent + un verbe à l'infinitif",
+        "Avoir au présent + un participe passé",
+        "Aller à l'infinitif + un verbe au présent"
+      ],
+      "correctAnswer": 0,
+      "category": "Le futur proche",
+      "topic": "La formation du futur proche",
+      "difficulty": "easy",
+      "explanation": "Le futur proche se forme avec le verbe aller conjugué au présent, suivi d'un verbe à l'infinitif : je vais manger, il va partir. Il sert à exprimer une action qui va se produire très bientôt ou une intention. « Avoir + participe passé » forme le passé composé.",
+      "source": "le futur proche.pdf"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Complète avec le futur proche : « Vous ___ en vacances demain ? » (verbe partir)",
+      "options": ["allez partir", "allons partir", "partez aller", "allez partez"],
+      "correctAnswer": 0,
+      "category": "Le futur proche",
+      "topic": "Conjugaison de aller + infinitif",
+      "difficulty": "medium",
+      "explanation": "Avec « vous », le verbe aller est « allez », suivi de l'infinitif « partir » : vous allez partir. « Allons » va avec « nous », et on ne conjugue jamais le deuxième verbe (« partez »).",
+      "source": "le futur proche.pdf, exercice 1"
+    },
+    {
+      "id": "q11",
+      "type": "fill",
+      "question": "Elles chantent à la fête. → Elles ___ ___ à la fête.",
+      "answers": ["vont", "chanter"],
+      "hints": ["Le verbe aller, avec « elles »", "Le verbe de la première phrase, à l'infinitif"],
+      "category": "Le futur proche",
+      "topic": "Transformer une phrase au futur proche",
+      "difficulty": "medium",
+      "explanation": "Pour passer au futur proche, on conjugue aller avec le sujet (elles vont) et on met le verbe de la phrase à l'infinitif (chanter) : elles vont chanter à la fête.",
+      "source": "le futur proche.pdf, exercice 2"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "Quelle phrase est le futur proche de « Nous faisons du sport. » ?",
+      "options": [
+        "Nous allons faire du sport.",
+        "Nous allons faisons du sport.",
+        "Nous vont faire du sport.",
+        "Nous allons fait du sport."
+      ],
+      "correctAnswer": 0,
+      "category": "Le futur proche",
+      "topic": "Transformer une phrase au futur proche",
+      "difficulty": "hard",
+      "explanation": "On conjugue aller avec « nous » (allons) et on met le verbe « faire » à l'infinitif : nous allons faire du sport. Il faut penser à la forme de l'infinitif de « faisons » : c'est « faire ». « Vont » va avec « ils » ou « elles », pas avec « nous ».",
+      "source": "le futur proche.pdf, exercice 2"
+    }
+  ]
+}

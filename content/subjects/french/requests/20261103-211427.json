@@ -1,0 +1,43 @@
+{
+  "status": "done",
+  "completedAt": "2026-11-03T23:26:14+02:00",
+  "result": {
+    "exams": [
+      "2026-11-03-petit-dejeuner-vocabulaire",
+      "2026-11-03-partitifs-negation-futur-proche",
+      "2026-11-03-sport-culture-demonstratifs"
+    ],
+    "notes": "The three exams are a series (parts 1 to 3). Every glossary entry starts with the English meaning (EN: ...): tap an underlined word to see it, and the lesson tables have an English column too. The professor's exercise sentences (negation, partitive articles, aimer/manger articles, futur proche, demonstrative pronouns) are used in the questions and lessons; not every sentence could get its own question in 12, so the lessons list them all with answers. No question is about what happens in the texts. The 'le/la/les + du/de la' answers for items b-g of the breakfast sheet are not in the sheet (only item a is solved), so they follow the same pattern as item a."
+  },
+  "notes": "listen, the exam language is in french, I want you to focus on vocabulary/words/verbs used that is a bit difficult, like to be exaplined or when i hover over it it shows the meaning in english you get me? use that a lot because my french is b2,  also the examples of the grammar questions she gave pls use them as well because they are most definetly gonna come in the exam,   I am only explainign to you in english but exam is in french.             like the story does not matter as long as i am able to understand it and explain the vocab because that is what matters yk, like do not put questions on qhat happened in story bla bla, rather the words/vocabs and idioms or like compact words these what matter most",
+  "createdAt": "2026-11-03T21:14:27.417Z",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "fr_FR-siwis-medium",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "xhigh",
+  "mode": "generate",
+  "material": [
+    "2026-11-03"
+  ],
+  "section": "Regular",
+  "exams": 3,
+  "questionsPerExam": 12,
+  "difficulty": "mixed",
+  "language": "fr",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "tf",
+    "fill"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "medium",
+  "answerLength": "medium",
+  "avoidExams": [],
+  "audioDone": true
+}
