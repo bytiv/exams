@@ -1,0 +1,257 @@
+{
+  "title": "Greek Kings and Philosophy: Socrates, Plato and Aristotle",
+  "icon": "🦉",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-11-04T16:22:00+02:00",
+  "kind": "generated",
+  "request": "20261104-140036",
+  "lesson": {
+    "part": 2,
+    "parts": 4,
+    "pages": [
+      {
+        "title": "Major Greek kings",
+        "body": "The lecture names three **major Greek kings**: **Alexander the Great**, **Draco** and **Leonidas**.\n\n**Draco** is described as a **cruel and tyrannical** king. The lecture adds that the story of **Dracula** was derived from him."
+      },
+      {
+        "title": "Reason, not emotions",
+        "body": "Recall from Part 1: **reason** was the Greek point of reference.\n\nThe lecture names three Greek philosophers: **Socrates**, **Plato** and **Aristotle**. They stand for one idea: the Greeks respected **reason**, **not emotions**. They did not respect love and the other emotions.\n\n### The Socratic dialogue\n\nThe method of Socrates is the **Socratic dialogue**: a form of **argumentative dialogue** based on **posing questions about a specific thesis**, one question after another. It was a common method among the Greeks, and it is still used today.",
+        "check": {
+          "type": "mcq",
+          "question": "Which three philosophers does the lecture name?",
+          "options": ["Socrates, Plato and Aristotle", "Socrates, Plato and Homer", "Plato, Aristotle and Sophocles", "Socrates, Aristotle and Euripides"],
+          "correctAnswer": 0,
+          "explanation": "The lecture names Socrates, Plato and Aristotle as the Greek philosophers. Homer was a poet, and Sophocles and Euripides were playwrights."
+        }
+      },
+      {
+        "title": "Plato and The Republic",
+        "body": "**Plato** was influenced by **Socrates**, and he used the Socratic dialogue in his book **The Republic**.\n\nHe was **against any type of art**: he **forbade poetry and literature**.\n\nIn the same book he proposed how society should be organized, as the next page shows."
+      },
+      {
+        "title": "Plato's three classes",
+        "body": "In **The Republic**, Plato proposed that society should have **three classes**:\n\n1. **The Guardians** (the philosophers): the most highly respected class, and the **leaders**.\n2. **The Auxiliaries** (the soldiers): they are there to **protect the philosophers** and to make sure the philosophers' ideas are **implemented** among the people.\n3. **The Producers**: **craftsmen**, **traders** and **common people**.",
+        "check": {
+          "type": "mcq",
+          "question": "Which class of Plato's society was the most highly respected?",
+          "options": ["The Guardians", "The Auxiliaries", "The Producers", "The Craftsmen"],
+          "correctAnswer": 0,
+          "explanation": "The Guardians, who are the philosophers, are the most highly respected class and the leaders. The Auxiliaries are soldiers, and the Producers are craftsmen, traders and common people."
+        }
+      },
+      {
+        "title": "Aristotle and the Poetics",
+        "body": "**Aristotle** was a **student of Plato**. He is well known for the **Poetics**, **the first book about literary criticism**.\n\nIn it he **divided drama into tragedy and comedy**. He also said that every drama has **three unities**:\n\n1. **Time**\n2. **Place**\n3. **Action**",
+        "check": {
+          "type": "tf",
+          "question": "Aristotle divided drama into tragedy and comedy.",
+          "answer": true,
+          "explanation": "The Poetics divides drama into tragedy and comedy. It is well known as the first book about literary criticism."
+        }
+      },
+      {
+        "title": "The geocentric model",
+        "body": "The **geocentric model** is the belief that the **Earth is at the centre of the universe**. It was an important belief, and it was **common among the Greeks**."
+      }
+    ]
+  },
+  "glossary": [
+    { "term": "tyrannical", "forms": ["tyrant"], "definition": "Ruling people with cruel and unfair power." },
+    { "term": "philosopher", "definition": "A thinker who studies life, knowledge and how people should live." },
+    { "term": "emotions", "forms": ["emotion"], "definition": "Strong feelings, such as love or fear." },
+    { "term": "Socratic dialogue", "definition": "The question-and-answer method of reasoning used by Socrates and later Greeks." },
+    { "term": "argumentative", "definition": "Based on giving reasons for and against a claim." },
+    { "term": "thesis", "definition": "A claim that is put forward to be tested by argument." },
+    { "term": "The Republic", "definition": "Plato's book about how society should be organized." },
+    { "term": "Guardians", "forms": ["Guardian"], "definition": "In The Republic, the ruling class of philosophers." },
+    { "term": "Auxiliaries", "forms": ["Auxiliary"], "definition": "In The Republic, the class of soldiers." },
+    { "term": "Producers", "forms": ["Producer"], "definition": "In The Republic, the class of craftsmen, traders and common people." },
+    { "term": "implemented", "forms": ["implement"], "definition": "Carried out in practice." },
+    { "term": "craftsmen", "forms": ["craftsman"], "definition": "People who make things by hand with skill, such as potters or carpenters." },
+    { "term": "forbade", "forms": ["forbid"], "definition": "Did not allow something; banned it." },
+    { "term": "Poetics", "definition": "Aristotle's book about drama and literature." },
+    { "term": "literary criticism", "definition": "The study and judging of works of literature." },
+    { "term": "tragedy", "definition": "A serious play that usually ends in sorrow." },
+    { "term": "comedy", "definition": "A light play meant to amuse, usually with a happy ending." },
+    { "term": "drama", "definition": "Plays written to be acted on a stage." },
+    { "term": "unities", "forms": ["unity"], "definition": "In drama, the principles that, according to the lecture, every play has. Aristotle's list has three." },
+    { "term": "geocentric", "definition": "Earth-centred: 'geo' means Earth, and 'centric' means having a centre." }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Which Greek king does the lecture describe as cruel and tyrannical?",
+      "options": ["Draco", "Alexander the Great", "Leonidas", "Tarquin the Proud"],
+      "correctAnswer": 0,
+      "category": "Greek kings",
+      "topic": "Major Greek kings",
+      "difficulty": "easy",
+      "explanation": "The lecture describes Draco as a cruel and tyrannical king and adds that the story of Dracula was derived from him. Alexander the Great and Leonidas are the other major Greek kings it names, and Tarquin the Proud was a Roman king.",
+      "source": "board 2; material.txt (Major Greek kings)"
+    },
+    {
+      "id": "q2",
+      "type": "tf",
+      "question": "The Greeks respected emotions, such as love, more than reason.",
+      "answer": false,
+      "category": "Reason and the Socratic dialogue",
+      "topic": "Reason, not emotions",
+      "difficulty": "easy",
+      "explanation": "The Greeks respected reason, not emotions. They did not respect love and the other emotions.",
+      "source": "board 2; material.txt (Greek civilization)"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "What is the main technique of the Socratic dialogue?",
+      "options": [
+        "Asking one question after another about a specific thesis",
+        "Giving a long public speech in praise of a specific thesis",
+        "Writing a poem that tells the story of a specific thesis",
+        "Acting out the argument about a specific thesis on stage"
+      ],
+      "correctAnswer": 0,
+      "category": "Reason and the Socratic dialogue",
+      "topic": "Socratic dialogue",
+      "difficulty": "medium",
+      "explanation": "The Socratic dialogue is an argumentative dialogue that poses question after question about a specific thesis. It does not rely on speeches, poems or stage plays.",
+      "source": "board 2; material.txt (Socrates)"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "A teacher wants her class to examine a thesis. Which classroom method is an example of the Socratic dialogue?",
+      "options": [
+        "The teacher states a thesis and asks question after question to test it",
+        "The teacher states a thesis and reads a long poem aloud to prove it",
+        "The teacher states a thesis and has the students copy it in their notebooks",
+        "The teacher states a thesis and acts out a play to illustrate it"
+      ],
+      "correctAnswer": 0,
+      "category": "Reason and the Socratic dialogue",
+      "topic": "Applying the Socratic dialogue",
+      "difficulty": "hard",
+      "explanation": "The Socratic dialogue tests a specific thesis by posing question after question, which is what the first teacher does. Reading a poem, copying notes or acting out a play are not a dialogue of questions.",
+      "source": "board 2; material.txt (Socrates)"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "How did Plato treat poetry and literature?",
+      "options": [
+        "He forbade them, being against any type of art",
+        "He praised them as the highest form of reason",
+        "He kept them for the Guardians to write",
+        "He allowed them under the control of the soldiers"
+      ],
+      "correctAnswer": 0,
+      "category": "Plato",
+      "topic": "Plato and art",
+      "difficulty": "medium",
+      "explanation": "Plato was against any type of art, and he forbade poetry and literature. The Guardians are the philosophers who lead his society, and the soldiers are the Auxiliaries who protect them; neither group was given poetry to write or control.",
+      "source": "material.txt (Plato)"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "Which statement about Plato's three classes is correct?",
+      "options": [
+        "The Auxiliaries are the soldiers who protect the philosophers",
+        "The Guardians are the soldiers who protect the philosophers",
+        "The Producers are the philosophers who lead the other classes",
+        "The Auxiliaries are the craftsmen who supply the philosophers"
+      ],
+      "correctAnswer": 0,
+      "category": "Plato",
+      "topic": "Plato's social classes",
+      "difficulty": "hard",
+      "explanation": "The Auxiliaries are the soldiers: they are there to protect the philosophers and make sure their ideas are implemented. The Guardians are the philosophers themselves, and the Producers are the craftsmen, traders and common people.",
+      "source": "board 2; material.txt (Plato)"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Which of these is one of the three unities that the lecture links with Aristotle?",
+      "options": ["Action", "Character", "Theme", "Rhythm"],
+      "correctAnswer": 0,
+      "category": "Aristotle and Greek science",
+      "topic": "The three unities",
+      "difficulty": "medium",
+      "explanation": "Time, place and action are the three unities. Character, theme and rhythm are parts of a play or poem, but they are not among the three unities.",
+      "source": "board 3; material.txt (Aristotle)"
+    },
+    {
+      "id": "q8",
+      "type": "fill",
+      "question": "Plato, who was influenced by ___, wrote the book ___.",
+      "answers": ["Socrates", ["The Republic", "Republic"]],
+      "hints": ["The philosopher whose method of asking questions Plato used", "The book where he proposed three social classes"],
+      "category": "Plato",
+      "topic": "Plato and his book",
+      "difficulty": "medium",
+      "explanation": "Plato was influenced by Socrates and used the Socratic dialogue in his book The Republic. In that book he proposed a society of three classes and forbade poetry and literature.",
+      "source": "material.txt (Plato)"
+    },
+    {
+      "id": "q9",
+      "type": "fill",
+      "question": "Aristotle is well known for the ___, the first book about literary criticism.",
+      "answers": [["Poetics", "The Poetics"]],
+      "hints": ["The title of his book on drama sounds like the word for poems"],
+      "category": "Aristotle and Greek science",
+      "topic": "Aristotle's Poetics",
+      "difficulty": "easy",
+      "explanation": "Aristotle is well known for the Poetics, the first book about literary criticism. In it he divided drama into tragedy and comedy and said every drama has three unities.",
+      "source": "board 3; material.txt (Aristotle)"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Which statement correctly separates Plato from Aristotle?",
+      "options": [
+        "Plato forbade poetry, while Aristotle wrote the first book about literary criticism",
+        "Plato wrote the first book about literary criticism, while Aristotle forbade poetry",
+        "Plato divided drama into tragedy and comedy, while Aristotle forbade poetry",
+        "Plato was a student of Aristotle, who first used the Socratic dialogue"
+      ],
+      "correctAnswer": 0,
+      "category": "Aristotle and Greek science",
+      "topic": "Plato and Aristotle compared",
+      "difficulty": "hard",
+      "explanation": "Plato forbade poetry and literature, while Aristotle is well known for the first book about literary criticism and for dividing drama into tragedy and comedy. The other options swap their work, or reverse the teacher and the student: Aristotle was the student of Plato.",
+      "source": "board 3; material.txt (Plato, Aristotle)"
+    },
+    {
+      "id": "q11",
+      "type": "tf",
+      "question": "The geocentric model is the belief that the Earth is at the centre of the universe.",
+      "answer": true,
+      "category": "Aristotle and Greek science",
+      "topic": "The geocentric model",
+      "difficulty": "easy",
+      "explanation": "The geocentric model places the Earth at the centre of the universe. The lecture calls it an important belief that was common among the Greeks.",
+      "source": "board 3; material.txt (Geo-centric model)"
+    },
+    {
+      "id": "q12",
+      "type": "written",
+      "question": "Write a short note on Plato's The Republic: what Plato thought of art, and how he proposed to organize society (5–6 sentences).",
+      "modelAnswer": "In The Republic, Plato was influenced by Socrates and used the Socratic dialogue. He was against any type of art, and he forbade poetry and literature. He proposed a society of three classes. The Guardians, the philosophers, are the most respected class and the leaders. The Auxiliaries, the soldiers, protect the philosophers and make sure their ideas are implemented. The Producers are the craftsmen, traders and common people.",
+      "keyPoints": [
+        "Plato was influenced by Socrates and used the Socratic dialogue in The Republic.",
+        "He was against any type of art and forbade poetry and literature.",
+        "He proposed a society of three classes.",
+        "The Guardians, the philosophers, are the leaders and the most respected class.",
+        "The Auxiliaries, the soldiers, protect the philosophers and make sure their ideas are implemented.",
+        "The Producers are the craftsmen, traders and common people."
+      ],
+      "category": "Plato",
+      "topic": "Plato's The Republic",
+      "difficulty": "hard",
+      "explanation": "A full answer covers both parts of the question: Plato's rejection of art and his three classes, with the role of each class.",
+      "source": "board 2; material.txt (Plato)"
+    }
+  ]
+}

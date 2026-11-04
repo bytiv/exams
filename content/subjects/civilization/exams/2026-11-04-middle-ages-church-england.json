@@ -1,0 +1,245 @@
+{
+  "title": "The Middle Ages and England in the 15th and 16th Centuries",
+  "icon": "⛪",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-11-04T16:24:00+02:00",
+  "kind": "generated",
+  "request": "20261104-140036",
+  "lesson": {
+    "part": 4,
+    "parts": 4,
+    "pages": [
+      {
+        "title": "The Church in charge of Europe",
+        "body": "Recall from Part 1: in the **Middle Ages**, the 11th to 15th centuries, the point of reference was **religion**. Recall from Part 3: Constantine established the **Roman Catholic Church**.\n\nThe Middle Ages are also called **the Medieval** period. Following the appearance of Christianity, the whole **European continent** came under the **authority of the Roman Catholic Church**. It was seen as the **voice of God on Earth**.\n\nThis **shift in the point of reference**, from reason to religion, led to a change in people's **lifestyle and perception**.",
+        "check": {
+          "type": "tf",
+          "question": "The shift of the point of reference from reason to religion changed people's lifestyle and perception.",
+          "answer": true,
+          "explanation": "The lecture says this shift in the point of reference led to a change in people's lifestyle and perception."
+        }
+      },
+      {
+        "title": "The Pope, wealth and power",
+        "body": "The **Pope** was the **most influential figure in Europe**, with **extreme credentials**.\n\nThe Church was **very rich**: it **collected 10% of the income of each country**, and it had an **independent army**.\n\nIt was the **duty of every king and queen to support the Church**. **Whoever opposed the Church was excommunicated**: cast out of the Church."
+      },
+      {
+        "title": "The roles of the Church",
+        "body": "The Church played **four roles**:\n\n1. **Organizing liturgy**: the religious rites.\n2. **Education**: **teaching people the principles of Christianity**, for example through **theatre** such as **miracle plays**. In **science**, it adopted the **geocentric model** (Part 2), and the board says the Earth's surface is **circular** (the typed notes say *flat*).\n3. **Healthcare**.\n4. **Uniting all European countries** under the authority of the **Pope**."
+      },
+      {
+        "title": "The Crusades",
+        "body": "The **Crusades** were **campaigns organized by the Roman Catholic Church to defend Christians in Jerusalem**. The Church's **powerful influence** appeared in them, and the **Pope encouraged** them to defend **Christendom**.\n\nThe **main reason** given was to **protect Christians from the Muslim Seljuks**.\n\nThe **real reasons** were:\n\n1. **Prevent Islamic expansion**.\n2. **Help to unite Christians**.",
+        "check": {
+          "type": "mcq",
+          "question": "Who encouraged the Crusades, according to the lecture?",
+          "options": ["The Pope", "The Senate", "The Seljuks", "Plato"],
+          "correctAnswer": 0,
+          "explanation": "The Pope encouraged the Crusades to defend Christendom. The Senate was Roman, and the Seljuks were the Muslims the Christians were to be protected from."
+        }
+      },
+      {
+        "title": "The Inquisitions and Joan of Arc",
+        "body": "The **Inquisitions** were **established by the Roman Catholic Church across Europe**. **Whoever opposed the Church was doomed a heretic**.\n\n### The case of Joan of Arc\n\n**Joan of Arc** was **arrested by the Roman Catholic Church**. She claimed to have had **visions**, and that **God had given her the aid of the French army** in a war against the English.\n\nA **conspiracy** was then hatched against her, and she was **tried for disobeying the Church and acting in an unwomanly manner**."
+      },
+      {
+        "title": "England in the 15th and 16th centuries",
+        "body": "**The 15th century (1399 to 1500)**: the point of reference was **religion**, and England went through the **Wars of the Roses**, a period of **instability**. It was a **power struggle between two royal families**. The monarchs on the lecture's list are **Henry IV, Henry V, Henry VI, Edward IV, Richard III** and **Henry VII**.\n\n**The 16th century (1500 to 1600)**: the point of reference was **science**. The monarchs are **Henry VIII, Mary I** and **Elizabeth I**.\n\nThe lecture also notes **the Age of Reason**, which leads to **the Scientific Revolution** and **Francis Bacon**.",
+        "check": {
+          "type": "mcq",
+          "question": "Which name does the lecture link with the Scientific Revolution?",
+          "options": ["Francis Bacon", "Elizabeth I", "Henry VIII", "Joan of Arc"],
+          "correctAnswer": 0,
+          "explanation": "The lecture's line runs from the Age of Reason to the Scientific Revolution and then to Francis Bacon. Elizabeth I and Henry VIII are monarchs, and Joan of Arc belongs to the Middle Ages."
+        }
+      }
+    ]
+  },
+  "glossary": [
+    { "term": "Middle Ages", "forms": ["Medieval"], "definition": "The period of European history from the 11th to the 15th century, when the Church held great authority." },
+    { "term": "point of reference", "definition": "The main source of guidance in a civilization. It organizes how the people of that civilization live and think." },
+    { "term": "authority", "definition": "The power to give orders and to be obeyed." },
+    { "term": "Roman Catholic Church", "definition": "The Christian church whose head is the Pope." },
+    { "term": "perception", "definition": "The way people see and understand something." },
+    { "term": "Pope", "definition": "The head of the Roman Catholic Church." },
+    { "term": "credentials", "definition": "The qualities and powers that give a person the right to be obeyed." },
+    { "term": "excommunicated", "forms": ["excommunicate"], "definition": "Officially cast out of the Church as a punishment." },
+    { "term": "liturgy", "definition": "The set of religious rites and prayers used in church services." },
+    { "term": "miracle plays", "definition": "Medieval plays that told religious stories to teach people the Christian faith." },
+    { "term": "geocentric model", "definition": "An Earth-centred model of the universe." },
+    { "term": "Crusades", "definition": "Religious campaigns that the Church organized in the Middle Ages." },
+    { "term": "Christendom", "definition": "The Christian world: all the lands and people that follow Christianity." },
+    { "term": "Seljuks", "forms": ["Seljuk"], "definition": "A Muslim people whom the lecture names as the threat to Christians in Jerusalem." },
+    { "term": "Inquisitions", "forms": ["Inquisition"], "definition": "Church courts set up to find and punish people who opposed the Church." },
+    { "term": "heretic", "definition": "A person whose beliefs go against the teaching of the Church." },
+    { "term": "conspiracy", "definition": "A secret plan by a group of people to harm someone." },
+    { "term": "unwomanly", "definition": "Not behaving as people of that time expected a woman to behave." },
+    { "term": "monarch", "definition": "A king or queen." },
+    { "term": "Wars of the Roses", "definition": "A 15th-century struggle for power in England." },
+    { "term": "instability", "definition": "A state of unrest in which things are not steady." },
+    { "term": "Age of Reason", "definition": "The period when reason became the guide for understanding the world." },
+    { "term": "Scientific Revolution", "definition": "The period of great change in how people studied the natural world." },
+    { "term": "Francis Bacon", "definition": "An English thinker whom the lecture links with the Scientific Revolution." }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "In the Middle Ages, which institution held authority over the whole European continent and was seen as the voice of God on Earth?",
+      "options": ["The Roman Catholic Church", "The Senate of ancient Rome", "The kings of England", "The Muslim Seljuks"],
+      "correctAnswer": 0,
+      "category": "The Church in power",
+      "topic": "Authority of the Roman Catholic Church",
+      "difficulty": "easy",
+      "explanation": "After Christianity appeared, the whole European continent came under the authority of the Roman Catholic Church, which was seen as the voice of God on Earth. The Senate belonged to ancient Rome.",
+      "source": "board 4; material.txt (The Middle Ages)"
+    },
+    {
+      "id": "q2",
+      "type": "tf",
+      "question": "In the Middle Ages, kings and queens had no duty to support the Church.",
+      "answer": false,
+      "category": "The Church in power",
+      "topic": "The Church and the kings",
+      "difficulty": "medium",
+      "explanation": "It was the duty of every king and queen to support the Church, which was very rich and had great power over Europe.",
+      "source": "board 4; material.txt (The Middle Ages)"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "What share of each country's income did the Church collect?",
+      "options": ["10 percent", "5 percent", "20 percent", "25 percent"],
+      "correctAnswer": 0,
+      "category": "The Church in power",
+      "topic": "Wealth of the Church",
+      "difficulty": "easy",
+      "explanation": "The Church was very rich because it collected 10% of the income of each country. This wealth, together with its independent army, added to the power of the Pope.",
+      "source": "board 4; material.txt (The Middle Ages)"
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "question": "Whoever opposed the Church was ___.",
+      "answers": [["excommunicated", "excommunicate"]],
+      "hints": ["Cast out from the Church community"],
+      "category": "The Church in power",
+      "topic": "Excommunication",
+      "difficulty": "easy",
+      "explanation": "The lecture says whoever opposes the Church will be excommunicated, which shows how much authority the Church had.",
+      "source": "board 4; material.txt (The Middle Ages)"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "In the Middle Ages, the Church teaches ordinary people the principles of Christianity through miracle plays. Which of its roles is this?",
+      "options": ["Education", "Organizing liturgy", "Healthcare", "Uniting the countries"],
+      "correctAnswer": 0,
+      "category": "Roles of the Church",
+      "topic": "Roles of the Church",
+      "difficulty": "hard",
+      "explanation": "Teaching people the principles of Christianity, for example through theatre such as miracle plays, is the Church's role of education. Liturgy is the organizing of religious rites, and healthcare and uniting Europe are separate roles.",
+      "source": "board 4; material.txt (The Middle Ages)"
+    },
+    {
+      "id": "q6",
+      "type": "tf",
+      "question": "In its teaching of science, the Church adopted the geocentric model.",
+      "answer": true,
+      "category": "Roles of the Church",
+      "topic": "The Church and science",
+      "difficulty": "easy",
+      "explanation": "The Church adopted the geocentric model, the belief that the Earth is at the centre of the universe, which was already common among the Greeks.",
+      "source": "board 4; material.txt (The Middle Ages)"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "The lecture separates the main reason given for the Crusades from their real reasons. Which one is a real reason?",
+      "options": ["To help to unite Christians", "To protect Christians from the Seljuks", "To punish heretics across Europe", "To collect 10% from Jerusalem"],
+      "correctAnswer": 0,
+      "category": "Crusades and Inquisitions",
+      "topic": "Reasons for the Crusades",
+      "difficulty": "hard",
+      "explanation": "The lecture gives the main reason as protecting Christians from the Muslim Seljuks, but says the real reasons were to prevent Islamic expansion and to help unite Christians. Punishing heretics belongs to the Inquisitions, not to the Crusades.",
+      "source": "board 4; material.txt (The Crusades)"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "What were the Wars of the Roses, according to the lecture?",
+      "options": [
+        "A power struggle between two royal families",
+        "A long war between England and France over land",
+        "A revolt of the clergy against the English king",
+        "A rebellion of the poor against the rich nobles"
+      ],
+      "correctAnswer": 0,
+      "category": "England in the 15th and 16th centuries",
+      "topic": "The Wars of the Roses",
+      "difficulty": "easy",
+      "explanation": "The lecture describes the Wars of the Roses as a period of instability in 15th-century England, a power struggle between two royal families. They were not a war with France, a revolt of the clergy or a rebellion of the poor.",
+      "source": "material.txt (opening notes); board 1"
+    },
+    {
+      "id": "q9",
+      "type": "fill",
+      "question": "The Inquisitions were established by the ___ Church across Europe, and whoever opposed the Church was doomed a ___.",
+      "answers": [["Roman Catholic", "Roman Catholic Church"], ["heretic", "a heretic"]],
+      "hints": ["The Church that held authority over all Europe in the Middle Ages", "Someone whose beliefs go against the Church's teaching"],
+      "category": "Crusades and Inquisitions",
+      "topic": "The Inquisitions",
+      "difficulty": "medium",
+      "explanation": "The Inquisitions were established by the Roman Catholic Church across Europe, and whoever opposed the Church was doomed a heretic. The case of Joan of Arc is the lecture's example.",
+      "source": "board 4; material.txt (The Inquisitions)"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Why was Joan of Arc tried by the Roman Catholic Church?",
+      "options": [
+        "For disobeying the Church and acting in an unwomanly manner",
+        "For refusing to join the Crusades that defended Jerusalem",
+        "For fighting on the side of the English army against France",
+        "For teaching people the geocentric model of the universe"
+      ],
+      "correctAnswer": 0,
+      "category": "Crusades and Inquisitions",
+      "topic": "The case of Joan of Arc",
+      "difficulty": "hard",
+      "explanation": "The lecture says Joan of Arc was tried for disobeying the Roman Catholic Church and acting in an unwomanly manner, after a conspiracy was hatched against her. She claimed God had given her the aid of the French army against the English, so she did not fight for the English.",
+      "source": "board 4; material.txt (Joan of Arc)"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "Which monarch belongs to the 16th century in the lecture's list?",
+      "options": ["Elizabeth I", "Richard III", "Henry V", "Edward IV"],
+      "correctAnswer": 0,
+      "category": "England in the 15th and 16th centuries",
+      "topic": "Monarchs of the 15th and 16th centuries",
+      "difficulty": "medium",
+      "explanation": "The lecture lists Henry VIII, Mary I and Elizabeth I for the 16th century (1500 to 1600). Richard III, Henry V and Edward IV are on its list for the 15th century (1399 to 1500).",
+      "source": "board 1"
+    },
+    {
+      "id": "q12",
+      "type": "written",
+      "question": "Describe the four roles that the Roman Catholic Church played in the Middle Ages (4–5 sentences).",
+      "modelAnswer": "The Church played four roles. First, it organized the liturgy, the religious rites. Second, it provided education: it taught people the principles of Christianity, for example through theatre such as miracle plays, and it taught science, such as the geocentric model. Third, it provided healthcare. Fourth, it united all European countries under the authority of the Pope.",
+      "keyPoints": [
+        "Organizing liturgy (the religious rites).",
+        "Education: teaching the principles of Christianity, including through theatre such as miracle plays.",
+        "Education also covered science, such as the geocentric model.",
+        "Healthcare.",
+        "Uniting all European countries under the authority of the Pope."
+      ],
+      "category": "Roles of the Church",
+      "topic": "Roles of the Church",
+      "difficulty": "medium",
+      "explanation": "A full answer names all four roles: liturgy, education, healthcare and uniting Europe under the Pope. Education includes both teaching Christianity, for example through theatre, and the Church's science.",
+      "source": "board 4; material.txt (The Middle Ages)"
+    }
+  ]
+}

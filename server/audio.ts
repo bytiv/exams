@@ -13,6 +13,9 @@ import { questionSpeech } from '../src/lib/speech.ts'
 import { HttpError, P, writeJson } from './paths.ts'
 
 const TTS = process.env.TTS_URL ?? 'http://127.0.0.1:8765'
+// One segment is a sentence or a table row; a voice server that takes longer than this has hung. Without a limit, a
+// hung one would hold up the audio line, and the publish after it, for good.
+const VOICE_TIMEOUT = 5 * 60_000
 
 export const audioDir = (subject: string, exam: string) => path.join(P.subjects, subject, 'audio', exam)
 
@@ -96,7 +99,8 @@ async function tts(pathname: string, init?: RequestInit) {
   let res: Response
   try {
     res = await fetch(TTS + pathname, init)
-  } catch {
+  } catch (e) {
+    if ((e as Error).name === 'TimeoutError') throw new HttpError(504, `The voice server didn't answer in ${VOICE_TIMEOUT / 60_000} minutes`)
     throw new HttpError(502, `Can't reach the voice server at ${TTS}. Is it running?`)
   }
   if (!res.ok) {
@@ -263,6 +267,7 @@ async function synth(raw: string, voice: string, speaker: string | null) {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ text, voice, speaker, format: 'wav', ...(asWritten && { tashkeel: false }) }),
+    signal: AbortSignal.timeout(VOICE_TIMEOUT),
   })
   const wav = readWav(Buffer.from(await res.arrayBuffer()))
   if (short) repeated.set(key, wav)

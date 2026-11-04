@@ -1,0 +1,45 @@
+{
+  "status": "done",
+  "notes": "",
+  "createdAt": "2026-11-04T14:00:36.998Z",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "kokoro:af_heart",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "max",
+  "mode": "generate",
+  "material": [
+    "2026-11-04"
+  ],
+  "section": "Midterm",
+  "exams": 4,
+  "questionsPerExam": 12,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "tf",
+    "fill",
+    "written"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "medium",
+  "answerLength": "medium",
+  "avoidExams": [],
+  "completedAt": "2026-11-04T16:28:17+02:00",
+  "result": {
+    "exams": [
+      "2026-11-04-points-of-reference-greek-myth",
+      "2026-11-04-greek-kings-philosophy",
+      "2026-11-04-rome-rulers-stoicism",
+      "2026-11-04-middle-ages-church-england"
+    ],
+    "notes": "Four lessons in one series: 1 points of reference and Greek myth and literature, 2 Greek kings and philosophy, 3 Rome, 4 the Middle Ages and England in the 15th and 16th centuries. Where the typed notes and the boards disagree, I followed the boards: the board has love for Aphrodite and fear for Apollo (the typed notes swap them), and says the Earth's surface is circular (the typed notes say flat). The lessons show both versions and no question tests either point. Draco is linked to the Dracula story because the lecture says so; this is not standard history (Dracula is usually linked to Vlad the Impaler), so it is taught as the lecture's claim and not tested. Skipped because they were unreadable or not examinable: the faint erased writing about ideal and copies, the circled numbers on board 4, the Menelaus and Helen details of the Trojan War diagram, and unrelated words on the boards."
+  },
+  "audioDone": true
+}

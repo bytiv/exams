@@ -14,6 +14,11 @@ import { isPublishing, publish, publishStatus } from './publish.ts'
 export const MODELS = ['opus', 'sonnet']
 export const EFFORTS = ['low', 'medium', 'high', 'xhigh', 'max']
 export const MAX_RUNS = 3
+// The stuck check. Claude Code prints as it thinks and as its background agents work, and no command it runs lasts
+// over 10 minutes, so a run it has printed nothing for in QUIET_WARN is said to be quiet, and one silent for QUIET_STOP
+// is stopped, so its slot frees up and its request waits for Retry.
+const QUIET_WARN = 10 * 60_000
+const QUIET_STOP = 30 * 60_000
 
 /** Work for one run: a request (key `<subject>/<requestId>`) or a subject's flagged questions (`<subject>/flags`). */
 type Work = {
@@ -36,6 +41,12 @@ type Run = Omit<Work, 'model' | 'effort'> & {
   proc: ChildProcess | null
   log: string[]
   startedAt: string
+  /** When Claude Code last printed anything (its background agents included): the stuck check's clock. */
+  lastOutput: number
+  /** Set while the stuck check has said the run went quiet. */
+  quiet?: boolean
+  /** The background agents Claude Code has going, by task id: what each is doing. */
+  agents: Map<string, string>
   stopping?: boolean
   /** Set when Claude Code exits: done, failed (Claude couldn't do the request), or stopped before finishing. */
   outcome?: 'done' | 'failed' | 'stopped'
@@ -55,6 +66,7 @@ type State = {
   audioKeys: Set<string>
   /** A run finished with something new since the last publish: publish once everything is done. */
   publishPending?: boolean
+  stuckCheck?: ReturnType<typeof setInterval>
 }
 // Kept on globalThis so a dev-server reload (which re-imports this file) still knows the runs in progress.
 const state: State = ((globalThis as { __examsRuns?: State }).__examsRuns ??= {
@@ -63,6 +75,10 @@ const state: State = ((globalThis as { __examsRuns?: State }).__examsRuns ??= {
   audio: Promise.resolve(),
   audioKeys: new Set(),
 })
+// Replaced on a dev-server reload, so the check runs this file's code.
+clearInterval(state.stuckCheck)
+state.stuckCheck = setInterval(checkStuck, 60_000)
+state.stuckCheck.unref()
 
 const requestFile = (subject: string, id: string) => path.join(P.subjects, subject, 'requests', `${id}.json`)
 const examFile = (subject: string, id: string) => path.join(P.subjects, subject, 'exams', `${id}.json`)
@@ -81,7 +97,7 @@ export function generateStatus() {
   // A request discarded after its run ended takes the run with it.
   for (const [key, run] of state.runs)
     if (run.endedAt && run.request && !fs.existsSync(requestFile(run.subject, run.request))) state.runs.delete(key)
-  const runs = [...state.runs.values()].map(({ proc: _proc, log, ...run }) => ({ ...run, log: log.slice(-400) }))
+  const runs = [...state.runs.values()].map(({ proc: _proc, agents: _agents, log, ...run }) => ({ ...run, log: log.slice(-400) }))
   const queue = waitingRequests().map(({ key, subject, request, label }) => ({ key, subject, request, label }))
   return { max: MAX_RUNS, runs, queue, publish: publishStatus() }
 }
@@ -108,6 +124,25 @@ export function stopRun(key: string) {
   if (!run.proc) return // its audio is recording; that finishes on its own
   run.stopping = true
   run.proc.kill('SIGTERM')
+}
+
+/** Says when a run has gone quiet, and stops one that stays silent (forcing it if it doesn't stop when asked). */
+function checkStuck() {
+  const minutes = (ms: number) => `${ms / 60_000} minutes`
+  for (const run of state.runs.values()) {
+    if (!run.proc) continue
+    const quiet = Date.now() - run.lastOutput // NaN, so never quiet, for a run started before a reload added the check
+    if (run.stopping) {
+      if (quiet >= QUIET_STOP + 60_000) run.proc.kill('SIGKILL')
+    } else if (quiet >= QUIET_STOP) {
+      run.log.push(`⏳ Nothing from Claude Code for ${minutes(QUIET_STOP)}, so it's being stopped. Retry to run it again.`)
+      stopRun(run.key)
+    } else if (quiet >= QUIET_WARN && !run.quiet) {
+      run.quiet = true
+      const waitingOn = [...run.agents.values()].map((a) => ` It's waiting for a background agent: ${a}.`).join('')
+      run.log.push(`⏳ Nothing from Claude Code for ${minutes(QUIET_WARN)}.${waitingOn} If it stays quiet, it's stopped at ${minutes(QUIET_STOP)}.`)
+    }
+  }
 }
 
 /** Whether Claude is working on this request right now. */
@@ -197,22 +232,37 @@ function start(work: Work): Run {
     ['-p', prompt, '--model', model, '--effort', effort, '--permission-mode', 'acceptEdits', '--settings', settings, '--output-format', 'stream-json', '--verbose', '--include-partial-messages'],
     { cwd: P.root, env: process.env, stdio: ['ignore', 'pipe', 'pipe'] },
   )
-  const run: Run = { ...work, model, effort, proc, log: [`$ claude -p "${prompt}" --model ${model} --effort ${effort}`], startedAt: new Date().toISOString() }
+  const run: Run = {
+    ...work,
+    model,
+    effort,
+    proc,
+    log: [`$ claude -p "${prompt}" --model ${model} --effort ${effort}`],
+    startedAt: new Date().toISOString(),
+    lastOutput: Date.now(),
+    agents: new Map(),
+  }
   state.runs.delete(work.key) // a new run of the same work goes to the end of the list
   state.runs.set(work.key, run)
   const push = (line: string) => line && run.log.push(line)
+  const heard = () => {
+    run.lastOutput = Date.now()
+    if (run.quiet) run.log.push('Claude Code is working again')
+    run.quiet = false
+  }
 
   let buffer = ''
   const thinking: Thinking = {}
   proc.stdout?.on('data', (chunk) => {
+    heard()
     buffer += chunk
     let i
     while ((i = buffer.indexOf('\n')) >= 0) {
-      handleEvent(buffer.slice(0, i), push, run.log, thinking)
+      handleEvent(buffer.slice(0, i), push, run, thinking)
       buffer = buffer.slice(i + 1)
     }
   })
-  proc.stderr?.on('data', (chunk) => push(String(chunk).trim()))
+  proc.stderr?.on('data', (chunk) => (heard(), push(String(chunk).trim())))
   proc.on('error', (e) => {
     push(`Could not start Claude Code: ${e.message}. Is "claude" on your PATH?`)
     claudeEnded(run, -1)
@@ -316,7 +366,8 @@ function publishWhenDone() {
 /** The "Thinking…" line of the main agent's open thinking block: "Thought for …" when it ends, dropped if it was short. */
 type Thinking = { index?: number; line?: number; since?: number }
 
-function handleEvent(line: string, push: (s: string) => void, log: string[], thinking: Thinking) {
+function handleEvent(line: string, push: (s: string) => void, run: Run, thinking: Thinking) {
+  const log = run.log
   if (!line.trim()) return
   let ev
   try {
@@ -339,8 +390,18 @@ function handleEvent(line: string, push: (s: string) => void, log: string[], thi
     }
     return
   }
-  if (ev.type === 'system' && ev.subtype === 'init') push(`Claude Code started (${ev.model ?? 'model'})`)
-  else if (ev.type === 'assistant') {
+  // Claude Code starts again after a background agent's notification: say so once.
+  if (ev.type === 'system' && ev.subtype === 'init') {
+    if (!log.some((l) => l.startsWith('Claude Code started'))) push(`Claude Code started (${ev.model ?? 'model'})`)
+  }
+  // A background agent (a reviewer, say) of the main agent: while it works, Claude may say nothing of its own.
+  else if (ev.type === 'system' && ev.subtype === 'task_started' && ev.task_type === 'local_agent' && !ev.parent_task_id) {
+    run.agents.set(ev.task_id, ev.description ?? 'a background agent')
+    push(`Started a background agent: ${run.agents.get(ev.task_id)}`)
+  } else if (ev.type === 'system' && ev.subtype === 'task_notification' && run.agents.has(ev.task_id)) {
+    push(`Background agent ${ev.status === 'completed' ? 'finished' : ev.status}: ${run.agents.get(ev.task_id)}`)
+    run.agents.delete(ev.task_id)
+  } else if (ev.type === 'assistant') {
     for (const block of ev.message?.content ?? []) {
       if (block.type === 'text' && block.text?.trim()) push(block.text.trim())
       else if (block.type === 'tool_use') push(`→ ${describeTool(block.name, block.input ?? {})}`)

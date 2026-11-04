@@ -1,0 +1,254 @@
+{
+  "title": "Rome: The Senate, Rulers and Stoicism",
+  "icon": "🏛️",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-11-04T16:23:00+02:00",
+  "kind": "generated",
+  "request": "20261104-140036",
+  "lesson": {
+    "part": 3,
+    "parts": 4,
+    "pages": [
+      {
+        "title": "Roman civilization",
+        "body": "Recall from Part 1: **reason** was the point of reference of the Greeks and Romans.\n\nThe Romans were **exactly like the Greeks**: they had the same ideas, the same thinking and the same gods. They were **polytheistic** and **believed in several gods**.\n\nRome was **formed by Romulus**.\n\nThe Romans were also the **first to introduce amendments to the political system**, by forming a **parliament**, the **Senate**."
+      },
+      {
+        "title": "Tarquin the Proud",
+        "body": "**Tarquin the Proud** is the lecture's example of a king who was **oppressive**.\n\n- He **imposed taxes** on the people.\n- He **killed a lot of people**.\n- He was **arrogant**, a word that fits 'the Proud'."
+      },
+      {
+        "title": "Julius Caesar",
+        "body": "**Julius Caesar** was **seen as a hero** by the Romans.\n\n- He **defeated Pompey**.\n- He **ruled two thirds of Europe**.\n\nBut his power became **extreme**. The **Senate feared** that it would turn him into an **oppressive** ruler, so it **murdered him**, and a **civil war** broke out.\n\nDo not mix up the two rulers: Tarquin **was** oppressive, while Caesar was only **feared** to become oppressive.",
+        "check": {
+          "type": "tf",
+          "question": "The Romans saw Julius Caesar as a hero.",
+          "answer": true,
+          "explanation": "The lecture says Julius Caesar was seen as a hero for the Romans, because he defeated Pompey and ruled two thirds of Europe."
+        }
+      },
+      {
+        "title": "Nero and Constantine the Great",
+        "body": "### Nero\n\n**Nero** was well known for his **mental instability**.\n\n- The **Great Fire of Rome**: the notes say he burned Rome.\n- He **persecuted Christians**.\n- He established the **Colosseum**.\n\n### Constantine the Great\n\n**Constantine** was the **first Roman emperor to embrace Christianity**.\n\n- He **tolerated Christians**, the opposite of Nero.\n- He **established the Roman Catholic Church**.\n- With him, the **point of reference becomes religion**.",
+        "check": {
+          "type": "mcq",
+          "question": "Which ruler does the lecture link with the Great Fire of Rome?",
+          "options": ["Nero", "Julius Caesar", "Tarquin the Proud", "Constantine the Great"],
+          "correctAnswer": 0,
+          "explanation": "The Great Fire of Rome is linked with Nero. Julius Caesar was murdered by the Senate, and Constantine the Great tolerated Christians."
+        }
+      },
+      {
+        "title": "Stoicism",
+        "body": "**Stoicism** is the lecture's example of Roman thought, and it follows the Roman point of reference, **reason**.\n\n- One must be **free of passion**.\n- **Reason** meant **using logic**.\n\nThis matches the Greek idea from Part 2: respect **reason**, **not emotions**.",
+        "check": {
+          "type": "mcq",
+          "question": "In Stoicism, what did 'reason' mean?",
+          "options": ["Using logic", "Following one's feelings", "Obeying the gods' commands", "Respecting the Senate"],
+          "correctAnswer": 0,
+          "explanation": "In Stoicism, reason meant using logic, and one must be free of passion. Following feelings is the opposite of Stoicism."
+        }
+      }
+    ]
+  },
+  "glossary": [
+    { "term": "point of reference", "definition": "The main source of guidance in a civilization. It organizes how the people of that civilization live and think." },
+    { "term": "polytheistic", "forms": ["polytheist"], "definition": "Believing in many gods instead of one." },
+    { "term": "parliament", "definition": "A body of representatives that takes part in governing a state." },
+    { "term": "Senate", "definition": "The council of Roman leaders that acted as the parliament." },
+    { "term": "amendments", "forms": ["amendment", "amend"], "definition": "Changes made to improve or correct a system." },
+    { "term": "political system", "definition": "The way a state is organized and governed." },
+    { "term": "oppressive", "forms": ["oppression"], "definition": "Ruling people harshly and unfairly." },
+    { "term": "arrogant", "definition": "Having too high an opinion of oneself." },
+    { "term": "imposed", "forms": ["impose"], "definition": "Forced on people, as a tax or a rule is." },
+    { "term": "taxes", "forms": ["tax"], "definition": "Money that people must pay to the ruler or the state." },
+    { "term": "Pompey", "definition": "An opponent of Julius Caesar." },
+    { "term": "civil war", "definition": "A war between groups of people inside the same country." },
+    { "term": "mental instability", "definition": "A weak and unsteady state of mind." },
+    { "term": "Great Fire of Rome", "definition": "The huge fire that burned much of Rome, which the lecture links with Nero." },
+    { "term": "persecuted", "forms": ["persecute", "persecution"], "definition": "Treated people cruelly and unfairly because of their beliefs." },
+    { "term": "Colosseum", "definition": "The huge arena in Rome built for public shows and games." },
+    { "term": "tolerated", "forms": ["tolerate"], "definition": "Allowed something to exist without punishing it." },
+    { "term": "embrace", "forms": ["embraced"], "definition": "To accept a belief willingly and make it one's own." },
+    { "term": "Roman Catholic Church", "definition": "The Christian church whose head is the Pope." },
+    { "term": "Stoicism", "definition": "An ancient school of thought that the lecture links with Rome." },
+    { "term": "passion", "definition": "A strong feeling, such as anger or desire." },
+    { "term": "logic", "definition": "Careful and correct reasoning." }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Who formed Rome, according to the lecture?",
+      "options": ["Romulus", "Julius Caesar", "Tarquin the Proud", "Constantine the Great"],
+      "correctAnswer": 0,
+      "category": "Roman civilization",
+      "topic": "The founding of Rome",
+      "difficulty": "easy",
+      "explanation": "The lecture says Rome was formed by Romulus. Tarquin the Proud, Julius Caesar and Constantine the Great were later rulers of Rome.",
+      "source": "board 3; material.txt (Roman civilization)"
+    },
+    {
+      "id": "q2",
+      "type": "tf",
+      "question": "Like the Greeks, the Romans were polytheistic and believed in several gods.",
+      "answer": true,
+      "category": "Roman civilization",
+      "topic": "Roman religion",
+      "difficulty": "easy",
+      "explanation": "The Romans were exactly like the Greeks: they had the same ideas, the same thinking and the same gods. They believed in several gods.",
+      "source": "board 3; material.txt (Roman civilization)"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "The Romans were the first to introduce amendments to the political system. What did they do?",
+      "options": [
+        "They formed a parliament called the Senate",
+        "They crowned a single emperor for life",
+        "They split the people into three classes",
+        "They let the people choose their own gods"
+      ],
+      "correctAnswer": 0,
+      "category": "Roman civilization",
+      "topic": "The Senate",
+      "difficulty": "easy",
+      "explanation": "The Romans changed the political system by forming a parliament, the Senate. The three classes come from Plato's Republic, not from the lecture's account of the Roman political system.",
+      "source": "board 3; material.txt (Roman civilization)"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "Which description fits Tarquin, the Roman king?",
+      "options": [
+        "An arrogant ruler who imposed taxes and killed many people",
+        "A hero who defeated Pompey and ruled two thirds of Europe",
+        "A ruler known for mental instability and the Great Fire of Rome",
+        "The first emperor to embrace Christianity and tolerate Christians"
+      ],
+      "correctAnswer": 0,
+      "category": "Roman rulers",
+      "topic": "Tarquin the Proud",
+      "difficulty": "medium",
+      "explanation": "The lecture describes Tarquin the Proud as arrogant and oppressive: he imposed taxes and killed a lot of people. The other descriptions belong to Julius Caesar, Nero and Constantine the Great.",
+      "source": "board 3; material.txt (Major kings)"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "Why did the Senate murder Julius Caesar?",
+      "options": [
+        "It feared that his extreme power would make him oppressive",
+        "It wanted to punish him for losing the war against Pompey",
+        "It held him responsible for starting the Great Fire",
+        "It was angry that he had imposed taxes on the Romans"
+      ],
+      "correctAnswer": 0,
+      "category": "Roman rulers",
+      "topic": "Julius Caesar and the Senate",
+      "difficulty": "hard",
+      "explanation": "The lecture says the Senate feared that Caesar's extreme power would turn him into an oppressive ruler, and the Senate murdered him. Imposing taxes was Tarquin the Proud's mark, and the Great Fire of Rome belongs to Nero.",
+      "source": "board 3; material.txt (Julius Caesar)"
+    },
+    {
+      "id": "q6",
+      "type": "fill",
+      "question": "Julius Caesar defeated ___ and ruled ___ of Europe.",
+      "answers": ["Pompey", ["two thirds", "two-thirds", "2/3"]],
+      "hints": ["A famous opponent of Caesar", "A fraction bigger than a half, but smaller than the whole"],
+      "category": "Roman rulers",
+      "topic": "Julius Caesar",
+      "difficulty": "medium",
+      "explanation": "The lecture says Julius Caesar defeated Pompey and ruled two thirds of Europe. This is why the Romans saw him as a hero.",
+      "source": "board 3; material.txt (Julius Caesar)"
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "question": "After the Senate murdered Julius Caesar, peace returned to Rome.",
+      "answer": false,
+      "category": "Roman rulers",
+      "topic": "Julius Caesar and the Senate",
+      "difficulty": "medium",
+      "explanation": "After Caesar was murdered, a civil war broke out. The Senate had feared his power, but killing him did not bring peace.",
+      "source": "board 3; material.txt (Julius Caesar)"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "Which ruler persecuted Christians and established the Colosseum?",
+      "options": ["Nero", "Constantine the Great", "Tarquin the Proud", "Julius Caesar"],
+      "correctAnswer": 0,
+      "category": "Nero and Constantine",
+      "topic": "Nero",
+      "difficulty": "easy",
+      "explanation": "Nero persecuted Christians, established the Colosseum and is linked with the Great Fire of Rome. Constantine the Great did the opposite and tolerated Christians.",
+      "source": "board 3; material.txt (Nero)"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "How did Nero's and Constantine's treatment of Christians differ?",
+      "options": [
+        "Nero persecuted Christians, while Constantine tolerated them",
+        "Nero tolerated Christians, while Constantine persecuted them",
+        "Nero embraced Christianity, while Constantine persecuted it",
+        "Nero persecuted Christians, and Constantine persecuted them too"
+      ],
+      "correctAnswer": 0,
+      "category": "Nero and Constantine",
+      "topic": "Nero and Constantine compared",
+      "difficulty": "hard",
+      "explanation": "Nero persecuted Christians, but Constantine tolerated them and was the first Roman emperor to embrace Christianity. The other options reverse their roles or claim that both persecuted Christians.",
+      "source": "board 3; material.txt (Nero, Constantine)"
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "question": "Constantine the Great was the first Roman emperor to embrace ___, and with him the point of reference became ___.",
+      "answers": ["Christianity", "religion"],
+      "hints": ["The faith of the people whom Nero persecuted", "It replaced reason as the guide of life"],
+      "category": "Nero and Constantine",
+      "topic": "Constantine and the new point of reference",
+      "difficulty": "medium",
+      "explanation": "Constantine the Great was the first Roman emperor to embrace Christianity, and he established the Roman Catholic Church. With him the point of reference changed from reason to religion.",
+      "source": "board 3; material.txt (Constantine)"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "Which statement about Stoicism matches the lecture?",
+      "options": [
+        "One must be free of passion, and reason means using logic",
+        "One must follow passion, and reason means using logic",
+        "One must be free of passion, and reason means obeying the gods",
+        "One must follow passion, and reason means obeying the gods"
+      ],
+      "correctAnswer": 0,
+      "category": "Stoicism",
+      "topic": "Stoicism",
+      "difficulty": "hard",
+      "explanation": "In Stoicism one must be free of passion, and reason meant using logic. The other statements reverse one or both of these ideas.",
+      "source": "board 3"
+    },
+    {
+      "id": "q12",
+      "type": "written",
+      "question": "Compare Tarquin the Proud and Julius Caesar: how were they different, and what happened to Caesar? (5–6 sentences)",
+      "modelAnswer": "Tarquin the Proud was well known for being oppressive: he imposed taxes, killed a lot of people and was arrogant. Julius Caesar was different, because the Romans saw him as a hero who defeated Pompey and ruled two thirds of Europe. However, his power became extreme, and the Senate, the Roman parliament, feared that it would turn him into an oppressive ruler. So the Senate murdered him, and a civil war broke out. Killing Caesar did not bring peace. In short, Tarquin really was oppressive, while Caesar was only feared to become oppressive.",
+      "keyPoints": [
+        "Tarquin the Proud was oppressive: he imposed taxes, killed a lot of people and was arrogant.",
+        "Julius Caesar was seen as a hero: he defeated Pompey and ruled two thirds of Europe.",
+        "The Senate feared that Caesar's extreme power would make him oppressive.",
+        "The Senate murdered Caesar, and a civil war broke out.",
+        "Key difference: Tarquin was oppressive, while Caesar was only feared to become so."
+      ],
+      "category": "Roman rulers",
+      "topic": "Tarquin and Caesar compared",
+      "difficulty": "hard",
+      "explanation": "A full answer shows the difference between the two rulers: Tarquin really was oppressive, while Caesar was a hero whom the Senate only feared would become oppressive. It also gives what happened next: his murder and the civil war.",
+      "source": "board 3; material.txt (Major kings)"
+    }
+  ]
+}

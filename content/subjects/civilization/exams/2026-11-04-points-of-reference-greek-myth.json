@@ -1,0 +1,254 @@
+{
+  "title": "Points of Reference and Greek Myth and Literature",
+  "icon": "🏺",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-11-04T16:21:00+02:00",
+  "kind": "generated",
+  "request": "20261104-140036",
+  "lesson": {
+    "part": 1,
+    "parts": 4,
+    "pages": [
+      {
+        "title": "Points of reference",
+        "body": "The main purpose of the course is to provide an **understanding of Western civilization**.\n\nEvery civilization has a **point of reference**: the thing that gives people **guidance** and organizes their **lifestyle**.\n\n| Period | Point of reference |\n|---|---|\n| Greek and Roman civilization | **Reason** (the mind and logic) |\n| The Middle Ages (11th to 15th centuries) | **Religion** |\n| England in the 15th century | **Religion** |\n| The 16th century (Elizabeth I) | **Science** |\n\nThe Greeks and Romans organized their lives around **reason**. Socrates, Plato and Aristotle organized how people lived and thought.",
+        "check": {
+          "type": "mcq",
+          "question": "Which point of reference did the lecture give for the 16th century?",
+          "options": ["Science", "Reason", "Religion", "Mythology"],
+          "correctAnswer": 0,
+          "explanation": "The lecture links the 16th century, the age of Elizabeth I, with science. Reason belongs to the Greeks and Romans, and religion to the Middle Ages."
+        }
+      },
+      {
+        "title": "Greek gods and fate",
+        "body": "Two important civilizations dominated Western civilization, the Greek and the Roman, and some of their ideas remain until today.\n\nThe Greeks had a rich **mythology and religion**. They were **polytheists**, also called **pagans**: they believed in **several gods**, each linked to one part of life.\n\n| Domain | God |\n|---|---|\n| Love | **Aphrodite** |\n| Fear | **Apollo** |\n| Rage and weather | **Zeus** |\n| The sea | **Poseidon** |\n\nNote: the typed notes swap Aphrodite and Apollo. The professor's board has Aphrodite for love and Apollo for fear.\n\nThe key belief is that **the gods controlled the Greeks' fate**. This perception **dominated their literary production**, in theatre and in poetry.",
+        "check": {
+          "type": "mcq",
+          "question": "Which god did the lecture link with rage and weather?",
+          "options": ["Zeus", "Poseidon", "Aphrodite", "Apollo"],
+          "correctAnswer": 0,
+          "explanation": "Zeus is the god of rage and weather in the lecture's list. Poseidon is linked with the sea and Aphrodite with love."
+        }
+      },
+      {
+        "title": "Greek theatre",
+        "body": "**Theatre** is a Greek type of art. The lecture names three Greek playwrights: **Euripides**, **Aeschylus** and **Sophocles**.\n\n*Oedipus* is a play by **Sophocles**, and its main idea is the Greek belief in fate: the gods control man's fate, so man has **no choice**, and every time he tries to think or use reason, he **fails**."
+      },
+      {
+        "title": "Poetry and the Trojan War",
+        "body": "The lecture's example of Greek **poetry** is **The Iliad and The Odyssey**, two poems by **Homer**. They are an important part of Greek **heritage**, and they remain a reference for each author's writing style until today.\n\nThe **Trojan War** is one of the important stories in these poems. It began when **Paris eloped**, and it set **Troy**, ruled by **Priam**, against the **Achaeans**, led by **Agamemnon**.\n\nThe Greeks explained the war with the same belief as in *Oedipus*: the gods wanted to **control man's fate**. Man had **no choice**, and every time he tried to think or use reason, he failed.",
+        "check": {
+          "type": "mcq",
+          "question": "Who wrote The Iliad and The Odyssey?",
+          "options": ["Homer", "Sophocles", "Euripides", "Aristotle"],
+          "correctAnswer": 0,
+          "explanation": "Homer wrote these two poems. Sophocles and Euripides wrote plays for the theatre, and Aristotle was a philosopher."
+        }
+      }
+    ]
+  },
+  "glossary": [
+    { "term": "point of reference", "definition": "The main source of guidance in a civilization. It organizes how the people of that civilization live and think." },
+    { "term": "Western civilization", "definition": "The culture, ideas and way of life that grew in Europe, which this course studies." },
+    { "term": "reason", "definition": "Thinking with the mind and logic to understand things and decide what to do." },
+    { "term": "polytheist", "forms": ["polytheistic"], "definition": "A person who believes in many gods instead of one." },
+    { "term": "pagan", "definition": "A follower of an ancient religion with many gods." },
+    { "term": "mythology", "definition": "The traditional stories about gods and heroes that a people tells." },
+    { "term": "fate", "definition": "What is bound to happen to a person, decided by a power they cannot control." },
+    { "term": "dominated", "forms": ["dominate"], "definition": "Was the strongest influence on something and filled most of it." },
+    { "term": "perception", "definition": "The way people see and understand something." },
+    { "term": "literary production", "definition": "The literature a culture creates, such as plays and poems." },
+    { "term": "playwright", "definition": "A person who writes plays for the theatre." },
+    { "term": "Oedipus", "definition": "A famous Greek tragedy about a man who cannot escape the fate planned for him." },
+    { "term": "Sophocles", "definition": "One of the three Greek playwrights named in the lecture." },
+    { "term": "Homer", "definition": "An ancient Greek poet." },
+    { "term": "Iliad", "definition": "A long Greek poem by Homer, one of the two poems the lecture names." },
+    { "term": "Odyssey", "definition": "The second long Greek poem by Homer that the lecture names." },
+    { "term": "heritage", "definition": "The traditions and works that a culture receives from its past and keeps." },
+    { "term": "Trojan War", "definition": "The war between the city of Troy and the Achaeans, told in Homer's poems." },
+    { "term": "Achaeans", "forms": ["Achaean"], "definition": "The name Homer's poems use for the Greeks who fought against Troy." },
+    { "term": "eloped", "forms": ["elope"], "definition": "Ran away secretly with a loved one, usually to marry without approval." }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "What is the main purpose of this course?",
+      "options": [
+        "To provide an understanding of Western civilization",
+        "To provide an understanding of Greek mythology",
+        "To provide an understanding of the English language",
+        "To provide an understanding of the Roman Catholic Church"
+      ],
+      "correctAnswer": 0,
+      "category": "Points of reference",
+      "topic": "Purpose of the course",
+      "difficulty": "easy",
+      "explanation": "The course aims to give an understanding of Western civilization. Greek mythology and the Roman Catholic Church are topics inside that picture, not its purpose.",
+      "source": "material.txt (opening notes)"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "In a civilization, what does the 'point of reference' do for its people?",
+      "options": [
+        "It guides people and organizes their lifestyle",
+        "It records the history and the wars of their kings",
+        "It names the gods and the myths that people follow",
+        "It fixes the borders and the cities of their lands"
+      ],
+      "correctAnswer": 0,
+      "category": "Points of reference",
+      "topic": "What a point of reference is",
+      "difficulty": "easy",
+      "explanation": "A point of reference gives people guidance and organizes their lifestyle: for the Greeks and Romans it was reason, and for the Middle Ages it was religion. It is not a record of history, a list of gods or a map of borders.",
+      "source": "material.txt (opening notes); board 1"
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "question": "In Greek and Roman civilization, the point of reference was religion.",
+      "answer": false,
+      "category": "Points of reference",
+      "topic": "Greek and Roman point of reference",
+      "difficulty": "easy",
+      "explanation": "The point of reference of the Greeks and Romans was reason, meaning the mind and logic. Religion became the point of reference later, in the Middle Ages.",
+      "source": "material.txt (opening notes); board 1"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "Which sequence lists the points of reference in the order of the course timeline, from the Greeks and Romans to the 16th century?",
+      "options": [
+        "Reason, then religion, then science",
+        "Religion, then reason, then science",
+        "Reason, then science, then religion",
+        "Science, then religion, then reason"
+      ],
+      "correctAnswer": 0,
+      "category": "Points of reference",
+      "topic": "Points of reference through the ages",
+      "difficulty": "medium",
+      "explanation": "The Greeks and Romans took reason as their point of reference, the Middle Ages and 15th-century England took religion, and the 16th century took science. The other orders swap these periods.",
+      "source": "material.txt (opening notes); board 1"
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "question": "The Greeks believed that the ___ controlled their fate.",
+      "answers": [["gods", "the gods", "their gods"]],
+      "hints": ["The several divine beings the Greeks worshipped"],
+      "category": "Greek gods and fate",
+      "topic": "Gods and fate",
+      "difficulty": "easy",
+      "explanation": "The Greeks were polytheists and believed that their gods controlled their fate. This belief shaped their theatre and poetry, where man has no choice against the gods.",
+      "source": "board 2; material.txt (Greek civilization)"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "Which Greek god did the lecture link with the sea?",
+      "options": ["Poseidon", "Zeus", "Aphrodite", "Apollo"],
+      "correctAnswer": 0,
+      "category": "Greek gods and fate",
+      "topic": "Greek gods and their domains",
+      "difficulty": "easy",
+      "explanation": "Poseidon is the god of the sea in the lecture's list. Zeus is linked with rage and weather, and Aphrodite with love.",
+      "source": "board 2"
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "question": "The Greek belief that the gods control man's fate dominated Greek literature, in both theatre and poetry.",
+      "answer": true,
+      "category": "Greek theatre and poetry",
+      "topic": "Fate in Greek literature",
+      "difficulty": "medium",
+      "explanation": "The lecture says this perception dominated Greek literary production, and it gives theatre and poetry as its two examples.",
+      "source": "board 2; material.txt (Greek civilization)"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "Which statement about Greek literature matches the lecture?",
+      "options": [
+        "Oedipus is a play by Sophocles, and The Iliad is a poem by Homer",
+        "Oedipus is a poem by Homer, and The Iliad is a play by Sophocles",
+        "Oedipus is a play by Homer, and The Iliad is a poem by Sophocles",
+        "Oedipus is a poem by Sophocles, and The Iliad is a play by Homer"
+      ],
+      "correctAnswer": 0,
+      "category": "Greek theatre and poetry",
+      "topic": "Theatre and poetry: Oedipus and Homer",
+      "difficulty": "hard",
+      "explanation": "Sophocles wrote the play Oedipus for the Greek theatre, while Homer wrote the poems The Iliad and The Odyssey. The other options swap the writers, the forms, or both.",
+      "source": "board 2; material.txt (Greek civilization)"
+    },
+    {
+      "id": "q9",
+      "type": "fill",
+      "question": "In the Trojan War, Troy was ruled by ___ and the Achaeans were led by ___.",
+      "answers": ["Priam", "Agamemnon"],
+      "hints": ["His name is written under Troy on the lecture's war diagram", "He led the Greek side against Troy"],
+      "category": "The Trojan War",
+      "topic": "Troy and the Achaeans",
+      "difficulty": "medium",
+      "explanation": "In the lecture's account of the Trojan War, Priam stands for Troy and Agamemnon for the Achaeans, the Greek side. The war began when Paris eloped and is one of the important stories in Homer's poems.",
+      "source": "board 2"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "According to the lecture, how did the Greeks explain the Trojan War?",
+      "options": [
+        "The gods wanted to control man's fate",
+        "Reason had led the Greeks to choose war",
+        "The Achaeans wanted to spread their religion",
+        "Troy had refused to follow the Greek gods"
+      ],
+      "correctAnswer": 0,
+      "category": "The Trojan War",
+      "topic": "Fate and the Trojan War",
+      "difficulty": "medium",
+      "explanation": "The lecture says the Greeks believed the gods wanted to control man's fate, so man had no choice. Reason was not the cause: whenever man tried to use reason, he failed.",
+      "source": "material.txt (Greek civilization); board 2"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "In a Greek play, a king learns what the gods have planned for him. He uses careful logic to avoid it, but every plan fails. Which Greek belief does this story show?",
+      "options": [
+        "The gods control man's fate, so his reason fails",
+        "Reason lets a man escape the fate the gods planned",
+        "A man's own choices decide his fate in the end",
+        "A powerful king is able to defy the will of the gods"
+      ],
+      "correctAnswer": 0,
+      "category": "Greek gods and fate",
+      "topic": "Applying the belief in fate",
+      "difficulty": "hard",
+      "explanation": "The Greeks believed the gods controlled man's fate, so man had no choice and every time he tried to use reason he failed, as in Oedipus. The other options claim that reason, choice or power can beat the gods, which is the opposite of the lecture's idea.",
+      "source": "material.txt (Greek civilization); board 2"
+    },
+    {
+      "id": "q12",
+      "type": "written",
+      "question": "Explain how the Greek belief that the gods controlled man's fate shaped Greek literature. Give one example from theatre and one from poetry (5–6 sentences).",
+      "modelAnswer": "The Greeks were polytheists, and they believed that the gods controlled their fate. This perception dominated their literary production, in both theatre and poetry. In these works man has no choice, and every time he tries to think or use reason, he fails. In theatre, Oedipus by Sophocles carries this main idea. In poetry, the Trojan War, one of the important stories in Homer's The Iliad and The Odyssey, shows the same belief, because the Greeks thought the gods wanted to control man's fate. These works are still a reference for each author's writing style today.",
+      "keyPoints": [
+        "The Greeks were polytheists who believed the gods controlled their fate.",
+        "This perception dominated Greek literary production, in theatre and in poetry.",
+        "In these works man has no choice, and trying to use reason ends in failure.",
+        "Theatre example: Oedipus by Sophocles.",
+        "Poetry example: the Trojan War in Homer's The Iliad and The Odyssey."
+      ],
+      "category": "Greek gods and fate",
+      "topic": "Gods, fate and Greek literature",
+      "difficulty": "hard",
+      "explanation": "A full answer links the belief in fate to both art forms and gives an example of each: Oedipus for theatre and the Trojan War for poetry. It also says that in these stories reason fails against the gods.",
+      "source": "board 2; material.txt (Greek civilization)"
+    }
+  ]
+}
