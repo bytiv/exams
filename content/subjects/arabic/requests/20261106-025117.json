@@ -1,7 +1,14 @@
 {
-  "status": "pending",
+  "status": "done",
   "notes": "",
   "createdAt": "2026-11-06T02:51:17.730Z",
+  "completedAt": "2026-11-06T05:51:44+02:00",
+  "result": {
+    "exams": [
+      "2026-11-06-built-verbs"
+    ],
+    "notes": "The PDF is a scan (pp. 34–39 of التطبيق النحوي), so I read it from page images. Its closing exercise (أعرب الكلمات المكتوبة بخط واضح) has no answer key: I solved it from the rules, and lesson page 8 shows my solution. For لَتُبْلَوُنَّ and لَتَرَوُنَّ(هَا), where the واو stays, the book doesn't explain the واو, so the lesson only says they are معرب because the واو separates the verb from the nun. I added one fact the book doesn't state: the light nun in لَنَسْفَعًا is written as an alif. The book's example لَيُفْلِحَنَّ المجدُّ is cut off in the scan, so the lesson uses لَيُفْلِحَنَّ المُجْتَهِدُ. The lesson has 8 pages, longer than the usual medium length, because the PDF covers three kinds of verbs plus an exercise."
+  },
   "audio": {
     "lesson": true,
     "questions": true,
@@ -29,5 +36,6 @@
   "copyFormat": "original",
   "lesson": "medium",
   "answerLength": "medium",
-  "avoidExams": []
+  "avoidExams": [],
+  "audioDone": true
 }

@@ -1,7 +1,14 @@
 {
-  "status": "pending",
+  "status": "done",
   "notes": "",
   "createdAt": "2026-11-06T02:48:58.863Z",
+  "completedAt": "2026-11-06T05:35:11+02:00",
+  "result": {
+    "exams": [
+      "2026-11-06-verb-building-parsing"
+    ],
+    "notes": "The selected past-tense file is an exercise sheet with no answer key, so its rules and answers come from standard grammar, checked against the sheet's own items (for example, in «المعلمُ ساعدنا» the separate doer makes «نا» the object, so the verb stays on the fatha). The present-tense sheet's last answer is muddled; I followed its final clause: «يتأخرْنَ» is built on the sukun, in the position of nasb after «لن». The glossary definitions of لام التعليل, لام الجحود, فاء السببية and واو المعية, and the one-line meaning of «مباشرًا», come from general grammar, because the slides only list them. I did not use the imperative, المفعول به or الأفعال المبنية files, since the request did not select them."
+  },
   "audio": {
     "lesson": true,
     "questions": true,
@@ -33,5 +40,6 @@
   "copyFormat": "original",
   "lesson": "detailed",
   "answerLength": "medium",
-  "avoidExams": []
+  "avoidExams": [],
+  "audioDone": true
 }

@@ -1,7 +1,15 @@
 {
-  "status": "pending",
+  "status": "done",
   "notes": "",
   "createdAt": "2026-11-06T02:10:55.449Z",
+  "completedAt": "2026-11-06T05:14:14+02:00",
+  "result": {
+    "exams": [
+      "2026-11-06-heritage-stories-1",
+      "2026-11-06-heritage-stories-2"
+    ],
+    "notes": "The PDF is 5 pages in 9 sections, so it is split by section: exam 1 covers sections 1–5 (epics, khurafa tales, udhri love, proverbs, Hayy ibn Yaqzan) and exam 2 covers sections 6–9 (Kalila wa Dimna, Alf Layla, maqamat, Quran stories). Each has a 6-page lesson. The handout is inconsistent about which of سلامان and أبسال teaches by parables, so the lesson doesn't assign it and no question depends on it. I did not read the \"midterm-exam style\" folder because the request didn't select it."
+  },
   "audio": {
     "lesson": true,
     "questions": true,
@@ -30,5 +38,6 @@
   "copyFormat": "original",
   "lesson": "medium",
   "answerLength": "medium",
-  "avoidExams": []
+  "avoidExams": [],
+  "audioDone": true
 }

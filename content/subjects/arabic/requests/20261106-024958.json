@@ -1,7 +1,14 @@
 {
-  "status": "pending",
+  "status": "done",
   "notes": "",
   "createdAt": "2026-11-06T02:49:58.969Z",
+  "completedAt": "2026-11-06T05:18:54+02:00",
+  "result": {
+    "exams": [
+      "2026-11-06-mafoul-bihi"
+    ],
+    "notes": "The exercise sheet (المفعول به.pdf) has no answer key, so I solved its sentences from the rules in the deck. Its last lines (الإغراء والتحذير and الاختصاص) are covered only as far as the sign of nasb, because the sheet sends you to «النحو الواضح» for the rest."
+  },
   "audio": {
     "lesson": true,
     "questions": true,
@@ -30,5 +37,6 @@
   "copyFormat": "original",
   "lesson": "detailed",
   "answerLength": "medium",
-  "avoidExams": []
+  "avoidExams": [],
+  "audioDone": true
 }
