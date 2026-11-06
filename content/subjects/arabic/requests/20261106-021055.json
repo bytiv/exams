@@ -1,0 +1,34 @@
+{
+  "status": "pending",
+  "notes": "",
+  "createdAt": "2026-11-06T02:10:55.449Z",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "ar_JO-kareem-medium",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "max",
+  "mode": "generate",
+  "material": [
+    "2026-11-04/all material/literature/القصة في التراث العربي.pdf"
+  ],
+  "section": "Regular",
+  "exams": 2,
+  "questionsPerExam": 12,
+  "difficulty": "mixed",
+  "language": "ar",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "tf",
+    "fill",
+    "written"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "medium",
+  "answerLength": "medium",
+  "avoidExams": []
+}

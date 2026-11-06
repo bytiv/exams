@@ -1,0 +1,37 @@
+{
+  "status": "pending",
+  "notes": "",
+  "createdAt": "2026-11-06T02:48:58.863Z",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "ar_JO-kareem-medium",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "max",
+  "mode": "generate",
+  "material": [
+    "2026-11-04/all material/grammar/بناء الفعل المضارع.pptx",
+    "2026-11-04/all material/grammar/تدريب على بناء الفعل الماضي.pdf",
+    "2026-11-04/all material/grammar/تدريبات على بناء الفعل المضارع.pdf",
+    "2026-11-04/all material/grammar/إعراب الفعل المضارع.pptx"
+  ],
+  "section": "Regular",
+  "exams": 1,
+  "questionsPerExam": 20,
+  "difficulty": "mixed",
+  "language": "ar",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "tf",
+    "fill",
+    "written"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "detailed",
+  "answerLength": "medium",
+  "avoidExams": []
+}

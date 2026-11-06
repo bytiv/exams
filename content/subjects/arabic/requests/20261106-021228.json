@@ -1,0 +1,46 @@
+{
+  "status": "done",
+  "notes": "",
+  "createdAt": "2026-11-06T02:12:28.335Z",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "ar_JO-kareem-medium",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "max",
+  "mode": "copy",
+  "material": [
+    "2026-11-04/midterm-exam style of questions will be exactly like this/Pasted image (2).png",
+    "2026-11-04/midterm-exam style of questions will be exactly like this/Pasted image (3).png",
+    "2026-11-04/midterm-exam style of questions will be exactly like this/Pasted image.png"
+  ],
+  "section": "Regular",
+  "exams": 2,
+  "questionsPerExam": 12,
+  "difficulty": "mixed",
+  "language": "ar",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "tf",
+    "fill",
+    "written"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "detailed",
+  "answerLength": "medium",
+  "avoidExams": [],
+  "completedAt": "2026-11-06T04:43:40+02:00",
+  "result": {
+    "exams": [
+      "2026-11-06-literature-review-copied",
+      "2026-11-06-fael-mafoul-bihi-copied",
+      "2026-11-06-verb-building-present-parsing-copied"
+    ],
+    "notes": "The three photos are three separate sheets, so this is three exams, one per sheet (the request's 2 exams x 12 questions don't apply to a copy), each with its own detailed lesson. Every sub-item of a worksheet is one question, in paper order, and I solved them all myself. Only 'find the object and its sign' is fill-in. Composing sentences, changing number or gender, and correcting endings are written (self-graded), because the fill grader accepts a one-letter difference (it would pass an uncorrected المعلمتان for المعلمتين). In the correction items the dependent word (اللتينِ, المخلصينَ) is corrected too, since the paper says the sentences contain errors (plural). The lessons are taught from general knowledge, because only the photos were selected as material. In the literature exam, the six modern prose arts and the nine heritage story types follow a common textbook split and may differ from the professor's list; the board's circled numbers are kept in the questions and most likely mean marks or the number of items. Check that exam against your lecture PDFs."
+  },
+  "audioDone": true
+}
