@@ -1,0 +1,39 @@
+{
+  "status": "done",
+  "completedAt": "2026-11-06T12:55:00+02:00",
+  "result": {
+    "exams": [
+      "2026-11-06-literature-review-copied"
+    ],
+    "notes": "I skipped the photo crops. The [CHECK] words use the suggested readings: q1 item 7 «متعة فنية», q1 item 9 «تحكى بحوار», q2 item 3 «محاورها» and «روايات الأجيال». The number ١٠٠٠ صفحة is kept as in the transcript. Please check these against the paper."
+  },
+  "notes": "One exam, two written questions. BE FAST: the reading is already done.\n\nTEXT: the full transcript of the handwritten pages is in .cache/20261106-100038/transcript.md. Use it as the model answers. Do NOT re-read the photos line by line and do NOT crop anything, except: for the 5 words marked [CHECK] in the transcript you may make ONE crop each (5 crops total, no more) to confirm. If a [CHECK] word is still unclear after its one crop, use the suggested reading when it fits the sentence, otherwise leave the word out, and list it in result.notes. Ignore the old files in .cache/20261106-100038/crops/.\n\nQUESTIONS: question text = the folder name exactly, without the trailing \"question1\"/\"question2\". q1 = أنواع القصص التي عرفها العرب في تراثهم الأدبي, q2 = الفنون النثرية في العصر الحديث. No marks or numbers added.\n\nMODEL ANSWERS: the transcript text word for word, in order, with its numbering (q1: the opening lines then 9 items; q2: 6 items). These pages are the professor s model answer, so this overrides the copy-mode rule about solving the questions yourself. Do not add, drop, reorder or rephrase.\n\nKEY POINTS: one per numbered item (9 for q1, 6 for q2), short, in the notes own terms.\n\nLESSON (medium): teach exactly what the transcript says, same items, definitions, names and examples, in the same order. Short plain explanations are fine; no new list items and nothing that conflicts with the notes.\n\nTITLE: مراجعة الأدب: أنواع القصص عند العرب والفنون النثرية الحديثة (منسوخ)",
+  "createdAt": "2026-11-06T10:00:38.027Z",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "ar_JO-kareem-medium",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "medium",
+  "mode": "copy",
+  "material": [
+    "2026-11-06"
+  ],
+  "section": "Midterm",
+  "exams": 1,
+  "questionsPerExam": 2,
+  "difficulty": "medium",
+  "language": "ar",
+  "explanationLanguage": "same",
+  "types": [
+    "written"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "medium",
+  "answerLength": "medium",
+  "avoidExams": [],
+  "audioDone": true
+}
