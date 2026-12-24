@@ -1,0 +1,366 @@
+{
+  "title": "12. Optional: “The Passionate Shepherd to His Love” (Lectures 9–10)",
+  "icon": "🐑",
+  "section": "Final",
+  "lang": "en",
+  "createdAt": "2026-12-24T05:40:26+02:00",
+  "kind": "generated",
+  "request": "20261224-034019",
+  "lesson": {
+    "pages": [
+      {
+        "title": "The poem and its idea",
+        "body": "**“The Passionate Shepherd to His Love”** is by the English poet **Christopher Marlowe**. He likely wrote it in the **early 1590s**, and it was one of the most popular and widely read poems of the **English Renaissance**.\n\n- **Speaker**: a shepherd.\n- **Listener**: someone he calls simply his **“love”**.\n- **Aim**: to **seduce** his beloved into coming to live with him.\n- **Method**: he describes a country life full of **sensual pleasure**, with no sin or sorrow in it.\n\nThe picture is **beautiful and idealized**: the shepherd leaves out the complications and sorrows of real relationships."
+      },
+      {
+        "title": "Stanzas 1–2: the invitation",
+        "body": "> Come live with me and be my love,\n> And we will all the pleasures prove,\n> That Valleys, groves, hills, and fields,\n> Woods, or steepy mountain yields.\n\n**Stanza 1**: the shepherd **invites his beloved to live with him**. He promises a happy life full of pleasures in beautiful natural places: valleys, groves, hills, fields, woods and mountains.\n\n> And we will sit upon the Rocks,\n> Seeing the Shepherds feed their flocks,\n> By shallow Rivers to whose falls\n> Melodious birds sing Madrigals.\n\n**Stanza 2**: the two will **sit on rocks**, watch other shepherds **feeding their sheep** near rivers, and enjoy the **sweet songs of birds** and the sound of waterfalls.",
+        "check": {
+          "type": "tf",
+          "question": "In the second stanza, the two will sit on rocks and watch shepherds feeding their flocks.",
+          "answer": true,
+          "explanation": "The stanza says they will sit upon the rocks, “Seeing the Shepherds feed their flocks”, by shallow rivers."
+        }
+      },
+      {
+        "title": "Stanzas 3–4: flowers and clothes",
+        "body": "> And I will make thee beds of Roses\n> And a thousand fragrant posies,\n> A cap of flowers, and a kirtle\n> Embroidered all with leaves of Myrtle;\n\n**Stanza 3**: he promises a **bed of roses**, thousands of sweet-smelling flowers, a **cap of flowers** and a **kirtle** (dress) decorated with **myrtle** leaves.\n\n> A gown made of the finest wool\n> Which from our pretty Lambs we pull;\n> Fair lined slippers for the cold,\n> With buckles of the purest gold;\n\n**Stanza 4**: he promises a beautiful **gown** of the finest **wool** from their lambs, and warm **slippers** with buckles of pure **gold**.",
+        "check": {
+          "type": "mcq",
+          "question": "Which plant’s leaves decorate the kirtle?",
+          "options": [
+            "Ivy",
+            "Myrtle",
+            "Laurel",
+            "Olive"
+          ],
+          "correctAnswer": 1,
+          "explanation": "The kirtle is “Embroidered all with leaves of Myrtle”; ivy comes later, in the belt."
+        }
+      },
+      {
+        "title": "Stanzas 5–6: the last promises",
+        "body": "> A belt of straw and Ivy buds,\n> With Coral clasps and Amber studs:\n> And if these pleasures may thee move,\n> Come live with me, and be my love.\n\n**Stanza 5**: he promises a **belt of straw and ivy buds**, decorated with **coral and amber**. Then he **repeats his invitation**: if these pleasures make his beloved happy, come and live with him.\n\n> The Shepherds’ Swains shall dance and sing\n> For thy delight each May-morning:\n> If these delights thy mind may move,\n> Then live with me, and be my love.\n\n**Stanza 6**: young shepherd boys will **dance and sing** for the beloved **every May morning**. The poem ends with the invitation again."
+      },
+      {
+        "title": "The pastoral tradition",
+        "body": "**Pastoral** poetry is a genre that stretches back to **ancient Greece**.\n\n- It describes the **lives of shepherds** and their work.\n- Shepherds are its key figures, and the poems are often **written in a shepherd’s voice**, as this one is.\n- It celebrates the **innocence and beauty of rural life**.\n\nMarlowe’s poem belongs to this tradition: the country appears as a perfect, simple place where life is made of nature, music and love, and nobody seems to have any hard work to do.",
+        "check": {
+          "type": "tf",
+          "question": "Pastoral poetry stretches back to ancient Greece.",
+          "answer": true,
+          "explanation": "It is an old genre that goes back to ancient Greece, and shepherds are its key figures."
+        }
+      },
+      {
+        "title": "Theme 1: love and pleasure",
+        "body": "Marlowe presents love as a source of **pleasure, beauty and happiness**.\n\n- To persuade his beloved, the shepherd promises **flowers, lovely clothes, music** and a **peaceful life** in nature.\n- **Romantic and sensual images** express his passion and desire.\n- The countryside is a perfect place to enjoy love **without worries or responsibilities**.\n\n### Is it realistic?\n\nNo. He thinks only of the pleasures of love and **ignores its problems and consequences**. Beauty and happiness may not last forever, but he encourages his beloved to **enjoy the present moment**.\n\n**Main message**: love should be enjoyed **freely, without guilt or fear of the future**."
+      },
+      {
+        "title": "Theme 2: country against city",
+        "body": "| | Country | City |\n|---|---|---|\n| Shown as | peaceful, beautiful, full of pleasure | noisy, dirty, stressful |\n| Life there | simple and happy: love, music, rest | work and daily problems |\n| Stands for | simplicity, innocence, happiness | stress and difficulties |\n\n- The city is presented only **indirectly**: the poem describes the country, and the city is its unspoken opposite.\n- The shepherd invites his beloved to **leave the city** and live in nature.\n- Country images: valleys, hills, rivers, flowers and singing birds.\n- This reflects the **pastoral tradition**.\n- The picture is **unrealistic**: it ignores **hard work, cold winters and changing seasons**.",
+        "check": {
+          "type": "tf",
+          "question": "The shepherd admits that winters in the country are cold and the work is hard.",
+          "answer": false,
+          "explanation": "He ignores these difficulties and presents the countryside as a perfect place without problems."
+        }
+      },
+      {
+        "title": "Extra: devices and rhyme",
+        "body": "- **Metaphor**: a comparison without “like” or “as”. The birds’ singing is compared to **madrigals**: “Melodious birds sing Madrigals.”\n- **Hyperbole**: exaggeration for emphasis, here in the overblown description of a perfect setting: “a **thousand** fragrant posies”, and “buckles of the **purest gold**”, which a shepherd could hardly get.\n- **Alliteration**: repeating beginning sounds: “**C**oral **c**lasps”, “**p**leasures **p**rove”.\n- **Repetition**: repeating words and phrases. The last couplets of stanzas 5 and 6 are very close: “Come live with me, and be my love” and “Then live with me, and be my love”.\n\n### Rhyme scheme\n\n**AABB**, in **rhyming couplets**: each stanza has four lines, and every two lines in a row rhyme (*fields / yields*).\n\nThe poem is **not a sonnet**: it has **six stanzas of four lines**.",
+        "check": {
+          "type": "mcq",
+          "question": "Which phrase from the poem is an example of alliteration?",
+          "options": [
+            "“Amber studs”",
+            "“steepy mountain”",
+            "“Coral clasps”",
+            "“shallow Rivers”"
+          ],
+          "correctAnswer": 2,
+          "explanation": "“Coral” and “clasps” begin with the same /k/ sound."
+        }
+      },
+      {
+        "title": "Extra: symbols",
+        "body": "- **Roses**: love, sensuality and passion.\n- **Posies**: two meanings, **flowers and poetry**. He plans to make beds of both.\n- **Myrtle**: good luck in marriage. It is also sacred to **Aphrodite**, goddess of desire and love, so it is a **double symbol**:\n  - desire and love, a reminder that this is a poem of seduction\n  - the poem’s debt to **Greek and Roman** poetry: myrtle is Mediterranean and does not grow naturally in England\n- **Shepherds**: all kinds of **work**, the **natural world** and our link to it, and **poets** (they sing and dance).\n- **Lambs**: the **innocence and purity** of rural life, as in “Lamb of God”. Wool usually comes from grown sheep, so naming lambs is meaningful.\n- **Ivy**: marriage, with the ivy (the woman) leaning on the oak (the man).",
+        "check": {
+          "type": "mcq",
+          "question": "What do the lambs mainly symbolize?",
+          "options": [
+            "Innocence and purity",
+            "Desire and passion",
+            "Wealth and luxury",
+            "Marriage and loyalty"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Lambs often stand for innocence and purity in Western literature, so they stress the purity of rural life."
+        }
+      }
+    ]
+  },
+  "glossary": [
+    {
+      "term": "Renaissance",
+      "definition": "The period in Europe when art and learning flourished again; in England, mainly the sixteenth century and a little after."
+    },
+    {
+      "term": "seduce",
+      "definition": "To try to win someone over into a love or physical relationship."
+    },
+    {
+      "term": "sensual",
+      "definition": "Connected with pleasures of the body and the senses."
+    },
+    {
+      "term": "idealized",
+      "definition": "Shown as perfect, better than it is in real life."
+    },
+    {
+      "term": "pastoral",
+      "definition": "Poetry about shepherds that shows simple country life as peaceful and beautiful."
+    },
+    {
+      "term": "stanza",
+      "definition": "A group of lines that forms one unit of a poem, a bit like a paragraph."
+    },
+    {
+      "term": "prove",
+      "definition": "In this poem it means to try or experience something."
+    },
+    {
+      "term": "grove",
+      "definition": "A small group of trees."
+    },
+    {
+      "term": "yields",
+      "definition": "Gives or offers."
+    },
+    {
+      "term": "madrigal",
+      "definition": "A song for several voices, popular in the Renaissance."
+    },
+    {
+      "term": "thee",
+      "definition": "An old word for “you”."
+    },
+    {
+      "term": "thy",
+      "definition": "An old word for “your”."
+    },
+    {
+      "term": "posy",
+      "forms": [
+        "posies"
+      ],
+      "definition": "A small bunch of flowers."
+    },
+    {
+      "term": "kirtle",
+      "definition": "A woman’s long dress or skirt, worn in the past."
+    },
+    {
+      "term": "myrtle",
+      "definition": "A flowering plant that grows naturally around the Mediterranean."
+    },
+    {
+      "term": "swain",
+      "definition": "A young man from the country, often a young shepherd."
+    },
+    {
+      "term": "metaphor",
+      "definition": "A comparison made without using “like” or “as”."
+    },
+    {
+      "term": "hyperbole",
+      "definition": "Deliberate exaggeration used to stress an idea."
+    },
+    {
+      "term": "alliteration",
+      "definition": "The same sound repeated at the beginning of nearby words."
+    },
+    {
+      "term": "couplet",
+      "definition": "A pair of lines next to each other, usually rhyming."
+    },
+    {
+      "term": "Aphrodite",
+      "definition": "The Greek goddess of love and desire."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "What does the speaker in “The Passionate Shepherd to His Love” ask his beloved to do?",
+      "options": [
+        "To live with him in the countryside and be his love",
+        "To move with him to the city and share his fortune",
+        "To remember him after he has left the countryside",
+        "To write him a song about the shepherds and their flocks"
+      ],
+      "correctAnswer": 0,
+      "category": "Meaning and stanzas",
+      "topic": "The shepherd’s invitation",
+      "difficulty": "easy",
+      "explanation": "The poem opens with “Come live with me and be my love”, and the life he describes is in the country. Nothing in it asks the beloved to go to the city; the city is the opposite of what he offers.",
+      "source": "lectures-9-10-text.md slides 5 and 9"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "What does the shepherd promise his beloved in the fourth stanza?",
+      "options": [
+        "A bed of roses and a cap of flowers",
+        "A belt of straw with coral clasps and amber studs",
+        "A wool gown and slippers with gold buckles",
+        "A kirtle covered with ivy and a crown of gold"
+      ],
+      "correctAnswer": 2,
+      "category": "Meaning and stanzas",
+      "topic": "The promises in each stanza",
+      "difficulty": "hard",
+      "explanation": "Stanza 4 offers “A gown made of the finest wool” and lined slippers with buckles of gold. The bed of roses and cap of flowers come in stanza 3, and the belt in stanza 5.",
+      "source": "lectures-9-10-text.md slides 6 and 10"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "How does the poem picture the life that the lovers will have?",
+      "options": [
+        "As full of joy, but spoiled by the pain of rejection",
+        "As beautiful and idealized, free from sin or sorrow",
+        "As simple and honest, with its share of hard work",
+        "As short and sad, because all beauty soon fades"
+      ],
+      "correctAnswer": 1,
+      "category": "Meaning and stanzas",
+      "topic": "The idealized picture of love",
+      "difficulty": "medium",
+      "explanation": "The shepherd describes intense pleasure “unpolluted by sin or sorrow” and leaves out the difficulties of real relationships. He never mentions hard work or rejection.",
+      "source": "lectures-9-10-text.md slide 8"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "What is the main message of the poem’s theme of love and pleasure?",
+      "options": [
+        "Love should wait until the lovers can face the future",
+        "Love is a spiritual bond that needs no physical pleasure",
+        "Love should be enjoyed freely, without guilt or fear",
+        "Love brings pain that only writing poetry can ease"
+      ],
+      "correctAnswer": 2,
+      "category": "Themes",
+      "topic": "Love and pleasure",
+      "difficulty": "medium",
+      "explanation": "The shepherd urges his beloved to enjoy the present moment without worrying about what may follow. The poem is full of physical, sensual pleasures, so it does not show love as purely spiritual.",
+      "source": "lectures-9-10-text.md slides 12–13"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "How does the poem present city life?",
+      "options": [
+        "Directly, in a stanza that describes its noise and dirt",
+        "Indirectly, as the stressful opposite of the countryside",
+        "As the place where the shepherd will buy the fine clothes",
+        "As a rich world that the shepherd secretly wishes to join"
+      ],
+      "correctAnswer": 1,
+      "category": "Themes",
+      "topic": "Country against city",
+      "difficulty": "hard",
+      "explanation": "All six stanzas describe the countryside; the city is only suggested as its opposite, noisy, dirty and stressful. No stanza describes the city directly.",
+      "source": "lectures-9-10-text.md slide 14"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "What does the pastoral tradition celebrate?",
+      "options": [
+        "The wealth and elegance of life at the royal court",
+        "The courage and honour of heroes in great battles",
+        "The hard work and struggle of farmers in winter",
+        "The innocence and beauty of rural life"
+      ],
+      "correctAnswer": 3,
+      "category": "Pastoral tradition",
+      "topic": "What pastoral poetry celebrates",
+      "difficulty": "easy",
+      "explanation": "Pastoral poetry celebrates the innocence and beauty of life in the country, usually through shepherds. It does not dwell on the hardship of farm work, and neither does this poem.",
+      "source": "lectures-9-10-text.md slide 15"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Which line from the poem is an example of hyperbole?",
+      "options": [
+        "“And a thousand fragrant posies”",
+        "“With Coral clasps and Amber studs”",
+        "“And we will sit upon the Rocks”",
+        "“By shallow Rivers to whose falls”"
+      ],
+      "correctAnswer": 0,
+      "category": "Poetic devices",
+      "topic": "Hyperbole",
+      "difficulty": "easy",
+      "explanation": "Promising “a thousand” posies exaggerates to stress how rich the life he offers will be. “Coral clasps” is the lecture’s example of alliteration, not of exaggeration.",
+      "source": "lectures-9-10-text.md slide 23"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "“Melodious birds sing Madrigals.” Which device does the lecture find in this line?",
+      "options": [
+        "Simile",
+        "Metaphor",
+        "Paradox",
+        "Hyperbole"
+      ],
+      "correctAnswer": 1,
+      "category": "Poetic devices",
+      "topic": "Metaphor",
+      "difficulty": "medium",
+      "explanation": "The birds’ singing is compared to madrigals, songs sung by people, without “like” or “as”, so it is a metaphor. A simile would need one of those words.",
+      "source": "lectures-9-10-text.md slide 24"
+    },
+    {
+      "id": "q9",
+      "type": "written",
+      "question": "Write a short note on the theme of love and pleasure in “The Passionate Shepherd to His Love”.",
+      "modelAnswer": "In “The Passionate Shepherd to His Love”, Christopher Marlowe shows love as a source of pleasure, beauty and happiness. The shepherd invites his beloved, “Come live with me and be my love”, and promises that together they will enjoy “all the pleasures” of nature. To persuade her, he offers beds of roses, lovely clothes, music, dancing and a peaceful life in the countryside. These romantic and sensual images express his passion and desire.\n\nHowever, his promises are not realistic. He talks only about the joys of love and ignores its problems and consequences. Beauty and happiness may not last forever, but he still asks her to enjoy the present moment. The main message is that love should be enjoyed freely, without guilt or fear of the future.",
+      "keyPoints": [
+        "Love is a source of pleasure, beauty and happiness",
+        "The promises: flowers, clothes, music and a peaceful life in nature",
+        "Romantic and sensual images express passion and desire",
+        "Unrealistic: problems and consequences of real life are ignored",
+        "Message: enjoy love now, freely, without guilt or fear of the future"
+      ],
+      "category": "Themes",
+      "topic": "Love and pleasure",
+      "difficulty": "medium",
+      "explanation": "A full note says how love is shown, gives the shepherd’s promises with a short quote, and then says why the picture is unrealistic and what the message is.",
+      "source": "lectures-9-10-text.md slides 12–13"
+    },
+    {
+      "id": "q10",
+      "type": "written",
+      "question": "Write a short note on country life against city life in “The Passionate Shepherd to His Love”.",
+      "modelAnswer": "Christopher Marlowe contrasts life in the country with life in the city. The shepherd presents the countryside as peaceful, beautiful and full of pleasure, with “Valleys, groves, hills, and fields”, shallow rivers, flowers and singing birds. He invites his beloved to live there with him and enjoy a simple, happy life full of love, music and rest. The city is never described directly, but it is suggested as the opposite: noisy, dirty and stressful, a place where people must work and face daily problems.\n\nThis reflects the pastoral tradition, which celebrates the innocence and beauty of rural life. However, the picture is unrealistic, because the shepherd ignores hard work, cold winters and changing seasons. For him, the country means happiness and freedom, while the city means stress.",
+      "keyPoints": [
+        "The country is peaceful, beautiful and full of pleasure, with examples from nature",
+        "The city is only implied: noisy, dirty and stressful",
+        "The shepherd invites his beloved to a simple, happy life in nature",
+        "This reflects the pastoral tradition of rural innocence and beauty",
+        "Unrealistic: hard work, cold winters and changing seasons are ignored"
+      ],
+      "category": "Themes",
+      "topic": "Country against city",
+      "difficulty": "hard",
+      "explanation": "A full note compares both sides, says that the city is only suggested, links the poem to the pastoral tradition and adds that the picture leaves out the hardships of country life.",
+      "source": "lectures-9-10-text.md slides 14–15"
+    }
+  ]
+}

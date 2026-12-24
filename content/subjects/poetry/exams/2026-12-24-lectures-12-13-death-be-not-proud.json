@@ -1,0 +1,383 @@
+{
+  "title": "02. “Death, be not proud”, Holy Sonnet 10 (Lectures 12–13)",
+  "icon": "💀",
+  "section": "Final",
+  "lang": "en",
+  "createdAt": "2026-12-24T05:35:13+02:00",
+  "kind": "generated",
+  "request": "20261224-033506",
+  "lesson": {
+    "part": 2,
+    "parts": 2,
+    "pages": [
+      {
+        "title": "Donne and the sonnet",
+        "body": "**John Donne** was an English poet and Christian cleric. “Holy Sonnet 10” is often called by its opening words, “**Death, be not proud**”.\n\n- It is the **tenth of nineteen “Holy Sonnets”**, also called “Divine Meditations” or “Divine Sonnets”, and one of his best works.\n- It was written around 1609–1610 and first published in **1633**.\n- It is a **devotional lyric**: it looks at life’s biggest questions through Donne’s religious beliefs.\n- Its defiance of death reflects his **Anglican** faith and personal suffering: he had become an Anglican, and he was suffering from a weakening fever.\n\nThe poem speaks **directly to Death** and argues that it is **powerless**: it is just a “short sleep” between life on earth and the eternal afterlife. So death is nothing to fear.",
+        "check": {
+          "type": "tf",
+          "question": "The speaker of the sonnet argues that death is something to be feared.",
+          "answer": false,
+          "explanation": "The poem argues the opposite: death is powerless, so it is nothing to fear."
+        }
+      },
+      {
+        "title": "The poem",
+        "body": "> Death, be not proud, though some have called thee\n> Mighty and dreadful, for thou art not so;\n> For those whom thou think’st thou dost overthrow\n> Die not, poor Death, nor yet canst thou kill me.\n> From rest and sleep, which but thy pictures be,\n> Much pleasure; then from thee much more must flow,\n> And soonest our best men with thee do go,\n> Rest of their bones, and soul’s delivery.\n\n> Thou art slave to fate, chance, kings, and desperate men,\n> And dost with poison, war, and sickness dwell,\n> And poppy or charms can make us sleep as well\n> And better than thy stroke; why swell’st thou then?\n> One short sleep past, we wake eternally,\n> And death shall be no more; Death, thou shalt die."
+      },
+      {
+        "title": "Lines 1–8: Death is humbled",
+        "body": "- **Lines 1–2**: Death is shown as an arrogant being who needs to be humbled. People have long called it “mighty and dreadful”, but the speaker answers with full authority: “thou art not so”.\n- **Lines 3–4**: Death only **thinks** it can kill; this is an illusion. “**Poor Death**” mocks it. “Nor yet canst thou kill me” rests on the Christian belief in eternity: you may take my body, but you can never truly kill me.\n- **Lines 5–6**: **rest and sleep** are just “pictures” of death. If they bring pleasure, death must bring much more.\n- **Lines 7–8**: the **best men** go with Death soonest, because they deserve its peaceful rest without the pains of a long life. Death is “**rest of their bones**, and **soul’s delivery**”, like a welcome friend: the body rests and the soul is set free.",
+        "check": {
+          "type": "mcq",
+          "question": "What is the effect of calling Death “poor Death”?",
+          "options": [
+            "It mocks Death for imagining that it has power",
+            "It asks the reader to honour Death",
+            "It shows that the speaker is afraid of Death",
+            "It praises Death for being humble"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The speaker is making fun of Death for living under the illusion that it has power over life."
+        }
+      },
+      {
+        "title": "Lines 9–14: the attack and the victory",
+        "body": "- **Lines 9–10**: the tone grows **stronger**. Death is not a master but a **slave** to “fate, chance, kings, and desperate men”. It keeps low company: “**poison, war, and sickness**”.\n- **Lines 11–12**: Death just brings sleep, and not even well. “**Poppy**” (opiate drugs) and “**charms**” (magic and spells) do it better. So “**why swell’st thou then?**”: why are you so puffed up with pride?\n- **Lines 13–14**: the reason for all the taunting. Death is “**one short sleep**”, after which “**we wake eternally**”. Then death shall be no more: “**Death, thou shalt die**.”\n\nRecall from Part 1: a **metaphor** compares directly, without “like” or “as”. Calling death a “short sleep” is one.",
+        "check": {
+          "type": "mcq",
+          "question": "What are “poppy” and “charms” in the poem?",
+          "options": [
+            "Opiate drugs and magic spells",
+            "Spring flowers and jewels",
+            "Prayers and holy songs",
+            "Weapons used in war"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Both bring sleep, and the speaker says they do it better than Death does."
+        }
+      },
+      {
+        "title": "Theme: the powerlessness of death",
+        "body": "Death **does not have the final say** over human beings.\n\n- Death is personified as a **vain, proud, boastful** figure that trades on its reputation as “mighty and dreadful”.\n- The speaker sees it as **petty and weak**, confronts it directly, and insists that it cannot “kill” him or anyone.\n- Death is not the frightening end people imagine: it is like a **stronger kind of sleep**. Rest feels good, so death will bring even more “pleasure”.\n- The body (the “bones”) rests, while the soul moves on to the **afterlife**.\n- Death is a **slave** to earthly things, and even as a sleep aid it is not impressive.\n- The afterlife is humanity’s **triumph** over death: in waking “eternally” in heaven, the one thing that dies is **death itself**.",
+        "check": {
+          "type": "tf",
+          "question": "In the poem, the afterlife stands for humanity’s triumph over death.",
+          "answer": true,
+          "explanation": "After the short rest of death comes eternal life, which defeats death’s supposed finality."
+        }
+      },
+      {
+        "title": "Apostrophe and personification",
+        "body": "**Apostrophe**: a writer addresses someone or something that **cannot respond**.\n- Donne uses it through the **whole poem**: it is an argument **with** death, not just about it.\n- One speaker does all the talking and accusing. Death cannot answer.\n\n**Personification**: giving **human qualities or feelings** to an object or an abstract idea.\n- Death becomes a proud, mistaken person. **Pride** and **mortality** (it will “die”) are human qualities.\n- It is **subtle and implicit**: the speaker **never describes how Death looks**. There is no traditional picture of a figure in a black hooded cloak with a **scythe**. The speaker strips Death of its power.\n\nThe two are closely linked: together they create a **clear enemy** to argue against.",
+        "check": {
+          "type": "tf",
+          "question": "The speaker stops addressing Death directly after the opening two lines.",
+          "answer": false,
+          "explanation": "Apostrophe runs through the entire poem, right up to “Death, thou shalt die”."
+        }
+      },
+      {
+        "title": "Paradox and oxymoron",
+        "body": "| | Paradox | Oxymoron |\n|---|---|---|\n| What it is | A statement that seems contradictory but makes logical sense | A familiar type of paradox: two contradictory terms joined |\n| Feature | More developed and sustained | Compressed |\n| Example | “Death, thou shalt die” | “pretty ugly”, “crash landing” |\n\n- The poem’s central **conceit**, Death’s ultimate powerlessness, builds through the three **quatrains** to a paradox in the final **couplet**.\n- If death is just “one short sleep” before eternal life, it does not really end our lives. So, paradoxically, **mortality is mortal**: Death itself “shall die”.",
+        "check": {
+          "type": "tf",
+          "question": "A paradox is more compressed than an oxymoron.",
+          "answer": false,
+          "explanation": "It is the other way round: compression is the chief feature of the oxymoron, while a paradox is more developed and sustained."
+        }
+      },
+      {
+        "title": "Structure and form",
+        "body": "The sonnet **blends** the **Petrarchan** and **English** forms.\n\n| Part | Rhyme | What it does |\n|---|---|---|\n| **Octave** (lines 1–8) | ABBA ABBA (Petrarchan) | Argues against death’s power |\n| **Sestet** (lines 9–14) | CDDCEE | Makes the argument stronger and ends in a forceful **couplet** (as in an English sonnet) |\n\n- The subtle **volta** is at **line 9**, where the rhyme changes and the defiance deepens.\n- It is written mostly in **iambic pentameter**: five feet, about ten syllables, unstressed then stressed (da-DUM).\n- The steady meter gives a **calm, confident** tone, with slight variations (at the start of line 1, and in lines 9, 11 and 13).",
+        "check": {
+          "type": "tf",
+          "question": "The volta of the sonnet comes at line 9.",
+          "answer": true,
+          "explanation": "At line 9 the rhyme scheme shifts and the speaker’s defiance deepens."
+        }
+      }
+    ]
+  },
+  "glossary": [
+    {
+      "term": "cleric",
+      "definition": "A person who works as a priest or minister in a church."
+    },
+    {
+      "term": "devotional lyric",
+      "definition": "A short, personal poem that expresses religious feeling."
+    },
+    {
+      "term": "Anglican",
+      "definition": "Belonging to the Church of England."
+    },
+    {
+      "term": "defiance",
+      "definition": "A bold refusal to give in to someone or something."
+    },
+    {
+      "term": "thee",
+      "forms": [
+        "thou",
+        "thy"
+      ],
+      "definition": "Old words for “you” and “your”."
+    },
+    {
+      "term": "swell’st",
+      "forms": [
+        "swell"
+      ],
+      "definition": "To puff up; here, to be full of pride."
+    },
+    {
+      "term": "poppy",
+      "definition": "A flower whose juice is used to make opium, a drug that causes sleep."
+    },
+    {
+      "term": "charms",
+      "definition": "Magic words or objects believed to have special power."
+    },
+    {
+      "term": "apostrophe",
+      "definition": "A figure of speech that talks to someone absent, dead or unable to answer. It is not the punctuation mark here."
+    },
+    {
+      "term": "personification",
+      "forms": [
+        "personified",
+        "personifies"
+      ],
+      "definition": "Treating a thing or an idea as if it were a person."
+    },
+    {
+      "term": "mortality",
+      "definition": "The fact of being something that must die."
+    },
+    {
+      "term": "understatement",
+      "definition": "Making something sound smaller or less important than it is, on purpose."
+    },
+    {
+      "term": "onomatopoeia",
+      "definition": "A word that imitates the sound it names, such as “buzz” or “splash”."
+    },
+    {
+      "term": "scythe",
+      "definition": "A tool with a long curved blade for cutting crops."
+    },
+    {
+      "term": "paradox",
+      "forms": [
+        "paradoxically"
+      ],
+      "definition": "Something that seems to contradict itself but can still be true."
+    },
+    {
+      "term": "oxymoron",
+      "definition": "A short phrase that puts together two words with opposite meanings."
+    },
+    {
+      "term": "conceit",
+      "definition": "An elaborate idea or comparison that a poem develops at length."
+    },
+    {
+      "term": "quatrain",
+      "definition": "A group of four lines."
+    },
+    {
+      "term": "couplet",
+      "definition": "Two lines in a row that usually rhyme."
+    },
+    {
+      "term": "octave",
+      "definition": "The first eight lines of a sonnet."
+    },
+    {
+      "term": "sestet",
+      "definition": "The last six lines of a sonnet."
+    },
+    {
+      "term": "volta",
+      "definition": "The turn in a sonnet, where the argument or mood shifts."
+    },
+    {
+      "term": "iambic pentameter",
+      "definition": "A line of five pairs of syllables, each pair going unstressed then stressed."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Addressing someone or something that cannot reply is called ___.",
+      "options": [
+        "apostrophe",
+        "paradox",
+        "oxymoron",
+        "conceit"
+      ],
+      "correctAnswer": 0,
+      "category": "Literary devices",
+      "topic": "Apostrophe",
+      "difficulty": "easy",
+      "explanation": "Apostrophe is addressing a subject who cannot respond; in this sonnet the speaker talks to Death throughout. A conceit is an elaborate idea or comparison, not a way of addressing someone.",
+      "source": "lectures-12-13-text.md slide 8"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "“Death, be not proud.” Giving Death the human feeling of pride is an example of ___.",
+      "options": [
+        "understatement",
+        "personification",
+        "onomatopoeia",
+        "oxymoron"
+      ],
+      "correctAnswer": 1,
+      "category": "Literary devices",
+      "topic": "Personification",
+      "difficulty": "easy",
+      "explanation": "Personification gives human qualities or feelings to an object or an abstract idea. Pride is a human feeling, so telling Death not to be proud turns it into a person. An oxymoron would join two contradictory words.",
+      "source": "lectures-12-13-text.md slides 19-20"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "“Death, thou shalt die.” This statement seems impossible, yet it makes sense. It is an example of ___.",
+      "options": [
+        "hyperbole",
+        "simile",
+        "paradox",
+        "alliteration"
+      ],
+      "correctAnswer": 2,
+      "category": "Literary devices",
+      "topic": "Paradox",
+      "difficulty": "medium",
+      "explanation": "A paradox looks contradictory but can be understood logically: if people wake into eternal life, it is death that comes to an end. It is not hyperbole, because the speaker is not exaggerating but reaching the conclusion of the argument.",
+      "source": "lectures-12-13-text.md slides 21-22"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "“Pretty ugly” and “crash landing” press two contradictory terms together. Each is ___.",
+      "options": [
+        "a conceit",
+        "an oxymoron",
+        "an apostrophe",
+        "a personification"
+      ],
+      "correctAnswer": 1,
+      "category": "Literary devices",
+      "topic": "Oxymoron",
+      "difficulty": "easy",
+      "explanation": "An oxymoron links two apparently contradictory terms in a very compressed way. A conceit is the opposite of compressed: it is developed at length.",
+      "source": "lectures-12-13-text.md slide 21"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "“One short sleep past, we wake eternally.” Calling death a “short sleep” is ___.",
+      "options": [
+        "a simile",
+        "a metaphor",
+        "an oxymoron",
+        "a hyperbole"
+      ],
+      "correctAnswer": 1,
+      "category": "Literary devices",
+      "topic": "Metaphor of sleep",
+      "difficulty": "medium",
+      "explanation": "The line calls death a sleep directly, without “like” or “as”, so it is a metaphor. It makes death seem brief and harmless, something we wake from. A simile would need a word such as “like”.",
+      "source": "lectures-12-13-text.md slides 6 and 14"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "What is the rhyme scheme of “Death, be not proud”?",
+      "options": [
+        "ABBA ABBA CDECDE",
+        "ABAB CDCD EFEF GG",
+        "ABBA ABBA CDDCEE",
+        "ABAB BCBC CDCD EE"
+      ],
+      "correctAnswer": 2,
+      "category": "Form",
+      "topic": "Rhyme scheme",
+      "difficulty": "hard",
+      "explanation": "The octave is ABBA ABBA, as in a Petrarchan sonnet, and the sestet is CDDCEE, ending in a rhymed couplet as an English sonnet does. ABBA ABBA CDECDE is a Petrarchan pattern that does not end in a couplet.",
+      "source": "lectures-12-13-text.md slide 23"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "According to the speaker, why do “our best men” go with Death soonest?",
+      "options": [
+        "They deserve the peace of death without a long, painful life",
+        "Death envies them most and wants to punish them for their pride",
+        "They are braver in war, so they meet danger more often than others",
+        "Their souls need a longer time to be prepared for the life to come"
+      ],
+      "correctAnswer": 0,
+      "category": "Meaning",
+      "topic": "Lines 7–8",
+      "difficulty": "medium",
+      "explanation": "The speaker suggests that the best people deserve death’s peaceful rest sooner, without the pains of a long life: it is “rest of their bones, and soul’s delivery”. War appears in the poem as one of Death’s lowly companions, not as a reason here.",
+      "source": "lectures-12-13-text.md slide 11"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "Why is the personification of Death in this sonnet called subtle and implicit?",
+      "options": [
+        "The speaker talks about Death but does not talk to it",
+        "The speaker never describes what Death looks like",
+        "Death is not named until the final couplet of the poem",
+        "Death is pictured as a hooded figure holding a scythe"
+      ],
+      "correctAnswer": 1,
+      "category": "Literary devices",
+      "topic": "Subtle personification",
+      "difficulty": "hard",
+      "explanation": "The speaker does not describe Death’s appearance, with no cloak or scythe; its human nature is suggested by the direct address and by pride and mortality. The speaker does talk to Death, from the very first line.",
+      "source": "lectures-12-13-text.md slides 19-20"
+    },
+    {
+      "id": "q9",
+      "type": "written",
+      "question": "Write a short note on how Donne uses apostrophe and personification in “Death, be not proud” (about 120 words).",
+      "modelAnswer": "Donne uses apostrophe throughout the sonnet. Apostrophe means speaking to someone or something that cannot answer, and here the speaker talks straight to Death: “Death, be not proud.” This turns the poem into an argument with death, not just about it.\n\nPersonification means giving human qualities to a thing or an idea. Donne presents Death as a proud and mistaken person who wrongly believes that he can kill. He gives Death two human qualities, pride and mortality: Death is told not to be proud, and that he will die. However, Donne never describes Death’s appearance, so the personification is subtle.\n\nTogether, the two devices create a clear enemy that the speaker can accuse, mock and finally defeat.",
+      "keyPoints": [
+        "Apostrophe: addressing Death, which cannot respond, through the whole poem",
+        "Personification: Death as a proud, mistaken human-like figure",
+        "Death’s human qualities: pride and mortality",
+        "The personification is subtle: Death’s appearance is not described",
+        "Together they create a clear enemy to argue against"
+      ],
+      "category": "Literary devices",
+      "topic": "Apostrophe and personification",
+      "difficulty": "medium",
+      "explanation": "Define each device, show it with a quotation and say what it does. Ending with how the two work together makes the note complete.",
+      "source": "lectures-12-13-text.md slides 18-20"
+    },
+    {
+      "id": "q10",
+      "type": "written",
+      "question": "Write an essay on the theme of the powerlessness of death in Donne’s “Death, be not proud” (about 250 words).",
+      "modelAnswer": "John Donne’s “Holy Sonnet 10” argues that death is powerless and that there is no reason to fear it. The speaker, strengthened by Christian faith in eternal life, speaks straight to Death as if it were a proud person who needs to be humbled.\n\nFirst, he denies Death’s reputation. Some people have called Death “mighty and dreadful”, but it is not. Death only thinks that it kills people; in fact, “poor Death” cannot truly kill the speaker, because his soul will live after his body dies.\n\nSecond, he shows that death is something pleasant. Rest and sleep are only pictures of death, and they give us pleasure, so death must give even more. That is why “our best men” go with it soonest: their bones find rest and their souls are set free.\n\nThird, he insults Death. It is not a master but a slave to “fate, chance, kings, and desperate men”, and it keeps low company: “poison, war, and sickness”. Even as a bringer of sleep it is weak, since “poppy” and “charms” can make us sleep better. So why is Death so swollen with pride?\n\nFinally, the couplet gives the strongest answer: “One short sleep past, we wake eternally.” Death is only a short sleep before eternal life. After that, there will be no more death. The paradox “Death, thou shalt die” shows that the only thing that really dies is death itself.\n\nIn short, Donne turns a frightening enemy into a weak one, and faith wins the victory.",
+      "keyPoints": [
+        "Thesis: death has no real power and need not be feared, because of eternal life",
+        "Death is personified and addressed directly: it is not “mighty and dreadful”",
+        "Death is like rest and sleep, a welcome rest for the best men",
+        "Death is a slave with lowly companions, weaker than poppy and charms",
+        "The couplet: we wake eternally, and Death itself shall die (paradox)"
+      ],
+      "category": "Theme",
+      "topic": "The powerlessness of death",
+      "difficulty": "hard",
+      "explanation": "The professor named this poem as an essay topic. Follow the order of the poem: the humbling of Death, the comparison with sleep, the insults, and the final paradox.",
+      "source": "lectures-12-13-text.md slides 8-17"
+    }
+  ]
+}

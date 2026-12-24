@@ -1,0 +1,521 @@
+{
+  "title": "11. Mock Final: All Lectures",
+  "icon": "🎓",
+  "section": "Final",
+  "lang": "en",
+  "createdAt": "2026-12-24T05:45:16+02:00",
+  "kind": "generated",
+  "request": "20261224-034201",
+  "lesson": {
+    "pages": [
+      {
+        "title": "How the final works",
+        "body": "The real final has **three questions**:\n\n| Question | What you do |\n|---|---|\n| **1** | Answer **12 multiple-choice** questions on **literary devices** |\n| **2** | Write **2 short notes** of your choice: on the **themes of any poem**, and on the **characteristics of metaphysical poetry** |\n| **3** | Write **1 essay** from **2 topics**: a theme from any poem, or Donne’s **“Death, be not proud”** |\n\nIn the real exam you **choose** which 2 notes and which 1 essay to write.\n\nIn this mock, **write them all** for practice: 14 multiple-choice questions, 4 short notes and 2 essays."
+      },
+      {
+        "title": "Devices: comparison and meaning",
+        "body": "| Device | Meaning | Example (poem) |\n|---|---|---|\n| **Simile** | Compares two unlike things with “like” or “as” | “Like to the lark” (Sonnet 29) |\n| **Metaphor** | Compares directly, without “like” or “as” | Death as “one short sleep” (Death, be not proud) |\n| **Conceit** | An extended, elaborate, intellectual metaphor | Death’s powerlessness, built through the poem (Death, be not proud) |\n| **Personification** | Gives human qualities to a thing or idea | The tide “made my pains his prey” (Sonnet 75) |\n| **Apostrophe** | Speaking to someone or something that cannot reply | All of “Death, be not proud” |\n| **Symbolism** | A thing stands for an idea | The waves stand for time (Sonnet 75); the lark stands for hope (Sonnet 29) |\n| **Imagery** | Words that make the reader see or hear | “the blackest face of woe” (Astrophil and Stella); “deaf heaven” (Sonnet 29) |\n| **Synecdoche** | A part stands for the whole | “men’s eyes” stand for people’s judgment (Sonnet 29) |\n| **Hyperbole** | Deliberate exaggeration | “Biting my truant pen”: a pen that refuses to work (Astrophil and Stella) |",
+        "check": {
+          "type": "tf",
+          "question": "A conceit is a quick, familiar likeness that needs very little thought.",
+          "answer": false,
+          "explanation": "A conceit is elaborate and intellectual: an extended, surprising comparison."
+        }
+      },
+      {
+        "title": "Devices: contradiction and wordplay",
+        "body": "| Device | Meaning | Example (poem) |\n|---|---|---|\n| **Paradox** | Seems to contradict itself but makes sense | “Death, thou shalt die” (Death, be not proud) |\n| **Oxymoron** | Two contradictory words joined together | “halting forth” (Astrophil and Stella) |\n| **Antanaclasis** | The same word repeated with a new meaning | “vain”: proud, then useless (Sonnet 75) |\n| **Polyptoton** | The same root repeated in different forms | “mortal / immortalize”, “live / life” (Sonnet 75) |\n| **Pun** | Playing with words, such as two meanings of one word | “vain” again: antanaclasis is a type of pun (Sonnet 75) |\n| **Irony** | Wit suggesting a deeper meaning, often the opposite of what you expect | “poor Death”: the feared killer is pitied (Death, be not proud) |"
+      },
+      {
+        "title": "Devices: sound and structure",
+        "body": "| Device | Meaning | Example (poem) |\n|---|---|---|\n| **Alliteration** | The same first sound in nearby words | “waves”, “washed”, “away” (Sonnet 75) |\n| **Assonance** | The same vowel sound in nearby words | Long /ay/: “day”, “name”, “came” (Sonnet 75) |\n| **Consonance** | The same consonant sound in nearby words, anywhere in the word | /k/ in “like”, “decay”, “eke” (Sonnet 75) |\n| **Parallelism** | Matching grammatical structures | “But came the waves” / “But came the tide” (Sonnet 75) |\n| **Enjambment** | A sentence runs on into the next line with no punctuation | “arising / From sullen earth” (Sonnet 29) |",
+        "check": {
+          "type": "mcq",
+          "question": "In “Our love shall live, and later life renew”, the repeated first sound /l/ is an example of which device?",
+          "options": [
+            "Alliteration",
+            "Assonance",
+            "Parallelism",
+            "Enjambment"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The words start with the same sound, which is alliteration."
+        }
+      },
+      {
+        "title": "Devices that are easy to mix up",
+        "body": "| Pair | How to tell them apart |\n|---|---|\n| **Simile** or **metaphor** | With “like” or “as”: simile. Without: metaphor |\n| **Alliteration**, **assonance** or **consonance** | First sounds: alliteration. Vowel sounds: assonance. Consonants anywhere in the word: consonance |\n| **Paradox** or **oxymoron** | A whole idea that seems impossible: paradox. Two opposite words side by side: oxymoron (a short kind of paradox) |\n| **Apostrophe** or **personification** | Talking **to** it: apostrophe. Making it act or feel like a person: personification |\n| **Antanaclasis** or **polyptoton** | Same word, new meaning: antanaclasis. Same root, new form: polyptoton |\n\nA line can hold two devices. Check what the question points to: a **sound**, a **comparison**, or **who is spoken to**."
+      },
+      {
+        "title": "The types of sonnet",
+        "body": "A **sonnet** has **14 lines** of **iambic pentameter** and a strict rhyme pattern. It began in **13th-century Italy** (Dante and **Petrarch**).\n\n| Type and structure | Rhyme scheme | Example |\n|---|---|---|\n| **Petrarchan** (Italian): **octave** (8 lines, a problem) + **sestet** (6 lines, a resolution) | ABBAABBA, then CDECDE, CDCDCD or CDDCEE | Petrarch’s Sonnet 28 |\n| **Shakespearean** (English): 3 **quatrains** + **couplet** | ABAB CDCD EFEF GG | Sonnet 18, Sonnet 29 |\n| **Spenserian**: 3 linked quatrains + couplet | ABAB BCBC CDCD EE | Sonnet 75 |\n\n- The **Elizabethan** sonnet is named as a fourth type.\n- **Wyatt** translated Petrarch and wrote Petrarchan sonnets; **Henry Howard** (Surrey) introduced the English sonnet.\n- A **heroic couplet** closes Sonnet 29 and unites its hope and gratitude.",
+        "check": {
+          "type": "tf",
+          "question": "The Spenserian sonnet links its quatrains by carrying a rhyme from each one into the next.",
+          "answer": true,
+          "explanation": "Its rhyme scheme is ABAB BCBC CDCD EE, so the quatrains are interlocked."
+        }
+      },
+      {
+        "title": "The four poems at a glance",
+        "body": "| Poem and poet | Rhyme and turn (**volta**) | Main themes |\n|---|---|---|\n| **Sonnet 75**, Edmund Spenser | ABAB BCBC CDCD EE. “Not so”, after line 8 | Poetry immortalizes; time destroys |\n| **Sonnet 29**, William Shakespeare | ABAB CDCD EFEF GG. “Yet”, line 9 | Despair and envy; love as wealth |\n| **Astrophil and Stella** (sonnet 1), Sir Philip Sidney | ABAB ABAB CDCD EE. “But”, line 9 | Imagination; the power of poetry |\n| **Death, be not proud**, John Donne | ABBA ABBA CDDCEE. Line 9 | Death is powerless |\n\n### The poets and key facts\n\n- **Spenser**: Sonnet 75 is from **“Amoretti”** (1595), 89 sonnets on his courtship of and marriage to **Elizabeth Boyle**, his second wife.\n- **Shakespeare**: Sonnet 29 was probably written in the 1590s and published in **1609**.\n- **Sidney** (1554–1586): poet, **courtier, scholar and soldier**. His sequence has 108 sonnets and 11 songs, published in **1591**, after his death.\n- **Donne**: poet and Christian **cleric**. The poem is Holy Sonnet 10 of 19, published in **1633**."
+      },
+      {
+        "title": "Themes of the four poems",
+        "body": "### Astrophil and Stella: creativity and imagination\n- He studies other poets (“turning others’ leaves”) but gets **writer’s block** (“halting forth”, “truant pen”).\n- **Invention** (imagination) is **Nature’s child**; **Study** is a cruel stepmother.\n- The **Muse**: “look in thy heart, and write.”\n\n### Astrophil and Stella: the power of poetry\n- Poetry can move hearts and change lives.\n- The chain: **pleasure, reading, knowing, pity, grace**\n- Sincere poetry comes from the heart.\n\n### Sonnet 29: self-pity, isolation and despair\n- “in disgrace”, “all alone”, “outcast”, “deaf heaven”, “bootless cries”\n- **Comparing himself with others** brings envy and self-pity, which isolate him more.\n- “When”: this happens often. “Yet”: love lifts him, and it is wealth.\n\n### Sonnet 75: the immortalizing power of poetry\n- Waves (time) wash her name away twice.\n- She says it is vain to immortalize a mortal thing.\n- “Not so”: his verse will “eternize” her virtues; she will “live by fame”.\n- Their love will live and be renewed through the poem.\n\n### Death, be not proud: the powerlessness of death\n- Death is not “mighty and dreadful”; it is like rest and sleep.\n- It is a slave, weaker than “poppy” or “charms” at bringing sleep.\n- “we wake eternally… Death, thou shalt die.”",
+        "check": {
+          "type": "tf",
+          "question": "In “Loving in truth”, the Muse tells Astrophil to study other poets more closely.",
+          "answer": false,
+          "explanation": "The Muse tells him to look in his heart and write."
+        }
+      },
+      {
+        "title": "The age and metaphysical poetry",
+        "body": "### The 16th and 17th centuries\n- Great **literary innovation**; the sonnet and iambic pentameter became popular.\n- **Renaissance humanism**: human potential, knowledge and creativity, with classical and Italian influence.\n- **Courtly love** (an unreachable beloved), **pastoral** (idealized country life) and **religious** themes.\n\n### Metaphysical poetry\nIt emerged at the end of the 16th century and peaked in the **17th**.\n\n| Characteristic | What it means |\n|---|---|\n| **Spoken quality** | A conversational, personal tone |\n| **Colloquial diction** | Everyday language |\n| **Philosophical exploration** | Big questions: God, reality, free will |\n| **Conceits** | Surprising comparisons between very different things |\n| **Paradoxes** | Tension between opposite ideas: “Death, thou shalt die” |\n| **Wit** | Irony, puns, strange metaphors, hyperbole |\n| **Relaxed meter** | Flows naturally, like conversation |\n\n- **Themes:** love and spirituality; fate and free will; mourning and sin\n- **Poets:** **John Donne** (best known), Henry Vaughan, Andrew Marvell, George Herbert, Richard Crashaw, John Milton",
+        "check": {
+          "type": "tf",
+          "question": "Metaphysical poets followed a tight, formal meter more carefully than other poets of their time.",
+          "answer": false,
+          "explanation": "They relaxed the meter, so their poems flow like conversation."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "In “Sonnet 75”, the waves that wash the name away stand for the passing of time. This use of the waves is an example of ___.",
+      "options": [
+        "symbolism",
+        "synecdoche",
+        "simile",
+        "hyperbole"
+      ],
+      "correctAnswer": 0,
+      "category": "Literary devices",
+      "topic": "Symbolism",
+      "difficulty": "easy",
+      "explanation": "The waves are something you can see that stands for an idea: time, which will one day wash away her memory. A simile would need “like” or “as”.",
+      "source": "all-lessons-for-the-final.md, Sonnet 75: lines 1–4"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "Using wit to suggest a meaning that is often the opposite of what the reader expects is called ___.",
+      "options": [
+        "paradox",
+        "irony",
+        "pun",
+        "hyperbole"
+      ],
+      "correctAnswer": 1,
+      "category": "Literary devices",
+      "topic": "Irony",
+      "difficulty": "medium",
+      "explanation": "Irony uses wit to point to a deeper meaning, often the reverse of what you expect. A paradox is different: it is a statement that seems to contradict itself but makes sense.",
+      "source": "all-lessons-for-the-final.md, Metaphysical poetry: wit and imagery"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "In “Sonnet 29”, the speaker is “With what I most enjoy contented least”. Being least pleased by the very thing he enjoys most is an example of ___.",
+      "options": [
+        "apostrophe",
+        "synecdoche",
+        "paradox",
+        "simile"
+      ],
+      "correctAnswer": 2,
+      "category": "Literary devices",
+      "topic": "Paradox",
+      "difficulty": "hard",
+      "explanation": "The line sounds like a contradiction, since what we enjoy most should please us most. Yet it makes sense for an unhappy, envious man who cannot enjoy what he has, so it is a paradox.",
+      "source": "all-lessons-for-the-final.md, Sonnet 29: line 8; paradox"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "“Oft turning others’ leaves, to see if thence would flow / Some fresh and fruitful showers upon my sunburn’d brain.” The way the sentence carries straight on from “flow” into the next line is called ___.",
+      "options": [
+        "parallelism",
+        "antanaclasis",
+        "apostrophe",
+        "enjambment"
+      ],
+      "correctAnswer": 3,
+      "category": "Literary devices",
+      "topic": "Enjambment",
+      "difficulty": "easy",
+      "explanation": "The thought runs past the end of the line with no punctuation after “flow”, pushing the reader on. That is enjambment, as in “arising / From sullen earth” in “Sonnet 29”.",
+      "source": "all-lessons-for-the-final.md, Astrophil and Stella: the poem; enjambment"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "Repeating one word so that it means something different the second time is called ___.",
+      "options": [
+        "antanaclasis",
+        "polyptoton",
+        "parallelism",
+        "oxymoron"
+      ],
+      "correctAnswer": 0,
+      "category": "Literary devices",
+      "topic": "Antanaclasis",
+      "difficulty": "medium",
+      "explanation": "Antanaclasis keeps the word and changes its meaning, as with “vain” (proud, then useless) in “Sonnet 75”. Polyptoton is the tempting choice, but it changes the form of words from the same root.",
+      "source": "all-lessons-for-the-final.md, Sonnet 75 devices: antanaclasis"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "“For I myself shall like to this decay, / And eke my name be wiped out likewise.” The long /i/ sound heard in “I”, “like”, “my” and “likewise” is an example of ___.",
+      "options": [
+        "consonance",
+        "assonance",
+        "alliteration",
+        "parallelism"
+      ],
+      "correctAnswer": 1,
+      "category": "Literary devices",
+      "topic": "Assonance",
+      "difficulty": "medium",
+      "explanation": "Assonance repeats a vowel sound in nearby words, and here it is the long /i/. Consonance and alliteration are about consonant or first sounds instead.",
+      "source": "all-lessons-for-the-final.md, Sonnet 75 devices: assonance"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Donne’s speaker does not say “Death is not mighty”. He turns to Death itself and says “thou art not so”. Speaking straight to Death in this way is ___.",
+      "options": [
+        "synecdoche",
+        "antanaclasis",
+        "apostrophe",
+        "simile"
+      ],
+      "correctAnswer": 2,
+      "category": "Literary devices",
+      "topic": "Apostrophe",
+      "difficulty": "medium",
+      "explanation": "Apostrophe is speaking directly to someone or something that cannot answer, and Donne keeps it up through the whole poem. Personification is close to it, but that is giving Death human qualities such as pride.",
+      "source": "all-lessons-for-the-final.md, Death, be not proud: apostrophe"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "Which device repeats a consonant sound anywhere in nearby words, not just at the start, as with the /r/ in “verse”, “virtues” and “rare”?",
+      "options": [
+        "Assonance",
+        "Polyptoton",
+        "Parallelism",
+        "Consonance"
+      ],
+      "correctAnswer": 3,
+      "category": "Literary devices",
+      "topic": "Consonance",
+      "difficulty": "hard",
+      "explanation": "Consonance is the repetition of consonant sounds in nearby words, wherever they fall; here /r/ is inside “verse” and “virtues”. Assonance does the same thing with vowel sounds.",
+      "source": "all-lessons-for-the-final.md, Sonnet 75 devices: consonance"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "“Desiring this man’s art and that man’s scope.” The matching pattern of “this man’s art” and “that man’s scope” is an example of ___.",
+      "options": [
+        "parallelism",
+        "antanaclasis",
+        "oxymoron",
+        "apostrophe"
+      ],
+      "correctAnswer": 0,
+      "category": "Literary devices",
+      "topic": "Parallelism",
+      "difficulty": "easy",
+      "explanation": "Both phrases are built the same way, which balances the two things he envies. “Man’s” is repeated but its meaning does not change, so it is not antanaclasis.",
+      "source": "all-lessons-for-the-final.md, Sonnet 29: line 7; parallelism"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "“Pleasure might cause her read, reading might make her know, / Knowledge might pity win.” The pairs “read / reading” and “know / Knowledge” are examples of ___.",
+      "options": [
+        "antanaclasis",
+        "polyptoton",
+        "oxymoron",
+        "symbolism"
+      ],
+      "correctAnswer": 1,
+      "category": "Literary devices",
+      "topic": "Polyptoton",
+      "difficulty": "hard",
+      "explanation": "Each pair repeats one root in a different form, which is polyptoton. Antanaclasis would repeat the same word with a new meaning, as with “vain” in “Sonnet 75”.",
+      "source": "all-lessons-for-the-final.md, Astrophil and Stella: lines 3–4; polyptoton"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "What is the rhyme scheme of the Shakespearean (English) sonnet?",
+      "options": [
+        "ABAB BCBC CDCD EE",
+        "ABAB ABAB CDCD EE",
+        "ABAB CDCD EFEF GG",
+        "ABBAABBA CDECDE"
+      ],
+      "correctAnswer": 2,
+      "category": "Sonnet form and poets",
+      "topic": "Shakespearean rhyme scheme",
+      "difficulty": "easy",
+      "explanation": "Three quatrains, each with new rhymes, lead to a final couplet. ABAB BCBC CDCD EE is the Spenserian scheme, where a rhyme carries from each quatrain into the next.",
+      "source": "all-lessons-for-the-final.md, The sonnet and its types"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "In “Sonnet 29”, what mainly pushes the speaker into self-pity and isolation?",
+      "options": [
+        "Losing his beloved to an early death",
+        "Failing to find words for his verse",
+        "Watching time erase all that he writes",
+        "Comparing himself with other people"
+      ],
+      "correctAnswer": 3,
+      "category": "Themes of the poems",
+      "topic": "Self-pity and comparison in Sonnet 29",
+      "difficulty": "medium",
+      "explanation": "He measures himself against others: “featured like him”, “this man’s art and that man’s scope”. This comparison results in self-pity, which cuts him off even further.",
+      "source": "all-lessons-for-the-final.md, Sonnet 29: theme 1"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "question": "Which of these poets belongs to the metaphysical poets?",
+      "options": [
+        "George Herbert",
+        "Edmund Spenser",
+        "Sir Philip Sidney",
+        "Sir Thomas Wyatt"
+      ],
+      "correctAnswer": 0,
+      "category": "Metaphysical poetry",
+      "topic": "Metaphysical poets",
+      "difficulty": "easy",
+      "explanation": "Herbert is listed with Donne, Vaughan, Marvell, Crashaw and Milton. Spenser and Sidney were major Elizabethan poets, and Wyatt brought the Petrarchan sonnet into English.",
+      "source": "all-lessons-for-the-final.md, Characteristics of metaphysical poetry: the poets"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "question": "Which description fits Sir Philip Sidney, the author of “Astrophil and Stella”?",
+      "options": [
+        "A poet who was also a Christian cleric",
+        "A poet who was also a courtier and soldier",
+        "A poet who translated Petrarch into English",
+        "A poet who wrote the “Amoretti” sonnets"
+      ],
+      "correctAnswer": 1,
+      "category": "Sonnet form and poets",
+      "topic": "Sir Philip Sidney",
+      "difficulty": "medium",
+      "explanation": "Sidney (1554–1586) was a poet, courtier, scholar and soldier of the Elizabethan era. The cleric is Donne, Wyatt translated Petrarch, and Spenser wrote “Amoretti”.",
+      "source": "all-lessons-for-the-final.md, Sir Philip Sidney and Astrophil and Stella"
+    },
+    {
+      "id": "q15",
+      "type": "written",
+      "question": "Write a short note on the characteristics of metaphysical poetry (about 120 words).",
+      "modelAnswer": "Metaphysical poetry breaks away from the formal poetry of its time. First, it has a spoken quality: its conversational tone feels personal and direct, as when Donne asks Death, “why swell’st thou then?” It also uses colloquial diction, everyday language that makes complex ideas easy to relate to.\n\nSecond, it explores philosophical questions, such as whether God exists or whether humans have free will.\n\nThird, it is famous for metaphysical conceits, elaborate and surprising comparisons between very different things, such as love and religion. It also uses paradoxes, like “Death, thou shalt die”, as well as irony, puns, strange metaphors and hyperbole to make readers think beyond the obvious.\n\nFinally, its meter is relaxed, which gives the poems a natural flow.",
+      "keyPoints": [
+        "Spoken quality and colloquial diction: a conversational tone in everyday language",
+        "Philosophical exploration of big questions (God, reality, free will)",
+        "Metaphysical conceits: surprising comparisons between very different things",
+        "Paradoxes and contradictions",
+        "Irony, puns, strange metaphors and hyperbole",
+        "Relaxed meter with a natural flow"
+      ],
+      "category": "Metaphysical poetry",
+      "topic": "Characteristics of metaphysical poetry",
+      "difficulty": "medium",
+      "explanation": "Go through the characteristics one by one: how it sounds, the big questions it asks, its conceits and wit, and its meter. A short quote from Donne shows you can apply them.",
+      "source": "all-lessons-for-the-final.md, Model answers to reuse"
+    },
+    {
+      "id": "q16",
+      "type": "written",
+      "question": "Write a short note on the theme of creativity and imagination in “Astrophil and Stella” (about 120 words).",
+      "modelAnswer": "Sidney’s first sonnet, “Loving in truth”, shows that good poetry comes from natural imagination, not from hard study. Astrophil wants to write beautiful verse to win Stella’s heart. He studies other poets’ work, “turning others’ leaves”, hoping to find fresh ideas for his “sunburn’d brain”. However, he suffers from writer’s block: the words come “halting forth”, and his pen is “truant”.\n\nThe reason is that he is only imitating others. “Invention”, which means imagination and creative power, is “Nature’s child”, while “Study” is like a cruel stepmother that drives it away. In the end, his Muse tells him, “look in thy heart, and write.” This means that real creativity grows from sincere feelings, not from copying.",
+      "keyPoints": [
+        "Astrophil studies other poets to write verse that will please Stella",
+        "Writer’s block: the words come “halting forth” and his pen is “truant”",
+        "“Invention” (imagination) is “Nature’s child”; “Study” is its cruel stepmother",
+        "The Muse says “look in thy heart, and write”: true creativity comes from the heart"
+      ],
+      "category": "Themes of the poems",
+      "topic": "Creativity and imagination in Astrophil and Stella",
+      "difficulty": "medium",
+      "explanation": "Tell the story of the problem and its solution: study fails, and the heart succeeds. Keep two or three short quotes to support it.",
+      "source": "all-lessons-for-the-final.md, Astrophil and Stella: theme 1"
+    },
+    {
+      "id": "q17",
+      "type": "written",
+      "question": "Write a short note on the theme of the power of poetry in “Astrophil and Stella” (about 120 words).",
+      "modelAnswer": "In “Loving in truth”, poetry is not just decoration. It is a force that can move hearts and change lives, especially in love. Astrophil hopes that his verse will win Stella, and he imagines how this may happen step by step. First, his poems may give her “pleasure”. Pleasure may make her read them, reading may make her “know” his feelings, knowing may make her “pity” him, and pity may win him “grace”, which means her favour and attention. So poetry first delights her, then shows her something new, and finally moves her.\n\nHowever, this power needs sincere poetry. Copying other poets does not work. That is why the Muse tells him to “look in thy heart”, where both love and good poetry live.",
+      "keyPoints": [
+        "Poetry is a force that can move hearts and change lives, not just decoration",
+        "The chain: pleasure, reading, knowing, pity, grace",
+        "Poetry delights, reveals something new, then moves the reader",
+        "Its power needs sincerity: “look in thy heart”"
+      ],
+      "category": "Themes of the poems",
+      "topic": "The power of poetry in Astrophil and Stella",
+      "difficulty": "hard",
+      "explanation": "The heart of this note is the step-by-step chain from pleasure to grace. Do not mix it up with creativity and imagination, which is about how to write rather than what poetry can do.",
+      "source": "all-lessons-for-the-final.md, Astrophil and Stella: theme 2"
+    },
+    {
+      "id": "q18",
+      "type": "written",
+      "question": "Write a short note on the theme of self-pity, isolation and despair in “Sonnet 29” (about 120 words).",
+      "modelAnswer": "“Sonnet 29” begins in deep despair. The speaker is “in disgrace with fortune and men’s eyes”, so he weeps “all alone” over his “outcast state”. He feels that even heaven is “deaf” to his “bootless”, or useless, cries, and he curses his fate.\n\nHis self-pity grows because he compares himself with others. He wishes to be like someone “more rich in hope”, to have one man’s looks and another’s friends, and he wants “this man’s art and that man’s scope”. This envy makes him feel even more unhappy and alone. The word “When” shows that he often feels this way.\n\nHowever, at line 9 the word “Yet” marks a change. Thinking of his beloved lifts him out of despair, like a lark rising at daybreak.",
+      "keyPoints": [
+        "Despair: “in disgrace”, “all alone”, “outcast”, “deaf heaven”; he curses his fate",
+        "He compares himself with others and envies their hope, looks, friends, art and scope",
+        "Comparison leads to self-pity, which isolates him even more",
+        "“When” shows it happens often; “Yet” (line 9) turns to hope through love"
+      ],
+      "category": "Themes of the poems",
+      "topic": "Self-pity, isolation and despair in Sonnet 29",
+      "difficulty": "easy",
+      "explanation": "Describe the feeling, then its cause (comparison with others), then end with the turn at “Yet”. Short quotes from lines 1–8 are the best support.",
+      "source": "all-lessons-for-the-final.md, Sonnet 29: theme 1"
+    },
+    {
+      "id": "q19",
+      "type": "written",
+      "question": "Write an essay on the theme of the powerlessness of death in Donne’s “Death, be not proud” (about 250 words).",
+      "modelAnswer": "John Donne’s “Holy Sonnet 10” argues that death is powerless and that there is no reason to fear it. The speaker, strengthened by Christian faith in eternal life, speaks straight to Death as if it were a proud person who needs to be humbled.\n\nFirst, he denies Death’s reputation. Some people have called Death “mighty and dreadful”, but it is not. Death only thinks that it kills people; in fact, “poor Death” cannot truly kill the speaker, because his soul will live after his body dies.\n\nSecond, he shows that death is something pleasant. Rest and sleep are only pictures of death, and they give us pleasure, so death must give even more. That is why “our best men” go with it soonest: their bones find rest and their souls are set free.\n\nThird, he insults Death. It is not a master but a slave to “fate, chance, kings, and desperate men”, and it keeps low company: “poison, war, and sickness”. Even as a bringer of sleep it is weak, since “poppy” and “charms” can make us sleep better. So why is Death so swollen with pride?\n\nFinally, the couplet gives the strongest answer: “One short sleep past, we wake eternally.” Death is only a short sleep before eternal life. After that, there will be no more death. The paradox “Death, thou shalt die” shows that the only thing that really dies is death itself.\n\nIn short, Donne turns a frightening enemy into a weak one, and faith wins the victory.",
+      "keyPoints": [
+        "Thesis: death has no real power and need not be feared, because of eternal life",
+        "Death is personified and addressed directly: it is not “mighty and dreadful”",
+        "Death is like rest and sleep, a welcome rest for the best men",
+        "Death is a slave with lowly companions, weaker than poppy and charms",
+        "The couplet: we wake eternally, and Death itself shall die (paradox)"
+      ],
+      "category": "Themes of the poems",
+      "topic": "The powerlessness of death",
+      "difficulty": "hard",
+      "explanation": "Follow the order of the poem: deny Death’s power, compare it to rest, insult it, then give the final victory. Start with a clear thesis and end with a one-sentence conclusion.",
+      "source": "all-lessons-for-the-final.md, Model answers to reuse"
+    },
+    {
+      "id": "q20",
+      "type": "written",
+      "question": "Write an essay on the theme of the immortalizing power of poetry in Spenser’s “Sonnet 75” (about 250 words).",
+      "modelAnswer": "Edmund Spenser’s “Sonnet 75” is about the power of poetry to make people live forever. The speaker wants his beloved to be remembered for all time, and he believes that his verse can do this, even though time destroys everything else.\n\nThe poem begins with a failed attempt. The speaker writes her name “upon the strand”, but the waves wash it away. He writes it again, but the tide comes and makes his “pains his prey”. The waves stand for time, which removes every trace of human life.\n\nThe beloved then calls him a “vain man”. She says that it is useless to try to immortalize a mortal thing, because she herself will decay and her name will be wiped out too. She sees his wish as a kind of pride.\n\nAt line 9, however, the speaker answers, “Not so”. He agrees that “baser things”, which have little value, will die in dust. His beloved is different: she will “live by fame”. His poetry will “eternize” her rare virtues and write her “glorious name” in the heavens. The sand cannot keep her name, but the poem can.\n\nFinally, the couplet makes his strongest claim. Even when death conquers the whole world, their love will live and “later life renew”. Each time someone reads the poem, their love comes alive again.\n\nIn short, Spenser shows that people are mortal, but poetry can give love and beauty a victory over time and death.",
+      "keyPoints": [
+        "Thesis: poetry can immortalize and defeat time and death",
+        "Her name on the shore is washed away twice; the waves stand for time",
+        "The beloved says it is vain to immortalize a mortal thing",
+        "The volta “Not so”: verse will “eternize” her virtues, and she will “live by fame”",
+        "The couplet: their love will live and be renewed through the poem"
+      ],
+      "category": "Themes of the poems",
+      "topic": "The immortalizing power of poetry",
+      "difficulty": "hard",
+      "explanation": "Move through the poem in order: the washed name, the beloved’s objection, the answer at “Not so” and the couplet. Link each step back to poetry against time.",
+      "source": "all-lessons-for-the-final.md, Sonnet 75: meaning and theme"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "iambic pentameter",
+      "definition": "A line of ten syllables made of five pairs, each an unstressed syllable then a stressed one."
+    },
+    {
+      "term": "conceit",
+      "definition": "A clever, drawn-out comparison between two very different things."
+    },
+    {
+      "term": "volta",
+      "definition": "The turn in a sonnet, where the argument or mood changes."
+    },
+    {
+      "term": "octave",
+      "definition": "A group of eight lines of poetry."
+    },
+    {
+      "term": "sestet",
+      "definition": "A group of six lines of poetry."
+    },
+    {
+      "term": "quatrain",
+      "definition": "A group of four lines of poetry."
+    },
+    {
+      "term": "couplet",
+      "definition": "Two lines of poetry together, usually rhyming."
+    },
+    {
+      "term": "Muse",
+      "definition": "In Greek mythology, a goddess who inspires artists and poets."
+    },
+    {
+      "term": "strand",
+      "definition": "An old word for the seashore."
+    },
+    {
+      "term": "eternize",
+      "definition": "To make something last forever."
+    },
+    {
+      "term": "immortalize",
+      "definition": "To make someone or something be remembered forever."
+    },
+    {
+      "term": "bootless",
+      "definition": "An old word for useless."
+    },
+    {
+      "term": "truant",
+      "definition": "Refusing to do its duty; not cooperating."
+    },
+    {
+      "term": "colloquial",
+      "definition": "Used in everyday talk rather than formal writing."
+    },
+    {
+      "term": "diction",
+      "definition": "A writer’s choice of words."
+    },
+    {
+      "term": "courtier",
+      "definition": "A person who serves or attends at a royal court."
+    },
+    {
+      "term": "cleric",
+      "definition": "A person who serves in a church, such as a priest."
+    },
+    {
+      "term": "humanism",
+      "definition": "A way of thinking that values human abilities and learning."
+    },
+    {
+      "term": "poppy",
+      "definition": "The plant that opium comes from; here, a drug that brings sleep."
+    },
+    {
+      "term": "charms",
+      "definition": "Magic words or spells."
+    },
+    {
+      "term": "swell’st",
+      "definition": "An old form of “you swell”: you puff yourself up with pride."
+    },
+    {
+      "term": "eke",
+      "definition": "An old word for also."
+    }
+  ]
+}

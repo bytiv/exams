@@ -1,0 +1,331 @@
+{
+  "title": "01. Metaphysical Poetry: Characteristics (Lecture 11)",
+  "icon": "🧩",
+  "section": "Final",
+  "lang": "en",
+  "createdAt": "2026-12-24T05:35:13+02:00",
+  "kind": "generated",
+  "request": "20261224-033506",
+  "lesson": {
+    "part": 1,
+    "parts": 2,
+    "pages": [
+      {
+        "title": "What is metaphysical poetry?",
+        "body": "Metaphysical poetry is like a **puzzle**: the poet challenges the reader to think deeply about life’s big questions (love, death and the divine), using clever metaphors and surprising comparisons to show them in a new way.\n\n- It was at its peak in the **seventeenth century**, in England and continental Europe.\n- It explored everything from irony to philosophy and conceits.\n- It is noted above all for its **complex and original conceits**.\n- Its poets **relaxed** the strict use of meter and explored new ideas.\n\n### The poets\n\n- **John Donne**: the best-known of them\n- Others: Henry Vaughan, Andrew Marvell, George Herbert, Richard Crashaw and John Milton",
+        "check": {
+          "type": "tf",
+          "question": "Metaphysical poetry reached its peak in the sixteenth century.",
+          "answer": false,
+          "explanation": "It was at its peak in the seventeenth century, in England and continental Europe."
+        }
+      },
+      {
+        "title": "How it sounds",
+        "body": "Metaphysical poetry often **breaks away** from the more structured, formal poetry of its time.\n\n- **Spoken quality**: a **conversational tone** that feels personal and direct. It was very different from the highly formal poetry many poets then favored.\n  - In “Death, be not proud”, Donne talks straight to Death: “why swell’st thou then?”\n- **Colloquial diction**: **everyday language** that puts complex ideas in a way people can relate to.\n- **Relaxed meter**: the poems generally do not follow a strict rhythm, so they flow naturally, like conversation.",
+        "check": {
+          "type": "mcq",
+          "question": "What does “colloquial diction” mean?",
+          "options": [
+            "Everyday language",
+            "Formal, old-fashioned words",
+            "A strict, regular rhythm",
+            "A long, developed comparison"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Colloquial diction is everyday language, which helps the poet convey complex ideas in a relatable way."
+        }
+      },
+      {
+        "title": "Deep ideas",
+        "body": "- **Philosophical exploration**: the poets tackle big questions, such as:\n  - Does God exist?\n  - What is the nature of reality?\n  - Do humans have free will?\n- **Metaphysical conceit**: an **elaborate, surprising comparison** between **very different** things, such as love and religion, or physical and spiritual experiences. It is much more than a familiar, simple likeness.\n- **Paradoxes and contradictions**: ideas that challenge the reader’s understanding by creating **tension between seemingly opposite ideas**.\n  - “Death, thou shalt die”: how can death itself die?",
+        "check": {
+          "type": "mcq",
+          "question": "Which pair does the lecture give as an example of the very different things a conceit can compare?",
+          "options": [
+            "Love and religion",
+            "A rose and a lily",
+            "A king and a prince",
+            "A sonnet and a song"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The lecture’s example is love and religion (or physical and spiritual experiences): two things that seem far apart."
+        }
+      },
+      {
+        "title": "Wit and imagery",
+        "body": "The poets often used **wit** to engage the reader.\n\n- **Irony**: using wit to suggest a deeper meaning, often the opposite of what you would expect.\n- **Puns**: playing with words, for example with two meanings of one word, to reveal deeper meanings.\n- **Strange metaphors**: unusual comparisons made directly, without “like” or “as”.\n  - Mighty Death is called a **slave** to “fate, chance, kings, and desperate men”.\n- **Hyperbole**: deliberate **exaggeration**. Exaggerated imagery pushes boundaries and makes readers think beyond the obvious.",
+        "check": {
+          "type": "tf",
+          "question": "Metaphysical poets avoided exaggerated imagery and kept their pictures plain and expected.",
+          "answer": false,
+          "explanation": "Unusual and exaggerated imagery (strange metaphors and hyperbole) is common in their poems."
+        }
+      },
+      {
+        "title": "Common themes",
+        "body": "| Theme | What it explores |\n|---|---|\n| **Love and spirituality** | The connection between human love and divine experience |\n| **Fate and free will** | How much control, if any, humans have over their destiny |\n| **Mourning and sin** | Life’s challenges and the spiritual consequences of human actions |\n\nMetaphysical poetry combines **intellectual wit** with **emotional depth**. It uses **logical arguments** and complicated thought to explore life’s biggest mysteries, in a way that is both challenging and deeply engaging.",
+        "check": {
+          "type": "tf",
+          "question": "Metaphysical poetry relies on emotion alone and avoids logical argument.",
+          "answer": false,
+          "explanation": "It joins emotional depth with intellectual wit, and it uses logical arguments and complicated thought."
+        }
+      }
+    ]
+  },
+  "glossary": [
+    {
+      "term": "metaphysical",
+      "definition": "Concerned with deep questions beyond the physical world; also the name for a group of seventeenth-century poets."
+    },
+    {
+      "term": "divine",
+      "definition": "Having to do with God."
+    },
+    {
+      "term": "continental Europe",
+      "definition": "The mainland of Europe, not counting islands such as Britain."
+    },
+    {
+      "term": "conceit",
+      "definition": "An elaborate, far-reaching comparison between things that seem to have little in common."
+    },
+    {
+      "term": "meter",
+      "definition": "The regular pattern of strong and weak beats in a line of poetry."
+    },
+    {
+      "term": "colloquial diction",
+      "forms": [
+        "Colloquial"
+      ],
+      "definition": "The choice of informal words that people use in ordinary talk."
+    },
+    {
+      "term": "philosophical",
+      "forms": [
+        "philosophy"
+      ],
+      "definition": "Having to do with basic questions about life, truth, God and reality."
+    },
+    {
+      "term": "free will",
+      "definition": "The power to make your own choices, not fixed in advance."
+    },
+    {
+      "term": "paradox",
+      "definition": "A statement that seems to contradict itself but can still make sense."
+    },
+    {
+      "term": "irony",
+      "definition": "A clever gap between what is said or expected and what is really meant or happens."
+    },
+    {
+      "term": "pun",
+      "definition": "A joke or clever effect that uses a word with two meanings, or two words that sound alike."
+    },
+    {
+      "term": "wit",
+      "definition": "Quick, clever thinking shown through words and ideas."
+    },
+    {
+      "term": "metaphor",
+      "definition": "A figure of speech that describes one thing as if it were another."
+    },
+    {
+      "term": "simile",
+      "definition": "A comparison of two different things using “like” or “as”."
+    },
+    {
+      "term": "hyperbole",
+      "definition": "A figure of speech that overstates something on purpose."
+    },
+    {
+      "term": "destiny",
+      "definition": "The events that are bound to happen to a person in the future."
+    },
+    {
+      "term": "mourning",
+      "definition": "Deep sorrow, especially after someone dies."
+    },
+    {
+      "term": "swell’st",
+      "definition": "An old form of “swell”: here, to become puffed up with pride."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "“My love is like a red rose.” Why is this NOT a metaphysical conceit?",
+      "options": [
+        "The comparison is simple and expected, not elaborate or surprising",
+        "The comparison uses “like”, and a conceit cannot be built on a simile",
+        "The subject is love, while conceits deal with religion and philosophy",
+        "The rose comes from nature, and conceits avoid images taken from nature"
+      ],
+      "correctAnswer": 0,
+      "category": "Literary devices",
+      "topic": "Metaphysical conceit",
+      "difficulty": "hard",
+      "explanation": "A metaphysical conceit is an elaborate, surprising comparison between very different things. A rose is a familiar picture for love, and the line does not develop it. Love is a perfectly good subject for a conceit, so the topic is not the problem.",
+      "source": "lecture-11-text.md slide 8"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "Which device uses deliberate exaggeration to make readers think beyond the obvious?",
+      "options": [
+        "Irony",
+        "Paradox",
+        "Hyperbole",
+        "Pun"
+      ],
+      "correctAnswer": 2,
+      "category": "Literary devices",
+      "topic": "Hyperbole",
+      "difficulty": "easy",
+      "explanation": "Hyperbole is deliberate exaggeration, and exaggerated imagery is common in metaphysical poetry. Paradox also makes readers think, but through ideas that seem to contradict each other, not through exaggeration.",
+      "source": "lecture-11-text.md slide 9"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "Who is the best-known of the metaphysical poets?",
+      "options": [
+        "George Herbert",
+        "John Donne",
+        "Andrew Marvell",
+        "Henry Vaughan"
+      ],
+      "correctAnswer": 1,
+      "category": "Poets",
+      "topic": "Leading metaphysical poet",
+      "difficulty": "easy",
+      "explanation": "The lecture calls John Donne the best-known metaphysical poet. Herbert, Marvell and Vaughan are also metaphysical poets, but they are listed as those who follow him.",
+      "source": "lecture-11-text.md slides 5-6"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "In “Death, be not proud”, the speaker talks to Death as if face to face. Which characteristic of metaphysical poetry does this show?",
+      "options": [
+        "Relaxed meter",
+        "Metaphysical conceit",
+        "Spoken quality",
+        "Philosophical exploration"
+      ],
+      "correctAnswer": 2,
+      "category": "Characteristics",
+      "topic": "Spoken quality",
+      "difficulty": "medium",
+      "explanation": "Spoken quality means a conversational tone that feels personal and direct, as if someone is really talking. The poem also explores a big question, but talking face to face is about how the poem sounds, not about philosophical exploration.",
+      "source": "lecture-11-text.md slide 7"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "“Ask for me tomorrow, and you shall find me a grave man.” Playing on the two meanings of “grave” (serious, and a burial place) is ___.",
+      "options": [
+        "a simile",
+        "a pun",
+        "a paradox",
+        "a hyperbole"
+      ],
+      "correctAnswer": 1,
+      "category": "Literary devices",
+      "topic": "Pun",
+      "difficulty": "medium",
+      "explanation": "A pun plays on words to show wit: “grave” means serious, but it also hints that the speaker will be dead. It is not a paradox, because there is no clash between two ideas, just one word with two meanings.",
+      "source": "lecture-11-text.md slide 9"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "“To be truly free, I must be bound in God’s chains.” This line is a clear example of ___.",
+      "options": [
+        "hyperbole",
+        "pun",
+        "simile",
+        "paradox"
+      ],
+      "correctAnswer": 3,
+      "category": "Literary devices",
+      "topic": "Paradox",
+      "difficulty": "hard",
+      "explanation": "Being free and being bound look like opposites, yet the line can make sense: faith is what frees the speaker. That is a paradox. Hyperbole would exaggerate, but the point here is the clash between two opposite ideas.",
+      "source": "lecture-11-text.md slide 8"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "A speaker mourns a friend and fears what their own wrong deeds will cost their soul. Which common theme of metaphysical poetry is this?",
+      "options": [
+        "Fate and free will",
+        "Mourning and sin",
+        "Love and spirituality",
+        "Nature and beauty"
+      ],
+      "correctAnswer": 1,
+      "category": "Themes",
+      "topic": "Mourning and sin",
+      "difficulty": "medium",
+      "explanation": "Mourning and sin covers life’s challenges, such as loss, and the spiritual consequences of human actions. Fate and free will is about how much control people have over their destiny, which is not the worry here.",
+      "source": "lecture-11-text.md slide 10"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "“Thou art slave to fate, chance, kings, and desperate men.” Calling Death a slave, without “like” or “as”, is ___.",
+      "options": [
+        "a simile",
+        "a metaphor",
+        "a pun",
+        "an irony"
+      ],
+      "correctAnswer": 1,
+      "category": "Literary devices",
+      "topic": "Strange metaphor",
+      "difficulty": "easy",
+      "explanation": "A metaphor compares directly: Death is not said to be “like” a slave, it is called one. A simile would need “like” or “as”. Such surprising images are typical of metaphysical poetry.",
+      "source": "lecture-11-text.md slide 9; lectures-12-13-text.md slide 12"
+    },
+    {
+      "id": "q9",
+      "type": "written",
+      "question": "Write a short note on the characteristics of metaphysical poetry (about 120 words).",
+      "modelAnswer": "Metaphysical poetry breaks away from the formal poetry of its time. First, it has a spoken quality: its conversational tone feels personal and direct, as when Donne asks Death, “why swell’st thou then?” It also uses colloquial diction, everyday language that makes complex ideas easy to relate to.\n\nSecond, it explores philosophical questions, such as whether God exists or whether humans have free will.\n\nThird, it is famous for metaphysical conceits, elaborate and surprising comparisons between very different things, such as love and religion. It also uses paradoxes, like “Death, thou shalt die”, as well as irony, puns, strange metaphors and hyperbole to make readers think beyond the obvious.\n\nFinally, its meter is relaxed, which gives the poems a natural flow.",
+      "keyPoints": [
+        "Spoken quality and colloquial diction: a conversational tone in everyday language",
+        "Philosophical exploration of big questions (God, reality, free will)",
+        "Metaphysical conceits: surprising comparisons between very different things",
+        "Paradoxes and contradictions",
+        "Irony, puns, strange metaphors and hyperbole",
+        "Relaxed meter with a natural flow"
+      ],
+      "category": "Characteristics",
+      "topic": "Characteristics of metaphysical poetry",
+      "difficulty": "hard",
+      "explanation": "The professor named this note. Group the features into how the poems sound, what they think about and how they use language, so that none is forgotten.",
+      "source": "lecture-11-text.md slides 7-9"
+    },
+    {
+      "id": "q10",
+      "type": "written",
+      "question": "Write a short note on the common themes of metaphysical poetry (about 120 words).",
+      "modelAnswer": "Metaphysical poetry has three common themes. The first is love and spirituality: many poems explore the connection between human love and the experience of the divine. The second is fate and free will: the poets ask how much control, if any, humans have over their own destiny. The third is mourning and sin: the poets often reflect on life’s challenges and on the spiritual results of what people do.\n\nIn treating these themes, the poets combine intellectual wit with emotional depth. They use logical arguments and complicated thought to explore life’s biggest mysteries, which makes their poems both challenging and deeply engaging. Donne’s “Death, be not proud” is a good example: it faces the mystery of death and argues that death has no real power.",
+      "keyPoints": [
+        "Love and spirituality: human love and divine experience",
+        "Fate and free will: how much control humans have over their destiny",
+        "Mourning and sin: life’s challenges and the spiritual consequences of actions",
+        "Intellectual wit joined to emotional depth, using logical argument"
+      ],
+      "category": "Themes",
+      "topic": "Common themes",
+      "difficulty": "medium",
+      "explanation": "Name all three themes and say in one sentence what each explores. A short closing point about wit, emotion and logic shows how these poets treat them.",
+      "source": "lecture-11-text.md slide 10"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "status": "done",
+  "completedAt": "2026-12-24T05:36:55+02:00",
+  "result": {
+    "exams": [
+      "2026-12-24-midterm-2026-model-a",
+      "2026-12-24-midterm-2026-model-b"
+    ],
+    "notes": "The three listed lessons don't fully cover the “Astrophil and Stella” questions (Model A q7, Model B q2) or some basics on the period and the sonnet form, so those answers come from standard knowledge of the subject."
+  },
+  "notes": "Two papers, so two exam files, each with its 12 questions in paper order (10 multiple choice, then 2 short notes). Titles: “Midterm 2026/2027, Model A (copied)” and “Midterm 2026/2027, Model B (copied)”.\n\n- Both PDFs have clean text: read them with pdftotext. No images are needed.\n- Model B question 9 prints “Metaphor” twice (options a and c), and the app doesn't accept identical options. Keep the first one as the correct answer, change the second one to “Hyperbole”, and say in that question's explanation that the paper printed “Metaphor” twice.\n- Short notes: the paper's instruction is “Write Short Notes on the Following Questions”, so word each one as “Write a short note on: ” followed by the paper's own wording.\n- Base the answers on what the course taught. Everything you need is in the lessons of these existing exams of this subject: exams/2026-11-04-lecture-4-sonnet-29.json, exams/2026-11-04-lecture-2-3-sonnet-75-meaning-theme.json and exams/2026-11-04-lecture-3-sonnet-75-poetic-devices.json. Don't read other material.\n- Model answers: about 120 words each, because the paper leaves 9 to 12 lines for each. Easy, modern English that a student can learn and rewrite in the exam, keeping the key terms and one or two short quotes from the poem.\n- Keep it efficient: read each file once, write each exam in one go, and don't start background agents.",
+  "createdAt": "2026-12-24T03:35:05.427Z",
+  "audio": {
+    "lesson": false,
+    "questions": true,
+    "voice": "kokoro:af_heart",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "xhigh",
+  "mode": "copy",
+  "material": [
+    "2026-12-24/midterm-model-a.pdf",
+    "2026-12-24/midterm-model-b.pdf"
+  ],
+  "section": "Midterm",
+  "exams": 2,
+  "questionsPerExam": 12,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "written"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "answerLength": "long",
+  "avoidExams": [],
+  "audioDone": true
+}

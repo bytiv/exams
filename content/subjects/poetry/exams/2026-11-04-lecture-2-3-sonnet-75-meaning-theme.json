@@ -1,5 +1,5 @@
 {
-  "title": "Lectures 2–3: “Sonnet 75”, Meaning and Theme",
+  "title": "05. “Sonnet 75”: Meaning and Theme (Lectures 2–4)",
   "icon": "🌊",
   "section": "Midterm",
   "lang": "en",
@@ -7,29 +7,105 @@
   "kind": "generated",
   "request": "20261103-215934",
   "glossary": [
-    { "term": "strand", "definition": "The shore or beach, where the land meets the sea." },
-    { "term": "tide", "definition": "The regular rising and falling of the sea, which carries the water up and down the shore." },
-    { "term": "pains", "definition": "Here, an old use: the efforts and trouble a person takes over something." },
-    { "term": "assay", "definition": "An old word meaning “to try” or “to attempt”." },
-    { "term": "eke", "definition": "An old word meaning “also”." },
-    { "term": "quod", "definition": "An old word meaning “said”." },
-    { "term": "baser", "definition": "Lower in worth or quality: of less value." },
-    { "term": "eternize", "definition": "To make something eternal, so that it lasts for ever." },
-    { "term": "whenas", "definition": "An old word meaning “when”." },
-    { "term": "subdue", "definition": "To overcome something and bring it under control." },
-    { "term": "mortal", "definition": "Certain to die at some time." },
-    { "term": "immortalize", "forms": ["immortalizing", "immortalized"], "definition": "To make someone or something live on for ever, for example through fame." },
-    { "term": "decay", "definition": "To rot and waste away slowly, as a dead body does." },
-    { "term": "virtues", "forms": ["virtue"], "definition": "Good qualities of character." },
-    { "term": "beloved", "definition": "The person who is loved; in a love poem, the person the poet writes about." },
-    { "term": "volta", "definition": "The turn in a sonnet: the point where the speaker answers what has been said and the argument or mood changes." },
-    { "term": "quatrain", "definition": "A group of four lines." },
-    { "term": "couplet", "definition": "Two rhyming lines, usually at the end of a poem." },
-    { "term": "parallelism", "definition": "Repeating the same grammatical pattern in neighbouring lines or phrases, to balance or stress ideas." },
-    { "term": "hubris", "definition": "Excessive pride, which makes a person think they can do more than they really can." },
-    { "term": "symbolize", "definition": "To stand for or represent something else, usually an idea." },
-    { "term": "relentless", "definition": "Never stopping or easing." },
-    { "term": "fleeting", "definition": "Lasting only a very short time." }
+    {
+      "term": "strand",
+      "definition": "The shore or beach, where the land meets the sea."
+    },
+    {
+      "term": "tide",
+      "definition": "The regular rising and falling of the sea, which carries the water up and down the shore."
+    },
+    {
+      "term": "pains",
+      "definition": "Here, an old use: the efforts and trouble a person takes over something."
+    },
+    {
+      "term": "assay",
+      "definition": "An old word meaning “to try” or “to attempt”."
+    },
+    {
+      "term": "eke",
+      "definition": "An old word meaning “also”."
+    },
+    {
+      "term": "quod",
+      "definition": "An old word meaning “said”."
+    },
+    {
+      "term": "baser",
+      "definition": "Lower in worth or quality: of less value."
+    },
+    {
+      "term": "eternize",
+      "definition": "To make something eternal, so that it lasts for ever."
+    },
+    {
+      "term": "whenas",
+      "definition": "An old word meaning “when”."
+    },
+    {
+      "term": "subdue",
+      "definition": "To overcome something and bring it under control."
+    },
+    {
+      "term": "mortal",
+      "definition": "Certain to die at some time."
+    },
+    {
+      "term": "immortalize",
+      "forms": [
+        "immortalizing",
+        "immortalized"
+      ],
+      "definition": "To make someone or something live on for ever, for example through fame."
+    },
+    {
+      "term": "decay",
+      "definition": "To rot and waste away slowly, as a dead body does."
+    },
+    {
+      "term": "virtues",
+      "forms": [
+        "virtue"
+      ],
+      "definition": "Good qualities of character."
+    },
+    {
+      "term": "beloved",
+      "definition": "The person who is loved; in a love poem, the person the poet writes about."
+    },
+    {
+      "term": "volta",
+      "definition": "The turn in a sonnet: the point where the speaker answers what has been said and the argument or mood changes."
+    },
+    {
+      "term": "quatrain",
+      "definition": "A group of four lines."
+    },
+    {
+      "term": "couplet",
+      "definition": "Two rhyming lines, usually at the end of a poem."
+    },
+    {
+      "term": "parallelism",
+      "definition": "Repeating the same grammatical pattern in neighbouring lines or phrases, to balance or stress ideas."
+    },
+    {
+      "term": "hubris",
+      "definition": "Excessive pride, which makes a person think they can do more than they really can."
+    },
+    {
+      "term": "symbolize",
+      "definition": "To stand for or represent something else, usually an idea."
+    },
+    {
+      "term": "relentless",
+      "definition": "Never stopping or easing."
+    },
+    {
+      "term": "fleeting",
+      "definition": "Lasting only a very short time."
+    }
   ],
   "lesson": {
     "part": 3,
@@ -203,8 +279,18 @@
       "id": "q8",
       "type": "fill",
       "question": "The speaker says that only “___ things” should die in dust, and that his beloved will “live by ___”.",
-      "answers": [["baser"], ["fame"]],
-      "hints": ["Things of lower worth, with no real value", "Being widely and lastingly remembered"],
+      "answers": [
+        [
+          "baser"
+        ],
+        [
+          "fame"
+        ]
+      ],
+      "hints": [
+        "Things of lower worth, with no real value",
+        "Being widely and lastingly remembered"
+      ],
       "category": "Lines 9–14: the speaker’s answer",
       "topic": "“Baser things” and “live by fame”",
       "difficulty": "easy",

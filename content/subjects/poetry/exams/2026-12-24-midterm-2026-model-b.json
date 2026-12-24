@@ -1,0 +1,302 @@
+{
+  "title": "10. Midterm Model B, 2026/2027 (copied)",
+  "icon": "📝",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-12-24T05:36:06+02:00",
+  "kind": "copied",
+  "request": "20261224-033505",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Which literary technique is associated with metaphysical poetry?",
+      "options": [
+        "Metaphysical conceits",
+        "Newspapers Reports",
+        "Scientific experiments",
+        "Modern advertising"
+      ],
+      "correctAnswer": 0,
+      "category": "Poets and forms",
+      "topic": "Metaphysical conceits",
+      "difficulty": "easy",
+      "explanation": "Metaphysical poetry is known for the conceit, a surprising and clever comparison between two things that seem very different. Newspaper reports, scientific experiments and advertising are not literary techniques of this poetry.",
+      "source": "midterm-model-b.pdf p.1"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "In “Astrophil and Stella,” what does the name “Astrophil” mean?",
+      "options": [
+        "Star-lover",
+        "Sun-worshipper",
+        "Lover of nature",
+        "Poet of sorrow"
+      ],
+      "correctAnswer": 0,
+      "category": "Poets and forms",
+      "topic": "The names in “Astrophil and Stella”",
+      "difficulty": "easy",
+      "explanation": "“Astrophil” comes from Greek words for “star” and “lover”, so it means “star-lover”. It matches “Stella”, the name of the woman he loves, which means “star” in Latin. “Sun-worshipper” is wrong because the name does not refer to the sun or to worship.",
+      "source": "midterm-model-b.pdf p.1"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "In “Sonnet 75,” what does the speaker believe poetry can achieve?",
+      "options": [
+        "Immortality for his beloved",
+        "Political influence",
+        "Wealth and social success",
+        "Freedom from love"
+      ],
+      "correctAnswer": 0,
+      "category": "“Sonnet 75”",
+      "topic": "The power of poetry",
+      "difficulty": "easy",
+      "explanation": "The speaker believes his verse can make his beloved immortal: “My verse your virtues rare shall eternize”. He does not seek power or money from poetry, and he wants their love to live on, not to be free of it.",
+      "source": "midterm-model-b.pdf p.1"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "What does the speaker in “Sonnet 29” remember that changes his mood?",
+      "options": [
+        "His beloved's love",
+        "His financial success",
+        "His professional achievements",
+        "His social reputation"
+      ],
+      "correctAnswer": 0,
+      "category": "“Sonnet 29”",
+      "topic": "The volta and the power of love",
+      "difficulty": "easy",
+      "explanation": "When the speaker remembers his beloved’s love, his despair turns into joy: “thy sweet love remembered such wealth brings”. “Financial success” may tempt because of the word “wealth”, but the wealth here is love itself, not money.",
+      "source": "midterm-model-b.pdf p.1"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "The repetition of similar grammatical structures in a poem is called ______.",
+      "options": [
+        "parallelism",
+        "hyperbole",
+        "simile",
+        "oxymoron"
+      ],
+      "correctAnswer": 0,
+      "category": "Poetic devices",
+      "topic": "Parallelism",
+      "difficulty": "easy",
+      "explanation": "Parallelism is the use of matching grammatical structures, such as “But came the waves” and “But came the tide” in “Sonnet 75”. Hyperbole is exaggeration and simile is a comparison, so neither is about repeating a structure.",
+      "source": "midterm-model-b.pdf p.1"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "In “Sonnet 29,” the expression “men’s eyes” represents people's judgment. Which poetic device is used?",
+      "options": [
+        "Personification",
+        "Synecdoche",
+        "Simile",
+        "Hyperbole"
+      ],
+      "correctAnswer": 1,
+      "category": "Poetic devices",
+      "topic": "Synecdoche",
+      "difficulty": "medium",
+      "explanation": "“Men’s eyes” is synecdoche: a part of the body stands for whole people and their opinion of him. It is not personification, because nothing non-human is given human qualities.",
+      "source": "midterm-model-b.pdf p.1"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Which poetic device involves deliberate exaggeration to emphasize an idea?",
+      "options": [
+        "Alliteration",
+        "Hyperbole",
+        "Imagery",
+        "Consonance"
+      ],
+      "correctAnswer": 1,
+      "category": "Poetic devices",
+      "topic": "Hyperbole",
+      "difficulty": "easy",
+      "explanation": "Hyperbole is deliberate exaggeration used to stress an idea or a strong feeling. Imagery creates pictures or sensations for the reader, but it does not have to exaggerate anything.",
+      "source": "midterm-model-b.pdf p.1–2"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "The repetition of the initial /w/ sound in “waves,” “washed,” and “away” is an example of ______.",
+      "options": [
+        "symbolism",
+        "alliteration",
+        "oxymoron",
+        "simile"
+      ],
+      "correctAnswer": 1,
+      "category": "Poetic devices",
+      "topic": "Alliteration",
+      "difficulty": "medium",
+      "explanation": "Repeating the same sound in nearby words is alliteration, and here the /w/ imitates the movement of the waves. The waves do symbolize time, but symbolism is about what something stands for, not about repeated sounds.",
+      "source": "midterm-model-b.pdf p.2"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "Which poetic device directly compares two different things without using “like” or “as”?",
+      "options": [
+        "Metaphor",
+        "Simile",
+        "Hyperbole",
+        "Alliteration"
+      ],
+      "correctAnswer": 0,
+      "category": "Poetic devices",
+      "topic": "Metaphor",
+      "difficulty": "easy",
+      "explanation": "A metaphor compares two different things directly, without “like” or “as”, while a simile needs one of these words. The paper printed “Metaphor” twice, as options a and c; here the second one has been changed to “Hyperbole”.",
+      "source": "midterm-model-b.pdf p.2"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "How many lines are there in the octave of a Petrarchan sonnet?",
+      "options": [
+        "4 lines",
+        "8 lines",
+        "6 lines",
+        "10 lines"
+      ],
+      "correctAnswer": 1,
+      "category": "Poets and forms",
+      "topic": "The Petrarchan sonnet",
+      "difficulty": "easy",
+      "explanation": "A Petrarchan sonnet has an octave of 8 lines followed by a sestet of 6 lines. “6 lines” is the tempting choice, but that is the length of the sestet.",
+      "source": "midterm-model-b.pdf p.2"
+    },
+    {
+      "id": "q11",
+      "type": "written",
+      "question": "Write a short note on: The transformation from envy, despair, and self-dissatisfaction to joy in William Shakespeare’s “Sonnet 29.”",
+      "modelAnswer": "William Shakespeare’s “Sonnet 29” moves from deep sadness to great joy. In the first eight lines, the speaker feels disgraced and alone. He cries to “deaf heaven”, curses his fate and compares himself with others. He envies people who have more hope, better looks, friends, skill and opportunities, so he almost hates himself.\n\nLine 9 begins the volta with the word “Yet”. By chance he thinks of his beloved, and his whole mood changes. His state is now like a lark rising at daybreak from the “sullen earth” and singing at heaven’s gate. This simile expresses hope and freedom.\n\nIn the couplet, the memory of this “sweet love” brings him such wealth that he would not change places even with kings.",
+      "keyPoints": [
+        "Despair: he is disgraced, alone and curses his fate",
+        "Envy and self-dissatisfaction: he compares himself with others",
+        "The volta at “Yet” (line 9): he thinks of his beloved",
+        "Joy: the simile of the lark singing at heaven’s gate",
+        "The couplet: love is wealth greater than a king’s"
+      ],
+      "category": "“Sonnet 29”",
+      "topic": "From despair to joy",
+      "difficulty": "medium",
+      "explanation": "A full answer shows the three stages in order: the despair and envy of lines 1–8, the turn at “Yet”, and the joy that love brings. Naming the volta and the lark simile makes it stronger.",
+      "source": "midterm-model-b.pdf p.2"
+    },
+    {
+      "id": "q12",
+      "type": "written",
+      "question": "Write a short note on: The immortalizing power of poetry and the struggle against time in Edmund Spenser’s “Sonnet 75.”",
+      "modelAnswer": "Edmund Spenser’s “Sonnet 75” presents a struggle between poetry and time. The speaker writes his beloved’s name on the sand, but the waves wash it away. He writes it again, but the tide makes his effort “his prey”. The tide is personified as a hunter and stands for time, which erases human life and memory. The parallelism of “But came the waves” and “But came the tide” shows that this attack never stops.\n\nThe beloved thinks his effort is useless because she is mortal. However, the speaker insists that his poetry will “eternize” her virtues and give her lasting fame. Death may “all the world subdue”, but their love will live on and be renewed whenever people read the poem.",
+      "keyPoints": [
+        "Waves and tide stand for time, which erases the name",
+        "Personification (the tide as a hunter) and parallelism stress time’s power",
+        "The beloved accepts that she is mortal and calls his effort useless",
+        "The speaker says his verse will eternize her virtues",
+        "Their love will outlive death and be renewed by readers"
+      ],
+      "category": "“Sonnet 75”",
+      "topic": "Theme: poetry against time",
+      "difficulty": "medium",
+      "explanation": "A full answer explains how the sea stands for time and how the speaker answers it with his verse. Short quotes such as “eternize” and the closing couplet support the point.",
+      "source": "midterm-model-b.pdf p.2"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "metaphysical conceit",
+      "forms": [
+        "Metaphysical conceits",
+        "conceit"
+      ],
+      "definition": "A surprising, clever and far-fetched comparison between two things that seem very different."
+    },
+    {
+      "term": "Astrophil",
+      "definition": "The lover who speaks in Sir Philip Sidney’s sonnet sequence “Astrophil and Stella”."
+    },
+    {
+      "term": "Petrarchan sonnet",
+      "definition": "The Italian sonnet form, divided into a group of eight lines and a group of six."
+    },
+    {
+      "term": "octave",
+      "definition": "A group of eight lines of poetry, especially the first part of a Petrarchan sonnet."
+    },
+    {
+      "term": "sestet",
+      "definition": "A group of six lines, especially the last part of a Petrarchan sonnet."
+    },
+    {
+      "term": "immortality",
+      "forms": [
+        "immortalizing"
+      ],
+      "definition": "Living or being remembered for ever."
+    },
+    {
+      "term": "eternize",
+      "definition": "An old word meaning to make something last for ever."
+    },
+    {
+      "term": "parallelism",
+      "definition": "Using the same grammatical structure in lines or phrases to balance or stress ideas."
+    },
+    {
+      "term": "synecdoche",
+      "definition": "A device in which a part of something stands for the whole."
+    },
+    {
+      "term": "personification",
+      "definition": "Giving human qualities or actions to something that is not human."
+    },
+    {
+      "term": "hyperbole",
+      "definition": "Deliberate exaggeration used to stress an idea or feeling."
+    },
+    {
+      "term": "metaphor",
+      "definition": "A direct comparison that describes one thing as if it were another, without “like” or “as”."
+    },
+    {
+      "term": "simile",
+      "definition": "A comparison between two different things using “like” or “as”."
+    },
+    {
+      "term": "alliteration",
+      "definition": "The repetition of the same first sound in nearby words."
+    },
+    {
+      "term": "symbolism",
+      "definition": "Using an object or image to stand for a bigger idea."
+    },
+    {
+      "term": "volta",
+      "definition": "The turn in a sonnet, where the idea or mood changes."
+    },
+    {
+      "term": "couplet",
+      "definition": "Two lines in a row that rhyme; here, the last two lines of the sonnet."
+    },
+    {
+      "term": "lark",
+      "definition": "A small bird known for singing while it flies high, often at dawn."
+    },
+    {
+      "term": "sullen",
+      "definition": "Gloomy and dull; in the poem it describes the dark earth the lark leaves behind."
+    }
+  ]
+}

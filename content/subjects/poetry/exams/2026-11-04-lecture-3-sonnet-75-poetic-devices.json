@@ -1,5 +1,5 @@
 {
-  "title": "Lecture 3: “Sonnet 75”, Poetic Devices",
+  "title": "06. “Sonnet 75”: Poetic Devices (Lecture 4)",
   "icon": "🔎",
   "section": "Midterm",
   "lang": "en",
@@ -7,28 +7,94 @@
   "kind": "generated",
   "request": "20261103-215934",
   "glossary": [
-    { "term": "simile", "definition": "A figure of speech that compares two different things using “like” or “as”." },
-    { "term": "personification", "definition": "Giving human qualities or actions to something that is not human." },
-    { "term": "predator", "definition": "An animal that hunts and kills other animals for food." },
-    { "term": "antanaclasis", "definition": "A kind of pun: a word is repeated, but means something different the second time." },
-    { "term": "pun", "definition": "A play on words that uses a word with more than one meaning, for a clever or funny effect." },
-    { "term": "futile", "definition": "Having no chance of success; useless." },
-    { "term": "polyptoton", "definition": "Repeating words that come from the same root, in different forms, close together." },
-    { "term": "root", "definition": "The basic part of a word that related words grow from: “child” is the root of “childhood”." },
-    { "term": "alliteration", "definition": "Repeating the same first sound, usually a consonant, in nearby words." },
-    { "term": "consonance", "definition": "Repeating the same or similar consonant sounds in nearby words." },
-    { "term": "sibilance", "definition": "A repeated hissing sound, such as /s/." },
-    { "term": "assonance", "definition": "Repeating the same or similar vowel sounds in nearby words." },
-    { "term": "parallelism", "definition": "Using the same grammatical pattern in neighbouring lines or phrases, to balance ideas." },
-    { "term": "mortal", "definition": "Certain to die at some time." },
-    { "term": "immortalize", "definition": "To make someone or something live on for ever, for example through fame." },
-    { "term": "dost", "definition": "An old form of “do”: “thou dost” means “you do”." },
-    { "term": "assay", "definition": "An old word meaning “to try” or “to attempt”." },
-    { "term": "eke", "definition": "An old word meaning “also”." },
-    { "term": "strand", "definition": "The shore or beach." },
-    { "term": "tide", "definition": "The regular rising and falling of the sea." },
-    { "term": "decay", "definition": "To rot and waste away slowly." },
-    { "term": "eternize", "definition": "To make something eternal, so that it lasts for ever." }
+    {
+      "term": "simile",
+      "definition": "A figure of speech that compares two different things using “like” or “as”."
+    },
+    {
+      "term": "personification",
+      "definition": "Giving human qualities or actions to something that is not human."
+    },
+    {
+      "term": "predator",
+      "definition": "An animal that hunts and kills other animals for food."
+    },
+    {
+      "term": "antanaclasis",
+      "definition": "A kind of pun: a word is repeated, but means something different the second time."
+    },
+    {
+      "term": "pun",
+      "definition": "A play on words that uses a word with more than one meaning, for a clever or funny effect."
+    },
+    {
+      "term": "futile",
+      "definition": "Having no chance of success; useless."
+    },
+    {
+      "term": "polyptoton",
+      "definition": "Repeating words that come from the same root, in different forms, close together."
+    },
+    {
+      "term": "root",
+      "definition": "The basic part of a word that related words grow from: “child” is the root of “childhood”."
+    },
+    {
+      "term": "alliteration",
+      "definition": "Repeating the same first sound, usually a consonant, in nearby words."
+    },
+    {
+      "term": "consonance",
+      "definition": "Repeating the same or similar consonant sounds in nearby words."
+    },
+    {
+      "term": "sibilance",
+      "definition": "A repeated hissing sound, such as /s/."
+    },
+    {
+      "term": "assonance",
+      "definition": "Repeating the same or similar vowel sounds in nearby words."
+    },
+    {
+      "term": "parallelism",
+      "definition": "Using the same grammatical pattern in neighbouring lines or phrases, to balance ideas."
+    },
+    {
+      "term": "mortal",
+      "definition": "Certain to die at some time."
+    },
+    {
+      "term": "immortalize",
+      "definition": "To make someone or something live on for ever, for example through fame."
+    },
+    {
+      "term": "dost",
+      "definition": "An old form of “do”: “thou dost” means “you do”."
+    },
+    {
+      "term": "assay",
+      "definition": "An old word meaning “to try” or “to attempt”."
+    },
+    {
+      "term": "eke",
+      "definition": "An old word meaning “also”."
+    },
+    {
+      "term": "strand",
+      "definition": "The shore or beach."
+    },
+    {
+      "term": "tide",
+      "definition": "The regular rising and falling of the sea."
+    },
+    {
+      "term": "decay",
+      "definition": "To rot and waste away slowly."
+    },
+    {
+      "term": "eternize",
+      "definition": "To make something eternal, so that it lasts for ever."
+    }
   ],
   "lesson": {
     "part": 4,
@@ -217,8 +283,19 @@
       "id": "q9",
       "type": "fill",
       "question": "Repeating the same first sound in close-by words, as with the /w/ of “waves”, “washed” and “away”, is called ___; here it imitates the continuous movement of ocean waves and so symbolizes the destructive power of ___.",
-      "answers": [["alliteration"], ["time", "the passage of time"]],
-      "hints": ["Not assonance or consonance: this device is about the very first sound of each word", "What the tide stands for in the poem"],
+      "answers": [
+        [
+          "alliteration"
+        ],
+        [
+          "time",
+          "the passage of time"
+        ]
+      ],
+      "hints": [
+        "Not assonance or consonance: this device is about the very first sound of each word",
+        "What the tide stands for in the poem"
+      ],
       "category": "Sound and structure",
       "topic": "Alliteration",
       "difficulty": "easy",

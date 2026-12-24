@@ -1,5 +1,5 @@
 {
-  "title": "Lecture 1: Features of 16th and 17th Century Poetry",
+  "title": "03. Features of 16th and 17th Century Poetry (Lecture 1)",
   "icon": "📜",
   "section": "Midterm",
   "lang": "en",
@@ -7,24 +7,84 @@
   "kind": "generated",
   "request": "20261103-215934",
   "glossary": [
-    { "term": "sonnet", "definition": "A short poem of fourteen lines that follows a set rhyme pattern." },
-    { "term": "Petrarchan", "definition": "In the style of the Italian sonnet, named after the Italian poet Petrarch." },
-    { "term": "iambic pentameter", "definition": "A rhythm of ten syllables to a line: an unstressed beat and a stressed beat, repeated five times." },
-    { "term": "syllable", "definition": "One unit of sound in a word: “po-et-ry” has three." },
-    { "term": "stressed", "forms": ["unstressed"], "definition": "A stressed syllable is said with more force than an unstressed one, as the second syllable of “be-LONG”." },
-    { "term": "conceit", "definition": "A clever, surprising comparison between two very different things, developed at length." },
-    { "term": "extended metaphor", "definition": "A comparison that is carried on over several lines instead of a single phrase." },
-    { "term": "metaphysical", "definition": "Concerned with deep ideas about life, love and the universe; here, the style of poets such as Donne." },
-    { "term": "pastoral", "definition": "Poetry about country life, often about shepherds, that pictures it as simple and happy." },
-    { "term": "idealize", "forms": ["idealized"], "definition": "To show something as better and more perfect than it really is." },
-    { "term": "Protestant Reformation", "definition": "The 16th-century religious movement in Europe that split the Protestant churches from the Roman Catholic Church." },
-    { "term": "humanism", "definition": "A Renaissance way of thinking that values human ability, learning and creativity." },
-    { "term": "Renaissance", "definition": "The “rebirth” of learning and the arts in Europe, inspired by ancient Greece and Rome." },
-    { "term": "Elizabethan", "definition": "Belonging to the reign of Queen Elizabeth I, from 1558 to 1603." },
-    { "term": "courtly love", "definition": "A tradition of poetry about devoted, idealized love for a lady who is hard or impossible to win." },
-    { "term": "unattainable", "definition": "Impossible to reach or win." },
-    { "term": "classical", "definition": "Relating to ancient Greece and Rome." },
-    { "term": "turmoil", "definition": "A state of confusion, conflict and disturbance." }
+    {
+      "term": "sonnet",
+      "definition": "A short poem of fourteen lines that follows a set rhyme pattern."
+    },
+    {
+      "term": "Petrarchan",
+      "definition": "In the style of the Italian sonnet, named after the Italian poet Petrarch."
+    },
+    {
+      "term": "iambic pentameter",
+      "definition": "A rhythm of ten syllables to a line: an unstressed beat and a stressed beat, repeated five times."
+    },
+    {
+      "term": "syllable",
+      "definition": "One unit of sound in a word: “po-et-ry” has three."
+    },
+    {
+      "term": "stressed",
+      "forms": [
+        "unstressed"
+      ],
+      "definition": "A stressed syllable is said with more force than an unstressed one, as the second syllable of “be-LONG”."
+    },
+    {
+      "term": "conceit",
+      "definition": "A clever, surprising comparison between two very different things, developed at length."
+    },
+    {
+      "term": "extended metaphor",
+      "definition": "A comparison that is carried on over several lines instead of a single phrase."
+    },
+    {
+      "term": "metaphysical",
+      "definition": "Concerned with deep ideas about life, love and the universe; here, the style of poets such as Donne."
+    },
+    {
+      "term": "pastoral",
+      "definition": "Poetry about country life, often about shepherds, that pictures it as simple and happy."
+    },
+    {
+      "term": "idealize",
+      "forms": [
+        "idealized"
+      ],
+      "definition": "To show something as better and more perfect than it really is."
+    },
+    {
+      "term": "Protestant Reformation",
+      "definition": "The 16th-century religious movement in Europe that split the Protestant churches from the Roman Catholic Church."
+    },
+    {
+      "term": "humanism",
+      "definition": "A Renaissance way of thinking that values human ability, learning and creativity."
+    },
+    {
+      "term": "Renaissance",
+      "definition": "The “rebirth” of learning and the arts in Europe, inspired by ancient Greece and Rome."
+    },
+    {
+      "term": "Elizabethan",
+      "definition": "Belonging to the reign of Queen Elizabeth I, from 1558 to 1603."
+    },
+    {
+      "term": "courtly love",
+      "definition": "A tradition of poetry about devoted, idealized love for a lady who is hard or impossible to win."
+    },
+    {
+      "term": "unattainable",
+      "definition": "Impossible to reach or win."
+    },
+    {
+      "term": "classical",
+      "definition": "Relating to ancient Greece and Rome."
+    },
+    {
+      "term": "turmoil",
+      "definition": "A state of confusion, conflict and disturbance."
+    }
   ],
   "lesson": {
     "part": 1,
@@ -178,8 +238,15 @@
       "id": "q8",
       "type": "fill",
       "question": "Given the religious turmoil of the time, many poets explored religious themes, including the Protestant ___.",
-      "answers": [["Reformation", "the Reformation"]],
-      "hints": ["The 16th-century movement that split Western Christianity and created the Protestant churches"],
+      "answers": [
+        [
+          "Reformation",
+          "the Reformation"
+        ]
+      ],
+      "hints": [
+        "The 16th-century movement that split Western Christianity and created the Protestant churches"
+      ],
       "category": "Themes",
       "topic": "Religious themes and the Reformation",
       "difficulty": "easy",

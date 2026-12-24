@@ -1,0 +1,48 @@
+{
+  "status": "done",
+  "completedAt": "2026-12-24T05:40:30+02:00",
+  "result": {
+    "exams": [
+      "2026-12-24-lecture-11-metaphysical-poetry",
+      "2026-12-24-lectures-12-13-death-be-not-proud"
+    ]
+  },
+  "notes": "These two exams prepare for the FINAL. How it will come, from the professor:\n1. 12 multiple-choice questions on literary devices.\n2. Write 2 short notes of your choice: on the themes of any poem, and on the characteristics of metaphysical poetry.\n3. Write 1 essay, chosen from 2 topics: a theme from any poem, or the last poem of the course, which is Donne's “Holy Sonnet 10: Death, be not proud”.\n\nMake exactly these two exams, in this order, each with 8 multiple-choice and 2 written questions:\n\nExam 1, titled “Lecture 11: Characteristics of Metaphysical Poetry” (lecture-11-text.md). Its written questions: a short note on the characteristics of metaphysical poetry (the professor named this one), and a short note on its common themes.\n\nExam 2, titled “Lectures 12–13: “Death, be not proud” (Holy Sonnet 10)” (lectures-12-13-text.md). Its written questions: a short note on how Donne uses apostrophe and personification, and an essay on the poem's theme, the powerlessness of death (the professor named this poem).\n\nMULTIPLE CHOICE: write them the way the professor does in her midterm: short, plain stems. Examples from her paper: “In Sonnet 29, the phrase “men's eyes” refers to people's judgment of the speaker. This is an example of ___.”; “Comparing two things using “like” or “as” is called ___.”; “Which poetic device involves deliberate exaggeration to emphasize an idea?” Most should ask for a device, from a quoted line or from its definition. The rest: form, theme and key facts. In exam 1, lines from “Holy Sonnet 10” can serve as examples of a characteristic.\n\nOnly one option may be defensible. “Death, be not proud” is both apostrophe and personification, and the slides call oxymoron a kind of paradox. When one of such a pair is the answer, make the stem point to exactly one of them (for example “the speaker talks directly to Death, which cannot answer” or “Death is given human pride”), or leave the other one out of the options.\n\nMODEL ANSWERS: a short note about 120 words, the essay about 250. Easy, modern English that a student can learn and rewrite in the exam (not old-book English), keeping the key terms and a few short quotes from the poem.\n\nCareful with these points in the slides:\n- One slide says the sonnet was written in 1609 and another says between 1609 and 1610: don't ask when it was written.\n- The slides list John Milton among the metaphysical poets: never use him as a wrong option.\n- Lecture 11 says metaphysical poems have a relaxed meter, while this sonnet is in steady iambic pentameter with slight variations: don't build a question on that difference.\n\nThe two .md files are typed copies of the full lectures, picture slides included, so they are all you need: don't open the .pptx files or any images. Keep it efficient: read each file once, write each exam in one go, and don't start background agents.",
+  "createdAt": "2026-12-24T03:35:06.629Z",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "kokoro:af_heart",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "xhigh",
+  "mode": "generate",
+  "material": [
+    "2026-12-24 (1)/lecture-11-text.md",
+    "2026-12-24 (1)/lectures-12-13-text.md"
+  ],
+  "section": "Final",
+  "exams": 2,
+  "questionsPerExam": 10,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "written"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "medium",
+  "answerLength": "long",
+  "avoidExams": [
+    "2026-11-04-lecture-1-16th-17th-century-features",
+    "2026-11-04-lecture-2-sonnet-types",
+    "2026-11-04-lecture-2-3-sonnet-75-meaning-theme",
+    "2026-11-04-lecture-3-sonnet-75-poetic-devices",
+    "2026-11-04-lecture-4-sonnet-29",
+    "2026-11-04-lecture-5-astrophil-and-stella"
+  ],
+  "audioDone": true
+}

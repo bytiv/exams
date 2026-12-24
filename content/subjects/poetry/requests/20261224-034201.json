@@ -1,0 +1,51 @@
+{
+  "status": "done",
+  "completedAt": "2026-12-24T05:46:41+02:00",
+  "result": {
+    "exams": [
+      "2026-12-24-mock-final-all-lectures"
+    ],
+    "notes": "q15 and q19 reuse the two model answers word for word, so the checker flags them as repeats. q3, q4, q9 and q10, and the “poor Death” irony example in the lesson, apply a device to a line your lectures didn't label with it: treat them as practice in spotting devices."
+  },
+  "notes": "This is the MOCK FINAL: one exam over the whole course, in the format of the real final, with a short recap lesson. The material is one file with every lesson the student has read, so it is all you need.\n\nTHE REAL FINAL, from the professor:\n1. 12 multiple-choice questions on literary devices.\n2. Write 2 short notes of your choice: on the themes of any poem, and on the characteristics of metaphysical poetry.\n3. Write 1 essay, chosen from 2 topics: a theme from any poem, or the last poem of the course, Donne's “Death, be not proud”.\nLecture 10 is not on the final, so leave Marlowe's “The Passionate Shepherd to His Love” out of both the exam and the lesson.\n\nTITLE: “Mock Final: All Lectures”. Exactly 20 questions, in this order:\n\nq1 to q14, MULTIPLE CHOICE:\n- 10 on literary devices. Each one has a different device as its answer, and together they use all four poems: “Sonnet 75”, “Sonnet 29”, “Astrophil and Stella” and “Death, be not proud”. Most quote a line or phrase and ask for the device; at least three give a definition and ask for the term.\n- 4 on the other things she asked in the midterm: one on the form or rhyme scheme of a type of sonnet, one on the theme of a poem, one on metaphysical poetry, and one on a poet or a key fact of a poem.\nWrite them the way she does: short, plain stems. Examples from her midterm: “In Sonnet 29, the phrase “men's eyes” refers to people's judgment of the speaker. This is an example of ___.”; “Comparing two things using “like” or “as” is called ___.”; “Which poetic device involves deliberate exaggeration to emphasize an idea?”; “How many lines are there in the octave of a Petrarchan sonnet?”\nOnly one option may be defensible. Some lines show two devices (“Death, be not proud” is apostrophe and personification; “waves, washed, away” is alliteration and the waves are a symbol; oxymoron is a kind of paradox). Make the stem point to exactly one, or leave the other one out of the options.\n\nq15 to q18, SHORT NOTES, about 120 words each:\n- q15: the characteristics of metaphysical poetry\n- q16: the theme of creativity and imagination in “Astrophil and Stella”\n- q17: the theme of the power of poetry in “Astrophil and Stella”\n- q18: the theme of self-pity, isolation and despair in “Sonnet 29”\n\nq19 and q20, ESSAYS, about 250 words each:\n- q19: the powerlessness of death in Donne's “Death, be not proud”\n- q20: the immortalizing power of poetry in Spenser's “Sonnet 75”\n\nFor q15 and q19, use the two model answers at the end of the material file as they are: the student is already learning them, so there should be one version. These two topics repeat other exams on purpose, because the professor named them.\nThe other model answers: easy, modern English that a student can learn and rewrite in the exam (not old-book English), keeping the key terms and a few short quotes from the poem.\n\nLESSON: a recap for the last days before the exam. At most 9 pages, mostly tables, each point said once:\n1. How the final works: the three questions above. In the real exam you choose which 2 notes and which 1 essay to write; here, write them all for practice.\n2. to 4. Every literary device of the course in tables: device, meaning, example with its poem. One page for comparison and meaning (simile, metaphor, conceit, personification, apostrophe, symbolism, imagery, synecdoche, hyperbole), one for contradiction and wordplay (paradox, oxymoron, antanaclasis, polyptoton, pun, irony), one for sound and structure (alliteration, assonance, consonance, parallelism, enjambment).\n5. Devices that are easy to mix up, and how to tell them apart: simile and metaphor; alliteration, assonance and consonance; paradox and oxymoron; apostrophe and personification; antanaclasis and polyptoton.\n6. The types of sonnet: structure, rhyme scheme, example.\n7. The four poems at a glance: poet, rhyme scheme, the turn, main themes.\n8. The themes of each poem in a few points, enough to write q16, q17, q18 and q20.\n9. The 16th and 17th centuries in brief, then metaphysical poetry: its characteristics, its themes and its poets.\nA quick check on about every second page.\n\nKeep it efficient: read the file once, write the exam in one go, and don't start background agents.",
+  "createdAt": "2026-12-24T03:42:01.832Z",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "kokoro:af_heart",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "xhigh",
+  "mode": "generate",
+  "material": [
+    "2026-12-24 (2)/all-lessons-for-the-final.md"
+  ],
+  "section": "Final",
+  "exams": 1,
+  "questionsPerExam": 20,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "written"
+  ],
+  "scope": "full",
+  "copyFormat": "original",
+  "lesson": "brief",
+  "answerLength": "long",
+  "avoidExams": [
+    "2026-11-04-lecture-1-16th-17th-century-features",
+    "2026-11-04-lecture-2-3-sonnet-75-meaning-theme",
+    "2026-11-04-lecture-2-sonnet-types",
+    "2026-11-04-lecture-3-sonnet-75-poetic-devices",
+    "2026-11-04-lecture-4-sonnet-29",
+    "2026-11-04-lecture-5-astrophil-and-stella",
+    "2026-12-24-lecture-11-metaphysical-poetry",
+    "2026-12-24-lectures-12-13-death-be-not-proud",
+    "2026-12-24-midterm-2026-model-a",
+    "2026-12-24-midterm-2026-model-b"
+  ],
+  "audioDone": true
+}

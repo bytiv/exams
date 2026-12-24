@@ -1,0 +1,302 @@
+{
+  "title": "09. Midterm Model A, 2026/2027 (copied)",
+  "icon": "📝",
+  "section": "Midterm",
+  "lang": "en",
+  "createdAt": "2026-12-24T05:36:06+02:00",
+  "kind": "copied",
+  "request": "20261224-033505",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Which of the following is a characteristic feature of the 16th and 17th century poetry?",
+      "options": [
+        "Scientific reports",
+        "Newspaper writing",
+        "Metaphysical conceits",
+        "Modern advertising"
+      ],
+      "correctAnswer": 2,
+      "category": "Age and sonnet form",
+      "topic": "Features of 16th and 17th century poetry",
+      "difficulty": "easy",
+      "explanation": "Metaphysical conceits, which are surprising and far-fetched comparisons, are a well-known feature of the poetry of this period. The other three choices are not poetic features at all: they belong to science, journalism and modern business.",
+      "source": "midterm-model-a.pdf p.1"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "Who developed the Spenserian sonnet?",
+      "options": [
+        "William Shakespeare",
+        "Dante Alighieri",
+        "Edmund Spenser",
+        "Sir Thomas Wyatt"
+      ],
+      "correctAnswer": 2,
+      "category": "Age and sonnet form",
+      "topic": "The Spenserian sonnet",
+      "difficulty": "easy",
+      "explanation": "Edmund Spenser developed the Spenserian sonnet, with its linked rhyme scheme ABAB BCBC CDCD EE, as in “Sonnet 75”. Shakespeare is tempting, but his name is given to the English sonnet, which rhymes ABAB CDCD EFEF GG.",
+      "source": "midterm-model-a.pdf p.1"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "What is one of the main themes of “Sonnet 75”?",
+      "options": [
+        "Political conflict",
+        "The dangers of war",
+        "The power of poetry to immortalize love",
+        "The importance of wealth"
+      ],
+      "correctAnswer": 2,
+      "category": "“Sonnet 75”",
+      "topic": "Main theme of “Sonnet 75”",
+      "difficulty": "easy",
+      "explanation": "The poem is about the immortalizing power of poetry: “My verse your virtues rare shall eternize”. War, politics and wealth play no part in it, because the speaker only wants his beloved and their love to live for ever.",
+      "source": "midterm-model-a.pdf p.1"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "What changes the speaker’s negative feelings in “Sonnet 29”?",
+      "options": [
+        "His financial success",
+        "His new friendships",
+        "Remembering his beloved’s love",
+        "His social position"
+      ],
+      "correctAnswer": 2,
+      "category": "“Sonnet 29”",
+      "topic": "The volta and the power of love",
+      "difficulty": "easy",
+      "explanation": "At line 9 the speaker happens to think of his beloved, and his despair turns into joy: “thy sweet love remembered such wealth brings”. He wishes for friends and a better position, but he never gets them; only the memory of love changes his feelings.",
+      "source": "midterm-model-a.pdf p.1"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "In Sonnet 75, the lines beginning “But came the waves” and “But came the tide” illustrate ______.",
+      "options": [
+        "hyperbole",
+        "symbolism",
+        "parallelism",
+        "oxymoron"
+      ],
+      "correctAnswer": 2,
+      "category": "Poetic devices",
+      "topic": "Parallelism",
+      "difficulty": "medium",
+      "explanation": "Both lines are built in the same way, “But came the…”, and matching grammatical structures are parallelism. The waves and the tide also symbolize time, but the question points to the matching wording of the two lines.",
+      "source": "midterm-model-a.pdf p.1"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "In Sonnet 29, the phrase “men’s eyes” refers to people's judgment of the speaker. This is an example of ______.",
+      "options": [
+        "synecdoche",
+        "simile",
+        "alliteration",
+        "hyperbole"
+      ],
+      "correctAnswer": 0,
+      "category": "Poetic devices",
+      "topic": "Synecdoche",
+      "difficulty": "medium",
+      "explanation": "Synecdoche uses a part to stand for the whole: the “eyes” stand for people and their opinion of the speaker. It is not a simile, because nothing is compared using “like” or “as”.",
+      "source": "midterm-model-a.pdf p.1"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "In “Astrophil and Stella”, exaggerating the pen's failure to cooperate with the poet is an example of ______.",
+      "options": [
+        "hyperbole",
+        "consonance",
+        "simile",
+        "parallelism"
+      ],
+      "correctAnswer": 0,
+      "category": "Poetic devices",
+      "topic": "Hyperbole",
+      "difficulty": "medium",
+      "explanation": "Hyperbole is deliberate exaggeration. The poet makes his struggle to write sound huge, as when he says he is “Biting my truant pen, beating myself for spite”. Consonance is only the repetition of consonant sounds, so it does not describe exaggeration.",
+      "source": "midterm-model-a.pdf p.1–2"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "In Sonnet 75, the repetition of “Waves,” “washed,” and “away” is an example of ______.",
+      "options": [
+        "alliteration",
+        "oxymoron",
+        "hyperbole",
+        "personification"
+      ],
+      "correctAnswer": 0,
+      "category": "Poetic devices",
+      "topic": "Alliteration",
+      "difficulty": "medium",
+      "explanation": "The same /w/ sound is repeated in nearby words, which is alliteration; it imitates the movement of the waves. Personification gives human qualities to non-human things, which a repeated sound does not do.",
+      "source": "midterm-model-a.pdf p.2"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "Comparing two things using “like” or “as” is called ______.",
+      "options": [
+        "simile",
+        "imagery",
+        "metaphor",
+        "synecdoche"
+      ],
+      "correctAnswer": 0,
+      "category": "Poetic devices",
+      "topic": "Simile",
+      "difficulty": "easy",
+      "explanation": "A simile compares two different things using “like” or “as”, as in “Like to the lark at break of day arising”. A metaphor also compares, but it does so directly, without “like” or “as”.",
+      "source": "midterm-model-a.pdf p.2"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "How many lines does a sonnet traditionally contain?",
+      "options": [
+        "14 lines",
+        "12 lines",
+        "16 lines",
+        "18 lines"
+      ],
+      "correctAnswer": 0,
+      "category": "Age and sonnet form",
+      "topic": "Length of a sonnet",
+      "difficulty": "easy",
+      "explanation": "A sonnet traditionally has 14 lines, as both “Sonnet 29” and “Sonnet 75” do. Twelve lines would be only the three quatrains of an English sonnet, without the final couplet.",
+      "source": "midterm-model-a.pdf p.2"
+    },
+    {
+      "id": "q11",
+      "type": "written",
+      "question": "Write a short note on: The power of love to provide inner wealth, hope, and contentment in “Sonnet 29.”",
+      "modelAnswer": "In “Sonnet 29”, William Shakespeare shows that love can make a person feel rich even when life goes badly. At first, the speaker is “in disgrace with fortune and men’s eyes”. He feels alone, curses his fate and envies other people’s hope, friends and talents.\n\nThen the word “Yet” marks the volta. When he happens to think of his beloved, his mood changes completely. His spirit rises “like to the lark at break of day”, a simile that expresses new hope and freedom.\n\nIn the final couplet, he calls this love “wealth”. It cannot be measured in money or social rank, but it gives him such contentment that he would not change places “with kings”. Love makes up for all his misfortunes.",
+      "keyPoints": [
+        "At first he feels disgraced, alone and envious of other people",
+        "The volta at “Yet” (line 9): thinking of his beloved changes his mood",
+        "Hope: the simile of the lark rising at break of day",
+        "Inner wealth: love is a richness that money and rank cannot give",
+        "Contentment: he would not change places with kings"
+      ],
+      "category": "“Sonnet 29”",
+      "topic": "Theme: love and wealth",
+      "difficulty": "medium",
+      "explanation": "A full answer follows the movement from despair to joy and explains that the “wealth” in the couplet is love itself. It should not stop at the speaker’s sadness, because the question is about what love gives him.",
+      "source": "midterm-model-a.pdf p.2"
+    },
+    {
+      "id": "q12",
+      "type": "written",
+      "question": "Write a short note on: Poetry’s ability to grant eternal life to love and its resistance to the destructive passage of time in Edmund Spenser’s “Sonnet 75.”",
+      "modelAnswer": "In “Sonnet 75”, Edmund Spenser shows that poetry can defeat time and keep love alive for ever. The speaker writes his beloved’s name on the shore, but the waves and the tide wash it away. The water symbolizes time, which destroys everything that is mortal.\n\nThe beloved calls him a “vain man” because she will also decay and be forgotten. At the volta, the speaker answers “Not so”. Only “baser things” die in dust, but she will “live by fame”. His verse will “eternize” her rare virtues and write her name in the heavens.\n\nThe couplet says that even when death conquers the world, their love will live on and be renewed each time the poem is read.",
+      "keyPoints": [
+        "The name on the shore is washed away: time destroys mortal things",
+        "The beloved says trying to immortalize a mortal is useless",
+        "The speaker answers “Not so”: she will live by fame",
+        "His verse will eternize her virtues and name",
+        "The couplet: their love outlives death and is renewed by the poem"
+      ],
+      "category": "“Sonnet 75”",
+      "topic": "Theme: the immortalizing power of poetry",
+      "difficulty": "medium",
+      "explanation": "A full answer shows both sides: time washing everything away, and poetry resisting it. The volta at “Not so” and the final couplet carry the speaker’s answer.",
+      "source": "midterm-model-a.pdf p.2"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "metaphysical conceit",
+      "forms": [
+        "Metaphysical conceits",
+        "conceit"
+      ],
+      "definition": "A surprising, clever and far-fetched comparison between two things that seem very different."
+    },
+    {
+      "term": "Spenserian sonnet",
+      "definition": "A sonnet of three linked quatrains and a couplet, rhyming ABAB BCBC CDCD EE."
+    },
+    {
+      "term": "immortalize",
+      "forms": [
+        "immortalizing"
+      ],
+      "definition": "To make someone or something be remembered for ever."
+    },
+    {
+      "term": "eternize",
+      "definition": "An old word meaning to make something last for ever."
+    },
+    {
+      "term": "parallelism",
+      "definition": "Using the same grammatical structure in lines or phrases to balance or stress ideas."
+    },
+    {
+      "term": "synecdoche",
+      "definition": "A device in which a part of something stands for the whole."
+    },
+    {
+      "term": "hyperbole",
+      "definition": "Deliberate exaggeration used to stress an idea or feeling."
+    },
+    {
+      "term": "alliteration",
+      "definition": "The repetition of the same first sound in nearby words."
+    },
+    {
+      "term": "consonance",
+      "definition": "The repetition of consonant sounds in nearby words."
+    },
+    {
+      "term": "personification",
+      "definition": "Giving human qualities or actions to something that is not human."
+    },
+    {
+      "term": "simile",
+      "definition": "A comparison between two different things using “like” or “as”."
+    },
+    {
+      "term": "metaphor",
+      "definition": "A direct comparison that describes one thing as if it were another, without “like” or “as”."
+    },
+    {
+      "term": "oxymoron",
+      "definition": "Two words with opposite meanings placed together, such as “sweet sorrow”."
+    },
+    {
+      "term": "symbolism",
+      "definition": "Using an object or image to stand for a bigger idea."
+    },
+    {
+      "term": "imagery",
+      "definition": "Language that creates pictures or sensations in the reader’s mind."
+    },
+    {
+      "term": "volta",
+      "definition": "The turn in a sonnet, where the idea or mood changes."
+    },
+    {
+      "term": "couplet",
+      "definition": "Two lines in a row that rhyme; here, the last two lines of the sonnet."
+    },
+    {
+      "term": "lark",
+      "definition": "A small bird known for singing while it flies high, often at dawn."
+    },
+    {
+      "term": "contentment",
+      "definition": "A calm feeling of being happy with what you have."
+    }
+  ]
+}

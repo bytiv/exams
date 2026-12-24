@@ -1,5 +1,5 @@
 {
-  "title": "Lecture 2: The Sonnet, Its Types and Characteristics",
+  "title": "04. The Sonnet: Types and Characteristics (Lectures 2–3)",
   "icon": "✒️",
   "section": "Midterm",
   "lang": "en",
@@ -7,23 +7,78 @@
   "kind": "generated",
   "request": "20261103-215934",
   "glossary": [
-    { "term": "sonnet", "definition": "A short poem of fourteen lines that follows a set rhyme pattern." },
-    { "term": "iambic pentameter", "definition": "A rhythm of ten syllables to a line: an unstressed beat and a stressed beat, repeated five times." },
-    { "term": "rhyme scheme", "definition": "The pattern of end rhymes in a poem, written with letters: in ABAB, lines 1 and 3 rhyme and lines 2 and 4 rhyme." },
-    { "term": "stanza", "definition": "A group of lines in a poem, like a paragraph in prose." },
-    { "term": "Petrarchan", "definition": "In the style of the Italian sonnet, named after the Italian poet Petrarch." },
-    { "term": "octave", "definition": "A group of eight lines: the first part of a Petrarchan sonnet." },
-    { "term": "sestet", "definition": "A group of six lines: the second part of a Petrarchan sonnet." },
-    { "term": "quatrain", "definition": "A group of four lines." },
-    { "term": "couplet", "definition": "Two rhyming lines, usually at the end of a poem." },
-    { "term": "pivotal", "definition": "Very important in changing or deciding what comes next; the pivot is the point something turns on." },
-    { "term": "Spenserian", "definition": "In the style of Edmund Spenser’s sonnets." },
-    { "term": "interlocking", "forms": ["interlocked", "interlock"], "definition": "Linked together: here, a rhyme sound from one quatrain returns in the next." },
-    { "term": "Amoretti", "definition": "Spenser’s sequence of sonnets about his courtship; the title is Italian for “little loves”." },
-    { "term": "cycle", "definition": "A group of poems on one subject, written to be read together." },
-    { "term": "immortalize", "definition": "To make someone or something live on for ever, for example through fame." },
-    { "term": "courtly poets", "definition": "Poets of the royal court, whose polished poems about love were written for other courtiers." },
-    { "term": "Elizabethan", "definition": "Belonging to the reign of Queen Elizabeth I, from 1558 to 1603." }
+    {
+      "term": "sonnet",
+      "definition": "A short poem of fourteen lines that follows a set rhyme pattern."
+    },
+    {
+      "term": "iambic pentameter",
+      "definition": "A rhythm of ten syllables to a line: an unstressed beat and a stressed beat, repeated five times."
+    },
+    {
+      "term": "rhyme scheme",
+      "definition": "The pattern of end rhymes in a poem, written with letters: in ABAB, lines 1 and 3 rhyme and lines 2 and 4 rhyme."
+    },
+    {
+      "term": "stanza",
+      "definition": "A group of lines in a poem, like a paragraph in prose."
+    },
+    {
+      "term": "Petrarchan",
+      "definition": "In the style of the Italian sonnet, named after the Italian poet Petrarch."
+    },
+    {
+      "term": "octave",
+      "definition": "A group of eight lines: the first part of a Petrarchan sonnet."
+    },
+    {
+      "term": "sestet",
+      "definition": "A group of six lines: the second part of a Petrarchan sonnet."
+    },
+    {
+      "term": "quatrain",
+      "definition": "A group of four lines."
+    },
+    {
+      "term": "couplet",
+      "definition": "Two rhyming lines, usually at the end of a poem."
+    },
+    {
+      "term": "pivotal",
+      "definition": "Very important in changing or deciding what comes next; the pivot is the point something turns on."
+    },
+    {
+      "term": "Spenserian",
+      "definition": "In the style of Edmund Spenser’s sonnets."
+    },
+    {
+      "term": "interlocking",
+      "forms": [
+        "interlocked",
+        "interlock"
+      ],
+      "definition": "Linked together: here, a rhyme sound from one quatrain returns in the next."
+    },
+    {
+      "term": "Amoretti",
+      "definition": "Spenser’s sequence of sonnets about his courtship; the title is Italian for “little loves”."
+    },
+    {
+      "term": "cycle",
+      "definition": "A group of poems on one subject, written to be read together."
+    },
+    {
+      "term": "immortalize",
+      "definition": "To make someone or something live on for ever, for example through fame."
+    },
+    {
+      "term": "courtly poets",
+      "definition": "Poets of the royal court, whose polished poems about love were written for other courtiers."
+    },
+    {
+      "term": "Elizabethan",
+      "definition": "Belonging to the reign of Queen Elizabeth I, from 1558 to 1603."
+    }
   ],
   "lesson": {
     "part": 2,
@@ -183,8 +238,19 @@
       "id": "q8",
       "type": "fill",
       "question": "The rhyme scheme of the Petrarchan octave is ___, whereas the ___ can vary, with common patterns such as CDECDE, CDCDCD or CDDCEE.",
-      "answers": [["ABBAABBA", "ABBA ABBA"], ["sestet"]],
-      "hints": ["Eight lines that use only two rhyme sounds, with the first rhyme enclosing the second", "The six lines that follow the octave"],
+      "answers": [
+        [
+          "ABBAABBA",
+          "ABBA ABBA"
+        ],
+        [
+          "sestet"
+        ]
+      ],
+      "hints": [
+        "Eight lines that use only two rhyme sounds, with the first rhyme enclosing the second",
+        "The six lines that follow the octave"
+      ],
       "category": "Petrarchan sonnet",
       "topic": "Petrarchan rhyme scheme",
       "difficulty": "easy",

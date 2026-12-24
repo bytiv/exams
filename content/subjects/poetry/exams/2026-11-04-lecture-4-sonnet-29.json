@@ -1,5 +1,5 @@
 {
-  "title": "Lecture 4: “Sonnet 29”, Analysis, Devices and Themes",
+  "title": "07. “Sonnet 29”: Analysis, Devices and Themes (Lectures 5–6)",
   "icon": "🐦",
   "section": "Midterm",
   "lang": "en",
@@ -7,31 +7,109 @@
   "kind": "generated",
   "request": "20261103-215934",
   "glossary": [
-    { "term": "beweep", "definition": "An old word meaning “to weep over” or “to mourn”." },
-    { "term": "outcast", "definition": "A person who is rejected by others and pushed out of society." },
-    { "term": "bootless", "definition": "An old word meaning “useless”: bringing no profit or result." },
-    { "term": "haply", "definition": "An old word meaning “perhaps” or “by chance”." },
-    { "term": "sullen", "definition": "Gloomy and unwilling to be cheerful." },
-    { "term": "scope", "definition": "Here, the range of a person’s power, skill and opportunities." },
-    { "term": "scorn", "definition": "To refuse something proudly, because it seems beneath you." },
-    { "term": "featured", "definition": "Having good features, that is, good looks." },
-    { "term": "lark", "definition": "A small wild bird that sings as it rises into the sky." },
-    { "term": "hymns", "forms": ["hymn"], "definition": "Religious songs of praise." },
-    { "term": "volta", "definition": "The turn in a sonnet: the point where the argument or mood changes." },
-    { "term": "quatrain", "definition": "A group of four lines." },
-    { "term": "heroic couplet", "definition": "A pair of rhyming lines of iambic pentameter; here it closes the sonnet." },
-    { "term": "conditional clause", "definition": "A part of a sentence that sets a condition, often opened by “when” or “if”." },
-    { "term": "synecdoche", "definition": "A figure of speech in which a part stands for the whole, as “hands” can stand for workers." },
-    { "term": "auditory imagery", "definition": "Descriptive language that makes the reader imagine sounds, or the lack of them." },
-    { "term": "symbol", "definition": "Something that stands for an idea, such as a dove for peace." },
-    { "term": "simile", "definition": "A figure of speech that compares two different things using “like” or “as”." },
-    { "term": "enjambment", "definition": "A sentence that runs on from one line of a poem into the next without a pause or punctuation." },
-    { "term": "alliteration", "definition": "Repeating the same first sound, usually a consonant, in nearby words." },
-    { "term": "despondency", "definition": "A low mood in which a person has lost hope and energy." },
-    { "term": "compensation", "definition": "Something that makes up for a loss, an injury or a disappointment." },
-    { "term": "prosperous", "definition": "Rich and successful." },
-    { "term": "inextricably", "definition": "In a way that cannot be separated or untangled." },
-    { "term": "ecstasy", "definition": "A state of overwhelming joy." }
+    {
+      "term": "beweep",
+      "definition": "An old word meaning “to weep over” or “to mourn”."
+    },
+    {
+      "term": "outcast",
+      "definition": "A person who is rejected by others and pushed out of society."
+    },
+    {
+      "term": "bootless",
+      "definition": "An old word meaning “useless”: bringing no profit or result."
+    },
+    {
+      "term": "haply",
+      "definition": "An old word meaning “perhaps” or “by chance”."
+    },
+    {
+      "term": "sullen",
+      "definition": "Gloomy and unwilling to be cheerful."
+    },
+    {
+      "term": "scope",
+      "definition": "Here, the range of a person’s power, skill and opportunities."
+    },
+    {
+      "term": "scorn",
+      "definition": "To refuse something proudly, because it seems beneath you."
+    },
+    {
+      "term": "featured",
+      "definition": "Having good features, that is, good looks."
+    },
+    {
+      "term": "lark",
+      "definition": "A small wild bird that sings as it rises into the sky."
+    },
+    {
+      "term": "hymns",
+      "forms": [
+        "hymn"
+      ],
+      "definition": "Religious songs of praise."
+    },
+    {
+      "term": "volta",
+      "definition": "The turn in a sonnet: the point where the argument or mood changes."
+    },
+    {
+      "term": "quatrain",
+      "definition": "A group of four lines."
+    },
+    {
+      "term": "heroic couplet",
+      "definition": "A pair of rhyming lines of iambic pentameter; here it closes the sonnet."
+    },
+    {
+      "term": "conditional clause",
+      "definition": "A part of a sentence that sets a condition, often opened by “when” or “if”."
+    },
+    {
+      "term": "synecdoche",
+      "definition": "A figure of speech in which a part stands for the whole, as “hands” can stand for workers."
+    },
+    {
+      "term": "auditory imagery",
+      "definition": "Descriptive language that makes the reader imagine sounds, or the lack of them."
+    },
+    {
+      "term": "symbol",
+      "definition": "Something that stands for an idea, such as a dove for peace."
+    },
+    {
+      "term": "simile",
+      "definition": "A figure of speech that compares two different things using “like” or “as”."
+    },
+    {
+      "term": "enjambment",
+      "definition": "A sentence that runs on from one line of a poem into the next without a pause or punctuation."
+    },
+    {
+      "term": "alliteration",
+      "definition": "Repeating the same first sound, usually a consonant, in nearby words."
+    },
+    {
+      "term": "despondency",
+      "definition": "A low mood in which a person has lost hope and energy."
+    },
+    {
+      "term": "compensation",
+      "definition": "Something that makes up for a loss, an injury or a disappointment."
+    },
+    {
+      "term": "prosperous",
+      "definition": "Rich and successful."
+    },
+    {
+      "term": "inextricably",
+      "definition": "In a way that cannot be separated or untangled."
+    },
+    {
+      "term": "ecstasy",
+      "definition": "A state of overwhelming joy."
+    }
   ],
   "lesson": {
     "part": 5,
@@ -217,8 +295,18 @@
       "id": "q8",
       "type": "fill",
       "question": "The lark in “Sonnet 29” is a traditional symbol of ___, and the poem ends with a ___ couplet.",
-      "answers": [["hope"], ["heroic"]],
-      "hints": ["The feeling of looking forward to something better", "A word meaning brave and noble, often used of epic poetry"],
+      "answers": [
+        [
+          "hope"
+        ],
+        [
+          "heroic"
+        ]
+      ],
+      "hints": [
+        "The feeling of looking forward to something better",
+        "A word meaning brave and noble, often used of epic poetry"
+      ],
       "category": "Poetic devices",
       "topic": "The lark as a symbol; the heroic couplet",
       "difficulty": "easy",

@@ -1,5 +1,5 @@
 {
-  "title": "Lecture 5: “Astrophil and Stella”, Analysis, Devices and Themes",
+  "title": "08. “Astrophil and Stella”: Analysis, Devices and Themes (Lectures 7–8)",
   "icon": "⭐",
   "section": "Midterm",
   "lang": "en",
@@ -97,7 +97,12 @@
       "id": "q1",
       "type": "mcq",
       "question": "In “I sought fit words to paint the blackest face of woe” (line 5), Astrophil expresses his misery at being unable to forget the woman. Which device does the lecture name in this line?",
-      "options": ["Imagery", "Oxymoron", "Simile", "Polyptoton"],
+      "options": [
+        "Imagery",
+        "Oxymoron",
+        "Simile",
+        "Polyptoton"
+      ],
       "correctAnswer": 0,
       "category": "Poetic devices",
       "topic": "Imagery: “the blackest face of woe”",
@@ -109,7 +114,12 @@
       "id": "q2",
       "type": "mcq",
       "question": "In “But words came halting forth, wanting invention’s stay” (line 9), which device does Sidney use in the words “halting forth”?",
-      "options": ["Hyperbole", "Oxymoron", "Symbolism", "Antanaclasis"],
+      "options": [
+        "Hyperbole",
+        "Oxymoron",
+        "Symbolism",
+        "Antanaclasis"
+      ],
       "correctAnswer": 1,
       "category": "Poetic devices",
       "topic": "Oxymoron: “halting forth”",
@@ -121,7 +131,12 @@
       "id": "q3",
       "type": "mcq",
       "question": "Which device does the lecture find in “Biting my truant pen, beating myself for spite” (line 13)?",
-      "options": ["Polyptoton", "Synecdoche", "Hyperbole", "Oxymoron"],
+      "options": [
+        "Polyptoton",
+        "Synecdoche",
+        "Hyperbole",
+        "Oxymoron"
+      ],
       "correctAnswer": 2,
       "category": "Poetic devices",
       "topic": "Hyperbole: the “truant pen”",
@@ -167,7 +182,12 @@
       "id": "q6",
       "type": "mcq",
       "question": "What is the rhyme scheme of the first sonnet of “Astrophil and Stella”?",
-      "options": ["ABAB ABAB CDCD EE", "ABAB BCBC CDCD EE", "ABAB CDCD EFEF GG", "ABBA ABBA CDE CDE"],
+      "options": [
+        "ABAB ABAB CDCD EE",
+        "ABAB BCBC CDCD EE",
+        "ABAB CDCD EFEF GG",
+        "ABBA ABBA CDE CDE"
+      ],
       "correctAnswer": 0,
       "category": "Form and structure",
       "topic": "Rhyme scheme of “Astrophil and Stella”",
@@ -190,8 +210,18 @@
       "id": "q8",
       "type": "fill",
       "question": "Line 9 begins with the word ___, which marks a twist in Astrophil’s thoughts, and in the last line his Muse tells him to “look in thy ___, and write.”",
-      "answers": [["But"], ["heart"]],
-      "hints": ["A short word that introduces a contrast", "Where, the poem suggests, both love and good poetry live"],
+      "answers": [
+        [
+          "But"
+        ],
+        [
+          "heart"
+        ]
+      ],
+      "hints": [
+        "A short word that introduces a contrast",
+        "Where, the poem suggests, both love and good poetry live"
+      ],
       "category": "Form and structure",
       "topic": "The twist in line 9 and the Muse’s advice",
       "difficulty": "easy",
@@ -236,34 +266,121 @@
     }
   ],
   "glossary": [
-    { "term": "courtier", "definition": "A person who attends the royal court as a companion or adviser of the monarch." },
-    { "term": "Elizabethan era", "definition": "The reign of Queen Elizabeth I of England in the late 16th century, a great age of English poetry." },
-    { "term": "English Renaissance", "definition": "The revival of art and learning in England in the 16th and 17th centuries, inspired by Greek and Roman classics." },
-    { "term": "sequence", "definition": "Here, a series of sonnets meant to be read together, telling one story." },
-    { "term": "unrequited", "definition": "Not returned: an unrequited love is not loved back." },
-    { "term": "fain", "definition": "An old word meaning “gladly” or “eager to”." },
-    { "term": "woe", "definition": "Deep sorrow or misery." },
-    { "term": "wits", "definition": "The mind, or the ability to think quickly and cleverly." },
-    { "term": "sunburn’d", "definition": "An old spelling of “sunburned”: dried out by the sun, so here a brain with no fresh ideas." },
-    { "term": "halting", "definition": "Stopping and starting, or moving with difficulty, like someone who stumbles or stutters." },
-    { "term": "step-dame", "definition": "An old word for a stepmother." },
-    { "term": "throes", "definition": "Violent pains, especially the pains of giving birth." },
-    { "term": "truant", "definition": "Like a pupil who stays away from school without permission: idle and not doing its job." },
-    { "term": "AWOL", "definition": "“Absent without leave”: a soldier’s term for leaving one’s post without permission." },
-    { "term": "Muse", "definition": "In Greek mythology, a goddess of the arts; here, the spirit that inspires a poet." },
-    { "term": "writer’s block", "definition": "Being unable to think of what to write, or to start writing at all." },
-    { "term": "doublet", "definition": "Another word for a couplet: a pair of lines that rhyme." },
-    { "term": "couplet", "definition": "Two lines in a row that rhyme, like the last two lines of this sonnet." },
-    { "term": "volta", "definition": "The turn in a sonnet, where the argument or mood shifts." },
-    { "term": "imagery", "definition": "Language that creates a picture or a sense impression in the reader’s mind." },
-    { "term": "symbolism", "definition": "Using one thing to stand for another thing or an idea." },
-    { "term": "oxymoron", "definition": "A figure of speech that puts together words with opposite or contradictory meanings." },
-    { "term": "hyperbole", "definition": "Deliberate exaggeration, used for emphasis or effect." },
-    { "term": "rebuke", "definition": "To criticize someone sharply for what they have done." },
-    { "term": "ingenuity", "definition": "Cleverness at finding new ideas and ways of doing things." },
-    { "term": "innate", "definition": "Present from birth rather than learned." },
-    { "term": "organically", "definition": "Naturally, growing on its own like a living thing." },
-    { "term": "mission statement", "definition": "A short statement of someone’s main aim." },
-    { "term": "Spenserian", "definition": "Of the sonnet form developed by Edmund Spenser, whose three quatrains are linked by rhyme." }
+    {
+      "term": "courtier",
+      "definition": "A person who attends the royal court as a companion or adviser of the monarch."
+    },
+    {
+      "term": "Elizabethan era",
+      "definition": "The reign of Queen Elizabeth I of England in the late 16th century, a great age of English poetry."
+    },
+    {
+      "term": "English Renaissance",
+      "definition": "The revival of art and learning in England in the 16th and 17th centuries, inspired by Greek and Roman classics."
+    },
+    {
+      "term": "sequence",
+      "definition": "Here, a series of sonnets meant to be read together, telling one story."
+    },
+    {
+      "term": "unrequited",
+      "definition": "Not returned: an unrequited love is not loved back."
+    },
+    {
+      "term": "fain",
+      "definition": "An old word meaning “gladly” or “eager to”."
+    },
+    {
+      "term": "woe",
+      "definition": "Deep sorrow or misery."
+    },
+    {
+      "term": "wits",
+      "definition": "The mind, or the ability to think quickly and cleverly."
+    },
+    {
+      "term": "sunburn’d",
+      "definition": "An old spelling of “sunburned”: dried out by the sun, so here a brain with no fresh ideas."
+    },
+    {
+      "term": "halting",
+      "definition": "Stopping and starting, or moving with difficulty, like someone who stumbles or stutters."
+    },
+    {
+      "term": "step-dame",
+      "definition": "An old word for a stepmother."
+    },
+    {
+      "term": "throes",
+      "definition": "Violent pains, especially the pains of giving birth."
+    },
+    {
+      "term": "truant",
+      "definition": "Like a pupil who stays away from school without permission: idle and not doing its job."
+    },
+    {
+      "term": "AWOL",
+      "definition": "“Absent without leave”: a soldier’s term for leaving one’s post without permission."
+    },
+    {
+      "term": "Muse",
+      "definition": "In Greek mythology, a goddess of the arts; here, the spirit that inspires a poet."
+    },
+    {
+      "term": "writer’s block",
+      "definition": "Being unable to think of what to write, or to start writing at all."
+    },
+    {
+      "term": "doublet",
+      "definition": "Another word for a couplet: a pair of lines that rhyme."
+    },
+    {
+      "term": "couplet",
+      "definition": "Two lines in a row that rhyme, like the last two lines of this sonnet."
+    },
+    {
+      "term": "volta",
+      "definition": "The turn in a sonnet, where the argument or mood shifts."
+    },
+    {
+      "term": "imagery",
+      "definition": "Language that creates a picture or a sense impression in the reader’s mind."
+    },
+    {
+      "term": "symbolism",
+      "definition": "Using one thing to stand for another thing or an idea."
+    },
+    {
+      "term": "oxymoron",
+      "definition": "A figure of speech that puts together words with opposite or contradictory meanings."
+    },
+    {
+      "term": "hyperbole",
+      "definition": "Deliberate exaggeration, used for emphasis or effect."
+    },
+    {
+      "term": "rebuke",
+      "definition": "To criticize someone sharply for what they have done."
+    },
+    {
+      "term": "ingenuity",
+      "definition": "Cleverness at finding new ideas and ways of doing things."
+    },
+    {
+      "term": "innate",
+      "definition": "Present from birth rather than learned."
+    },
+    {
+      "term": "organically",
+      "definition": "Naturally, growing on its own like a living thing."
+    },
+    {
+      "term": "mission statement",
+      "definition": "A short statement of someone’s main aim."
+    },
+    {
+      "term": "Spenserian",
+      "definition": "Of the sonnet form developed by Edmund Spenser, whose three quatrains are linked by rhyme."
+    }
   ]
 }

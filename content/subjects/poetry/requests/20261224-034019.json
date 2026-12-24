@@ -1,0 +1,47 @@
+{
+  "status": "done",
+  "completedAt": "2026-12-24T05:42:42+02:00",
+  "result": {
+    "exams": [
+      "2026-12-24-lectures-9-10-passionate-shepherd"
+    ],
+    "notes": "Don't skip the “Extra: devices and rhyme” page if you want the metaphor and hyperbole questions: they are explained there. The two slide mistakes are not repeated: the lesson quotes the gold buckles (not “belts of finest gold”) and says the poem is not a sonnet."
+  },
+  "notes": "This exam prepares for the final, but it is OPTIONAL: the professor said that Lecture 10 is not on the final, and her slides cover Lectures 9 and 10 together (one poem) without showing where Lecture 10 starts. The slides go: the poem, its analysis, its themes, then figures of speech and rhyme scheme. So the second half is most likely out, and the meaning and themes are what could still come (the final has short notes and an essay on “the themes of any poem”).\n\nMake exactly one exam, titled “Lectures 9–10: “The Passionate Shepherd to His Love” (optional)”, with 8 multiple-choice and 2 written questions:\n- 6 multiple-choice questions on the poem's meaning, its stanzas, its two themes and the pastoral tradition.\n- 2 multiple-choice questions on devices that matter for every poem: metaphor and hyperbole.\n- 2 written short notes, one on each theme: love and pleasure; country life against city life.\n\nLESSON: the poem, the stanzas, the pastoral tradition and the two themes first. Put the figures of speech and the rhyme scheme together at the end, so the student can skip them. Keep ivy to one line.\n\nMULTIPLE CHOICE: short, plain stems, the way the professor writes them. Examples from her midterm: “What is one of the main themes of “Sonnet 75”?”; “What does the speaker in “Sonnet 29” remember that changes his mood?”; “Which poetic device involves deliberate exaggeration to emphasize an idea?” Only one option may be defensible.\n\nMODEL ANSWERS: about 120 words each. Easy, modern English that a student can learn and rewrite in the exam (not old-book English), keeping the key terms and one or two short quotes from the poem.\n\nCareful with these points in the slides:\n- The slide on hyperbole says “belts of finest gold”, but in the poem the belt is made of “straw and Ivy buds” and the gold is in the slippers' “buckles of the purest gold”. Quote the poem, not the slide.\n- The outline slide calls the poem a sonnet. It isn't one: it has six stanzas of four lines, rhymed in couplets (AABB).\n\nThe .md file is a typed copy of the full lecture, picture slides included, so it is all you need: don't open the .pptx files or any images. Keep it efficient: read each file once, write the exam in one go, and don't start background agents.",
+  "createdAt": "2026-12-24T03:40:19.279Z",
+  "audio": {
+    "lesson": true,
+    "questions": true,
+    "voice": "kokoro:af_heart",
+    "speaker": null
+  },
+  "model": "sonnet",
+  "effort": "xhigh",
+  "mode": "generate",
+  "material": [
+    "2026-12-24 (1)/lectures-9-10-text.md"
+  ],
+  "section": "Final",
+  "exams": 1,
+  "questionsPerExam": 10,
+  "difficulty": "mixed",
+  "language": "en",
+  "explanationLanguage": "same",
+  "types": [
+    "mcq",
+    "written"
+  ],
+  "scope": "split",
+  "copyFormat": "original",
+  "lesson": "medium",
+  "answerLength": "long",
+  "avoidExams": [
+    "2026-11-04-lecture-1-16th-17th-century-features",
+    "2026-11-04-lecture-2-sonnet-types",
+    "2026-11-04-lecture-2-3-sonnet-75-meaning-theme",
+    "2026-11-04-lecture-3-sonnet-75-poetic-devices",
+    "2026-11-04-lecture-4-sonnet-29",
+    "2026-11-04-lecture-5-astrophil-and-stella"
+  ],
+  "audioDone": true
+}
