@@ -1,0 +1,276 @@
+{
+  "title": "#1 Death Gets Roasted (Donne + Metaphysical Poetry)",
+  "icon": "💀",
+  "section": "Final",
+  "lang": "en",
+  "createdAt": "2026-12-26T23:00:00+02:00",
+  "kind": "generated",
+  "request": "20261226-205828",
+  "lesson": {
+    "part": 1,
+    "parts": 4,
+    "pages": [
+      {
+        "title": "Death walks in. Donne laughs.",
+        "body": "Picture it. Donne is weak with fever, and Death is supposed to be terrifying. He does not beg. He insults it.\n\n**John Donne** was an English poet and Christian cleric. His **“Holy Sonnet 10”**, first published in **1633**, is one long speech to Death. It works as **six insults** in order. Remember the six and you have the essay.\n\n### Insult 1: you are not scary\n\n> Death, be not proud, though some have called thee\n> Mighty and dreadful, for thou art not so\n\nMeaning: Death, stop showing off. Some call you powerful and terrifying, but you are not.\n\n### Insult 2: you cannot even kill me\n\n> Die not, poor Death, nor yet canst thou kill me.\n\nMeaning: the people you think you kill do not really die, poor Death, and you cannot kill me either.\n\nThat was only the warm-up. Next, he calls Death a nap.",
+        "check": {
+          "type": "tf",
+          "question": "In the poem, Donne begs Death to spare him.",
+          "answer": false,
+          "explanation": "He never begs: he says Death is not mighty and cannot kill him. Hook: this is a roast, not a prayer for mercy."
+        }
+      },
+      {
+        "title": "A nap, and a slave",
+        "body": "Death flexes. Donne yawns.\n\n### Insult 3: you are only a nap\n\n> From rest and sleep, which but thy pictures be,\n\nMeaning: rest and sleep are only pictures of you. They feel good, so you must feel even better.\n\n> And soonest our best men with thee do go,\n> Rest of their bones, and soul’s delivery.\n\nMeaning: the best people go with you first. Their bodies get rest and their souls are set free.\n\n### Insult 4: you are a slave with bad company\n\n> Thou art slave to fate, chance, kings, and desperate men,\n> And dost with poison, war, and sickness dwell,\n\nMeaning: you are not the boss. Fate, luck, kings and desperate people use you, and you live with poison, war and illness.\n\nSo much for “mighty”. But surely Death is still the best at putting people to sleep?",
+        "check": {
+          "type": "mcq",
+          "question": "In insult 3, what are rest and sleep?",
+          "options": ["Pictures of death", "Enemies of death", "Rewards from kings", "Cures for sickness"],
+          "correctAnswer": 0,
+          "explanation": "The line says rest and sleep are only Death’s “pictures”. Hook: sleep is the photo, death is the real thing."
+        }
+      },
+      {
+        "title": "The knockout",
+        "body": "Death has one skill left, and a pharmacist does it better.\n\n### Insult 5: a drug does your job better\n\n> And poppy or charms can make us sleep as well\n> And better than thy stroke; why swell’st thou then?\n\nMeaning: opium and magic spells make us sleep just as well as your blow, and even better. So why are you so puffed up with pride?\n\n### Insult 6: the knockout\n\n> One short sleep past, we wake eternally,\n> And death shall be no more; Death, thou shalt die.\n\nMeaning: after one short sleep we wake and live for ever. Then there will be no more death. Death, you are the one who will die.\n\nSix insults, and Death lost every round. Now, what does an examiner call Donne’s weapons?",
+        "check": {
+          "type": "mcq",
+          "question": "What do “poppy” and “charms” mean here?",
+          "options": ["Opium drugs and magic spells", "Red flowers and good manners", "Church prayers and hymns", "Royal orders and battles"],
+          "correctAnswer": 0,
+          "explanation": "Poppy is where opium comes from, and charms are spells. Hook: medicine and magic both beat Death at sleep."
+        }
+      },
+      {
+        "title": "The theme and the weapons",
+        "body": "Jokes off for one minute. This page earns marks.\n\n**Theme: the powerlessness of death, because of faith in eternal life.**\n\n| Device | Line and meaning | Why |\n|---|---|---|\n| **Apostrophe** | “Death, be not proud” (Death, do not boast) | Speaking to someone who cannot answer |\n| **Personification** | “be not proud” (stop being arrogant) | Death gets a human quality, pride |\n| **Metaphor** | “One short sleep” (a brief nap) | Death is a sleep, without “like” or “as” |\n| **Paradox** | “Death, thou shalt die” (Death, you will end) | Sounds impossible, yet makes sense |\n\nTalking **to** Death is apostrophe. Calling Death **proud** is personification.\n\nThe octave rhymes **ABBA ABBA**. Then comes **CDDCEE**, ending in a **couplet**, with the **volta**, or turn, at **line 9**.\n\nThis style of poetry has a name, and a very silly memory trick.",
+        "check": {
+          "type": "tf",
+          "question": "The turn in this sonnet comes at line 9.",
+          "answer": true,
+          "explanation": "At line 9 the rhyme changes and the attack on Death gets stronger. Hook: eight lines of warm-up, then he really swings."
+        }
+      },
+      {
+        "title": "Relax with CHIPS",
+        "body": "Some poets write sweet songs. These ones write puzzles.\n\n**Metaphysical poetry** was at its peak in the **seventeenth century**. **John Donne** is its best-known poet. To remember its features, relax with CHIPS.\n\n| Letter | Feature | What it means |\n|---|---|---|\n| **Relax** | Relaxed meter | No strict rhythm, it flows like talk |\n| **C** | Conceits | Elaborate, surprising comparisons, as in Donne’s “The Flea” |\n| **C** | Colloquial diction | Everyday language |\n| **H** | Hyperbole | Deliberate exaggeration |\n| **I** | Irony | A deeper meaning, often the opposite of what you expect |\n| **P** | Paradoxes and puns | Clashing ideas and word play |\n| **P** | Philosophical questions | Does God exist? Are we free? |\n| **S** | Spoken quality | A talking tone: “why swell’st thou then?” (why so proud?) |\n| **S** | Strange metaphors | Mighty Death is a slave |\n\nCHIPS is only for your memory, so do not write it in the exam.\n\nNext, we turn all this into marks.",
+        "check": {
+          "type": "tf",
+          "question": "Metaphysical poets followed a very strict meter.",
+          "answer": false,
+          "explanation": "Their meter was relaxed, so the lines flow like talk. Hook: the first word of the trick is Relax."
+        }
+      },
+      {
+        "title": "If it comes, write this",
+        "body": "The exam paper is in front of you. These are your sentences.\n\n### Essay: why Death is powerless\n\nIn “Death, be not proud”, John Donne speaks to Death as if it were a proud person and shows that it is powerless, because faith promises eternal life.\n\n1. First, Death is not “mighty and dreadful”.\n2. Second, “poor Death” cannot truly kill the speaker.\n3. Third, death is only like “rest and sleep”, so it brings pleasure and rest.\n4. Fourth, Death is a “slave to fate, chance, kings, and desperate men”, and it lives with “poison, war, and sickness”.\n5. Fifth, “poppy or charms” can make us sleep even better.\n6. Finally, after “one short sleep” we wake eternally: “Death, thou shalt die.”\n\nIn this way, Donne turns a frightening enemy into a weak one.\n\n### Short note: metaphysical poetry\n\nMetaphysical poetry was at its peak in the seventeenth century, and John Donne is its best-known poet.\n\n1. It has a relaxed meter.\n2. It uses conceits, or surprising comparisons, and colloquial diction, or everyday language.\n3. It uses hyperbole, which is deliberate exaggeration.\n4. It uses irony to suggest a deeper meaning.\n5. It is full of paradoxes, puns and philosophical questions.\n6. It has a spoken quality and strange metaphors, as when Donne calls mighty Death a slave.\n\nAll of this makes the reader think deeply.\n\nNow see how much has already stuck.",
+        "check": {
+          "type": "mcq",
+          "question": "Which idea belongs in the opening sentence of the essay?",
+          "options": [
+            "Death is powerless because faith promises eternal life",
+            "Death is mighty because nobody can escape its power",
+            "Death is cruel because it takes the best people first",
+            "Death is a mystery because nobody returns to describe it"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The essay argues that Death has no real power, thanks to eternal life. Hook: open with the winner, then count the insults."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Death walks in feeling mighty. What does Donne tell it in the first two lines?",
+      "options": [
+        "It is not as mighty or dreadful as people say",
+        "It is the most mighty and dreadful power of all",
+        "It should come quickly and end the speaker’s pain",
+        "It has a right to be proud of its many victories"
+      ],
+      "correctAnswer": 0,
+      "category": "Meaning of the lines",
+      "topic": "Lines 1 and 2: Death is not mighty",
+      "difficulty": "easy",
+      "explanation": "Some have called Death “mighty and dreadful”, but Donne answers “thou art not so”. Hook: insult number one is simply “you are not scary”.",
+      "source": "all-lessons-for-the-final.md, Death, be not proud"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "Death thinks it wins every game. What is the main theme of the poem?",
+      "options": [
+        "The power of love over time",
+        "The powerlessness of death",
+        "The shortness of human life",
+        "The fear of dying without faith"
+      ],
+      "correctAnswer": 1,
+      "category": "Theme",
+      "topic": "Theme of Death, be not proud",
+      "difficulty": "easy",
+      "explanation": "The whole poem argues that Death does not have the final say, because faith promises eternal life. Hook: it is one long “you cannot win”.",
+      "source": "all-lessons-for-the-final.md, Theme: the powerlessness of death"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "Donne talks and talks, but Death will never reply. What is speaking to something that cannot answer called?",
+      "options": ["Metaphor", "Personification", "Apostrophe", "Paradox"],
+      "correctAnswer": 2,
+      "category": "Devices",
+      "topic": "Apostrophe",
+      "difficulty": "easy",
+      "explanation": "Apostrophe is addressing someone or something that cannot respond. Hook: a one-sided phone call.",
+      "source": "all-lessons-for-the-final.md, Apostrophe and personification"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "Ouch. When Donne says “Thou art slave to fate, chance, kings”, what is he calling Death?",
+      "options": [
+        "A servant that takes orders from others",
+        "A ruler that commands fate and all kings",
+        "A healer that ends every war and sickness",
+        "A guardian that protects people from chance"
+      ],
+      "correctAnswer": 0,
+      "category": "Meaning of the lines",
+      "topic": "Death as a slave",
+      "difficulty": "medium",
+      "explanation": "A slave obeys, so fate, chance, kings and desperate men decide when Death gets to work. Hook: mighty Death only follows orders.",
+      "source": "all-lessons-for-the-final.md, Lines 9–14"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "“Why swell’st thou then?” In plain English, what is Donne asking Death?",
+      "options": [
+        "Why are you coming closer to me now?",
+        "Why do you make sick people sleep so long?",
+        "Why are you hiding behind poison and war?",
+        "Why are you so puffed up with pride?"
+      ],
+      "correctAnswer": 3,
+      "category": "Meaning of the lines",
+      "topic": "Why swell’st thou then?",
+      "difficulty": "medium",
+      "explanation": "To swell is to puff up with pride, and poppy and charms already do Death’s job better. Hook: Death has a swollen head and no reason for it.",
+      "source": "all-lessons-for-the-final.md, Lines 9–14"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "“Death, thou shalt die.” It sounds impossible, yet in this poem it makes sense. Which device is it?",
+      "options": ["Simile", "Paradox", "Synecdoche", "Enjambment"],
+      "correctAnswer": 1,
+      "category": "Devices",
+      "topic": "Paradox",
+      "difficulty": "medium",
+      "explanation": "If death is only a short sleep before eternal life, then death is the thing that ends. Hook: the killer gets killed.",
+      "source": "all-lessons-for-the-final.md, Paradox and oxymoron"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Metaphysical poets love strange pairings. What is a metaphysical conceit?",
+      "options": [
+        "A short and simple comparison between things that are clearly alike",
+        "A deliberate exaggeration used to make an idea seem much bigger",
+        "An elaborate, surprising comparison between very different things",
+        "A speech addressed to a person or thing that is unable to answer"
+      ],
+      "correctAnswer": 2,
+      "category": "Metaphysical poetry",
+      "topic": "Conceit",
+      "difficulty": "medium",
+      "explanation": "A conceit joins very different things in a long, clever way. Hook: if your first reaction is “wait, what?”, it is a conceit.",
+      "source": "all-lessons-for-the-final.md, Characteristics of metaphysical poetry"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "Which line best shows the “spoken quality” of metaphysical poetry, as if Donne were talking face to face?",
+      "options": [
+        "“Rest of their bones, and soul’s delivery”",
+        "“why swell’st thou then?”",
+        "“And dost with poison, war, and sickness dwell”",
+        "“And soonest our best men with thee do go”"
+      ],
+      "correctAnswer": 1,
+      "category": "Metaphysical poetry",
+      "topic": "Spoken quality",
+      "difficulty": "hard",
+      "explanation": "It is a direct, everyday challenge thrown straight at Death, like real conversation. Hook: you can hear someone saying it with raised eyebrows.",
+      "source": "all-lessons-for-the-final.md, How it sounds"
+    },
+    {
+      "id": "q9",
+      "type": "written",
+      "question": "Death is taking a break. Write a short note, about 80 words, on the characteristics of metaphysical poetry.",
+      "modelAnswer": "Metaphysical poetry was at its peak in the seventeenth century, and John Donne is its best-known poet. It has a relaxed meter. It uses conceits, or surprising comparisons, and colloquial diction, or everyday language. It uses hyperbole, which is deliberate exaggeration. It uses irony to suggest a deeper meaning. It is full of paradoxes, puns and philosophical questions. It has a spoken quality and strange metaphors, as when Donne calls mighty Death a slave. All of this makes the reader think deeply.",
+      "keyPoints": [
+        "Peak in the seventeenth century, with John Donne as the best-known poet",
+        "Relaxed meter",
+        "Conceits and colloquial (everyday) diction",
+        "Hyperbole and irony",
+        "Paradoxes, puns and philosophical questions",
+        "Spoken quality and strange metaphors"
+      ],
+      "category": "Metaphysical poetry",
+      "topic": "Characteristics of metaphysical poetry",
+      "difficulty": "hard",
+      "explanation": "A good note names the features and adds one example from Donne. Hook: relax with CHIPS in your head, not on the paper.",
+      "source": "all-lessons-for-the-final.md, Characteristics of metaphysical poetry"
+    },
+    {
+      "id": "q10",
+      "type": "written",
+      "question": "Time to finish Death off. In about 110 words, explain why Death is powerless in “Death, be not proud”, following the six insults.",
+      "modelAnswer": "In “Death, be not proud”, John Donne speaks to Death as if it were a proud person and shows that it is powerless, because faith promises eternal life. First, Death is not “mighty and dreadful”. Second, “poor Death” cannot truly kill the speaker. Third, death is only like “rest and sleep”, so it brings pleasure and rest. Fourth, Death is a “slave to fate, chance, kings, and desperate men”, and it lives with “poison, war, and sickness”. Fifth, “poppy or charms” can make us sleep even better. Finally, after “one short sleep” we wake eternally: “Death, thou shalt die.” In this way, Donne turns a frightening enemy into a weak one.",
+      "keyPoints": [
+        "Death is addressed as a proud person and is not mighty or dreadful",
+        "Death cannot truly kill the speaker",
+        "Death is like rest and sleep",
+        "Death is a slave with bad company",
+        "Poppy and charms bring better sleep",
+        "We wake eternally, so Death itself dies"
+      ],
+      "category": "Theme",
+      "topic": "The powerlessness of death",
+      "difficulty": "hard",
+      "explanation": "The six insults give your essay its order, and faith in eternal life ties them together. Hook: scary, kill, nap, slave, drug, knockout.",
+      "source": "all-lessons-for-the-final.md, Death, be not proud"
+    }
+  ],
+  "glossary": [
+    { "term": "cleric", "definition": "A person who serves as a minister or priest in a church." },
+    { "term": "thee", "definition": "An old word for “you”, used for the person or thing being spoken to." },
+    { "term": "thou", "definition": "An old word for “you”, used as the one doing the action." },
+    { "term": "thy", "definition": "An old word for “your”." },
+    { "term": "art", "definition": "An old form of “are”. “Thou art” means “you are”." },
+    { "term": "canst", "definition": "An old form of “can”, used with “thou”." },
+    { "term": "dost", "definition": "An old form of “do”, used with “thou”." },
+    { "term": "shalt", "definition": "An old form of “shall” or “will”, used with “thou”." },
+    { "term": "dwell", "definition": "To live in a place or keep company there." },
+    { "term": "swell’st", "definition": "An old form of “you swell”, meaning you puff up with pride." },
+    { "term": "poppy", "definition": "A flower that opium comes from, so here a drug that brings sleep." },
+    { "term": "charms", "definition": "Magic words or spells." },
+    { "term": "apostrophe", "definition": "Speaking directly to someone or something that cannot respond. Here it is not the punctuation mark." },
+    { "term": "personification", "definition": "Giving human qualities or feelings to a thing or an idea." },
+    { "term": "metaphor", "definition": "A direct comparison made without “like” or “as”." },
+    { "term": "paradox", "definition": "A statement that seems to contradict itself but makes sense when you think about it." },
+    { "term": "octave", "definition": "The first eight lines of a sonnet." },
+    { "term": "couplet", "definition": "Two lines together that rhyme, often at the end of a poem." },
+    { "term": "volta", "definition": "The turn in a sonnet, where the argument or mood shifts." },
+    { "term": "meter", "definition": "The pattern of rhythm in a line of poetry." },
+    { "term": "conceit", "definition": "A long and unusual comparison that asks the reader to think hard." },
+    { "term": "colloquial diction", "definition": "The words people use in ordinary conversation." },
+    { "term": "hyperbole", "definition": "Saying something is far bigger or stronger than it is, on purpose." },
+    { "term": "irony", "definition": "Using words so that the deeper meaning differs from what you expect." },
+    { "term": "pun", "definition": "Word play, often using two meanings of one word." }
+  ]
+}

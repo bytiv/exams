@@ -1,0 +1,421 @@
+{
+  "title": "#4 Final Boss (the real exam format)",
+  "icon": "👑",
+  "section": "Final",
+  "lang": "en",
+  "createdAt": "2026-12-26T23:03:00+02:00",
+  "kind": "generated",
+  "request": "20261226-205828",
+  "lesson": {
+    "part": 4,
+    "parts": 4,
+    "pages": [
+      {
+        "title": "How to write a lot from a little",
+        "body": "You remember five things and the examiner wants a full page. No panic. Use a shape.\n\n### Short note\n\n1. Name the **poem**, the **poet** and the **theme**.\n2. Give **three points**, each with a tiny quote.\n3. After each quote, write “This shows that…” in your own words.\n4. Say the theme again in new words.\n\n### Essay\n\nUse the same shape, but bigger: an **introduction**, **three or four paragraphs** with one point each, and a **conclusion**.\n\n### One point, fully grown\n\nIn “Sonnet 29”, the speaker first feels lonely. He is “all alone” in his “outcast state” (the life of someone rejected). This shows that he feels cut off from other people, as if everyone else belongs somewhere and he does not.\n\nThe last sentence is yours, and you can stretch it. But where must you not stretch at all?",
+        "check": {
+          "type": "mcq",
+          "question": "What should follow each tiny quote?",
+          "options": [
+            "“This shows that…” in your own words",
+            "A second and much longer quote",
+            "The rhyme scheme of the whole poem",
+            "A list of all the other poems"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Your own explanation shows that you understand the quote. Hook: quote, then show."
+        }
+      },
+      {
+        "title": "Be exact here, improvise there",
+        "body": "An examiner can forgive a plain sentence. An invented quote, never.\n\n| Be exact | Feel free |\n|---|---|\n| Names of poems and poets | What the poem makes you feel |\n| The theme | Why it still matters today |\n| Quotes | What you think of the speaker |\n| Device names | A comparison with another poem |\n\nHere is a true comparison for an essay about death or about the power of poetry:\n\n**Spenser defeats death with poetry; Donne defeats it with faith.**\n\nForgot the exact words of a quote? Say the idea in your own words, **without quotation marks**. For example: the speaker says that his verse will make her live for ever.\n\n**Never invent a quote.**\n\nNext, the whole course on a single page.",
+        "check": {
+          "type": "tf",
+          "question": "If you forget a quote, you should make up one that sounds right.",
+          "answer": false,
+          "explanation": "Say the idea in your own words, without quotation marks. Hook: no marks, no crime."
+        }
+      },
+      {
+        "title": "The whole course on one page",
+        "body": "Five rows. Take a screenshot with your brain.\n\n| If this comes | Say this first | Use these words |\n|---|---|---|\n| **Metaphysical poetry** | It peaked in the seventeenth century, and John Donne is its best-known poet. | “why swell’st thou then?” (why so proud?) |\n| **“Death, be not proud”** | Death is powerless, because faith promises eternal life. | “Death, thou shalt die” (Death, you will end) |\n| **Astrophil and Stella** | Real poetry comes from the heart and can win love. | “look in thy heart, and write” (write what you feel) |\n| **“Sonnet 29”** | Love is true wealth. | “such wealth” (love makes him rich) |\n| **“Sonnet 75”** | Poetry can make love immortal. | “My verse your virtues rare shall eternize” (my poem will keep your qualities alive) |\n\n### Then tell it in this order\n\n- **Metaphysical poetry**: relax with CHIPS. Relaxed meter; conceits and colloquial words; hyperbole; irony; paradoxes, puns and philosophical questions; spoken quality and strange metaphors.\n- **Death**: not scary, cannot kill, only a nap, a slave, worse than a drug, dies in the end.\n- **Astrophil**: the plan, the copying, the writer’s block, the Muse.\n- **“Sonnet 29”**: alone and jealous, then “Yet”, the lark, richer than a king.\n- **“Sonnet 75”**: her name in the sand, the waves, “Vain man”, “Not so”, the poem lasts.\n\nNow meet the final boss. It has the same format as the real exam.",
+        "check": {
+          "type": "mcq",
+          "question": "Which poem do the words “such wealth” belong to?",
+          "options": [
+            "“Sonnet 29”",
+            "“Sonnet 75”",
+            "“Death, be not proud”",
+            "“Loving in truth”"
+          ],
+          "correctAnswer": 0,
+          "explanation": "In “Sonnet 29”, love brings the speaker “such wealth”. Hook: the poor poet turns rich."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "A Petrarchan sonnet opens with an octave that sets out a problem. How many lines does that octave have?",
+      "options": [
+        "Six",
+        "Eight",
+        "Four",
+        "Twelve"
+      ],
+      "correctAnswer": 1,
+      "category": "Sonnet form",
+      "topic": "The octave",
+      "difficulty": "easy",
+      "explanation": "The octave has eight lines and the sestet has six. Hook: octave, like the eight legs of an octopus.",
+      "source": "all-lessons-for-the-final.md, The Petrarchan sonnet"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "Who wrote “Astrophil and Stella”?",
+      "options": [
+        "William Shakespeare",
+        "Edmund Spenser",
+        "Sir Philip Sidney",
+        "Sir Thomas Wyatt"
+      ],
+      "correctAnswer": 2,
+      "category": "Names and facts",
+      "topic": "Sir Philip Sidney",
+      "difficulty": "easy",
+      "explanation": "It is Sir Philip Sidney’s sequence of 108 sonnets and 11 songs, published in 1591. Hook: Sidney wrote the star-lover.",
+      "source": "all-lessons-for-the-final.md, Sir Philip Sidney"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "In “Astrophil and Stella”, the line “Biting my truant pen, beating myself for spite” exaggerates his struggle to write. This is an example of ___.",
+      "options": [
+        "Paradox",
+        "Hyperbole",
+        "Apostrophe",
+        "Enjambment"
+      ],
+      "correctAnswer": 1,
+      "category": "Devices",
+      "topic": "Hyperbole",
+      "difficulty": "easy",
+      "explanation": "The pain of writing is made much bigger to show how stuck he is. Hook: nobody needs first aid for writer’s block.",
+      "source": "all-lessons-for-the-final.md, Poetic devices in Astrophil and Stella"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "What is the main theme of Spenser’s “Sonnet 75”?",
+      "options": [
+        "The beauty of a quiet life in the country",
+        "The envy that comes with feeling alone",
+        "The struggle to find words for a poem",
+        "The power of poetry to immortalize"
+      ],
+      "correctAnswer": 3,
+      "category": "Themes",
+      "topic": "Theme of Sonnet 75",
+      "difficulty": "easy",
+      "explanation": "The speaker promises that his verse will make his beloved and their love live for ever. Hook: the sea erases, the poem keeps.",
+      "source": "all-lessons-for-the-final.md, The main theme of Sonnet 75"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "“But came the waves” and “But came the tide” follow the same sentence pattern. This is an example of ___.",
+      "options": [
+        "Personification",
+        "Parallelism",
+        "Apostrophe",
+        "Oxymoron"
+      ],
+      "correctAnswer": 1,
+      "category": "Devices",
+      "topic": "Parallelism",
+      "difficulty": "medium",
+      "explanation": "Matching grammar shows that the sea keeps coming back. Hook: two lines built from one mould.",
+      "source": "all-lessons-for-the-final.md, Assonance and parallelism"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "Which device uses a part to stand for the whole, as “men’s eyes” does in “Sonnet 29”?",
+      "options": [
+        "Symbolism",
+        "Apostrophe",
+        "Synecdoche",
+        "Hyperbole"
+      ],
+      "correctAnswer": 2,
+      "category": "Devices",
+      "topic": "Synecdoche",
+      "difficulty": "medium",
+      "explanation": "The eyes stand for people and their judgment. Hook: a part doing the work of the whole.",
+      "source": "all-lessons-for-the-final.md, Poetic devices in Sonnet 29"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Which of these is a characteristic of metaphysical poetry?",
+      "options": [
+        "A strict and highly formal meter",
+        "A calm picture of country life",
+        "Complex and surprising conceits",
+        "Simple comparisons of similar things"
+      ],
+      "correctAnswer": 2,
+      "category": "Metaphysical poetry",
+      "topic": "Characteristics",
+      "difficulty": "medium",
+      "explanation": "Metaphysical poets are noted above all for complex, original conceits, and their meter is relaxed. Hook: the stranger the comparison, the more metaphysical.",
+      "source": "all-lessons-for-the-final.md, Characteristics of metaphysical poetry"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "Donne calls death “one short sleep” without using “like” or “as”. This is an example of ___.",
+      "options": [
+        "Simile",
+        "Metaphor",
+        "Synecdoche",
+        "Oxymoron"
+      ],
+      "correctAnswer": 1,
+      "category": "Devices",
+      "topic": "Metaphor",
+      "difficulty": "medium",
+      "explanation": "Death is directly called a sleep, with no word of comparison. Hook: no “like”, so no simile.",
+      "source": "all-lessons-for-the-final.md, Lines 9–14"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "Throughout “Holy Sonnet 10”, Donne speaks to Death, which cannot answer him. This is an example of ___.",
+      "options": [
+        "Antanaclasis",
+        "Synecdoche",
+        "Hyperbole",
+        "Apostrophe"
+      ],
+      "correctAnswer": 3,
+      "category": "Devices",
+      "topic": "Apostrophe",
+      "difficulty": "medium",
+      "explanation": "The whole poem is addressed to a listener who cannot respond. Hook: Death never gets a line.",
+      "source": "all-lessons-for-the-final.md, Apostrophe and personification"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "In “Haply I think on thee, and then my state”, the repeated “th” sound is an example of ___.",
+      "options": [
+        "Personification",
+        "Alliteration",
+        "Oxymoron",
+        "Hyperbole"
+      ],
+      "correctAnswer": 1,
+      "category": "Devices",
+      "topic": "Alliteration",
+      "difficulty": "medium",
+      "explanation": "“Think”, “thee” and “then” begin with a “th” sound, like a heartbeat. Hook: the beloved makes his heart beat.",
+      "source": "all-lessons-for-the-final.md, Poetic devices in Sonnet 29"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "In “Astrophil and Stella”, the words “halting forth” put stopping next to moving forward. This is an example of ___.",
+      "options": [
+        "Simile",
+        "Alliteration",
+        "Oxymoron",
+        "Synecdoche"
+      ],
+      "correctAnswer": 2,
+      "category": "Devices",
+      "topic": "Oxymoron",
+      "difficulty": "medium",
+      "explanation": "Two opposite words stand side by side to show his writer’s block. Hook: a brake and a gas pedal together.",
+      "source": "all-lessons-for-the-final.md, Poetic devices in Astrophil and Stella"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "In “‘Vain man,’ said she, ‘that dost in vain assay’”, the repeated word changes its meaning. This is an example of ___.",
+      "options": [
+        "Antanaclasis",
+        "Polyptoton",
+        "Parallelism",
+        "Assonance"
+      ],
+      "correctAnswer": 0,
+      "category": "Devices",
+      "topic": "Antanaclasis",
+      "difficulty": "hard",
+      "explanation": "The first “vain” means proud and the second means useless, while polyptoton would change the form of the word. Hook: same word, new job.",
+      "source": "all-lessons-for-the-final.md, Antanaclasis and polyptoton"
+    },
+    {
+      "id": "q13",
+      "type": "written",
+      "question": "Write a short note, about 100 words, on the characteristics of metaphysical poetry.",
+      "modelAnswer": "Metaphysical poetry was at its peak in the seventeenth century, and John Donne is its best-known poet. First, it has a relaxed meter, so it flows like natural speech. Second, it uses conceits, which are elaborate and surprising comparisons, as well as colloquial diction, or everyday language. Third, it uses hyperbole, which is deliberate exaggeration, and irony, which suggests a deeper meaning. It is also full of paradoxes, puns and philosophical questions, such as whether God exists. Finally, it has a spoken quality and strange metaphors, as when Donne calls mighty Death a slave. All of this makes the reader think deeply.",
+      "keyPoints": [
+        "Peak in the seventeenth century, with John Donne as the best-known poet",
+        "Relaxed meter",
+        "Conceits and everyday language",
+        "Hyperbole and irony",
+        "Paradoxes, puns and philosophical questions",
+        "Spoken quality and strange metaphors"
+      ],
+      "category": "Metaphysical poetry",
+      "topic": "Characteristics of metaphysical poetry",
+      "difficulty": "hard",
+      "explanation": "Name each feature and explain it in a few words. Hook: relax with CHIPS while you remember, then write only the features.",
+      "source": "all-lessons-for-the-final.md, Characteristics of metaphysical poetry"
+    },
+    {
+      "id": "q14",
+      "type": "written",
+      "question": "Choose ONE theme and write a short note of about 80 words: creativity and imagination in “Astrophil and Stella”; love as true wealth in “Sonnet 29”; or the power of poetry to immortalize in “Sonnet 75”.",
+      "modelAnswer": "Creativity and imagination in “Astrophil and Stella”\nSidney shows that real poetry comes from the heart, not from copying. Astrophil wants to win Stella with verse, so he studies other poets. However, his words come “halting forth”, because “Invention” is “Nature’s child” and “Study” is a cruel “step-dame”. He bites his pen in despair. Then his Muse tells him to “look in thy heart, and write”. This shows that creativity grows from sincere feeling. So imagination grows naturally and cannot be forced.\n\nLove as true wealth in “Sonnet 29”\nShakespeare shows that love is a treasure greater than money or power. At first, the speaker is “all alone”, curses his fate and envies other men. Then, at line 9, the word “Yet” marks a turn. He remembers his beloved, and his mood rises like a lark at break of day. This shows that love can repair a painful life. In the couplet, this “wealth” is so great that he would not change places with kings. So love, not status, makes him rich.\n\nThe power of poetry to immortalize in “Sonnet 75”\nSpenser shows that poetry can make love live for ever. The speaker writes his beloved’s name on the shore, but the waves wash it away. She calls him a “vain man”, since a mortal person cannot be made immortal. He answers “Not so” and promises, “My verse your virtues rare shall eternize.” This shows that words last longer than marks in the sand. We still read about her today. So poetry defeats time and death.",
+      "keyPoints": [
+        "Names the poem, the poet and the theme",
+        "Gives three points, each with a tiny quote",
+        "Explains the quotes in your own words",
+        "Ends by saying the theme again in new words"
+      ],
+      "category": "Themes",
+      "topic": "Short note on a theme",
+      "difficulty": "hard",
+      "explanation": "You need just one of the three, so pick the story you remember best. Hook: theme, three points, theme again.",
+      "source": "all-lessons-for-the-final.md, the themes of Astrophil and Stella, Sonnet 29 and Sonnet 75"
+    },
+    {
+      "id": "q15",
+      "type": "written",
+      "question": "Choose ONE topic and write an essay of about 200 words: the powerlessness of death in “Death, be not proud”; or the power of poetry in “Astrophil and Stella”.",
+      "modelAnswer": "The powerlessness of death in “Death, be not proud”\nIn “Death, be not proud”, John Donne speaks to Death as if it were a proud person and shows that it is powerless, because faith promises eternal life.\nFirst, Death is not “mighty and dreadful”, although some people have called it so. It only thinks that it kills people. In fact, “poor Death” cannot truly kill the speaker.\nSecond, death is only like “rest and sleep”. These give us pleasure, so death should give even more. That is why “our best men” go with it soonest: their bones rest and their souls are set free.\nThird, Death is not a master but a “slave to fate, chance, kings, and desperate men”. It lives with “poison, war, and sickness”. Even “poppy or charms” can make us sleep better, so it has no reason to be proud.\nFinally, the couplet gives the strongest answer. After “one short sleep” we wake eternally, and death shall be no more. The paradox “Death, thou shalt die” shows that what really dies is death itself.\nIn this way, Donne turns a frightening enemy into a weak one, and faith wins the victory.\n\nThe power of poetry in “Astrophil and Stella”\nIn “Astrophil and Stella”, Sir Philip Sidney shows that poetry can move the heart and win love. Astrophil, the “star-lover”, loves Stella, whose name means “star”, so he turns to verse to reach her.\nFirst, he has a clear plan. His poem will give her pleasure, so she will read it. Reading will make her know his love, knowing may win her pity, and pity may win him grace, her favour. This shows that poetry can delight, inform and move.\nSecond, not every poem has this power. Astrophil copies other poets, “turning others’ leaves”, but his words come “halting forth”. Borrowed words cannot carry real feeling, because “Invention” is “Nature’s child” and “Study” is only a cruel “step-dame”.\nThird, true power comes from honesty. While he is biting his pen in despair, the Muse tells him, “look in thy heart, and write.” This shows that the heart is where both love and good poetry live.\nIn conclusion, poetry that comes from the heart is the best way to reach another heart. So poetry delights, then makes her understand, then moves her.",
+      "keyPoints": [
+        "An introduction with the poem, the poet and the theme",
+        "Three or four paragraphs, each with one point and a short quote",
+        "Each quote explained in your own words",
+        "A conclusion that says the theme again in new words"
+      ],
+      "category": "Themes",
+      "topic": "Essay on a theme",
+      "difficulty": "hard",
+      "explanation": "You need just one essay, built from a story you already know in order. Hook: introduction, points, goodbye.",
+      "source": "all-lessons-for-the-final.md, Death, be not proud and Astrophil and Stella"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "outcast",
+      "definition": "A person who is rejected and left out by others."
+    },
+    {
+      "term": "verse",
+      "definition": "Poetry, or lines of a poem."
+    },
+    {
+      "term": "swell’st",
+      "definition": "An old form of “you swell”, meaning you puff up with pride."
+    },
+    {
+      "term": "thou",
+      "definition": "An old word for “you”, used as the one doing the action."
+    },
+    {
+      "term": "shalt",
+      "definition": "An old form of “shall” or “will”, used with “thou”."
+    },
+    {
+      "term": "thy",
+      "definition": "An old word for “your”."
+    },
+    {
+      "term": "thee",
+      "definition": "An old word for “you”, used for the person being spoken to."
+    },
+    {
+      "term": "haply",
+      "definition": "An old word for “by chance”."
+    },
+    {
+      "term": "dost",
+      "definition": "An old form of “do”, used with “thou”."
+    },
+    {
+      "term": "assay",
+      "definition": "An old word for “try”."
+    },
+    {
+      "term": "eternize",
+      "definition": "To make something last for ever."
+    },
+    {
+      "term": "immortalize",
+      "forms": [
+        "immortal"
+      ],
+      "definition": "To make someone or something be remembered for ever."
+    },
+    {
+      "term": "octave",
+      "definition": "The first eight lines of a sonnet."
+    },
+    {
+      "term": "truant",
+      "definition": "Staying away from duty, like a pupil skipping school."
+    },
+    {
+      "term": "conceit",
+      "definition": "A long and unusual comparison that asks the reader to think hard."
+    },
+    {
+      "term": "colloquial diction",
+      "definition": "The words people use in ordinary conversation."
+    },
+    {
+      "term": "hyperbole",
+      "definition": "Deliberate exaggeration."
+    },
+    {
+      "term": "irony",
+      "definition": "Using words so that the deeper meaning differs from what you expect."
+    },
+    {
+      "term": "paradox",
+      "definition": "A statement that seems to contradict itself but makes sense when you think about it."
+    },
+    {
+      "term": "Muse",
+      "definition": "In Greek mythology, a goddess who inspires artists. Here, the poet’s inspiration."
+    },
+    {
+      "term": "Invention",
+      "definition": "Imagination and natural creative power."
+    },
+    {
+      "term": "step-dame",
+      "definition": "An old word for stepmother."
+    },
+    {
+      "term": "poppy",
+      "definition": "A flower that opium comes from, so here a drug that brings sleep."
+    },
+    {
+      "term": "charms",
+      "definition": "Magic words or spells."
+    },
+    {
+      "term": "grace",
+      "definition": "Favour or kindness, here the attention and affection of the woman."
+    }
+  ]
+}

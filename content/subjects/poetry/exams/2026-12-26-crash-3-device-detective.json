@@ -1,0 +1,584 @@
+{
+  "title": "#3 Device Detective (the 12 MCQs)",
+  "icon": "🔎",
+  "section": "Final",
+  "lang": "en",
+  "createdAt": "2026-12-26T23:02:00+02:00",
+  "kind": "generated",
+  "request": "20261226-205828",
+  "lesson": {
+    "part": 3,
+    "parts": 4,
+    "pages": [
+      {
+        "title": "Comparisons",
+        "body": "Three cousins walk into a poem. All of them compare things, and examiners love mixing them up.\n\n| Device | How to spot it | Line from the poems |\n|---|---|---|\n| **Simile** | Compares using “like” or “as” | “Like to the lark” (his mood rises like a songbird) |\n| **Metaphor** | Compares directly, without “like” or “as” | “One short sleep” (death is a brief nap) |\n| **Conceit** | A long, elaborate, surprising comparison | Donne’s “The Flea” |\n\n**The trick:** “like” or “as” means simile. No “like” or “as” means metaphor. Big, clever and stretched out means conceit.\n\nMemory hooks:\n\n- Simile: “as brave as a lion”.\n- Metaphor: “you are my sunshine”.\n- Conceit: comparing love to a pair of socks, then explaining why for ten minutes.\n\nSimile and metaphor each came in one model of your midterm.\n\nNext, things that come alive.",
+        "check": {
+          "type": "tf",
+          "question": "A metaphor compares two things by using “like” or “as”.",
+          "answer": false,
+          "explanation": "That is a simile; a metaphor compares directly. Hook: a metaphor skips the warning word."
+        }
+      },
+      {
+        "title": "Bringing things to life",
+        "body": "The tide goes hunting and Death gets told off.\n\n| Device | How to spot it | Line from the poems |\n|---|---|---|\n| **Personification** | A thing or idea gets human qualities, feelings or actions | “made my pains his prey” (the tide hunts his efforts) |\n| **Apostrophe** | Speaking to someone or something that cannot respond | “Death, be not proud” (Death, do not boast) |\n\n**The trick:** if the poet talks **to** it, that is apostrophe. If the poet makes it **act or feel** like a person, that is personification.\n\n“Death, be not proud” does both, so read the question. “Speaks to” points to apostrophe. “Human quality” points to personification.\n\nMemory hooks:\n\n- Personification: “my alarm clock hates me”.\n- Apostrophe: calling a number that will never pick up.\n\nNext, things that secretly mean something else.",
+        "check": {
+          "type": "mcq",
+          "question": "“My alarm clock hates me” is an example of which device?",
+          "options": [
+            "Personification",
+            "Apostrophe",
+            "Synecdoche",
+            "Simile"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The clock is given a human feeling. Hook: clocks have no grudges."
+        }
+      },
+      {
+        "title": "One thing standing for another",
+        "body": "Nothing here is only what it looks like. Even a bird has a second job.\n\n| Device | How to spot it | Line from the poems |\n|---|---|---|\n| **Symbolism** | A thing stands for an idea | The waves stand for time; the lark stands for hope |\n| **Synecdoche** | A part stands for the whole | “men’s eyes” (people and their judgment) |\n| **Imagery** | Words that make you see or hear | “paint the blackest face of woe” (picture deep sadness); “deaf heaven” (no one hears) |\n\n**The trick:** a body part meaning whole people is synecdoche. A thing meaning a big idea is a symbol. A picture or sound in your head is imagery.\n\nMemory hooks:\n\n- Symbolism: a heart stands for love.\n- Synecdoche: “nice wheels” for a nice car.\n- Imagery: a menu that makes you hungry.\n\nSynecdoche came in **both** midterm models.\n\nNext, poets who exaggerate and contradict themselves.",
+        "check": {
+          "type": "mcq",
+          "question": "Calling a nice car “nice wheels” is an example of which device?",
+          "options": [
+            "Synecdoche",
+            "Imagery",
+            "Symbolism",
+            "Hyperbole"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The wheels are a part standing for the whole car. Hook: part for whole."
+        }
+      },
+      {
+        "title": "Too much, or upside down",
+        "body": "Poets are dramatic people. Here is how they show it.\n\n| Device | How to spot it | Example |\n|---|---|---|\n| **Hyperbole** | Deliberate exaggeration | “Biting my truant pen, beating myself for spite” (fighting with a pen that will not work) |\n| **Oxymoron** | Two opposite words side by side | “halting forth” (stopping while moving on) |\n| **Paradox** | A whole statement that sounds impossible but makes sense | “Death, thou shalt die” (Death, you will end) |\n| **Irony** | A deeper meaning, often the opposite of what you expect | A fire station burns down |\n\n**The trick:** too much is hyperbole. Two clashing words make an oxymoron. A clashing statement is a paradox. The opposite of what you expect is irony.\n\nMemory hooks:\n\n- Hyperbole: “I have a million things to do”.\n- Oxymoron: “pretty ugly”.\n- Paradox: “the more I learn, the less I know”.\n- Irony: that unlucky fire station.\n\nHyperbole came in **both** midterm models.\n\nNext, one word that works two shifts.",
+        "check": {
+          "type": "mcq",
+          "question": "The two words “crash landing” make which device?",
+          "options": [
+            "Oxymoron",
+            "Irony",
+            "Hyperbole",
+            "Simile"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Two contradictory words are joined together. Hook: a landing is gentle, a crash is not."
+        }
+      },
+      {
+        "title": "Word games",
+        "body": "One word walks in twice and changes its job.\n\n| Device | How to spot it | Line from the poems |\n|---|---|---|\n| **Antanaclasis** | Same word, new meaning | “‘Vain man,’ said she, ‘that dost in vain assay’” (proud man, you try uselessly) |\n| **Polyptoton** | Same root, different forms | “A mortal thing so to immortalize” (to make a dying thing live for ever) |\n\n**Pun:** playing with words, for example with two meanings of one word. Your lectures give no line, so remember this everyday one: “A bicycle cannot stand up because it is two tired.”\n\n**The trick:** the same word with a new meaning is antanaclasis, a special kind of pun. The same word family in a different shape is polyptoton.\n\nMemory hooks:\n\n- Antanaclasis: “your argument is sound, nothing but sound”.\n- Polyptoton: “a singer sings songs”.\n- Pun: that tired bicycle.\n\nNext, the last family. Bring your ears.",
+        "check": {
+          "type": "mcq",
+          "question": "“A singer sings songs” repeats one root in different forms. What is this called?",
+          "options": [
+            "Polyptoton",
+            "Antanaclasis",
+            "Synecdoche",
+            "Irony"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Singer, sings and songs grow from one root. Hook: same family, different outfits."
+        }
+      },
+      {
+        "title": "Sound and line",
+        "body": "Close your eyes and use your ears.\n\n| Device | How to spot it | Line from the poems |\n|---|---|---|\n| **Alliteration** | Same first sound | “waves”, “washed”, “away” |\n| **Assonance** | Same vowel sound | “day”, “name”, “came” |\n| **Consonance** | Same consonant sound anywhere in the words | “like”, “decay”, “eke” (also), a hard k sound |\n| **Parallelism** | Same sentence pattern | “But came the waves”, “But came the tide” (the sea returns) |\n| **Enjambment** | A sentence runs past the end of the line | “arising” runs into “From sullen earth” (from the gloomy ground) |\n\nRepeated s sounds are called **sibilance**.\n\n**The trick:** first sounds, inside vowels, consonants anywhere, matching grammar, no stop at the line end.\n\nMemory hooks:\n\n- Alliteration: “Peter Piper picked”.\n- Assonance: “the rain in Spain”.\n- Consonance: “odds and ends”.\n- Parallelism: “buy one, get one”.\n- Enjambment: a sentence that ignores the edge of the page.\n\nAlliteration and parallelism came in **both** midterm models.\n\nNow catch all twenty.",
+        "check": {
+          "type": "mcq",
+          "question": "What is the special name for repeated “s” sounds?",
+          "options": [
+            "Sibilance",
+            "Assonance",
+            "Parallelism",
+            "Enjambment"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Sibilance is a kind of consonance made with s sounds. Hook: the word itself hisses."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "In “But came the waves and washed it away”, the repeated first sound in “waves”, “washed” and “away” is an example of ___.",
+      "options": [
+        "Personification",
+        "Alliteration",
+        "Parallelism",
+        "Hyperbole"
+      ],
+      "correctAnswer": 1,
+      "category": "Sound and line",
+      "topic": "Alliteration",
+      "difficulty": "easy",
+      "explanation": "Neighbouring words repeat the same sound, which your lecture calls alliteration. Hook: waves, washed, away, and you can hear the sea.",
+      "source": "all-lessons-for-the-final.md, Alliteration and consonance"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "Which device uses matching grammatical structures to balance ideas of equal importance?",
+      "options": [
+        "Polyptoton",
+        "Enjambment",
+        "Parallelism",
+        "Antanaclasis"
+      ],
+      "correctAnswer": 2,
+      "category": "Sound and line",
+      "topic": "Parallelism",
+      "difficulty": "easy",
+      "explanation": "Parallelism repeats a sentence pattern, as in “But came the waves” and “But came the tide”. Hook: two parallel lines of grammar.",
+      "source": "all-lessons-for-the-final.md, Assonance and parallelism"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "In the words “in disgrace with fortune and men’s eyes”, one body part stands for other people and their opinion. This device is ___.",
+      "options": [
+        "Simile",
+        "Personification",
+        "Oxymoron",
+        "Synecdoche"
+      ],
+      "correctAnswer": 3,
+      "category": "Standing for something",
+      "topic": "Synecdoche",
+      "difficulty": "easy",
+      "explanation": "A part, the eyes, stands for the whole people and their opinion. Hook: eyes on you means people on you.",
+      "source": "all-lessons-for-the-final.md, Poetic devices in Sonnet 29"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "A poet stretches the truth on purpose, making something far bigger than it is. What is this device called?",
+      "options": [
+        "Irony",
+        "Hyperbole",
+        "Paradox",
+        "Polyptoton"
+      ],
+      "correctAnswer": 1,
+      "category": "Exaggeration and contradiction",
+      "topic": "Hyperbole",
+      "difficulty": "easy",
+      "explanation": "Hyperbole stretches the truth on purpose to make a point. Hook: hyper means too much.",
+      "source": "all-lessons-for-the-final.md, Wit and imagery"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "“Like to the lark at break of day arising” is an example of ___.",
+      "options": [
+        "Simile",
+        "Metaphor",
+        "Apostrophe",
+        "Synecdoche"
+      ],
+      "correctAnswer": 0,
+      "category": "Comparisons",
+      "topic": "Simile",
+      "difficulty": "easy",
+      "explanation": "The word “like” compares his mood to a rising lark. Hook: see “like”, think simile.",
+      "source": "all-lessons-for-the-final.md, Poetic devices in Sonnet 29"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "Comparing two things directly, without using “like” or “as”, is called ___.",
+      "options": [
+        "Simile",
+        "Symbolism",
+        "Metaphor",
+        "Synecdoche"
+      ],
+      "correctAnswer": 2,
+      "category": "Comparisons",
+      "topic": "Metaphor",
+      "difficulty": "easy",
+      "explanation": "A metaphor says one thing is another, such as death being a short sleep. Hook: no warning word.",
+      "source": "all-lessons-for-the-final.md, Lines 9–14"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "“But came the tide, and made my pains his prey.” Making the tide behave like a hunter is an example of ___.",
+      "options": [
+        "Apostrophe",
+        "Personification",
+        "Synecdoche",
+        "Enjambment"
+      ],
+      "correctAnswer": 1,
+      "category": "Life and speech",
+      "topic": "Personification",
+      "difficulty": "medium",
+      "explanation": "The tide is given the actions and intentions of a predator. Hook: water does not really go hunting.",
+      "source": "all-lessons-for-the-final.md, Simile and personification"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "A writer speaks to someone or something that cannot respond. This is called ___.",
+      "options": [
+        "Personification",
+        "Irony",
+        "Apostrophe",
+        "Assonance"
+      ],
+      "correctAnswer": 2,
+      "category": "Life and speech",
+      "topic": "Apostrophe",
+      "difficulty": "medium",
+      "explanation": "Apostrophe is a speech to a listener who cannot answer, as Donne speaks to Death. Hook: the call that nobody picks up.",
+      "source": "all-lessons-for-the-final.md, Apostrophe and personification"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "In “Sonnet 75”, the waves stand for the passage of time. This is an example of ___.",
+      "options": [
+        "Simile",
+        "Synecdoche",
+        "Apostrophe",
+        "Symbolism"
+      ],
+      "correctAnswer": 3,
+      "category": "Standing for something",
+      "topic": "Symbolism",
+      "difficulty": "medium",
+      "explanation": "A real thing, the waves, stands for a big idea, time. Hook: every wave is a tick of the clock.",
+      "source": "all-lessons-for-the-final.md, Lines 1–4: the name on the strand"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "“I sought fit words to paint the blackest face of woe.” Creating this dark picture in the reader’s mind is an example of ___.",
+      "options": [
+        "Imagery",
+        "Oxymoron",
+        "Apostrophe",
+        "Polyptoton"
+      ],
+      "correctAnswer": 0,
+      "category": "Standing for something",
+      "topic": "Imagery",
+      "difficulty": "medium",
+      "explanation": "The words make you see his misery as a black face. Hook: if you can picture it, it is imagery.",
+      "source": "all-lessons-for-the-final.md, Poetic devices in Astrophil and Stella"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "An extended metaphor that is elaborate and intellectual is called a ___.",
+      "options": [
+        "Simile",
+        "Conceit",
+        "Symbol",
+        "Paradox"
+      ],
+      "correctAnswer": 1,
+      "category": "Comparisons",
+      "topic": "Conceit",
+      "difficulty": "medium",
+      "explanation": "A conceit is a metaphor that is long and clever, as in Donne’s “The Flea”. Hook: a metaphor that went to university.",
+      "source": "all-lessons-for-the-final.md, Conceits"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "In “words came halting forth”, the opposite words “halting” and “forth” stand side by side. This is ___.",
+      "options": [
+        "Hyperbole",
+        "Simile",
+        "Oxymoron",
+        "Antanaclasis"
+      ],
+      "correctAnswer": 2,
+      "category": "Exaggeration and contradiction",
+      "topic": "Oxymoron",
+      "difficulty": "medium",
+      "explanation": "Two contradictory words are pressed together. Hook: stop and go in one breath.",
+      "source": "all-lessons-for-the-final.md, Poetic devices in Astrophil and Stella"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "question": "“Death, thou shalt die.” A whole statement that sounds impossible but makes sense is a ___.",
+      "options": [
+        "Hyperbole",
+        "Polyptoton",
+        "Enjambment",
+        "Paradox"
+      ],
+      "correctAnswer": 3,
+      "category": "Exaggeration and contradiction",
+      "topic": "Paradox",
+      "difficulty": "medium",
+      "explanation": "Death cannot seem to die, yet it ends once we wake eternally. Hook: the impossible sentence that is true.",
+      "source": "all-lessons-for-the-final.md, Paradox and oxymoron"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "question": "Using wit to suggest a deeper meaning, often the opposite of what you would expect, is called ___.",
+      "options": [
+        "Irony",
+        "Pun",
+        "Hyperbole",
+        "Conceit"
+      ],
+      "correctAnswer": 0,
+      "category": "Exaggeration and contradiction",
+      "topic": "Irony",
+      "difficulty": "medium",
+      "explanation": "Irony points to a meaning that goes against what you expect. Hook: the fire station on fire.",
+      "source": "all-lessons-for-the-final.md, Wit and imagery"
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "question": "In “‘Vain man,’ said she, ‘that dost in vain assay’”, the word “vain” first means proud and then means useless. This is ___.",
+      "options": [
+        "Polyptoton",
+        "Antanaclasis",
+        "Oxymoron",
+        "Assonance"
+      ],
+      "correctAnswer": 1,
+      "category": "Word games",
+      "topic": "Antanaclasis",
+      "difficulty": "medium",
+      "explanation": "The same word returns with a new meaning. Hook: one word, two jobs.",
+      "source": "all-lessons-for-the-final.md, Antanaclasis and polyptoton"
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "question": "In “A mortal thing so to immortalize”, the words “mortal” and “immortalize” share one root in different forms. This is ___.",
+      "options": [
+        "Antanaclasis",
+        "Parallelism",
+        "Polyptoton",
+        "Synecdoche"
+      ],
+      "correctAnswer": 2,
+      "category": "Word games",
+      "topic": "Polyptoton",
+      "difficulty": "hard",
+      "explanation": "The words come from the same root but take different forms, unlike antanaclasis, which repeats the same word. Hook: same family, new shape.",
+      "source": "all-lessons-for-the-final.md, Antanaclasis and polyptoton"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "question": "Playing with words, for example by using two meanings of one word to reveal deeper meanings, is called a ___.",
+      "options": [
+        "Irony",
+        "Oxymoron",
+        "Conceit",
+        "Pun"
+      ],
+      "correctAnswer": 3,
+      "category": "Word games",
+      "topic": "Pun",
+      "difficulty": "medium",
+      "explanation": "A pun is word play that lets one word carry two ideas. Hook: the two tired bicycle.",
+      "source": "all-lessons-for-the-final.md, Wit and imagery"
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "question": "Which device repeats the same vowel sound in nearby words?",
+      "options": [
+        "Assonance",
+        "Consonance",
+        "Alliteration",
+        "Parallelism"
+      ],
+      "correctAnswer": 0,
+      "category": "Sound and line",
+      "topic": "Assonance",
+      "difficulty": "hard",
+      "explanation": "Assonance repeats vowel sounds, as in “day”, “name” and “came”. Hook: assonance has to do with the vowels, consonance with the consonants.",
+      "source": "all-lessons-for-the-final.md, Assonance and parallelism"
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "question": "The words “like”, “decay” and “eke” share a hard k sound in different places in each word. This is ___.",
+      "options": [
+        "Alliteration",
+        "Consonance",
+        "Assonance",
+        "Polyptoton"
+      ],
+      "correctAnswer": 1,
+      "category": "Sound and line",
+      "topic": "Consonance",
+      "difficulty": "hard",
+      "explanation": "The same consonant sound appears inside and at the end of nearby words, so it is not about first sounds. Hook: consonance can hide anywhere.",
+      "source": "all-lessons-for-the-final.md, Alliteration and consonance"
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "question": "A sentence that runs past the end of a line without punctuation is an example of ___.",
+      "options": [
+        "Parallelism",
+        "Consonance",
+        "Enjambment",
+        "Conceit"
+      ],
+      "correctAnswer": 2,
+      "category": "Sound and line",
+      "topic": "Enjambment",
+      "difficulty": "medium",
+      "explanation": "Enjambment pushes the thought on into the next line, like “arising” into “From sullen earth”. Hook: the sentence refuses to brake.",
+      "source": "all-lessons-for-the-final.md, Poetic devices in Sonnet 29"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "simile",
+      "definition": "A comparison using “like” or “as”."
+    },
+    {
+      "term": "metaphor",
+      "definition": "A direct comparison made without “like” or “as”."
+    },
+    {
+      "term": "conceit",
+      "definition": "A long and unusual comparison that asks the reader to think hard."
+    },
+    {
+      "term": "lark",
+      "definition": "A small wild bird known for singing as it flies high in the morning."
+    },
+    {
+      "term": "personification",
+      "definition": "Giving human qualities or feelings to a thing or an idea."
+    },
+    {
+      "term": "apostrophe",
+      "definition": "Speaking directly to someone or something that cannot respond. Here it is not the punctuation mark."
+    },
+    {
+      "term": "prey",
+      "definition": "An animal that is hunted and eaten by another."
+    },
+    {
+      "term": "symbolism",
+      "forms": [
+        "symbol"
+      ],
+      "definition": "Using a person or thing to stand for an idea."
+    },
+    {
+      "term": "synecdoche",
+      "definition": "Using a part of something to stand for the whole."
+    },
+    {
+      "term": "imagery",
+      "definition": "Language that makes the reader see, hear or feel something."
+    },
+    {
+      "term": "woe",
+      "definition": "Deep sadness."
+    },
+    {
+      "term": "hyperbole",
+      "definition": "Deliberate exaggeration."
+    },
+    {
+      "term": "oxymoron",
+      "definition": "Two words with opposite meanings placed together."
+    },
+    {
+      "term": "paradox",
+      "definition": "A statement that seems to contradict itself but makes sense when you think about it."
+    },
+    {
+      "term": "irony",
+      "definition": "Using words or events so that the meaning differs from what you expect."
+    },
+    {
+      "term": "thou",
+      "definition": "An old word for “you”, used as the one doing the action."
+    },
+    {
+      "term": "shalt",
+      "definition": "An old form of “shall” or “will”, used with “thou”."
+    },
+    {
+      "term": "spite",
+      "definition": "Anger and bitterness."
+    },
+    {
+      "term": "halting",
+      "definition": "Stopping and starting, not flowing smoothly."
+    },
+    {
+      "term": "antanaclasis",
+      "definition": "Repeating a word with a different meaning the second time."
+    },
+    {
+      "term": "polyptoton",
+      "definition": "Repeating words that share a root but have different forms."
+    },
+    {
+      "term": "pun",
+      "definition": "Word play, often using two meanings of one word."
+    },
+    {
+      "term": "dost",
+      "definition": "An old form of “do”, used with “thou”."
+    },
+    {
+      "term": "assay",
+      "definition": "An old word for “try”."
+    },
+    {
+      "term": "alliteration",
+      "definition": "Repeating the same first sound in nearby words."
+    },
+    {
+      "term": "assonance",
+      "definition": "Repeating a vowel sound in nearby words."
+    },
+    {
+      "term": "consonance",
+      "definition": "Repeating a consonant sound in nearby words."
+    },
+    {
+      "term": "sibilance",
+      "definition": "A hissing effect made by repeated s sounds."
+    },
+    {
+      "term": "parallelism",
+      "definition": "Using matching grammatical patterns side by side."
+    },
+    {
+      "term": "enjambment",
+      "definition": "When a sentence runs past the end of a line without a pause."
+    },
+    {
+      "term": "eke",
+      "definition": "An old word for “also”."
+    },
+    {
+      "term": "sullen",
+      "definition": "Gloomy and heavy."
+    },
+    {
+      "term": "truant",
+      "definition": "Staying away from duty, like a pupil skipping school."
+    }
+  ]
+}
