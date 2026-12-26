@@ -6,7 +6,8 @@
 // a line of a quote, a table row. Segments are numbered in reading order. The server (server/audio.ts) speaks
 // them and the renderer marks them, both through this file, so the highlight always matches the voice.
 // Voices are trained on whole sentences and clip lone words, so every segment is spoken as a sentence: it ends
-// with a full stop, a table's column names are read together, and each row is one sentence ("cell: cell, cell.").
+// with a full stop. A table is read row by row, every cell after its column's name ("Device: Simile. Example: …"), so
+// the names' own row is silent (an empty segment).
 // Numbered list items are read with their number (أولًا، ثانيًا… in Arabic).
 
 /** Inline Markdown pieces of a block, each tagged with its segment number; `br` = starts a new line. */
@@ -45,11 +46,13 @@ const startsBlock = (line: string) => HEADING.test(line) || QUOTE.test(line) || 
 const cells = (line: string) => line.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim())
 
 export type Lang = 'ar' | 'en' | 'fr'
+/** How tables are read: every cell with its column's name, or `plain`: the names once, then only the cells. */
+export type TableReading = 'named' | 'plain'
 
 /** Ordinal words for numbered Arabic lists, fully vowelled. */
 const ORDINALS_AR = ['أَوَّلًا', 'ثَانِيًا', 'ثَالِثًا', 'رَابِعًا', 'خَامِسًا', 'سَادِسًا', 'سَابِعًا', 'ثَامِنًا', 'تَاسِعًا', 'عَاشِرًا']
 
-export function parseMarkdown(source: string, firstSeg = 0, lang: Lang = 'en'): { blocks: Block[]; segments: Segment[] } {
+export function parseMarkdown(source: string, firstSeg = 0, lang: Lang = 'en', tables: TableReading = 'named'): { blocks: Block[]; segments: Segment[] } {
   const segments: Segment[] = []
   const add = (md: string, pause: number) => {
     segments.push({ text: sentence(speech(md)), pause })
@@ -69,27 +72,42 @@ export function parseMarkdown(source: string, firstSeg = 0, lang: Lang = 'en'): 
     ordered: l.ordered,
     items: l.items.map((item, i) => ({ text: text(item.text, 0.45, 0.3, l.ordered ? number(i) : ''), children: item.children && list(item.children) })),
   })
-  // Column names together ("Poet, Known for."); a row as one sentence with a pause after the first cell.
   const head = (cells: string[]): Row => {
     const filled = cells.map(speech).filter(Boolean)
-    return { cells, seg: filled.length ? add(filled.join(`${comma} `), 0.6) : -1 }
+    if (!filled.length) return { cells, seg: -1 }
+    return { cells, seg: tables === 'named' ? add('', 0) : add(filled.join(`${comma} `), 0.6) }
   }
-  const row = (cells: string[]): Row => {
-    const [first, ...rest] = cells.map(speech).filter(Boolean)
-    if (!first) return { cells, seg: -1 }
+  const row = (cells: string[], names: string[] | null): Row => {
+    const filled = cells.map((c, i) => ({ cell: speech(c), name: speech(names?.[i] ?? '') })).filter((c) => c.cell)
+    if (!filled.length) return { cells, seg: -1 }
+    if (names && tables === 'named') return { cells, seg: add(filled.map(({ name, cell }) => named(name, cell, comma)).join(' '), 0.55) }
+    // No column names: one sentence with a pause after the first cell.
+    const [first, ...rest] = filled.map((c) => c.cell)
     return { cells, seg: add(rest.length ? `${first}: ${rest.join(`${comma} `)}` : first, 0.55) }
   }
   const blocks = parseBlocks(source).map((b): Block => {
     if (b.type === 'list') return { type: 'list', list: list(b.list) }
-    if (b.type === 'table') return { type: 'table', head: b.head && head(b.head), rows: b.rows.map(row) }
+    if (b.type === 'table') return { type: 'table', head: b.head && head(b.head), rows: b.rows.map((r) => row(r, b.head)) }
     return { type: b.type, text: text(b.text, 0.6, b.type === 'quote' ? 0.45 : 0.3) }
   })
   return { blocks, segments }
 }
 
+/**
+ * A table cell with its column's name: "Device: Simile.". A name that ends in … runs on into the cell ("If his verse…"
+ * gives "If his verse gives her pleasure,"), a question is followed by its answer, and a column without a name (the
+ * row labels of a comparison) is just the cell.
+ */
+function named(name: string, cell: string, comma: string): string {
+  if (/(…|\.{3})$/.test(name)) return `${name.replace(/\s*(…|\.{3})$/, '')} ${cell.replace(/[\s.:;,،؛]+$/, '')}${comma}`
+  if (/[?؟!]$/.test(name)) return `${name} ${sentence(cell)}`
+  const label = name.replace(/[\s.:;,،؛]+$/, '')
+  return sentence(label ? `${label}: ${cell}` : cell)
+}
+
 /** A lesson page as it's read aloud: the title first, then the body. Quick checks are never read. */
-export function pageSpeech(page: { title: string; body: string }, lang: Lang = 'en'): Segment[] {
-  return [{ text: sentence(speech(page.title)), pause: 0.7 }, ...parseMarkdown(page.body, 1, lang).segments]
+export function pageSpeech(page: { title: string; body: string }, lang: Lang = 'en', tables: TableReading = 'named'): Segment[] {
+  return [{ text: sentence(speech(page.title)), pause: 0.7 }, ...parseMarkdown(page.body, 1, lang, tables).segments]
 }
 
 /** Makes a piece read like a finished sentence: ends with . ! ? (a trailing : or , becomes a full stop). */

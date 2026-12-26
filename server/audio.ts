@@ -7,7 +7,7 @@ import { spawn, type ChildProcess } from 'node:child_process'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
-import { pageSpeech, speechHash, type Segment } from '../src/lib/markdown.ts'
+import { pageSpeech, speechHash, type Segment, type TableReading } from '../src/lib/markdown.ts'
 import { ExamAudioSchema, type AudioClip, type Exam, type ExamAudio, type Lang, type LessonPage, type Voice } from '../src/lib/schema.ts'
 import { questionSpeech } from '../src/lib/speech.ts'
 import { HttpError, P, writeJson } from './paths.ts'
@@ -161,9 +161,9 @@ export function readAudio(subject: string, exam: string): ExamAudio | null {
 }
 
 /** What the voice reads for a page: its fully vowelled copy when it has one that lines up, else the page itself. */
-function spokenText(page: LessonPage, lang: Lang): Segment[] {
-  const shown = pageSpeech(page, lang)
-  const spoken = page.spoken && pageSpeech(page.spoken, lang)
+function spokenText(page: LessonPage, lang: Lang, tables?: TableReading): Segment[] {
+  const shown = pageSpeech(page, lang, tables)
+  const spoken = page.spoken && pageSpeech(page.spoken, lang, tables)
   return spoken && spoken.length === shown.length ? spoken.map((s, i) => ({ ...s, pause: shown[i].pause })) : shown
 }
 
@@ -179,7 +179,10 @@ export function currentAudio(subject: string, id: string, exam: Exam): ExamAudio
   if (!audio) return undefined
   const fits = (clip: AudioClip | null | undefined, segments: Segment[]) =>
     clip && clip.hash === audioHash(segments) && clip.starts.length === segments.length ? clip : null
-  const pages = exam.lesson?.pages.map((page, i) => fits(audio.pages[i], spokenText(page, exam.lang))) ?? []
+  // Pages recorded before table cells were read with their column's name still play: the segments are the same.
+  // Recording such a page again gives it the new reading.
+  const pages =
+    exam.lesson?.pages.map((page, i) => fits(audio.pages[i], spokenText(page, exam.lang)) ?? fits(audio.pages[i], spokenText(page, exam.lang, 'plain'))) ?? []
   const checks = exam.lesson?.pages.map((page, i) => (page.check ? fits(audio.checks?.[i], questionSpeech(page.check, exam.lang)) : null)) ?? []
   const questions: Record<string, AudioClip> = {}
   for (const q of exam.questions) {
@@ -284,6 +287,13 @@ async function record(subject: string, id: string, file: string, segments: Segme
   let rate = 0
   let samples = 0
   for (const s of segments) {
+    if (!s.text) {
+      // Silent (a table's row of column names): it starts and ends where the next segment starts.
+      const at = rate ? seconds(samples, rate) : 0
+      starts.push(at)
+      ends.push(at)
+      continue
+    }
     const wav = await synth(s.text, voice, speaker)
     rate ||= wav.rate
     if (wav.rate !== rate) throw new HttpError(502, 'The voice changed sample rate mid-recording')
