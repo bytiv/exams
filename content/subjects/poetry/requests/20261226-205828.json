@@ -38,5 +38,6 @@
   "copyFormat": "original",
   "lesson": "medium",
   "answerLength": "medium",
-  "avoidExams": []
+  "avoidExams": [],
+  "audioDone": true
 }
