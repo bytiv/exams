@@ -1,0 +1,301 @@
+{
+  "title": "#4 True, False or Fake? (the PDF, epistolary or picaresque)",
+  "icon": "📜",
+  "section": "Final",
+  "lang": "en",
+  "createdAt": "2026-12-29T01:14:04+02:00",
+  "kind": "generated",
+  "request": "20261228-231227",
+  "lesson": {
+    "part": 4,
+    "parts": 5,
+    "pages": [
+      {
+        "title": "Four names for one age",
+        "body": "One age, four names, like a person with four nicknames.\n\n| Name | Why this name | Memory hook |\n|---|---|---|\n| The Restoration | the monarchy was restored, with Charles II on the throne of England | the king is back |\n| The Age of Reason, or Enlightenment | great importance was placed on human reason and empirical philosophy | sense, then think |\n| The Neoclassical period | writers stressed classical Greek and Roman literature and imitated the age of Caesar Augustus, with writers such as Horace | new classics |\n| The Age of Satire | satire was the most popular literary tool | laugh and fix |\n\nMore to remember:\n\n- The king returned after an **eleven-year Commonwealth**, when Parliament governed under the Puritan General **Oliver Cromwell**.\n- **Empirical** means that knowledge comes through the senses, and then reason works on it.\n- **Satire** points at a problem in society and tries to reform it in a comical way, while still educating the public. It criticized social injustices.\n\nThe trap: what was restored was the **English monarchy**, not Rome. So what did this age give birth to?",
+        "check": {
+          "type": "mcq",
+          "question": "Which name fits an age that praised classical Greek and Roman writing?",
+          "options": ["The Neoclassical period", "The Restoration", "The Commonwealth", "The Age of Satire"],
+          "correctAnswer": 0,
+          "explanation": "Neoclassical means new classical."
+        }
+      },
+      {
+        "title": "A new kind of book",
+        "body": "A newcomer arrives in the 18th century and ends up taking over the whole house.\n\nThe **English novel** appeared in the **18th century** as a literary genre which would later dominate the entire literary scenery. Two factors shaped its themes and its style:\n\n- **Realism**: a way of showing life in literature as it really is.\n- **Individualism**: every individual is independent from other individuals, so each person has to choose and decide his own future. The rise of the novel is closely tied to it.\n\n*Robinson Crusoe*, the extraordinary adventures of a shipwrecked sailor, is a **realist novel**. Think of the real dates, the knife, the corn and the pots.\n\nCrusoe is also individualism with a beard. He chooses the sea against his father, and then he survives alone by his own work.\n\nThe newcomer soon tried on two costumes. One is made of envelopes, the other of mischief.",
+        "check": {
+          "type": "tf",
+          "question": "Realism and individualism shaped the themes and style of the English novel.",
+          "answer": true,
+          "explanation": "These are the two factors: life as it really is, and the independent person."
+        }
+      },
+      {
+        "title": "Envelopes and rascals",
+        "body": "Two early forms, two easy hooks: **E** for envelope, **P** for places and a prankster.\n\n| Form | What it is | Example |\n|---|---|---|\n| Epistolary | a novel written as a series of documents, usually letters or diaries | Pamela, by Samuel Richardson |\n| Picaresque | a series of adventures, told in a simple romance manner for a middle-class audience, about a social rascal | Moll Flanders, by Daniel Defoe |\n\nMore for the paper:\n\n- The epistolary form adds **realism**, because it mimics real life.\n- *Pamela, or Virtue Rewarded* (1740): the young maidservant Pamela Andrews resists her master, Mr B.\n- The picaresque **rascal** comments on the places and the people he or she meets.\n- *Moll Flanders* (1722): a beautiful, smart and self-interested woman tries to escape the poverty she was born into.\n\nSo which one is *Robinson Crusoe*? That is a favourite essay, and it comes next.",
+        "check": {
+          "type": "mcq",
+          "question": "In which form is a story written as a series of documents?",
+          "options": ["The epistolary novel", "The picaresque novel", "The comic epic in prose", "The stage play"],
+          "correctAnswer": 0,
+          "explanation": "E for envelope: an epistolary novel is made of documents such as letters."
+        }
+      },
+      {
+        "title": "If it comes: which form?",
+        "body": "**Safest answer first:** *Robinson Crusoe* is closer to the **picaresque** novel, but it borrows one **epistolary** tool, the **journal**. If your professor gave her own answer in class, put hers in your first sentence and give the same reasons after it.\n\n### Why picaresque\n\n- It is a series of adventures: storms, pirates, an escape, Brazil, a shipwreck, cannibals, mutineers.\n- The hero goes from place to place (Hull, Guinea, Sallee, Brazil, the island), tells his own story and comments on what he meets.\n- The language is plain and realistic, about a middle-class hero and for middle-class readers.\n- He breaks the rules: he runs away from home to act “the rebel”.\n\n**What does not fit:** he is not a real rascal. He works hard, repents and changes, and most of the book happens in one place.\n\n### Why epistolary\n\n- On the island he keeps a **journal** with dates, which begins: “I, poor miserable Robinson Crusoe, being shipwrecked during a dreadful storm”.\n- Dates and daily details make the story feel real, which suits this form.\n\n**What does not fit:** the journal is only one part. It stops because “having no more ink, I was forced to leave it off”. The rest is a memoir written years later, not a set of letters.",
+        "check": {
+          "type": "mcq",
+          "question": "Which part of Robinson Crusoe is closest to the epistolary form?",
+          "options": ["The journal with dates", "The dream of the man of fire", "The footprint on the shore", "The bowl of punch"],
+          "correctAnswer": 0,
+          "explanation": "The journal is a diary, and diaries are a usual form of the epistolary novel."
+        }
+      },
+      {
+        "title": "How her True or False works",
+        "body": "Her favourite move: take a true sentence and change **one word**, or swap two characters. Read like a detective.\n\nLast year's five:\n\n| Statement | Answer | Reason |\n|---|---|---|\n| The Restoration Age refers to the restoration of the Roman Empire. | False | it was the English monarchy |\n| The usual form of an epistolary novel is letters or diaries. | True | that is how it is written |\n| The English novel appeared during the 16th century as a literary genre which would later dominate the entire literary scenery. | False | it was the 18th century |\n| Both Robinson Crusoe and Friday were enslaved by the Captain of the pirates. | False | only Crusoe was |\n| Individualism stressed that every individual is independent from other individuals. | True | that is its definition |\n\nDo not mix these up:\n\n- **Crusoe** was the pirate captain's slave. **Friday** was the cannibals' prisoner.\n- **Defoe** wrote *Robinson Crusoe* and *Moll Flanders*.\n- **Richardson** wrote *Pamela*.\n- **Fielding** wrote *Joseph Andrews*.\n\nRecall from level 3: Crusoe was born in York, and he was a planter in Brazil before the wreck.\n\nReady to catch the fakes?",
+        "check": {
+          "type": "tf",
+          "question": "A false statement of this kind usually has one changed detail inside a true sentence.",
+          "answer": true,
+          "explanation": "She starts from a true sentence and changes one word or swaps two characters."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Which literary tool was the most popular in the 18th century?",
+      "options": ["Satire", "Allegory", "Metaphor", "Symbolism"],
+      "correctAnswer": 0,
+      "explanation": "Satire was the most popular literary tool, which is why the period is called the Age of Satire. The name gives the answer away.",
+      "category": "The age",
+      "topic": "The Age of Satire",
+      "difficulty": "easy",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q2",
+      "type": "tf",
+      "question": "The Restoration refers to the return of the Puritans to power in England.",
+      "answer": false,
+      "explanation": "What was restored was the monarchy, when Charles II came to the throne. The Puritan government is what came before it.",
+      "category": "The age",
+      "topic": "The Restoration",
+      "difficulty": "easy",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "question": "The 18th century saw the appearance of the English novel, a genre that later dominated literature.",
+      "answer": true,
+      "explanation": "The English novel appeared in the 18th century and went on to dominate the literary scene. Novel and 18 go together.",
+      "category": "The rise of the novel",
+      "topic": "When the novel appeared",
+      "difficulty": "easy",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "Where was Robinson Crusoe born?",
+      "options": ["York", "Hull", "London", "Yarmouth"],
+      "correctAnswer": 0,
+      "explanation": "He was born in York in 1632, while Hull is where he first sails from. Born in York, gone from Hull.",
+      "category": "The story of Crusoe",
+      "topic": "Crusoe's birth",
+      "difficulty": "easy",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q5",
+      "type": "tf",
+      "question": "Before the Restoration, England was governed by Parliament under the Puritan General Oliver Cromwell.",
+      "answer": true,
+      "explanation": "This was the Commonwealth period, which lasted eleven years. After Cromwell's side came the king.",
+      "category": "The age",
+      "topic": "The Commonwealth",
+      "difficulty": "medium",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "In the Age of Reason, empirical philosophy held that knowledge about the world comes through:",
+      "options": ["the senses and then the use of human reason","the study of classical literature", "religious faith and church teaching", "the imagination and strong emotion"],
+      "correctAnswer": 0,
+      "explanation": "We take in the world through our senses and then apply reason to it. Sense it, then think about it.",
+      "category": "The age",
+      "topic": "Empirical philosophy",
+      "difficulty": "medium",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "question": "Neoclassical writers imitated the age of Caesar Augustus, with writers such as Horace.",
+      "answer": true,
+      "explanation": "They placed great emphasis on classical Greek and Roman literature. Neoclassical means the old classics made new.",
+      "category": "The age",
+      "topic": "The Neoclassical period",
+      "difficulty": "medium",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "According to the introduction, the function of satire was to:",
+      "options": ["reform society in a comical way while educating the public", "entertain the court without touching on any social problem", "record the daily life of one person in letters and diaries", "imitate the style of the Greek and Roman writers exactly"],
+      "correctAnswer": 0,
+      "explanation": "Satire admits there is a problem in society and tries to reform it through comedy. It makes you laugh and learn.",
+      "category": "The age",
+      "topic": "The function of satire",
+      "difficulty": "medium",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "question": "Friday was a slave of the pirate captain from Sallee before Crusoe saved him.",
+      "answer": false,
+      "explanation": "Friday was a prisoner of the cannibals. It was Crusoe who was the pirate captain's slave.",
+      "category": "The story of Crusoe",
+      "topic": "Friday before the rescue",
+      "difficulty": "medium",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Who made Robinson Crusoe a slave?",
+      "options": ["A pirate captain from Sallee", "A Portuguese sea captain", "A planter in Brazil", "An English captain with a mutinous crew"],
+      "correctAnswer": 0,
+      "explanation": "Pirates from Sallee took his ship and he became their captain's slave. The Portuguese captain is the one who saves him.",
+      "category": "The story of Crusoe",
+      "topic": "Slavery in Sallee",
+      "difficulty": "medium",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q11",
+      "type": "tf",
+      "question": "Realism is a way of showing life in literature as people would like it to be.",
+      "answer": false,
+      "explanation": "Realism shows life as it really is. Real means real, not wished for.",
+      "category": "The rise of the novel",
+      "topic": "Realism",
+      "difficulty": "medium",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "Individualism meant that:",
+      "options": ["each person is independent and has to choose their own future","each person should follow the choices made by their family", "the monarch decides the future of every subject", "society matters more than any single person"],
+      "correctAnswer": 0,
+      "explanation": "Every individual is independent from others, so each one has to decide for themselves. Crusoe deciding to go to sea is a fine example.",
+      "category": "The rise of the novel",
+      "topic": "Individualism",
+      "difficulty": "medium",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q13",
+      "type": "tf",
+      "question": "Crusoe was a planter in Brazil before the voyage that ended in the shipwreck.",
+      "answer": true,
+      "explanation": "He was a planter for almost four years and then sailed to buy slaves in Africa. Farm first, wreck second.",
+      "category": "The story of Crusoe",
+      "topic": "Crusoe in Brazil",
+      "difficulty": "medium",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q14",
+      "type": "tf",
+      "question": "The central character of a picaresque novel is usually a noble knight.",
+      "answer": false,
+      "explanation": "The central character is a social rascal who comments on places and people. P is for prankster, not prince.",
+      "category": "Early forms",
+      "topic": "The picaresque hero",
+      "difficulty": "medium",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "question": "Which novel does the introduction use as its example of the picaresque form?",
+      "options": ["Moll Flanders by Daniel Defoe", "Pamela by Samuel Richardson", "Joseph Andrews by Henry Fielding", "Robinson Crusoe by Daniel Defoe"],
+      "correctAnswer": 0,
+      "explanation": "Moll Flanders follows a smart, self-interested woman who tries to escape poverty. Pamela is the epistolary example.",
+      "category": "Early forms",
+      "topic": "Moll Flanders",
+      "difficulty": "hard",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q16",
+      "type": "tf",
+      "question": "Pamela, or Virtue Rewarded, the example of an epistolary novel, was written by Henry Fielding.",
+      "answer": false,
+      "explanation": "Samuel Richardson wrote Pamela in 1740. Fielding wrote Joseph Andrews, which began as a parody of it.",
+      "category": "Early forms",
+      "topic": "The author of Pamela",
+      "difficulty": "hard",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "question": "Why does the journal that Crusoe keeps on the island come to a stop?",
+      "options": ["He runs out of ink", "It is lost in a storm", "Friday takes it from him", "His fever makes him blind"],
+      "correctAnswer": 0,
+      "explanation": "He says that having no more ink he was forced to leave it off. No ink, no diary.",
+      "category": "The story of Crusoe",
+      "topic": "The journal",
+      "difficulty": "hard",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q18",
+      "type": "written",
+      "question": "Is Robinson Crusoe an epistolary or a picaresque novel, and why? (about 200 words)",
+      "modelAnswer": "Robinson Crusoe is closer to the picaresque novel, although it borrows one tool from the epistolary novel, which is the journal.\n\nIt is picaresque because it is a series of adventures: storms, pirates, an escape, Brazil, a shipwreck, cannibals and mutineers. The hero goes from place to place, tells his own story and comments on what he meets. The language is plain and realistic, about a middle-class hero and for middle-class readers. He also breaks the rules when he runs away from home to act “the rebel”. However, he is not a real rascal, because he works hard, repents and changes.\n\nThe book also has an epistolary side. On the island Crusoe keeps a diary with dates, which begins, “I, poor miserable Robinson Crusoe, being shipwrecked during a dreadful storm”. These details make the story feel real. However, the journal is only one part of the novel. It stops because, “having no more ink, I was forced to leave it off”, and the rest is a memoir written years later, not a set of letters.\n\nTherefore, the novel is mainly a story of adventures with a diary inside it.",
+      "keyPoints": [
+        "Clear answer: mainly picaresque, with a journal",
+        "A series of adventures in many places",
+        "Plain, realistic story of a middle-class hero",
+        "He is not a true rascal, since he changes",
+        "The journal is an epistolary tool",
+        "The journal is only a part, and there are no letters"
+      ],
+      "explanation": "Give your verdict first, then reasons for both sides and what does not fit. Verdict, places, journal, limits.",
+      "category": "Essay",
+      "topic": "Epistolary or picaresque",
+      "difficulty": "hard",
+      "source": "Introduction PDF; Robinson Crusoe"
+    }
+  ],
+  "glossary": [
+    { "term": "Restoration", "definition": "The return of the king to the English throne, and the period that began then." },
+    { "term": "monarchy", "definition": "Rule by a king or queen." },
+    { "term": "Commonwealth", "definition": "The years when England had no king and was governed by Parliament." },
+    { "term": "Puritan", "forms": ["Puritans"], "definition": "A strict English Protestant who wanted simple worship and strict morals." },
+    { "term": "empirical", "definition": "Based on what can be seen, heard and tested through experience." },
+    { "term": "Neoclassical", "definition": "A new form of the classical style of ancient Greece and Rome." },
+    { "term": "satire", "definition": "Writing that uses humour to criticize faults in people or society." },
+    { "term": "reform", "definition": "To change something in order to make it better." },
+    { "term": "genre", "definition": "A type of literature, such as the novel, poetry or drama." },
+    { "term": "realism", "forms": ["realist", "realistic"], "definition": "Showing life in literature as it really is." },
+    { "term": "individualism", "definition": "The idea that each person is independent and decides their own life." },
+    { "term": "epistolary", "definition": "Written as a series of documents, such as letters or diaries." },
+    { "term": "picaresque", "definition": "A kind of novel made of the adventures of a clever rascal." },
+    { "term": "rascal", "definition": "A dishonest but often likeable person who lives by cleverness." },
+    { "term": "memoir", "definition": "An account of one's own life written from memory." }
+  ]
+}

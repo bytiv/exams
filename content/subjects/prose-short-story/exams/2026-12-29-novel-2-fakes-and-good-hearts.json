@@ -1,0 +1,275 @@
+{
+  "title": "#2 Fakes and Good Hearts (Joseph Andrews: the assignments)",
+  "icon": "🎭",
+  "section": "Final",
+  "lang": "en",
+  "createdAt": "2026-12-29T01:14:02+02:00",
+  "kind": "generated",
+  "request": "20261228-231227",
+  "lesson": {
+    "part": 2,
+    "parts": 5,
+    "pages": [
+      {
+        "title": "One idea opens every essay",
+        "body": "Want one sentence that can open almost every *Joseph Andrews* essay? Fielding wrote it for you.\n\nIn his Preface he says: “The only source of the true Ridiculous (as it appears to me) is affectation.” In plain English: what is truly funny is people pretending.\n\n**Affectation** means pretending to be what you are not. It comes from “one of these two causes, vanity or hypocrisy”. **Vanity** pretends in order to win praise. **Hypocrisy** hides a fault behind the opposite virtue. Fielding does not laugh at poverty or bad luck.\n\nThe formula for any essay:\n\n1. Name the fakes.\n2. Name the good heart.\n3. Give one quote.\n4. Say what Fielding is laughing at.\n\n| Topic | Who pretends | Good heart |\n|---|---|---|\n| Seduction | Lady Booby | Joseph |\n| Coach | the lady, lawyer, gentleman and coachman | the postillion |\n| Court | the justice and a parson | Adams and Fanny |\n| Parsons | Barnabas and Trulliber | Adams |\n| Fanny | fine ladies | Fanny |\n\nNext stop: a ditch, a naked man and a coach full of excuses.",
+        "check": {
+          "type": "tf",
+          "question": "Hypocrisy means hiding a fault behind the opposite virtue.",
+          "answer": true,
+          "explanation": "Vanity hunts for praise, while hypocrisy hides a fault behind a virtue."
+        }
+      },
+      {
+        "title": "Five excuses and one coat",
+        "body": "Joseph lies in a ditch at night. Robbers have beaten him and taken everything, even his clothes. Then a coach stops. Saved? Not so fast. (Book I, Chapter 12.)\n\nThe excuses, in order:\n\n1. **Time**, the coachman: “we are confounded late, and have no time to look after dead men” (we are terribly late).\n2. **Shame**, the lady: “a naked man! Dear coachman, drive on and leave him”.\n3. **Fear**, the old gentleman: hurry, “or we shall be robbed too”.\n4. **Law**, the young lawyer: save him “for their own sakes” (so that they are not blamed for murder).\n5. **Money**, the coachman again: “somebody would pay a shilling for his carriage” (for his ride).\n\nMemory chain: time, shame, fear, law, money.\n\nJoseph needs covering. The gentlemen “could not spare a rag” (would not give even a scrap). Only the **postillion**, the poorest one there, gives his greatcoat, “his only garment”. He says he “would rather ride in his shirt all his life” than leave a fellow-creature in such misery. His reward? A scolding, for swearing.\n\nSo what is Fielding really showing us in this crowded box?",
+        "check": {
+          "type": "tf",
+          "question": "The passengers scold the postillion because he gives his coat away.",
+          "answer": false,
+          "explanation": "They scold him for swearing, not for his kindness."
+        }
+      },
+      {
+        "title": "Society in one box",
+        "body": "One coach, three classes, almost no pity.\n\n- **Upper class:** the lady and the old gentleman.\n- **Middle class:** the lawyer.\n- **Lower class:** the coachman, the footman and the postillion.\n\n**The higher the class, the smaller the pity.** **Charity is an act**, not a title or a full purse.\n\nThen the masks fall. The lady says “she never tasted any such thing” (strong drink), but the robbers find a bottle on her. The lawyer has pistols, and boasts only after the robbers have gone.\n\nAt the inn, Betty the maid helps, but the landlady shouts that “common charity teaches us to provide for ourselves and our families” (look after your own first).\n\nThe pattern is like the **Good Samaritan**: respectable people pass by, and the one nobody respects helps.\n\nReady sentences:\n\n- The coach is a small model of society.\n- True charity does not depend on money or class.\n- This first big scene on the road gives the pattern for the journey.\n\nWill a judge do any better than a coach?",
+        "check": {
+          "type": "mcq",
+          "question": "At the inn, who makes a fire and gets Joseph a coat?",
+          "options": ["Betty the maid", "Mrs. Tow-wouse", "The lady from the coach", "Mrs. Slipslop"],
+          "correctAnswer": 0,
+          "explanation": "Betty the maid helps him, while the landlady thinks of her own family first."
+        }
+      },
+      {
+        "title": "A trial for entertainment",
+        "body": "Tonight's entertainment at the justice's dinner table: a trial. (Book II, Chapter 11.)\n\nAdams hears a woman scream and saves her from an attacker. She is Fanny. The attacker lies that the two of them robbed him, and some young men drag them to the **justice** (the local judge), hoping to share a reward of eighty pounds.\n\nThe justice is back from a fox-chase, at dinner and drunk. He tells his friends that “they should have good sport in their examination” (fun while questioning the prisoners). He takes the witnesses' word “without reading a syllable” of it. When Adams asks to speak: “What signifies all you can say?” (who cares?).\n\nThen they find a book “in cyphers” (in strange signs) in Adams' pocket and suspect a plot. It is only Aeschylus, a Greek writer of plays. The parson of the parish cannot read it, so he calls it a church book. The justice thinks Aeschylus is the prisoner's name: “make Mr Aeschylus his mittimus” (write the prison paper for Mr Aeschylus).\n\nPoor Adams. Can anything save him now?",
+        "check": {
+          "type": "mcq",
+          "question": "What is a mittimus?",
+          "options": ["A paper that sends a person to prison", "A reward for catching a thief", "A play written in Greek", "A book used in church"],
+          "correctAnswer": 0,
+          "explanation": "A mittimus is the written order that sends someone to gaol."
+        }
+      },
+      {
+        "title": "What the court shows",
+        "body": "The evidence has not changed. The verdict is about to.\n\nA squire recognises Adams as a clergyman and a gentleman. The justice is suddenly polite, and proud that “Nobody can say I have committed a gentleman since I have been in the commission” (I have never sent a gentleman to prison as a judge). He still wants to send Fanny, alone. The liar has run away, and the captors fight over who would have had most of the reward.\n\nWhat it means:\n\n- Justice follows **class**, not truth.\n- The judge is ignorant, lazy and cruel.\n- People in authority pretend to have learning.\n- The crowd loves money more than truth.\n- The title “A chapter very full of learning” is **ironic**: the only learned man is the prisoner. He does not shame the parson, so he is also the only real gentleman.\n\nReady sentences:\n\n- The trial is a show, not a search for truth.\n- Fielding exposes a system that judges people by rank.\n\nNext: one drink, some pigs and one good man.",
+        "check": {
+          "type": "tf",
+          "question": "The chapter's title about learning is meant ironically.",
+          "answer": true,
+          "explanation": "The people with power only pretend to be learned, and the prisoner is the real scholar."
+        }
+      },
+      {
+        "title": "Punch, pigs and people",
+        "body": "Three parsons, three loves. Barnabas loves punch, Trulliber loves pigs, Adams loves people.\n\n| Parson | What he loves | Proof in words |\n|---|---|---|\n| Barnabas | punch, his drink | calls Joseph's words “a rhapsody of nonsense” |\n| Trulliber | pigs and money | “Thou dost not intend to rob me?” |\n| Adams | people | “generous, friendly, and brave to an excess” |\n\nBarnabas drinks before helping a man who seems to be dying. Explaining forgiveness, he stumbles: “in short, it is to forgive them as a Christian.” Trulliber is “a parson on Sundays”, a farmer the other six days. Asked to lend fourteen shillings, he asks in old words whether Adams means to rob him, and he will not give “to vagabonds” (homeless wanderers). Adams is poor (twenty-three pounds a year, a wife and six children), yet he shares.\n\nAdams' key line: “Whoever, therefore, is void of charity, I make no scruple of pronouncing that he is no Christian.” (without charity, nobody is a Christian).\n\n**Fielding's criticism of the shape of religion:**\n\n- the church treated as a job, for comfort, money and rank\n- talk about faith, but no good works\n- a rich church that leaves good Adams poor\n\nHe does **not** attack religion itself. Now meet someone with no mask at all.",
+        "check": {
+          "type": "mcq",
+          "question": "How much does Adams ask Trulliber to lend him?",
+          "options": ["Fourteen shillings", "Eighty pounds", "Twenty-three pounds", "One shilling"],
+          "correctAnswer": 0,
+          "explanation": "He asks for fourteen shillings, and Trulliber reacts as if he were being robbed."
+        }
+      },
+      {
+        "title": "The girl who left the cow",
+        "body": "Some heroines sigh by a window. This one walks away from a cow in mid-milking.\n\n1. **Poor and simple.** A farm girl, once a servant of the Boobys, who “could neither write nor read”. Mrs. Slipslop sent her away “on account of her extraordinary beauty”.\n2. **Naturally beautiful.** “she had a natural gentility, superior to the acquisition of art” (grace that no training can give).\n3. **Loyal and brave.** Hearing that Joseph is hurt, she “abandoned the cow she was milking” and sets out alone. Hers is “the purest and most delicate passion” (a clean, gentle love).\n4. **Modest.** Asked about Joseph, she hides her love: “what is Mr Joseph to me?” Yet at an inn, hearing him sing, she faints.\n5. **Innocent.** Men attack her and the court laughs at her, yet she stays pure.\n\nShe is the **opposite of Lady Booby**: one has rank and no goodness, the other goodness and no rank. She turns out to be Pamela's long-lost sister, and marries Joseph.\n\nReady sentences:\n\n- Fanny proves that real nobility is in the heart.\n- She is why Joseph says no and why he travels.\n\nNext level: a boy who ignores his father.",
+        "check": {
+          "type": "tf",
+          "question": "Fanny can read any letter that Joseph might send her.",
+          "answer": false,
+          "explanation": "She could neither write nor read."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Fielding says what he is really laughing at. What is “The only source of the true Ridiculous” for him?",
+      "options": ["Affectation", "Great poverty", "Bad fortune", "Poor education"],
+      "correctAnswer": 0,
+      "explanation": "Affectation is pretending to be what you are not, and it comes from vanity or hypocrisy. He laughs at the act, never at bad luck.",
+      "category": "Affectation",
+      "topic": "The source of the Ridiculous",
+      "difficulty": "easy",
+      "source": "Joseph Andrews, Preface"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "A coach full of people finds Joseph bleeding in a ditch. Who gives up a coat for him?",
+      "options": ["The postillion", "The young lawyer", "The old gentleman", "The coachman"],
+      "correctAnswer": 0,
+      "explanation": "The postillion gives his greatcoat, although it is his only garment. The poorest man has the biggest heart.",
+      "category": "The coach",
+      "topic": "The postillion's charity",
+      "difficulty": "easy",
+      "source": "Joseph Andrews, Book I, Chapter 12"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "The lady wants the coachman to drive on. What is her excuse?",
+      "options": ["She is ashamed to be near a naked man", "She is afraid that nobody will pay for him", "She is already late for an appointment", "She is worried she may be blamed for murder"],
+      "correctAnswer": 0,
+      "explanation": "She cries that he is a naked man and tells the coachman to leave him. Her excuse is shame, the second link in the chain.",
+      "category": "The coach",
+      "topic": "The lady's excuse",
+      "difficulty": "easy",
+      "source": "Joseph Andrews, Book I, Chapter 12"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "Put the whole coach in one sentence. What does it show about society?",
+      "options": ["The higher a person's social class, the less pity that person shows","The better a person is educated, the greater the kindness shown", "Every class is equally cruel when there is danger on the road", "The law is what finally teaches rich people to be charitable"],
+      "correctAnswer": 0,
+      "explanation": "The lady and gentleman give nothing, while the postillion gives the only thing he can. Climb the ladder and the pity shrinks.",
+      "category": "The coach",
+      "topic": "The meaning of the coach scene",
+      "difficulty": "medium",
+      "source": "Joseph Andrews, Book I, Chapter 12"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "The justice will not listen to a word. Then everything flips. What changes his mind?",
+      "options": ["A squire recognises Adams as a clergyman and gentleman", "The real attacker returns, breaks down and admits that he lied", "The parson of the parish reads the Greek book and explains it", "Fanny produces a letter from the Boobys that proves her story"],
+      "correctAnswer": 0,
+      "explanation": "No new evidence appears, and only the news of Adams' rank changes the judge. Class speaks louder than truth.",
+      "category": "The court",
+      "topic": "What changes the verdict",
+      "difficulty": "medium",
+      "source": "Joseph Andrews, Book II, Chapter 11"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "“make Mr Aeschylus his mittimus”. What makes this line so funny and so damning?",
+      "options": ["The justice takes a Greek author's name for the prisoner's name", "The justice orders the Greek author to be brought in from the library", "The justice mistakes Adams for a famous writer of plays and praises him", "The justice pretends that he has read Aeschylus and quotes him wrongly"],
+      "correctAnswer": 0,
+      "explanation": "Aeschylus is the writer of the book found on Adams, not the man before the judge. This judge cannot tell a book from a person.",
+      "category": "The court",
+      "topic": "The justice's ignorance",
+      "difficulty": "hard",
+      "source": "Joseph Andrews, Book II, Chapter 11"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Who is “a parson on Sundays, but all the other six might more properly be called a farmer”, and why?",
+      "options": ["Trulliber, whose real interest is his farm and his pigs, not his flock","Barnabas, who hurries away because the punch is waiting downstairs", "Adams, who is too poor to live on what he earns as a parson", "The parson at court, who cannot read the Greek of Aeschylus"],
+      "correctAnswer": 0,
+      "explanation": "Trulliber cares for his pigs and his money, and he takes Adams for a pig buyer. Sunday is his side job.",
+      "category": "The parsons",
+      "topic": "Parson Trulliber",
+      "difficulty": "medium",
+      "source": "Joseph Andrews, Book II, Chapter 14"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "Through Barnabas and Trulliber, what exactly is Fielding attacking?",
+      "options": ["Clergymen who treat the church as a job and do no good works", "The Christian faith itself, together with its whole idea of charity", "Parsons who are so poor that they cannot help their own people", "Clergymen who spend their time on Greek instead of the Bible"],
+      "correctAnswer": 0,
+      "explanation": "The fault is in the men who talk about faith and do nothing, not in the faith. Adams is there to show what a good parson does.",
+      "category": "The parsons",
+      "topic": "Criticism of the shape of religion",
+      "difficulty": "medium",
+      "source": "Joseph Andrews, Book I, Chapters 3, 13 and 17; Book II, Chapter 14"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "Which pair best sums up how Fanny stands next to Lady Booby?",
+      "options": ["Goodness without any rank, set against great rank without goodness","Beauty without virtue, set against virtue without any beauty", "Learning without money, set against money without learning", "Age without wisdom, set against youth without experience"],
+      "correctAnswer": 0,
+      "explanation": "Fanny is a poor farm girl with a pure heart, and Lady Booby is a great lady who pretends. They are mirror images.",
+      "category": "Fanny",
+      "topic": "Fanny as the opposite of Lady Booby",
+      "difficulty": "hard",
+      "source": "Joseph Andrews, the character of Fanny"
+    },
+    {
+      "id": "q10",
+      "type": "written",
+      "question": "The coach theme in Joseph Andrews: comment on it, analyze it and explain its significance in the novel (about 180 words).",
+      "modelAnswer": "In Book I, Chapter 12 of Joseph Andrews, Henry Fielding describes a stage-coach that finds Joseph beaten, robbed and naked in a ditch. The coach brings the upper, middle and lower classes together in one place.\n\nAt first nobody wants to help. The coachman is late, the lady is ashamed, the old gentleman is afraid and the lawyer thinks of the law. They take Joseph in only for selfish reasons. The gentlemen “could not spare a rag”, and it is the postillion, the poorest person there, who gives his greatcoat, “his only garment”. Later the masks fall, when a bottle of strong drink is found on the lady.\n\nThe scene is significant because the coach is a small model of society. It shows that the higher the class, the smaller the pity, and that true charity is an act that does not depend on money. Like the story of the Good Samaritan, help comes from the person nobody respects. It is the first big scene on the road and gives the pattern for the rest of the journey.",
+      "keyPoints": [
+        "The coach gathers three social classes",
+        "Each passenger has a selfish excuse",
+        "Only the poor postillion gives a coat",
+        "The higher the class, the smaller the pity",
+        "Charity is an act, as in the Good Samaritan",
+        "It sets the pattern for the journey"
+      ],
+      "explanation": "Tell the scene, then the classes, then why it matters. Comment, analysis, significance.",
+      "category": "Essay",
+      "topic": "The coach theme",
+      "difficulty": "medium",
+      "source": "Joseph Andrews, Book I, Chapter 12"
+    },
+    {
+      "id": "q11",
+      "type": "written",
+      "question": "Analyze the court scene in Joseph Andrews (about 150 words).",
+      "modelAnswer": "In Book II, Chapter 11, Adams and Fanny are wrongly accused of robbery and taken before a justice. He is drunk at dinner and treats the trial as entertainment. He accepts the witnesses' word without reading it, and when Adams tries to defend himself, he asks, “What signifies all you can say?”\n\nHis ignorance is shown when a Greek book is found on Adams. He takes the author's name for the prisoner's name and says, “make Mr Aeschylus his mittimus”. Then a squire recognises Adams as a clergyman and a gentleman, and everything changes without any new evidence.\n\nThe scene shows that justice depends on class and not on truth, and that people in authority pretend to have learning. The chapter title, “A chapter very full of learning”, is ironic, because the only learned man in the room is the prisoner.",
+      "keyPoints": [
+        "Adams and Fanny are falsely accused",
+        "A drunk justice treats the trial as sport",
+        "He mistakes Aeschylus for the prisoner",
+        "A squire's word changes everything",
+        "Justice follows class; the title is ironic"
+      ],
+      "explanation": "An analysis says what happens and what each step exposes. Sport, ignorance, class, irony.",
+      "category": "Essay",
+      "topic": "The court scene",
+      "difficulty": "hard",
+      "source": "Joseph Andrews, Book II, Chapter 11"
+    },
+    {
+      "id": "q12",
+      "type": "written",
+      "question": "Write an analysis of Fanny's character (about 130 words).",
+      "modelAnswer": "Fanny is a poor country girl who once served in the Booby house and now works on a farm. She cannot read or write, but Fielding says that “she had a natural gentility, superior to the acquisition of art”.\n\nShe is loyal and brave. When she hears that Joseph is hurt, she “abandoned the cow she was milking” and sets out alone to find him. She is also modest, so she hides her love and asks, “what is Mr Joseph to me?” Men attack her and the court laughs at her, yet she stays pure.\n\nFanny is the opposite of Lady Booby: she has goodness without rank. She shows Fielding's idea that real nobility is in the heart, and she is the reason for Joseph's loyalty and his journey.",
+      "keyPoints": [
+        "A poor, uneducated farm girl",
+        "Natural beauty and grace",
+        "Loyal and brave when Joseph is hurt",
+        "Modest and pure",
+        "Opposite of Lady Booby: nobility of heart"
+      ],
+      "explanation": "Give each trait with a scene to prove it. Natural, loyal, modest, pure.",
+      "category": "Essay",
+      "topic": "Fanny's character",
+      "difficulty": "medium",
+      "source": "Joseph Andrews, the character of Fanny"
+    }
+  ],
+  "glossary": [
+    { "term": "affectation", "definition": "Pretending to be what one is not." },
+    { "term": "vanity", "definition": "Too much pride in oneself and a wish to be praised." },
+    { "term": "hypocrisy", "definition": "Hiding a fault behind the opposite virtue." },
+    { "term": "confounded", "definition": "An old, strong way of saying very or terribly." },
+    { "term": "carriage", "definition": "Here, the cost of carrying somebody in a vehicle." },
+    { "term": "postillion", "definition": "A young servant who rides one of the horses that pull a coach." },
+    { "term": "greatcoat", "definition": "A large, heavy coat worn outdoors." },
+    { "term": "garment", "definition": "A piece of clothing." },
+    { "term": "fellow-creature", "definition": "Another human being." },
+    { "term": "charity", "definition": "Kindness and help given to people in need." },
+    { "term": "the justice", "forms": ["a justice"], "definition": "A local judge who dealt with small cases." },
+    { "term": "mittimus", "definition": "A written order that sends a person to prison." },
+    { "term": "cyphers", "definition": "Secret or unknown signs used in place of ordinary letters." },
+    { "term": "squire", "definition": "A country gentleman who owns much of the land in an area." },
+    { "term": "parson", "definition": "A clergyman in charge of a church in a town or village." },
+    { "term": "rhapsody", "definition": "Here, a long, confused stream of words." },
+    { "term": "vagabonds", "forms": ["vagabond"], "definition": "People with no home or job who wander from place to place." },
+    { "term": "thou", "definition": "An old word for you, used for the person doing the action." },
+    { "term": "gentility", "definition": "The graceful manners expected of people of high rank." },
+    { "term": "ironic", "definition": "Meaning the opposite of what the words seem to say." }
+  ]
+}

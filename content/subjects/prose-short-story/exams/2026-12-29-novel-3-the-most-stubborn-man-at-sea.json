@@ -1,0 +1,281 @@
+{
+  "title": "#3 The Most Stubborn Man at Sea (Robinson Crusoe)",
+  "icon": "🌊",
+  "section": "Final",
+  "lang": "en",
+  "createdAt": "2026-12-29T01:14:03+02:00",
+  "kind": "generated",
+  "request": "20261228-231227",
+  "lesson": {
+    "part": 3,
+    "parts": 5,
+    "pages": [
+      {
+        "title": "The boy who would not listen",
+        "body": "A father begs. A son packs. Learn this one story well, and it can feed every essay.\n\n**Daniel Defoe, *Robinson Crusoe* (1719).** Crusoe tells his own story, in the first person, years later. He was born in **York** in **1632**, the third son of a good family.\n\nHis father, “a wise and grave man” (sensible and serious), wants him to study law and stay in “the middle state” (the safe middle class). With tears, he begs him not to go and warns that “God would not bless me” if he does.\n\nCrusoe's answer? “I would be satisfied with nothing but going to sea” (nothing else will make me happy), even “against the will, nay, the commands of my father” (against what his father wishes and even orders).\n\nAt nineteen, on **1 September 1651**, he sails from **Hull** without telling his parents. He later calls this disobedience “my original sin” (the first wrong that started it all).\n\nThe sea had something to say about that.",
+        "check": {
+          "type": "mcq",
+          "question": "What does Crusoe's father want him to study?",
+          "options": ["Law", "Medicine", "Navigation", "Trade"],
+          "correctAnswer": 0,
+          "explanation": "His father wants him to study law and live a safe, middle-class life."
+        }
+      },
+      {
+        "title": "The shortest promise ever made",
+        "body": "Some promises last a lifetime. This one lasted until drinks were served.\n\nThe first storm hits. “I expected every wave would have swallowed us up” (I thought each wave would drown us). Terrified, Crusoe makes “many vows and resolutions” (serious promises): if God saves him, “I would go directly home to my father”.\n\nThen the sea turns calm. His friends make a bowl of **punch**, and, in his words, “I entirely forgot the vows and promises that I made in my distress” (in my moment of fear). His sorrow lasted one night.\n\nA second, worse storm follows, and the ship **sinks near Yarmouth**. The ship's master warns him: “you ought never to go to sea any more” (you should not sail again).\n\nDoes he listen? He carries on “with an obstinacy that nothing could resist” (complete stubbornness). The next stop is far worse than wet clothes.",
+        "check": {
+          "type": "tf",
+          "question": "Once the sea is calm, Crusoe keeps his vow and goes home.",
+          "answer": false,
+          "explanation": "He forgets his vows as soon as the danger passes."
+        }
+      },
+      {
+        "title": "Slave, planter, fool",
+        "body": "His career so far: trader, slave, rich farmer, and then the worst decision of all.\n\nA pirate captain from **Sallee** takes his ship, and Crusoe goes “from a merchant to a miserable slave”. He remembers his father's warning. After two years he escapes in a small boat with a boy, **Xury**.\n\nA **Portuguese captain** saves them for nothing: “I have saved your life on no other terms than I would be glad to be saved myself”. Crusoe lets this captain have Xury for sixty pieces of eight, on the promise that the boy will be free in ten years if he becomes a Christian. Crusoe still uses people.\n\nIn **Brazil** he becomes a rich **planter** (a farm owner). He now has exactly the safe life his father wanted for him. But he “obeyed blindly the dictates of my fancy rather than my reason” (followed his wishes, not his good sense) and sails to buy slaves in Africa. In his own words, he was “born to be my own destroyer” (his own worst enemy).\n\nThe date is 1 September 1659, eight years to the day since he ran away. The ocean has been waiting.",
+        "check": {
+          "type": "mcq",
+          "question": "Who escapes from Sallee with Crusoe?",
+          "options": ["Xury", "Friday", "The Portuguese captain", "The ship's master"],
+          "correctAnswer": 0,
+          "explanation": "Xury is the boy who escapes with him, long before Crusoe meets Friday."
+        }
+      },
+      {
+        "title": "Alone with a pipe",
+        "body": "Shipwreck, **30 September 1659**. Everybody else drowns. His whole luggage: “a knife, a tobacco-pipe, and a little tobacco in a box”. First reaction: “I ran about like a madman”.\n\nThen he gets to work. He goes to the wreck again and again for tools and food, and builds a house with a strong fence. He plants corn, makes pots and bread, tames goats and teaches a parrot to speak.\n\nHe finds money and scolds it: “O drug!” (useless stuff), “what art thou good for?” (what use are you?). But “upon second thoughts I took it away”. Very human.\n\nHe writes two lists. Evil: “I am cast upon a horrible, desolate island” (thrown onto an empty island). Good: “But I am alive”.\n\nHe also cuts a huge boat from a tree and then cannot move it: “I never once considered how I should get it off the land”. A great worker, not always a great planner.\n\nSoon something hits him harder than any storm.",
+        "check": {
+          "type": "tf",
+          "question": "After scolding the money, Crusoe throws it into the sea.",
+          "answer": false,
+          "explanation": "On second thoughts he takes the money with him."
+        }
+      },
+      {
+        "title": "The fever",
+        "body": "1660. A fever does what two storms could not.\n\nCrusoe dreams of a man of fire with a spear: “Seeing all these things have not brought thee to repentance, now thou shalt die” (nothing has made you sorry for your sins). He cries: “my dear father's words are come to pass; God's justice has overtaken me” (my father was right). He prays: “Lord, be my help, for I am in great distress”.\n\nIn a chest he finds a **Bible** and reads: “Call on Me in the day of trouble, and I will deliver thee, and thou shalt glorify Me.” Then: “give me repentance!” Now he wants to be freed from his **sins**, not only from the island.\n\n| Repentance | Source | How long |\n|---|---|---|\n| In the storm | fear | one night |\n| After the fever | thinking about sins | it lasts |\n\nProof that it is real: he reads the Bible morning and night, gives thanks, and later teaches Friday his faith. He even sees “how much more happy this life I now led was” than the old one.\n\nThen he sees something in the sand.",
+        "check": {
+          "type": "tf",
+          "question": "In his dream, Crusoe sees a man of fire holding a spear.",
+          "answer": true,
+          "explanation": "The man of fire warns him that he will die because he has not repented."
+        }
+      },
+      {
+        "title": "Footprint, Friday, home",
+        "body": "About fifteen years alone, and then one bare footprint. Not his.\n\nHe sees “the print of a man's naked foot on the shore” and stands “like one thunderstruck” (frozen with shock). He hides in terror: “my fear banished all my religious hope” (fear pushed out his trust). Slowly he trusts God again. This is **fear against faith**.\n\nLater he saves a prisoner from the cannibals and names him **Friday**, “which was the day I saved his life”. “I likewise taught him to say Master”: **master and servant**. He also teaches him English and Christianity: **teacher and student**. Friday loves him with feelings “like those of a child to a father”.\n\nThe two save an English captain from his mutinous crew and sail home. Crusoe leaves the island in **1686** and reaches England in **1687**.\n\nLast year's quotation comes from another day, when a current carried his boat away from the island: “O happy desert!” We do not “know how to value what we enjoy, but by the want of it” (until we lose it).\n\nNow turn the story into marks.",
+        "check": {
+          "type": "mcq",
+          "question": "Why does Crusoe choose the name Friday?",
+          "options": ["It is the day he saved the man's life", "It is the man's name in his own language", "It is the day Crusoe first reached the island", "It is the name of Crusoe's old ship"],
+          "correctAnswer": 0,
+          "explanation": "He names him after the day of the rescue."
+        }
+      },
+      {
+        "title": "If it comes: stubbornness",
+        "body": "The theme is one loop: a warning, a stubborn no, a disaster, a promise. Then he forgets.\n\n| Warning | Stubborn no | Disaster |\n|---|---|---|\n| his father's tears | runs away from Hull | first storm, vow forgotten |\n| ship sinks, master warns him | sails again | slavery in Sallee |\n| safe and rich in Brazil | follows his fancy | shipwreck and the island |\n\nThe fever breaks the loop.\n\n### Write this\n\n**Opening:** In *Robinson Crusoe* (1719), Daniel Defoe shows that stubbornness brings punishment and that suffering can lead to repentance.\n\n**Body:**\n\n- Crusoe disobeys “the commands of my father” and goes to sea.\n- In the first storm he makes vows, but he admits, “I entirely forgot the vows and promises that I made in my distress”.\n- Even when he is rich in Brazil, he follows “the dictates of my fancy rather than my reason”, and he is shipwrecked.\n- During a fever he prays, “give me repentance!” This repentance is real because it comes from thinking about his sins, and it lasts: he reads the Bible every day.\n\n**Closing:** Defoe's message is religious: Providence gives people more than one warning and more than one chance.",
+        "check": {
+          "type": "tf",
+          "question": "The vow in the first storm is the moment that finally breaks the loop.",
+          "answer": false,
+          "explanation": "That vow is soon forgotten, and it is the fever that breaks the loop."
+        }
+      },
+      {
+        "title": "If it comes: his character",
+        "body": "Her plan has six parts, and she wants **examples** more than anything else. Remember: **I Tried Crossing Rough Deep Currents**.\n\n1. **Introduction:** the hero and narrator, born in York in 1632 into a good middle-class family. His father wants him to study law; he wants the sea.\n2. **Traits:** stubborn (leaves home against “the commands of my father”); restless (leaves rich Brazil); hard-working (builds, plants, makes pots, tames goats); rash (a boat too heavy to move); religious after the fever (reads the Bible daily).\n3. **Conflicts:** external: his father, storms, shipwreck, hunger, illness, pirates, cannibals, mutineers. Internal: fancy against reason, faith against fear, guilt about his father.\n4. **Relationships:** his father (disobeyed, later proved right); Xury (loyal, but passed on for money); the Portuguese captain (honest friend, later helps him get his money back); Friday (servant, student, almost a son); God (forgotten, then prayed to daily).\n5. **Development:** a **round character**, one with many sides who changes: stubborn boy, slave, greedy planter, frightened survivor, hard worker, believer, calm and thankful leader.\n6. **Conclusion:** the island takes away what he wanted and gives him what he needed: patience, faith and gratitude.\n\nOne story fills all six parts.",
+        "check": {
+          "type": "mcq",
+          "question": "What makes Crusoe a round character?",
+          "options": ["He has many sides and he changes", "He stays the same from start to end", "He is seen through one trait alone", "He appears in one scene and leaves"],
+          "correctAnswer": 0,
+          "explanation": "A round character has many sides and develops as the story goes on."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Crusoe's father begs him to stay in “the middle state”. What is it?",
+      "options": ["The safe life of the middle class", "A town in the middle of England", "A rank in the middle of a ship's crew", "The calm water between two storms"],
+      "correctAnswer": 0,
+      "explanation": "His father praises a comfortable, safe life between the very rich and the very poor. Middle state means middle class.",
+      "category": "Meaning of lines",
+      "topic": "The middle state",
+      "difficulty": "easy",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "The first storm is over. What helps Crusoe forget his vow so fast?",
+      "options": ["A cheerful bowl of punch made by his friends", "A forgiving letter from his father", "A bag of gold from the ship's master", "A long night's sleep below the deck"],
+      "correctAnswer": 0,
+      "explanation": "The sea turns calm, the punch arrives and the promises disappear. Storm, vow, punch, gone.",
+      "category": "Scenes",
+      "topic": "The forgotten vow",
+      "difficulty": "easy",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "Shipwrecked and soaking wet, Crusoe checks what he has on him. What is it?",
+      "options": ["A knife, a pipe and some tobacco", "A gun, a Bible and a compass", "A map, a purse and a telescope", "A hatchet, a journal and some corn"],
+      "correctAnswer": 0,
+      "explanation": "He has nothing but a knife, a tobacco-pipe and a little tobacco in a box. The Bible and the tools come later.",
+      "category": "Scenes",
+      "topic": "Alone after the wreck",
+      "difficulty": "easy",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "You want to prove that Crusoe can be rash, acting before he thinks. Which example do you use?",
+      "options": ["He cuts down a tree for a huge boat that he then cannot get to the water", "He plants corn, waits through the seasons and learns to make bread", "He writes two lists of the evil and the good", "He reads the Bible every morning and night"],
+      "correctAnswer": 0,
+      "explanation": "He builds the boat without thinking how to move it. A huge effort with no plan is the picture of rashness.",
+      "category": "Traits and examples",
+      "topic": "Rashness",
+      "difficulty": "medium",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "He calls the money a “drug”, yet “upon second thoughts I took it away”. What does this show?",
+      "options": ["He knows money is useless there, but cannot quite let it go", "He believes the coins are a medicine that may cure him if he falls ill", "He plans to use them to buy a prisoner from the cannibals", "He gives up money for ever as part of his repentance"],
+      "correctAnswer": 0,
+      "explanation": "Money buys nothing on an empty island, so he mocks it, but he keeps it all the same. Scold it, then pocket it.",
+      "category": "Meaning of lines",
+      "topic": "O drug",
+      "difficulty": "medium",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "Which of these is an INTERNAL conflict?",
+      "options": ["His fear after the footprint struggles against his faith", "A pirate captain from Sallee seizes his ship at sea", "A violent storm breaks up his ship near the island", "He and Friday fight mutineers to help an English captain"],
+      "correctAnswer": 0,
+      "explanation": "An internal conflict happens inside the mind, and here two feelings fight each other. Pirates, storms and mutineers are outside enemies.",
+      "category": "Conflicts",
+      "topic": "Internal and external conflict",
+      "difficulty": "medium",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "Which scene best proves that Crusoe is restless and never satisfied?",
+      "options": ["He leaves a rich plantation in Brazil to sail to Africa", "He goes back to the wreck of the ship again and again to fetch tools", "He builds a strong fence around his house", "He teaches a parrot to speak to him"],
+      "correctAnswer": 0,
+      "explanation": "He already has a safe, rich life and still throws it away for another voyage. Rich is not enough for this man.",
+      "category": "Traits and examples",
+      "topic": "Restlessness",
+      "difficulty": "medium",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "Why is the repentance after the fever real, unlike the promise in the storm?",
+      "options": ["It comes from thinking about his sins, and it lasts", "It is spoken aloud, with other people there to hear it", "It comes right after the ship sinks and the master warns him", "It is made so that a passing ship will come and rescue him"],
+      "correctAnswer": 0,
+      "explanation": "The storm promise came from fear and died in one night. The second one changes his daily life and stays.",
+      "category": "Stubbornness and repentance",
+      "topic": "False and real repentance",
+      "difficulty": "hard",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "“we never see the true state of our condition till it is illustrated to us by its contraries”. In plain English, this says:",
+      "options": ["We understand our situation properly only when we see its opposite", "We can judge our own lives fairly only by listening to our parents", "We see the truth about ourselves only after reading a holy book", "We value most the things that we have had for the longest time"],
+      "correctAnswer": 0,
+      "explanation": "Contraries are opposites, so losing the island makes him see how good it was. You miss it when it is gone.",
+      "category": "Meaning of lines",
+      "topic": "The quotation about contraries",
+      "difficulty": "hard",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Which example best shows that, early in the story, Crusoe still uses people?",
+      "options": ["He lets the captain have Xury for sixty pieces of eight", "He saves a prisoner from the cannibals and gives him a new name", "He helps an English captain against his mutinous crew", "He teaches Friday English and the Christian faith"],
+      "correctAnswer": 0,
+      "explanation": "Xury helped him escape, and Crusoe still hands the boy over for money. A loyal friend gets a price tag.",
+      "category": "Traits and examples",
+      "topic": "Crusoe and Xury",
+      "difficulty": "hard",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q11",
+      "type": "written",
+      "question": "Give one external and one internal conflict of Robinson Crusoe, each with an example from the novel (about 100 words).",
+      "modelAnswer": "An external conflict is Crusoe's struggle against nature. A storm wrecks his ship, everybody else drowns, and he must survive alone with “a knife, a tobacco-pipe, and a little tobacco in a box”. He answers it by building a house, planting corn and taming goats.\n\nAn internal conflict is the struggle between his faith and his fear. When he finds a footprint on the shore, he is so terrified that, in his words, “my fear banished all my religious hope”. Only slowly does he learn to trust God again.\n\nSo Crusoe has to defeat dangers around him and weaknesses inside himself.",
+      "keyPoints": [
+        "External means a force outside him",
+        "Example: the shipwreck and survival alone",
+        "Internal means a struggle inside his mind",
+        "Example: fear against faith at the footprint"
+      ],
+      "explanation": "Name the type, give the scene, say what it shows. Outside enemy, then inside enemy.",
+      "category": "Conflicts",
+      "topic": "External and internal conflict",
+      "difficulty": "medium",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q12",
+      "type": "written",
+      "question": "Write about the theme of stubbornness and repentance in Robinson Crusoe (about 220 words).",
+      "modelAnswer": "In Robinson Crusoe (1719), Daniel Defoe shows that stubbornness brings punishment and that suffering can lead to true repentance. The story repeats a loop: a warning, a stubborn refusal, a disaster and a promise that is soon forgotten.\n\nFirst, Crusoe's father begs him to stay at home, but he goes to sea against “the commands of my father”. In the first storm he makes vows to return, yet he admits, “I entirely forgot the vows and promises that I made in my distress”.\n\nSecond, his ship sinks and its master warns him, but he sails again and becomes a slave in Sallee.\n\nThird, although he grows rich in Brazil, he follows “the dictates of my fancy rather than my reason”. He is shipwrecked and lives alone on an island.\n\nA fever finally breaks the loop. He dreams of a man of fire, remembers his father's words and prays, “give me repentance!” This repentance is real because it comes from thinking about his sins and not only from fear. It also lasts: he reads the Bible every day and later teaches Friday his faith.\n\nDefoe's message is religious: Providence gives people more than one warning and more than one chance.",
+      "keyPoints": [
+        "The loop: warning, refusal, disaster, forgotten promise",
+        "Leaving home and the vow forgotten over punch",
+        "Slavery, then the choice to leave Brazil",
+        "The fever brings real repentance",
+        "Proof that it lasts",
+        "Providence gives many chances"
+      ],
+      "explanation": "State the pattern, walk through it with examples, then show what breaks it. Warning, no, disaster, promise, fever.",
+      "category": "Essay",
+      "topic": "Stubbornness and repentance",
+      "difficulty": "hard",
+      "source": "Robinson Crusoe"
+    }
+  ],
+  "glossary": [
+    { "term": "the middle state", "forms": ["middle state"], "definition": "The comfortable middle class, between the very rich and the very poor." },
+    { "term": "grave", "definition": "Serious and thoughtful." },
+    { "term": "nay", "definition": "An old word meaning and even more than that." },
+    { "term": "vows", "forms": ["vow"], "definition": "Serious promises, often made to God." },
+    { "term": "punch", "definition": "A mixed drink, usually with alcohol, served in a large bowl." },
+    { "term": "distress", "definition": "Great fear, pain or trouble." },
+    { "term": "obstinacy", "definition": "Stubbornness; refusing to change one's mind." },
+    { "term": "planter", "definition": "The owner of a large farm that grows crops such as sugar or tobacco." },
+    { "term": "fancy", "definition": "A wish or liking that does not come from good sense." },
+    { "term": "dictates", "definition": "Orders or commands that are followed." },
+    { "term": "pieces of eight", "definition": "Old Spanish silver coins." },
+    { "term": "desolate", "definition": "Empty, lonely and without people." },
+    { "term": "drug", "definition": "Here, a worthless thing that nobody wants." },
+    { "term": "thou", "forms": ["thee"], "definition": "An old word for you." },
+    { "term": "shalt", "definition": "An old form of shall or will, used with thou." },
+    { "term": "repentance", "definition": "Being truly sorry for one's sins and changing one's life." },
+    { "term": "thunderstruck", "definition": "So shocked that one cannot move." },
+    { "term": "cannibals", "definition": "People who eat human flesh." },
+    { "term": "mutinous", "forms": ["mutineers"], "definition": "Rebelling against the captain of a ship." },
+    { "term": "rash", "definition": "Acting too quickly, without thinking about what will happen." },
+    { "term": "round character", "definition": "A character with many sides who changes during the story." },
+    { "term": "Providence", "definition": "God's care and guidance over people's lives." }
+  ]
+}

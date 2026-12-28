@@ -1,0 +1,243 @@
+{
+  "title": "#5 Final Boss (the real exam format)",
+  "icon": "👑",
+  "section": "Final",
+  "lang": "en",
+  "createdAt": "2026-12-29T01:14:05+02:00",
+  "kind": "generated",
+  "request": "20261228-231227",
+  "lesson": {
+    "part": 5,
+    "parts": 5,
+    "pages": [
+      {
+        "title": "The game plan",
+        "body": "Two hours, two professors, one calm student. That is you.\n\n| Time | Task |\n|---|---|\n| 50 minutes | the Joseph Andrews essay |\n| 10 minutes | multiple choice and True or False |\n| 50 minutes | the Robinson Crusoe essay |\n| 10 minutes | checking your work |\n\nLast year each half was worth 30 marks.\n\n**Prof. Heba:** you answer ONE of two. Take the quotation if it comes from the tea-kettle chapter. If you do not recognise it, take the assignment question.\n\n**Dr. Asmaa:** there is no choice. She picks one of three topics, so all three must be ready:\n\n- stubbornness and repentance\n- epistolary or picaresque\n- the character of Crusoe\n\nGood news: they share the same examples. The storm, the punch, the boat and the fever can work for you again and again.\n\nNow, how do you turn a few facts into a full page?",
+        "check": {
+          "type": "mcq",
+          "question": "You do not recognise the quotation in the first half. What is the plan?",
+          "options": ["Answer the assignment question", "Guess the chapter and write anyway", "Leave the whole half for the end", "Write about Robinson Crusoe twice"],
+          "correctAnswer": 0,
+          "explanation": "You need to answer only one of the two, so take the one you know."
+        }
+      },
+      {
+        "title": "A lot from a little",
+        "body": "One small example can grow into a whole paragraph. Here is the recipe.\n\n1. **Introduction:** name the novel, the author and the idea.\n2. **Three or four paragraphs:** one point, one example, then **This shows that…**\n3. **Conclusion:** the idea again, in new words.\n\n**Be exact** with names, events and quotes. **Improvise freely** on what a scene shows about people and why it still matters today.\n\nForgot a quote? Tell the event in your own words, **without quotation marks**. Never invent a quote.\n\nWorked example:\n\n- **Point:** Crusoe is practical.\n- **Example:** he goes out to the wreck again and again and brings back tools and food.\n- **This shows that** a person can answer disaster with work instead of despair. Even today, many people discover their strength only when nobody else can help.\n\nYour English is your secret weapon. Next, one page for each novel.",
+        "check": {
+          "type": "tf",
+          "question": "If you forget a quote, write your best guess inside quotation marks.",
+          "answer": false,
+          "explanation": "Tell the event in your own words, without quotation marks."
+        }
+      },
+      {
+        "title": "Joseph Andrews on one page",
+        "body": "Everything Joseph, on one screen.\n\n| If this comes | Say this first | Words to use |\n|---|---|---|\n| A tea-kettle chapter quotation | Lady Booby is trying to seduce her footman. | hypocrisy, class, parody |\n| Seduction | The usual roles are reversed. | “affected surprize” |\n| The coach | The coach is a small model of society. | charity, “his only garment” |\n| The court | Justice follows class, not truth. | irony, “make Mr Aeschylus his mittimus” |\n| Three parsons | Two are fakes and Adams shows real faith. | charity, good works |\n| Fanny | She has goodness without rank. | loyal, modest, natural |\n| Life in London | London is full of pretence and gossip. | “London is a bad place” |\n| Parson Adams' role | He is the moral centre of the novel. | “generous, friendly, and brave to an excess” |\n\nThe last two rows were last year's questions.\n\n- **London:** servants learn the fashions of the town, ladies gossip about each other's reputation, and Lady Booby hides behind her good name.\n- **Adams:** he knows as little of the world “as an infant just entered into it”. He suspects nobody, and next to him others look selfish.\n\nNow flip to the island.",
+        "check": {
+          "type": "mcq",
+          "question": "Which short quote fits a question about life in London?",
+          "options": ["“London is a bad place”", "“O happy desert!”", "“his only garment”", "“what is Mr Joseph to me?”"],
+          "correctAnswer": 0,
+          "explanation": "Joseph writes to his sister that London is a bad place."
+        }
+      },
+      {
+        "title": "Robinson Crusoe on one page",
+        "body": "Now the island, packed into one bag.\n\n| If this comes | Say this first | Words to use |\n|---|---|---|\n| Stubbornness and repentance | Warnings fail until the fever breaks the loop. | “give me repentance!” |\n| His character | He is a round character who changes. | stubborn, practical, religious |\n| Epistolary or picaresque | It is closer to picaresque, with one epistolary tool. | adventures, journal, memoir |\n| Names of the age | Restoration, Reason, Neoclassical and Satire. | Charles II, empirical, Augustus, reform |\n| Realism | It shows life as it really is. | knife, corn, dates |\n| Individualism | Each person is independent and decides their own future. | alone, own work |\n\nThe same five scenes serve all three essays (for the epistolary or picaresque one, add the journal):\n\n1. home and the father's warning\n2. the storm and the punch\n3. rich in Brazil, yet sailing again\n4. the boat he cannot move\n5. the fever\n\nThat is the whole kit. The Final Boss is waiting.",
+        "check": {
+          "type": "tf",
+          "question": "The fever is where the loop of stubbornness breaks.",
+          "answer": true,
+          "explanation": "After the fever he repents, and this time it lasts."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "written",
+      "question": "Joseph Andrews. In an essay form, answer ONE of the following questions:\n(a) Compare Parson Adams with Parson Barnabas and Parson Trulliber, and explain how Fielding criticizes the shape of religion in 18th-century British society.\n(b) Comment on the quotation: “Must not my reputation be then in your power? Would you not then be my master?”",
+      "modelAnswer": "Question (a): the three parsons\n\nIn Joseph Andrews, Henry Fielding compares three clergymen to show what religion has become and what it should be.\n\nParson Barnabas cares more about his punch than about his duty. When Joseph seems to be dying, he drinks first and then hurries through his prayers. His advice is empty: “in short, it is to forgive them as a Christian.”\n\nParson Trulliber cares about his pigs and his money. He is “a parson on Sundays, but all the other six might more properly be called a farmer”. When Adams asks for a small loan, Trulliber thinks he is being robbed and refuses to help.\n\nParson Adams is their opposite. Although he is poor, he is learned, brave and honest. He shares what he has, fights to save Fanny and protects her and Joseph on the road. For him, a person who is “void of charity” is no Christian.\n\nThrough these men, Fielding criticizes clergymen who treat the church as a job, care about comfort and money, and talk about faith without doing good works. He also criticizes a church that leaves a good man like Adams poor. However, he does not attack religion itself, because Adams shows true faith as charity in action.\n\nQuestion (b): the quotation\n\nThis quotation comes from Book I, Chapter 5 of Henry Fielding's Joseph Andrews. The speaker is Lady Booby, the new widow, and she is speaking from her bed to her young footman, Joseph.\n\nIn plain words, she says that if they had a secret relationship, her good name would be in his hands, and so he would have power over her.\n\nShe says this because she is trying to seduce him while pretending to be afraid of him. She has already touched his hand, praised his looks and asked him to “Suppose a lady should happen to like you”. She also acts in an “affected surprize”. The irony is that she is the one with the power, since she is his mistress. Her fear is for her reputation and not for her virtue, which shows her hypocrisy. Joseph does not take the hint, and when she fails, she calls him a villain and sends him away.\n\nThe quotation matters for the themes of the novel. It shows the conflict between true virtue and hypocrisy, and the power of class. It also parodies Richardson's Pamela by reversing the roles, and it leads to Joseph losing his job and beginning his journey.",
+      "keyPoints": [
+        "(a) Barnabas and Trulliber neglect their duty",
+        "(a) Adams is poor, brave and charitable",
+        "(a) An attack on bad clergymen, not on religion",
+        "(b) Book I, Chapter 5: Lady Booby to Joseph",
+        "(b) A hint at an affair, dressed up as fear",
+        "(b) Hypocrisy, class and the parody of Pamela"
+      ],
+      "explanation": "Choose one and finish it. For the parsons, compare and then criticize; for the quotation, say who, what, why and why it matters.",
+      "category": "Joseph Andrews essay",
+      "topic": "The parsons or the quotation",
+      "difficulty": "medium",
+      "source": "Joseph Andrews, Book I, Chapters 3, 5, 13 and 17; Book II, Chapter 14"
+    },
+    {
+      "id": "q2",
+      "type": "tf",
+      "question": "Daniel Defoe wrote both Robinson Crusoe and Moll Flanders.",
+      "answer": true,
+      "explanation": "Both novels are by Defoe. Defoe gets the sailor and the clever woman.",
+      "category": "Early forms",
+      "topic": "Defoe's novels",
+      "difficulty": "easy",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "About how long does Robinson Crusoe live on the island?",
+      "options": ["28 years", "8 years", "15 years", "35 years"],
+      "correctAnswer": 0,
+      "explanation": "He leaves in 1686 after twenty-eight years. Thirty-five is the whole time away from England.",
+      "category": "The story of Crusoe",
+      "topic": "Time on the island",
+      "difficulty": "easy",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q4",
+      "type": "tf",
+      "question": "Crusoe is the only survivor of the shipwreck that leaves him on the island.",
+      "answer": true,
+      "explanation": "Everybody else drowns, and he is left with a knife, a pipe and a little tobacco. One wreck, one man.",
+      "category": "The story of Crusoe",
+      "topic": "The shipwreck",
+      "difficulty": "easy",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q5",
+      "type": "tf",
+      "question": "The Commonwealth period before the Restoration lasted for twenty years.",
+      "answer": false,
+      "explanation": "It lasted eleven years, under Parliament and Oliver Cromwell. Remember eleven.",
+      "category": "The age",
+      "topic": "Length of the Commonwealth",
+      "difficulty": "medium",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "An epistolary novel is written as a series of:",
+      "options": ["documents", "adventures", "short poems", "stage scenes"],
+      "correctAnswer": 0,
+      "explanation": "It is made of documents, usually letters or diaries. A series of adventures describes the picaresque novel.",
+      "category": "Early forms",
+      "topic": "The epistolary form",
+      "difficulty": "medium",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "question": "A picaresque novel is told in a simple romance manner for an upper-class audience.",
+      "answer": false,
+      "explanation": "Its audience is the middle class. The new novel grew up with middle-class readers.",
+      "category": "Early forms",
+      "topic": "The picaresque audience",
+      "difficulty": "medium",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "Which of these is another name for the Age of Reason?",
+      "options": ["The Enlightenment", "The Commonwealth", "The Renaissance", "The Elizabethan Age"],
+      "correctAnswer": 0,
+      "explanation": "The Age of Reason is also called the Enlightenment. Reason switches the light on.",
+      "category": "The age",
+      "topic": "The Enlightenment",
+      "difficulty": "medium",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "question": "Writers of the Age of Satire used satire to expose and criticize social injustices.",
+      "answer": true,
+      "explanation": "Satire was their tool for showing what was wrong in society. It exposes first and then tries to reform.",
+      "category": "The age",
+      "topic": "Satire and social injustice",
+      "difficulty": "medium",
+      "source": "Introduction PDF"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "What did the Portuguese captain ask in return for saving Crusoe's life?",
+      "options": ["Nothing, because he would be glad to be saved in the same way himself", "All the money and goods that Crusoe had brought from Sallee", "Two years of work on board without any payment at all", "A large share of the plantation Crusoe would own in Brazil"],
+      "correctAnswer": 0,
+      "explanation": "He saves him on no other terms than he would wish for himself. He is the honest friend of the story.",
+      "category": "The story of Crusoe",
+      "topic": "The Portuguese captain",
+      "difficulty": "hard",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "On what condition was Xury to be set free after ten years?",
+      "options": ["If he agreed to become a Christian", "If he learned to speak English well", "If Crusoe paid sixty pieces of eight back", "If he went home to Sallee"],
+      "correctAnswer": 0,
+      "explanation": "The captain promises freedom in ten years if the boy becomes a Christian. The sixty pieces of eight is what Crusoe receives.",
+      "category": "The story of Crusoe",
+      "topic": "Xury",
+      "difficulty": "hard",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q12",
+      "type": "tf",
+      "question": "Crusoe finds the footprint in his first year on the island.",
+      "answer": false,
+      "explanation": "He sees it after about fifteen years alone. That long silence is why one footprint is so shocking.",
+      "category": "The story of Crusoe",
+      "topic": "The footprint",
+      "difficulty": "medium",
+      "source": "Robinson Crusoe"
+    },
+    {
+      "id": "q13",
+      "type": "written",
+      "question": "Analyze the character of Robinson Crusoe: introduction, main traits, conflicts, relationships, development and conclusion (about 260 words).",
+      "modelAnswer": "Introduction: Robinson Crusoe is the hero and narrator of Daniel Defoe's novel of 1719. He was born in York in 1632 into a good middle-class family. His father wanted him to study law, but he dreamed of the sea.\n\nMain traits: First, Crusoe is stubborn, because he leaves home against “the commands of my father”. He is also restless: although he is a rich planter in Brazil, he sails again. He says that he was “born to be my own destroyer”. On the island he is practical and hard-working, since he builds a house, grows corn, makes pots and tames goats. However, he can be rash, as when he cuts a huge boat that he cannot move.\n\nConflicts: His external conflicts are against nature, such as storms and illness, and against people, such as pirates and mutineers. His internal conflicts are between his wishes and his reason, and between his faith and his fear.\n\nRelationships: He disobeys his father and later sees that his father was right. He gives Xury to the Portuguese captain for money, while the captain becomes his honest friend. With Friday he is a master, a teacher and almost a father.\n\nDevelopment: Crusoe is a round character who changes. During a fever he prays, “give me repentance!” The careless boy becomes a believer and a calm, thankful leader.\n\nConclusion: The island takes away everything he wanted and gives him what he needed, which is patience, faith and gratitude.",
+      "keyPoints": [
+        "Background: York, 1632, the father's wish",
+        "Traits with examples",
+        "External and internal conflicts",
+        "Relationships: father, Xury, captain, Friday",
+        "A round character who changes",
+        "Conclusion: patience, faith and gratitude"
+      ],
+      "explanation": "Six parts, and each one needs a scene to prove it. She counts examples more than big words.",
+      "category": "Robinson Crusoe essay",
+      "topic": "Crusoe's character",
+      "difficulty": "hard",
+      "source": "Robinson Crusoe"
+    }
+  ],
+  "glossary": [
+    { "term": "footman", "definition": "A male servant in a rich house who serves at table and runs errands." },
+    { "term": "hypocrisy", "definition": "Hiding a fault behind the opposite virtue." },
+    { "term": "parody", "forms": ["parodies"], "definition": "A funny imitation of another work, made to mock it." },
+    { "term": "affected", "definition": "Pretended or put on to impress others, not sincere." },
+    { "term": "surprize", "definition": "The old spelling of surprise." },
+    { "term": "charity", "definition": "Kindness and help given to people in need." },
+    { "term": "mittimus", "definition": "A written order that sends a person to prison." },
+    { "term": "parson", "forms": ["parsons"], "definition": "A clergyman in charge of a church in a town or village." },
+    { "term": "reputation", "definition": "What other people think and say about a person." },
+    { "term": "villain", "definition": "A wicked person." },
+    { "term": "epistolary", "definition": "Written as a series of documents, such as letters or diaries." },
+    { "term": "picaresque", "definition": "A kind of novel made of the adventures of a clever rascal." },
+    { "term": "round character", "definition": "A character with many sides who changes during the story." },
+    { "term": "repentance", "definition": "Being truly sorry for one's sins and changing one's life." },
+    { "term": "Commonwealth", "definition": "The years when England had no king and was governed by Parliament." },
+    { "term": "satire", "definition": "Writing that uses humour to criticize faults in people or society." },
+    { "term": "empirical", "definition": "Based on what can be seen, heard and tested through experience." },
+    { "term": "mutineers", "definition": "Sailors who rebel against their captain." }
+  ]
+}
