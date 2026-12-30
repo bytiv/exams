@@ -1,0 +1,367 @@
+{
+  "title": "#3 Final Boss: The Whole Story",
+  "icon": "👑",
+  "section": "Final",
+  "lang": "en",
+  "createdAt": "2026-12-30T18:19:30+02:00",
+  "kind": "generated",
+  "description": "The whole course as one short story, then a mini mock exam in the style of the midterm.",
+  "lesson": {
+    "pages": [
+      {
+        "title": "Greece: blame the gods",
+        "body": "This lesson turns the 91 MCQs into one story. First stop: Greece, where nothing was ever your fault.\n\nThe Greeks believed that **the gods control fate**. People have no choice. But in daily life they respected **reason**, not emotions.\n\n### The Trojan War\n\n**Paris** of Troy ran away with **Helen**, so the Greeks sailed to get her back. **Agamemnon** led the Greeks, and **Priam** led Troy. **Homer** told the story in **The Iliad** and **The Odyssey**.\n\n### Three thinkers\n\n- **Socrates** kept asking questions about one idea. This is the **Socratic dialogue**.\n- **Plato** planned a perfect society in the **Republic**. The **Guardians** (philosophers) think, the **Auxiliaries** (soldiers) protect, and the **Producers** (craftsmen, merchants, common people) work.\n- **Aristotle** disagreed with Plato. He supported literature, because it teaches morals, and wrote **Poetics**, the first book about literary criticism.\n\n> Memory trick: **SPA**. Socrates taught Plato, and Plato taught Aristotle.\n\nNext: Rome, where your friends bring knives.",
+        "check": {
+          "type": "tf",
+          "question": "The Greeks believed that people choose their own fate.",
+          "answer": false,
+          "explanation": "The gods control fate, so people have no choice."
+        }
+      },
+      {
+        "title": "Rome: never trust the Senate",
+        "body": "**Romulus** formed Rome. The Romans were farmers who rebelled against the Greeks, and they were the first to form a parliament, the **Senate**.\n\nThen came the rulers:\n\n| Ruler | Remember |\n|---|---|\n| **Tarquin the Proud** | Oppressive: taxes and killing |\n| **Julius Caesar** | The Senate feared his power and murdered him |\n| **Octavius** | Caesar's son, who fought people from the Senate in a civil war |\n| **Nero** | Mental instability and the Great Fire |\n| **Constantine** | The first Christian emperor |\n\n> Memory trick for the order: **T**he **C**at **O**nly **N**aps **C**omfortably. Tarquin, Caesar, Octavius, Nero, Constantine.\n\n### Stoicism\n\nThis philosophy says you must be **free of passion and emotion** and use your **reason**. Clearly, nobody told Nero.\n\nNext: one boss for the whole of Europe.",
+        "check": {
+          "type": "mcq",
+          "question": "Who fought a civil war against people from the Senate after Caesar's death?",
+          "options": [
+            "Octavius",
+            "Tarquin the Proud",
+            "Constantine",
+            "Romulus"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Octavius was Caesar's son, so he fought the people who killed him."
+        }
+      },
+      {
+        "title": "The Middle Ages: ask the Church",
+        "body": "For about a thousand years, Europe had one answer to every question: ask the **Roman Catholic Church**. It was the **point of reference**.\n\n- **The Crusades.** The stated reason was to protect Christians from the Muslim Seljuks. The real reasons were to stop Islam from spreading and to unite Christians. **Richard I** of England fought **Saladin** (Salah al-Din al-Ayyubi).\n- **The Inquisitions.** A person who opposed the Church was called a **heretic**, and heretics were **burned at the stake**.\n- **Joan of Arc.** A French woman who said she heard God's voice. She led an army and defeated the English. The Church told her to take back her claim. She refused, and she was burned.\n\n> Memory trick: Joan had one chance to say \"I made it up\". She said no.\n\nNext: a family fight with a very pretty name.",
+        "check": {
+          "type": "mcq",
+          "question": "Which reason for the Crusades was the stated one, not a real one?",
+          "options": [
+            "Protecting Christians from the Seljuks",
+            "Stopping Islam from spreading",
+            "Uniting Christians",
+            "Defeating the Persians"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Stated means the reason they told people. The real reasons were stopping Islam from spreading and uniting Christians."
+        }
+      },
+      {
+        "title": "England: two families, one chair",
+        "body": "Two royal families wanted the same throne: **Lancaster** and **York**. Their fight is called the **Wars of the Roses**.\n\n| King | Remember |\n|---|---|\n| **Henry IV** | Came back from exile and removed King Richard |\n| **Henry V** | The heroic knight |\n| **Henry VI** | King at 8 months. Shy, loved music and art, lost France by 1453 |\n| **Edward IV** | York. Removed Henry VI, loved books and translation |\n| **Richard III** | York. Took the throne from his nephews, died in battle |\n| **Henry VII** | Tudor. Won in **1485** and ended the fight |\n\nWhen Henry VI became mentally ill, his wife, **Margaret of Anjou**, led the country.\n\n> Memory trick: Lancaster is three Henrys in a row: 4, 5, 6. York is Edward and Richard. Henry 7 ends the fight.\n\nAfter Henry VII came Henry VIII and his children. One of them was **Mary I**, called **Bloody Mary**, because she burned about **280 Protestants**. Her husband was **Philip II of Spain**.\n\nNext: the question your notes mark for the exam.",
+        "check": {
+          "type": "tf",
+          "question": "Henry VII belonged to the House of York.",
+          "answer": false,
+          "explanation": "He was a Tudor. He defeated Richard III, the last king from York, in 1485."
+        }
+      },
+      {
+        "title": "Why did the Church lose its power?",
+        "body": "The MCQ file says your notes mark this as an **exam question**. Good news: the answer has only **two reasons**.\n\n### Reason 1: the rise of Protestantism\n\nIt was born in **Germany** with **Martin Luther**. He opposed the authority of the Pope, **indulgences**, the sacraments and sainthood. For Protestants, the Church doesn't stand between you and God. In England, **Henry VIII** broke with Rome too.\n\n### Reason 2: the rise of Enlightenment thinking\n\nAround **1500**, Europe began to trust **science and reason**. Copernicus and Galileo put the Sun in the centre, but the Church taught that it was the Earth. **Francis Bacon** gave science a method: **observe, question, experiment, fail, repeat**. It also works for cooking.\n\nSo religion became a **personal** matter, for things like marriage and rituals.\n\n> Memory trick: the Church lost to two Ls. **L**uther and the **L**ab.\n\nNext: the same story, but on a stage.",
+        "check": {
+          "type": "mcq",
+          "question": "Which pair explains why the Church lost its power?",
+          "options": [
+            "Protestantism and Enlightenment thinking",
+            "The Crusades and Stoicism",
+            "The Armada and the Globe Theatre",
+            "The Senate and the Inquisitions"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Luther and the Lab: a new kind of Christianity, and a new way of thinking."
+        }
+      },
+      {
+        "title": "Theatre: who is the boss now?",
+        "body": "Your midterm had an essay on how events shape Western theatre. The trick is simple: the stage follows whoever is the boss.\n\n- **Greece: the gods.** Sophocles, Euripides and Aeschylus wrote tragedies about fate. Aristotle divided drama into **tragedy and comedy**. A play had **three unities**: one time, one place, one action.\n- **Middle Ages: the Church.** Plays became religious, like **Everyman**, which shows the seven deadly sins.\n- **Elizabeth's Golden Age: people.** **Shakespeare** wrote for the **Globe Theatre**, and he broke the three unities.\n\n> Memory trick: gods, Church, people. Three bosses, three kinds of theatre.\n\nThat's the whole course. Now the mini mock: eight quick questions, three short answers and one essay. You already know most of it.",
+        "check": {
+          "type": "tf",
+          "question": "Medieval plays such as Everyman were religious.",
+          "answer": true,
+          "explanation": "The Church was the boss, so the stage talked about sin and religion."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "The Greek thinker who planned a society of Guardians, Auxiliaries and Producers is ___.",
+      "options": [
+        "Socrates",
+        "Aristotle",
+        "Homer",
+        "Plato"
+      ],
+      "correctAnswer": 3,
+      "explanation": "It is the society in his book, the Republic.",
+      "category": "Greece",
+      "topic": "Plato",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "The philosophy that asks people to be free of passion and emotion is ___.",
+      "options": [
+        "Protestantism",
+        "The Divine Right",
+        "Stoicism",
+        "The Theory of Forms"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Stoics use reason, not emotion.",
+      "category": "Rome",
+      "topic": "Stoicism",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf"
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "question": "Joan of Arc saved her life by taking back her claim.",
+      "answer": false,
+      "explanation": "She refused to take it back, so she was burned.",
+      "category": "Middle Ages",
+      "topic": "Joan of Arc",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "The fight between Lancaster and York is called ___.",
+      "options": [
+        "The Wars of the Roses",
+        "The Crusades",
+        "The Trojan War",
+        "The English Reformation"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Two royal families wanted one throne.",
+      "category": "England",
+      "topic": "Wars of the Roses",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "The king who got the throne as a baby and later lost France is ___.",
+      "options": [
+        "Henry V",
+        "Edward IV",
+        "Richard III",
+        "Henry VI"
+      ],
+      "correctAnswer": 3,
+      "explanation": "He was 8 months old, and he lost France by 1453.",
+      "category": "England",
+      "topic": "Henry VI",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "The queen known as \"Bloody\" because she burned Protestants is ___.",
+      "options": [
+        "Elizabeth I",
+        "Margaret of Anjou",
+        "Mary I",
+        "Catherine of Aragon"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Mary I was a devoted Catholic who burned about 280 Protestants.",
+      "category": "England",
+      "topic": "Mary I",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "The method \"observe, question, experiment, fail, repeat\" is linked to ___.",
+      "options": [
+        "Martin Luther",
+        "Francis Bacon",
+        "Galileo Galilei",
+        "Plato"
+      ],
+      "correctAnswer": 1,
+      "explanation": "He is linked to scientific methodology.",
+      "category": "Science",
+      "topic": "Francis Bacon",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf"
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "question": "Shakespeare followed the three unities in his plays.",
+      "answer": false,
+      "explanation": "He broke the rule of one time, one place and one action.",
+      "category": "Theatre",
+      "topic": "Three unities",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf"
+    },
+    {
+      "id": "q9",
+      "type": "written",
+      "question": "Compare Henry V and Henry VIII.",
+      "modelAnswer": "Henry V and Henry VIII were both English kings, but they are famous for different things. Henry V was a heroic knight from the House of Lancaster. He fought in France from 1415 to 1420 and signed the Treaty of Troyes with Charles VI. Henry VIII was a Tudor king who ruled from 1509 to 1547. He is known for his six marriages and for separating the Church of England from the Roman Catholic Church. In short, Henry V fought France, while Henry VIII broke with the Pope.",
+      "keyPoints": [
+        "Henry V: Lancaster, heroic knight",
+        "Henry V: campaigns in France and the Treaty of Troyes",
+        "Henry VIII: Tudor, 1509 to 1547, six marriages",
+        "Henry VIII: broke with the Roman Catholic Church"
+      ],
+      "explanation": "Easy to mix up. V is Victory in France, VIII is wives and the Church.",
+      "category": "England",
+      "topic": "Henry V and Henry VIII",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf and the handwritten short notes"
+    },
+    {
+      "id": "q10",
+      "type": "written",
+      "question": "What is the difference between the geocentric model and the heliocentric model?",
+      "modelAnswer": "The geocentric model states that the Earth is the centre of the universe. It was a common belief among the Greeks and the Romans, and the Church taught it in the Middle Ages. The heliocentric model states that the Sun is at the centre, and that the Earth and the other planets revolve around it. It was developed by Nicolaus Copernicus and supported by Galileo's observations. In short, the old model puts the Earth in the centre, and the new model puts the Sun there.",
+      "keyPoints": [
+        "Geocentric: the Earth is in the centre",
+        "Believed by the Greeks, the Romans and the Church",
+        "Heliocentric: the Sun is in the centre",
+        "Copernicus developed it, and Galileo supported it"
+      ],
+      "explanation": "Geo is Earth, helio is Sun.",
+      "category": "Science",
+      "topic": "The two models",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf and the handwritten short notes"
+    },
+    {
+      "id": "q11",
+      "type": "written",
+      "question": "Write a few sentences about Francis Bacon and his method.",
+      "modelAnswer": "Francis Bacon was an English philosopher who is linked to scientific methodology. He believed that we reach knowledge step by step: we observe, ask a question, experiment, fail and repeat. This means that people should trust evidence and reason, not only what they are told. His method helped the rise of science and of Enlightenment thinking, which is also called the Age of Reason. As science became stronger, the power of the Church became weaker.",
+      "keyPoints": [
+        "Linked to scientific methodology",
+        "Observe, question, experiment, fail, repeat",
+        "Evidence and reason",
+        "Helped the rise of Enlightenment thinking"
+      ],
+      "explanation": "He was a short note in your midterm, and he fits in the essay too.",
+      "category": "Science",
+      "topic": "Francis Bacon",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf and the handwritten short notes"
+    },
+    {
+      "id": "q12",
+      "type": "written",
+      "question": "Essay: Why did the Roman Catholic Church lose its power? Discuss two reasons.",
+      "modelAnswer": "In the Middle Ages, the Roman Catholic Church was the point of reference in Europe. It was seen as the voice of God on Earth, and all European countries were under its authority. Later, it lost much of its power for two main reasons.\n\nThe first reason is the rise of Protestantism. It was born in Germany, where Martin Luther opposed the authority of the Pope, indulgences, the sacraments and sainthood. He believed that the Church is not a mediator between God and people. In England, Henry VIII separated the Church of England from Rome after the Pope refused to annul his marriage.\n\nThe second reason is the rise of Enlightenment thinking. Around 1500, people began to trust science and reason. Copernicus and Galileo argued that the Earth moves around the Sun, although the Church taught the opposite. Francis Bacon gave science a clear method. As a result, religion became a personal matter.\n\nIn conclusion, Protestantism divided the Church, and science challenged what it taught. That is why its power declined.",
+      "keyPoints": [
+        "Introduction: the Church was the point of reference",
+        "Reason 1: Protestantism, Martin Luther in Germany",
+        "Henry VIII and the English Reformation",
+        "Reason 2: Enlightenment thinking, science and reason",
+        "Copernicus, Galileo and Francis Bacon",
+        "Conclusion: its power declined"
+      ],
+      "explanation": "Four small paragraphs: introduction, reason 1, reason 2, conclusion. Reason 2 also helps if you get the midterm's essay on science and religion.",
+      "category": "Essay",
+      "topic": "The fall of the Church's power",
+      "difficulty": "medium",
+      "source": "History_MCQ_Test.pdf and the handwritten short notes"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "fate",
+      "definition": "What is going to happen to you, decided by the gods."
+    },
+    {
+      "term": "craftsmen",
+      "definition": "People who make things with their hands."
+    },
+    {
+      "term": "literary criticism",
+      "definition": "Studying and judging works of literature."
+    },
+    {
+      "term": "rebelled",
+      "definition": "Fought against the people who ruled them."
+    },
+    {
+      "term": "oppressive",
+      "definition": "Cruel and unfair to the people you rule."
+    },
+    {
+      "term": "civil war",
+      "definition": "A war between people of the same country."
+    },
+    {
+      "term": "stated reason",
+      "definition": "The reason people give in public, which may not be the real one."
+    },
+    {
+      "term": "heretic",
+      "definition": "A person whose beliefs go against the Church.",
+      "forms": [
+        "heretics"
+      ]
+    },
+    {
+      "term": "burned at the stake",
+      "definition": "Tied to a wooden post and burned to death."
+    },
+    {
+      "term": "exile",
+      "definition": "Being forced to live outside your own country."
+    },
+    {
+      "term": "indulgences",
+      "definition": "Papers the Church gave or sold to people to forgive their sins."
+    },
+    {
+      "term": "sacraments",
+      "definition": "Holy ceremonies of the Church, such as baptism."
+    },
+    {
+      "term": "sainthood",
+      "definition": "Being honoured by the Church as a holy person."
+    },
+    {
+      "term": "mediator",
+      "definition": "Someone who stands between two sides and connects them."
+    },
+    {
+      "term": "tragedies",
+      "definition": "Serious plays with a sad ending.",
+      "forms": [
+        "tragedy"
+      ]
+    },
+    {
+      "term": "seven deadly sins",
+      "definition": "The seven worst sins in Christian teaching, such as pride and greed."
+    },
+    {
+      "term": "annul",
+      "definition": "To declare that a marriage was never valid."
+    },
+    {
+      "term": "declined",
+      "definition": "Became weaker."
+    }
+  ]
+}

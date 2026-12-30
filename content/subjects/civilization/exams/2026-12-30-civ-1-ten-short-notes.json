@@ -1,0 +1,360 @@
+{
+  "title": "#1 The Ten Short Notes",
+  "icon": "✍️",
+  "section": "Final",
+  "lang": "en",
+  "createdAt": "2026-12-30T18:13:30+02:00",
+  "kind": "generated",
+  "description": "The ten short notes the doctor said the exam will come from: a short lesson, then a ready answer for each one.",
+  "lesson": {
+    "pages": [
+      {
+        "title": "Rome: a bad son and a good son",
+        "body": "Ten short notes, six tiny pages. Let's start with the worst son in Rome.\n\n### Nero\n\n**Nero** was one of the major Roman rulers, famous for his **mental instability**. The list gets darker as it goes:\n\n- He killed **his mother and his wife**.\n- He was responsible for the **Great Fire of Rome**, and he blamed the Christians for it.\n- He established the **Colosseum** to **persecute the Christians**.\n\n> Memory trick: Nero is **MFC**. Mother, Fire, Christians.\n\n(Historians say the Colosseum was built after Nero died. In the exam, follow the class notes.)\n\n### The Roman Catholic Church\n\nThen came **Constantine the Great**. He was the first emperor to embrace Christianity, **because of his mother**. So Nero killed his mother, and Constantine listened to his. He established the **Roman Catholic Church**, and it became the boss of Europe:\n\n- **Voice:** it was the voice of God on Earth.\n- **Jobs:** it organised the liturgy, taught people, gave healthcare and united Europe under the **Pope**.\n- **Money:** it took **10%** of every country's income.\n- **Power:** every king and queen had to support it. If you opposed it, you were **excommunicated**.\n- **Fear:** it established the **Inquisitions**.\n\nNext: a knight looks at France and says \"mine\".",
+        "check": {
+          "type": "mcq",
+          "question": "Who embraced Christianity because of his mother?",
+          "options": [
+            "Constantine the Great",
+            "Nero",
+            "Henry V",
+            "Julius Caesar"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Constantine listened to his mother. Nero killed his."
+        }
+      },
+      {
+        "title": "Henry V: the knight who wanted France",
+        "body": "**Henry V** was the son of **Henry IV**. In English culture he is the **heroic knight**, famous for his **military skills**.\n\nHe wanted to spread English authority over Europe, so he did three things:\n\n- **He woke up English nationalism** by claiming that France was part of England.\n- **He fought.** He led several campaigns in France, from **1415 to 1420**.\n- **He signed.** In 1420 he made the **Treaty of Troyes** with the French king, **Charles VI**.\n\nThe deal: Henry marries Charles's daughter **Catherine**, and their child will rule **both England and France**. He went to France with an army and came home with a wife.\n\nThen the twist. Henry and Charles both died in the **same year, 1422**. The new king was a baby, 8 months old.\n\n> Memory trick: Henry **V** is for **V**ictory in France.\n\nNext: another Henry. This one also likes weddings. A lot.",
+        "check": {
+          "type": "tf",
+          "question": "The Treaty of Troyes said that the child of Henry V and Catherine would rule England and France.",
+          "answer": true,
+          "explanation": "That was the deal between Henry V and Charles VI, Catherine's father."
+        }
+      },
+      {
+        "title": "Henry VIII: one story, three notes",
+        "body": "This is the best deal in the exam. Learn **one story**, and you can answer **three** questions.\n\n### The story\n\n**Henry VIII** ruled from **1509 to 1547** and is famous for his **six marriages**. His first wife was **Catherine of Aragon**, the widow of his dead brother **Arthur**. Henry wanted a son, so he asked the **Pope** for an **annulment**, to end this marriage. The Pope said no.\n\nSo Henry basically said: fine, I'll run my own Church.\n\n### Note 1: Henry VIII\n\nTell the whole story: six marriages, the Pope's no, the break with Rome, the Divine Right.\n\n### Note 2: the English Reformation\n\nIt is the **separation of the Church of England from the Roman Catholic Church**. Henry became the **Supreme Head of the Church**. It is linked to the **rise of Protestantism**.\n\n### Note 3: the Divine Right\n\nIt is the idea that kings and queens are **chosen by God**. So people owe them **full obedience**, and **no earthly institution** can question them. The idea of **royal blood** comes from this.\n\n> Careful: the handwritten notes have two slips. The year is **1547**, not 1947. And Henry wanted the annulment to **end** his marriage to Catherine, not to marry her.\n\nNext: the daughter nobody was waiting for.",
+        "check": {
+          "type": "mcq",
+          "question": "Why did Henry VIII break with the Roman Catholic Church?",
+          "options": [
+            "The Pope refused his annulment",
+            "The Pope chose another king",
+            "Spain invaded England",
+            "Catherine asked him to"
+          ],
+          "correctAnswer": 0,
+          "explanation": "No annulment, no Pope. Henry made himself Supreme Head of the Church."
+        }
+      },
+      {
+        "title": "Elizabeth I: the Golden Age",
+        "body": "**Elizabeth I** was the daughter of **Henry VIII**. He turned the whole country upside down to get a son. Then his daughter fixed it.\n\nHer reign was called the **Golden Age**, and her greatest achievement was bringing **stability** to England. It wasn't easy, because the danger came from two sides:\n\n| Threat | From whom? |\n|---|---|\n| **Internal** (inside) | Catholics and Protestants fighting |\n| **External** (outside) | Catholic countries like **Spain** |\n\nSpain sent a huge fleet of warships, the **Spanish Armada**. Elizabeth's navy defeated it.\n\nWith the country stable, culture grew too: **Shakespeare** and the **Globe Theatre**.\n\n> Memory trick: her reign was a **SAGA**. Stability, Armada, Golden Age, Attacks from inside and outside.\n\nNext: two men who moved the Earth.",
+        "check": {
+          "type": "mcq",
+          "question": "What was the internal threat to Elizabeth's England?",
+          "options": [
+            "Conflict between Catholics and Protestants",
+            "The Spanish Armada",
+            "The king of France",
+            "The Roman Senate"
+          ],
+          "correctAnswer": 0,
+          "explanation": "Internal means inside the country. Spain was the external threat."
+        }
+      },
+      {
+        "title": "The Sun, the Earth and a telescope",
+        "body": "For centuries, people were sure that everything in the sky turned around them. We all know somebody like that.\n\n| Model | What is in the centre? |\n|---|---|\n| **Geocentric** (old) | The **Earth**. The Greeks and Romans believed this. |\n| **Heliocentric** (new) | The **Sun**. The Earth and the other planets go around it. |\n\n### The heliocentric model\n\n**Nicolaus Copernicus** developed it. It challenged the old geocentric model, and **Galileo** supported it with observations.\n\n### Galileo Galilei\n\nHe was an **Italian scientist**, born in **1564**. He used the **telescope** to observe the sky. His discoveries challenged the geocentric model and helped to develop **modern astronomy**.\n\n> Memory trick: **geo** is Earth, as in geography. **Helio** is Sun. **Co**pernicus **co**mes first with the idea, and **Ga**lileo **ga**zes at the sky to support it.\n\nNext: a philosopher who thinks your chair is fake.",
+        "check": {
+          "type": "tf",
+          "question": "Copernicus used a telescope to support Galileo's theory.",
+          "answer": false,
+          "explanation": "It's the other way round. Copernicus developed the theory, and Galileo supported it with his telescope."
+        }
+      },
+      {
+        "title": "Plato: your chair is a copy",
+        "body": "**Plato** looks at your chair and says: nice copy.\n\nHis **Theory of Forms** says that the **idea** is the original form of every object. Think of three steps:\n\n| Step | Example |\n|---|---|\n| **First: the idea**, in the world of forms | The perfect chair, eternal and unchanging |\n| **Second: the object**, in our real world | Your chair, an imperfect copy |\n| **Third: art** | A painting of a chair, a **copy of a copy** |\n\nSo for Plato, art and poetry are **far from the truth**, because artists imitate a world that is already a copy.\n\n> Memory trick: idea, thing, art. Every step is further from the truth.\n\n### How to write any short note\n\n- **Start:** who or what is it? One sentence.\n- **Middle:** three or four facts.\n- **End:** why does it matter? One sentence.\n\nAbout six sentences, and you're done. Now try the ten notes. Too tired to write? Say your answer out loud, then compare it with the model answer.",
+        "check": {
+          "type": "mcq",
+          "question": "For Plato, what is a painting of a chair?",
+          "options": [
+            "A copy of a copy",
+            "The original form",
+            "The perfect idea",
+            "Closer to the truth than the chair"
+          ],
+          "correctAnswer": 0,
+          "explanation": "The idea comes first, the real chair second and the painting third."
+        }
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "written",
+      "question": "Write a short note on Nero.",
+      "modelAnswer": "Nero was one of the major rulers of Rome. He was well known for his mental instability, which led him to kill both his mother and his wife. He was also responsible for the Great Fire of Rome, and he blamed the Christians for it. In addition, he established the Colosseum in order to persecute them. For these reasons, he is remembered as a cruel ruler.",
+      "keyPoints": [
+        "A Roman ruler known for mental instability",
+        "Killed his mother and his wife",
+        "The Great Fire of Rome",
+        "The Colosseum and the persecution of Christians"
+      ],
+      "explanation": "Remember MFC: Mother, Fire, Christians.",
+      "category": "Rome",
+      "topic": "Nero",
+      "difficulty": "easy",
+      "source": "Handwritten short notes"
+    },
+    {
+      "id": "q2",
+      "type": "written",
+      "question": "Write a short note on the Roman Catholic Church.",
+      "modelAnswer": "The Roman Catholic Church was established by Constantine the Great, the first Roman emperor to embrace Christianity, because of his mother. It represented the voice of God on Earth, and all European countries were under its authority. It organised the liturgy, taught people, provided healthcare and united Europe under the Pope. It was very rich, because it collected 10% of each country's income. Every king and queen had to support it, and whoever opposed it was excommunicated. It also established the Inquisitions.",
+      "keyPoints": [
+        "Established by Constantine the Great, because of his mother",
+        "The voice of God on Earth",
+        "Its roles: liturgy, teaching, healthcare, uniting Europe under the Pope",
+        "Took 10% of each country's income",
+        "Excommunication and the Inquisitions"
+      ],
+      "explanation": "Go in order: voice, jobs, money, power, fear.",
+      "category": "Rome",
+      "topic": "The Roman Catholic Church",
+      "difficulty": "easy",
+      "source": "Handwritten short notes"
+    },
+    {
+      "id": "q3",
+      "type": "written",
+      "question": "Write a short note on Henry V.",
+      "modelAnswer": "Henry V was the son of Henry IV. He was well known for his military skills and is seen as a heroic knight in English culture. He wanted to expand English authority over Europe, so he revived English nationalism and claimed that France was part of England. He led several campaigns in France from 1415 to 1420. Then he signed the Treaty of Troyes with King Charles VI. It said that the child of Henry and Catherine, Charles's daughter, would rule both England and France.",
+      "keyPoints": [
+        "Son of Henry IV, a heroic knight with military skills",
+        "Revived English nationalism and claimed France",
+        "Campaigns in France from 1415 to 1420",
+        "The Treaty of Troyes with Charles VI: the heir rules England and France"
+      ],
+      "explanation": "Three steps: he claimed France, he fought, he signed.",
+      "category": "England",
+      "topic": "Henry V",
+      "difficulty": "easy",
+      "source": "Handwritten short notes"
+    },
+    {
+      "id": "q4",
+      "type": "written",
+      "question": "Write a short note on Henry VIII.",
+      "modelAnswer": "Henry VIII ruled England from 1509 to 1547 and is well known for his six marriages. His first wife was Catherine of Aragon, the widow of his brother Arthur. When he asked the Pope to annul this marriage, the Pope refused. So Henry separated the Church of England from the Roman Catholic Church and declared himself Supreme Head of the Church. This is called the English Reformation, and it helped the rise of Protestantism. He also restored the Divine Right, the idea that kings and queens are chosen by God.",
+      "keyPoints": [
+        "Ruled from 1509 to 1547, six marriages",
+        "Catherine of Aragon, and the annulment that the Pope refused",
+        "The English Reformation: Supreme Head of the Church",
+        "Restored the Divine Right"
+      ],
+      "explanation": "Tell it as a story: marriage, the Pope's no, his own Church, chosen by God.",
+      "category": "England",
+      "topic": "Henry VIII",
+      "difficulty": "easy",
+      "source": "Handwritten short notes"
+    },
+    {
+      "id": "q5",
+      "type": "written",
+      "question": "Write a short note on the English Reformation.",
+      "modelAnswer": "The English Reformation was the separation of the Church of England from the Roman Catholic Church. It was declared by Henry VIII. He had asked the Pope to annul his marriage to Catherine of Aragon, his brother's widow, but the Pope refused. As a result, Henry broke with Rome and declared himself Supreme Head of the Church of England. This change was linked to the rise of Protestantism.",
+      "keyPoints": [
+        "The Church of England separated from the Roman Catholic Church",
+        "Declared by Henry VIII",
+        "Cause: the Pope refused the annulment",
+        "Result: Henry became Supreme Head of the Church",
+        "Linked to the rise of Protestantism"
+      ],
+      "explanation": "Definition first, then the cause, then the result.",
+      "category": "England",
+      "topic": "The English Reformation",
+      "difficulty": "easy",
+      "source": "Handwritten short notes"
+    },
+    {
+      "id": "q6",
+      "type": "written",
+      "question": "Write a short note on the Divine Right.",
+      "modelAnswer": "The Divine Right is the idea that kings and queens are chosen by God to rule. Therefore, their people must give them full obedience, and no earthly institution can question their decisions. Henry VIII restored this idea in England. It appeared alongside the English Reformation, when the Church of England separated from the Roman Catholic Church. The idea of royal blood comes from it.",
+      "keyPoints": [
+        "Kings and queens are chosen by God",
+        "Full obedience, and no earthly institution can question them",
+        "Restored by Henry VIII, alongside the English Reformation",
+        "The idea of royal blood comes from it"
+      ],
+      "explanation": "Chosen by God, so nobody can say no.",
+      "category": "England",
+      "topic": "The Divine Right",
+      "difficulty": "easy",
+      "source": "Handwritten short notes"
+    },
+    {
+      "id": "q7",
+      "type": "written",
+      "question": "Write a short note on Elizabeth I.",
+      "modelAnswer": "Elizabeth I was the daughter of Henry VIII. Her reign was called the Golden Age. Her greatest achievement was bringing stability to England, especially by defeating the Spanish Armada. During her reign, England faced two kinds of threats. The internal threat was the conflict between Catholics and Protestants. The external threat came from Catholic countries such as Spain. Culture also flourished in her time, with Shakespeare and the Globe Theatre.",
+      "keyPoints": [
+        "Daughter of Henry VIII, the Golden Age",
+        "Greatest achievement: stability",
+        "Defeated the Spanish Armada",
+        "Internal threat: Catholics and Protestants",
+        "External threat: Catholic countries like Spain"
+      ],
+      "explanation": "Remember SAGA: Stability, Armada, Golden Age, Attacks from inside and outside.",
+      "category": "England",
+      "topic": "Elizabeth I",
+      "difficulty": "easy",
+      "source": "Handwritten short notes"
+    },
+    {
+      "id": "q8",
+      "type": "written",
+      "question": "Write a short note on the heliocentric model.",
+      "modelAnswer": "The heliocentric model is a theory developed by Nicolaus Copernicus. It states that the Sun is at the centre of the solar system, and that the Earth and the other planets revolve around it. Galileo Galilei supported it with his observations. It challenged the old geocentric model, a common belief among the Greeks and the Romans, which states that the Earth is the centre of the universe.",
+      "keyPoints": [
+        "Developed by Nicolaus Copernicus",
+        "The Sun is at the centre, and the planets revolve around it",
+        "Supported by Galileo's observations",
+        "Challenged the geocentric model of the Greeks and Romans"
+      ],
+      "explanation": "Helio is Sun, geo is Earth.",
+      "category": "Science and philosophy",
+      "topic": "The heliocentric model",
+      "difficulty": "easy",
+      "source": "Handwritten short notes"
+    },
+    {
+      "id": "q9",
+      "type": "written",
+      "question": "Write a short note on Galileo Galilei.",
+      "modelAnswer": "Galileo Galilei was an Italian scientist, born in 1564. He supported the heliocentric model, which says that the Sun is at the centre of the solar system. He used the telescope to observe the sky and made important discoveries. His discoveries challenged the old geocentric model and helped to develop modern astronomy.",
+      "keyPoints": [
+        "An Italian scientist, born in 1564",
+        "Supported the heliocentric model",
+        "Used the telescope to observe the sky",
+        "Challenged the geocentric model and helped modern astronomy"
+      ],
+      "explanation": "The shortest of the ten: who, which model, telescope, result.",
+      "category": "Science and philosophy",
+      "topic": "Galileo Galilei",
+      "difficulty": "easy",
+      "source": "Handwritten short notes"
+    },
+    {
+      "id": "q10",
+      "type": "written",
+      "question": "Write a short note on Plato's Theory of Forms.",
+      "modelAnswer": "The Theory of Forms is a philosophical theory developed by Plato. It states that the idea is the original form of every object. This perfect form exists in the world of forms, and it is eternal and unchanging. The objects in our real world are only imperfect copies of it. Art and poetry imitate these objects, so they are a copy of a copy. For this reason, Plato believed that art is far from the truth.",
+      "keyPoints": [
+        "Developed by Plato",
+        "The idea is the original, perfect form",
+        "Objects in the real world are imperfect copies",
+        "Art is a copy of a copy, far from the truth"
+      ],
+      "explanation": "Idea, thing, art. Use the chair as your example.",
+      "category": "Science and philosophy",
+      "topic": "Plato's Theory of Forms",
+      "difficulty": "easy",
+      "source": "Handwritten short notes"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "mental instability",
+      "definition": "When someone's mind is not balanced, so they act in strange or dangerous ways."
+    },
+    {
+      "term": "persecute",
+      "definition": "To treat people cruelly because of their religion or ideas."
+    },
+    {
+      "term": "embrace",
+      "definition": "Here: to accept a religion and follow it."
+    },
+    {
+      "term": "liturgy",
+      "definition": "The prayers and ceremonies of the Church."
+    },
+    {
+      "term": "excommunicated",
+      "definition": "Thrown out of the Church as a punishment."
+    },
+    {
+      "term": "Inquisitions",
+      "definition": "Church courts that looked for people who opposed the Church and punished them."
+    },
+    {
+      "term": "nationalism",
+      "definition": "Strong pride in your own country."
+    },
+    {
+      "term": "campaigns",
+      "definition": "Planned series of battles in a war."
+    },
+    {
+      "term": "treaty",
+      "definition": "An official agreement between countries."
+    },
+    {
+      "term": "heir",
+      "definition": "The person who gets the throne after the king or queen."
+    },
+    {
+      "term": "widow",
+      "definition": "A woman whose husband has died."
+    },
+    {
+      "term": "annulment",
+      "definition": "An official decision that a marriage was never valid.",
+      "forms": [
+        "annul"
+      ]
+    },
+    {
+      "term": "obedience",
+      "definition": "Doing what someone tells you to do."
+    },
+    {
+      "term": "earthly institution",
+      "definition": "Any human organisation, such as a parliament or a Church."
+    },
+    {
+      "term": "reign",
+      "definition": "The time when a king or queen rules."
+    },
+    {
+      "term": "stability",
+      "definition": "When a country is calm and safe."
+    },
+    {
+      "term": "Armada",
+      "definition": "A large group of warships; here, the one Spain sent against England."
+    },
+    {
+      "term": "revolve",
+      "definition": "To move in a circle around something."
+    },
+    {
+      "term": "eternal",
+      "definition": "Lasting for ever."
+    },
+    {
+      "term": "imitate",
+      "definition": "To copy.",
+      "forms": [
+        "imitates"
+      ]
+    }
+  ]
+}

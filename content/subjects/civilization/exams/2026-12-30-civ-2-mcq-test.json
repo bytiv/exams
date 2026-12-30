@@ -1,0 +1,1631 @@
+{
+  "title": "#2 The MCQ Test (91 questions)",
+  "icon": "✅",
+  "section": "Final",
+  "lang": "en",
+  "createdAt": "2026-12-30T18:13:31+02:00",
+  "kind": "copied",
+  "description": "The MCQ test from the PDF, copied as it is, with its answers.",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "The Greeks believed that man's fate was controlled by:",
+      "options": [
+        "The philosophers",
+        "The kings",
+        "The gods",
+        "The Senate"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Gods control fate; man has no choice.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 1"
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "Which of these wrote tragedies for the theatre?",
+      "options": [
+        "Homer",
+        "Plato",
+        "Socrates",
+        "Sophocles"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Euripides, Aeschylus, Sophocles: theatre.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 2"
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "question": "The Iliad and The Odyssey were written by:",
+      "options": [
+        "Aristotle",
+        "Homer",
+        "Aeschylus",
+        "Euripides"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Homer wrote these poems.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 3"
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "Who led the city of Troy in the Trojan War?",
+      "options": [
+        "Leonidas",
+        "Menelaus",
+        "Priam",
+        "Agamemnon"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Troy was led by Priam.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 4"
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "Who led the Achaeans (Greeks) in the Trojan War?",
+      "options": [
+        "Paris",
+        "Agamemnon",
+        "Priam",
+        "Alexander"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Achaeans were led by Agamemnon.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 5"
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "Which event started the Trojan War in the story?",
+      "options": [
+        "Zeus was insulted",
+        "Athens attacked Sparta",
+        "Paris eloped with Helen",
+        "Troy refused to pay taxes"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Paris and Helen's elopement; Greeks went searching for her.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 6"
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "question": "The deeper reason for the war in Greek thinking was that:",
+      "options": [
+        "Kings wanted more land",
+        "The Greeks wanted a new religion",
+        "Troy had too much gold",
+        "The gods control man's fate"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Everything comes back to fate.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 7"
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "In the Greek notes, which god is linked to the sea?",
+      "options": [
+        "Apollo",
+        "Poseidon",
+        "Aphrodite",
+        "Zeus"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Poseidon: sea; Zeus: rage/weather; Aphrodite: love.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 8"
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "The Greeks respected:",
+      "options": [
+        "Emotions, not reason",
+        "Wealth above all",
+        "Reason, not emotions",
+        "Only religious leaders"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Reason was valued.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 9"
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Socratic dialogue is:",
+      "options": [
+        "A long speech by one person",
+        "A play with one actor",
+        "A religious prayer",
+        "An argumentative dialogue based on posing questions about a specific thesis"
+      ],
+      "correctAnswer": 3,
+      "explanation": "This is the definition in the notes.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 10"
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "question": "In Plato's Republic, who are the Guardians?",
+      "options": [
+        "Craftsmen",
+        "Philosophers who give out ideas",
+        "Soldiers",
+        "Merchants"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Guardians: philosophers.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 11"
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "question": "In Plato's ideal society, who protects the Guardians?",
+      "options": [
+        "The Pope",
+        "The Producers",
+        "The Senate",
+        "The Auxiliaries"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The Auxiliaries are the soldiers.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 12"
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "question": "The Producers in Plato's society are:",
+      "options": [
+        "Priests",
+        "Soldiers",
+        "Craftsmen, merchants and common people",
+        "Philosophers"
+      ],
+      "correctAnswer": 2,
+      "explanation": "They put the ideas into practice.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 13"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "question": "In the Theory of Forms, art is:",
+      "options": [
+        "The original form",
+        "The 2nd copy",
+        "The 3rd copy",
+        "The 1st copy"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Ideal world 1st, real world 2nd, art 3rd.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 14"
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "question": "Who criticised Plato and supported literature because it teaches morals and values?",
+      "options": [
+        "Socrates",
+        "Alexander the Great",
+        "Homer",
+        "Aristotle"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Aristotle supported literature.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 15"
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "question": "Poetics is known as:",
+      "options": [
+        "The first book about literary criticism",
+        "A book of Greek laws",
+        "A history of Troy",
+        "A book about medicine"
+      ],
+      "correctAnswer": 0,
+      "explanation": "By Aristotle.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 16"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "question": "Aristotle divided drama into:",
+      "options": [
+        "Tragedy and Comedy",
+        "Myth and History",
+        "Poetry and Prose",
+        "Theatre and Dance"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Two types.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 17"
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "question": "The three unities in plays are:",
+      "options": [
+        "King, Queen and People",
+        "Time, Place and Action",
+        "Love, Fear and Fate",
+        "Past, Present and Future"
+      ],
+      "correctAnswer": 1,
+      "explanation": "One period, one setting, one main story.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 18"
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "question": "Which writer did NOT follow the three unities?",
+      "options": [
+        "Homer",
+        "Shakespeare",
+        "Aristotle",
+        "Sophocles"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Shakespeare broke the rule.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 19"
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "question": "The belief that the Earth is at the centre of the universe is called:",
+      "options": [
+        "Classicism",
+        "The heliocentric model",
+        "Stoicism",
+        "The geocentric model"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Geocentric (Greeks started it).",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 20"
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "question": "Who proposed the heliocentric model?",
+      "options": [
+        "Nicolaus Copernicus",
+        "Plato",
+        "Aristotle",
+        "Francis Bacon"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Sun at the centre.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 21"
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "question": "Which Greek king fought the Persians?",
+      "options": [
+        "Tarquin",
+        "Leonidas",
+        "Constantine",
+        "Nero"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Leonidas fought the Persians.",
+      "category": "Greek Civilization",
+      "topic": "Greek Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 22"
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "question": "The Romans were originally:",
+      "options": [
+        "Soldiers of the Pope",
+        "Priests from Jerusalem",
+        "Sailors from Spain",
+        "Farmers who rebelled against the Greeks"
+      ],
+      "correctAnswer": 3,
+      "explanation": "They defeated the Greeks and built their own empire.",
+      "category": "Roman Civilization",
+      "topic": "Roman Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 23"
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "question": "Rome was formed by:",
+      "options": [
+        "Octavius",
+        "Romulus",
+        "Constantine",
+        "Nero"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Romulus formed Rome.",
+      "category": "Roman Civilization",
+      "topic": "Roman Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 24"
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "question": "The Romans were the first to reform the political system by forming:",
+      "options": [
+        "An army of knights",
+        "A parliament (the Senate)",
+        "A church council",
+        "A royal court"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The Romans formed a parliament and called it the Senate.",
+      "category": "Roman Civilization",
+      "topic": "Roman Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 25"
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "question": "Which Roman ruler was known for being oppressive, imposing taxes and killing many people?",
+      "options": [
+        "Octavius",
+        "Julius Caesar",
+        "Constantine",
+        "Tarquin the Proud"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Tarquin was oppressive and arrogant.",
+      "category": "Roman Civilization",
+      "topic": "Roman Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 26"
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "question": "Why did the Senate murder Julius Caesar?",
+      "options": [
+        "They feared his extreme power would make him oppressive",
+        "He lost a war against Pompey",
+        "He refused to rule",
+        "He became a Christian"
+      ],
+      "correctAnswer": 0,
+      "explanation": "They betrayed him.",
+      "category": "Roman Civilization",
+      "topic": "Roman Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 27"
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "question": "How many stabs did Julius Caesar receive?",
+      "options": [
+        "33",
+        "13",
+        "23",
+        "44"
+      ],
+      "correctAnswer": 0,
+      "explanation": "This test's answer key says 33. Historians usually say 23, so if the doctor gave a number in class, use that one.",
+      "category": "Roman Civilization",
+      "topic": "Roman Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 28"
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "question": "The civil war after Caesar's death was between:",
+      "options": [
+        "Pompey and Romulus",
+        "Nero and Constantine",
+        "Greeks and Romans",
+        "Octavius and people from the Senate"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Octavius was Caesar's adopted son.",
+      "category": "Roman Civilization",
+      "topic": "Roman Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 29"
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "question": "Which emperor blamed the Christians for the Great Fire of Rome?",
+      "options": [
+        "Constantine",
+        "Nero",
+        "Tarquin",
+        "Octavius"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Nero burned Rome and blamed Christians.",
+      "category": "Roman Civilization",
+      "topic": "Roman Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 30"
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "question": "Nero is well known for:",
+      "options": [
+        "Defeating Pompey",
+        "Writing philosophy",
+        "Founding the Senate",
+        "Mental instability"
+      ],
+      "correctAnswer": 3,
+      "explanation": "He also murdered his mother and wives.",
+      "category": "Roman Civilization",
+      "topic": "Roman Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 31"
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "question": "Who was the first Roman emperor to embrace Christianity?",
+      "options": [
+        "Constantine the Great",
+        "Julius Caesar",
+        "Nero",
+        "Romulus"
+      ],
+      "correctAnswer": 0,
+      "explanation": "He was the first emperor to become a Christian.",
+      "category": "Roman Civilization",
+      "topic": "Roman Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 32"
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "question": "Why did Constantine tolerate Christians (in your notes)?",
+      "options": [
+        "Because of a war",
+        "Because of the Senate",
+        "Because of his mother",
+        "Because of the Pope"
+      ],
+      "correctAnswer": 2,
+      "explanation": "His mother was the reason, according to the notes.",
+      "category": "Roman Civilization",
+      "topic": "Roman Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 33"
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "question": "Stoicism teaches that one must be:",
+      "options": [
+        "Ruled by emotion",
+        "Rich and powerful",
+        "Free of passion and emotion",
+        "Loyal to the gods"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Reason: using logic.",
+      "category": "Roman Civilization",
+      "topic": "Roman Civilization",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 34"
+    },
+    {
+      "id": "q35",
+      "type": "mcq",
+      "question": "In the Middle Ages the point of reference in Europe was:",
+      "options": [
+        "Science",
+        "The Senate",
+        "The Roman Catholic Church",
+        "The Greek gods"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The Church: voice of God on earth.",
+      "category": "The Middle Ages and the Church",
+      "topic": "The Middle Ages and the Church",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 35"
+    },
+    {
+      "id": "q36",
+      "type": "mcq",
+      "question": "Which is NOT one of the Church's roles?",
+      "options": [
+        "Organising liturgy",
+        "Uniting European countries",
+        "Organising elections for the Senate",
+        "Healthcare"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The four roles were liturgy, education, healthcare and uniting Europe.",
+      "category": "The Middle Ages and the Church",
+      "topic": "The Middle Ages and the Church",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 36"
+    },
+    {
+      "id": "q37",
+      "type": "mcq",
+      "question": "Uniting all European countries was done under the authority of:",
+      "options": [
+        "The Pope",
+        "The king of France",
+        "The Senate",
+        "Constantine"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The Pope was the most influential figure.",
+      "category": "The Middle Ages and the Church",
+      "topic": "The Middle Ages and the Church",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 37"
+    },
+    {
+      "id": "q38",
+      "type": "mcq",
+      "question": "The Church collected what share of each country's income?",
+      "options": [
+        "25%",
+        "1%",
+        "50%",
+        "10%"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The Church was very rich.",
+      "category": "The Middle Ages and the Church",
+      "topic": "The Middle Ages and the Church",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 38"
+    },
+    {
+      "id": "q39",
+      "type": "mcq",
+      "question": "Whoever opposed the Church would be:",
+      "options": [
+        "Excommunicated",
+        "Crowned",
+        "Made a saint",
+        "Sent to the Senate"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The Church had its own army.",
+      "category": "The Middle Ages and the Church",
+      "topic": "The Middle Ages and the Church",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 39"
+    },
+    {
+      "id": "q40",
+      "type": "mcq",
+      "question": "Everyman is:",
+      "options": [
+        "The first religious play, depicting seven deadly sins",
+        "A book by Aristotle",
+        "A Roman law",
+        "A poem by Homer"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Medieval religious play.",
+      "category": "The Middle Ages and the Church",
+      "topic": "The Middle Ages and the Church",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 40"
+    },
+    {
+      "id": "q41",
+      "type": "mcq",
+      "question": "The Church's belief about the Earth in education was the:",
+      "options": [
+        "Geocentric model",
+        "Theory of Forms",
+        "Heliocentric model",
+        "Scientific method"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Earth at the centre.",
+      "category": "The Middle Ages and the Church",
+      "topic": "The Middle Ages and the Church",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 41"
+    },
+    {
+      "id": "q42",
+      "type": "mcq",
+      "question": "The stated reason for the Crusades was to:",
+      "options": [
+        "Capture Rome",
+        "Spread Greek philosophy",
+        "Protect Christians from the Muslim Seljuks",
+        "Defeat the Persians"
+      ],
+      "correctAnswer": 2,
+      "explanation": "This was the stated reason. The real reasons were different.",
+      "category": "The Middle Ages and the Church",
+      "topic": "The Middle Ages and the Church",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 42"
+    },
+    {
+      "id": "q43",
+      "type": "mcq",
+      "question": "Which is one of the REAL reasons behind the Crusades?",
+      "options": [
+        "Defeat Spain",
+        "Build the Colosseum",
+        "Prevent Islamic expansion",
+        "Stop the Reformation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Another real reason was to unite Christians.",
+      "category": "The Middle Ages and the Church",
+      "topic": "The Middle Ages and the Church",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 43"
+    },
+    {
+      "id": "q44",
+      "type": "mcq",
+      "question": "Richard I fought in the Crusades against:",
+      "options": [
+        "Philip II",
+        "Martin Luther",
+        "Salah al-Din al-Ayyubi (Saladin)",
+        "Charles VI"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The strongest crusade; all of Europe came together.",
+      "category": "The Middle Ages and the Church",
+      "topic": "The Middle Ages and the Church",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 44"
+    },
+    {
+      "id": "q45",
+      "type": "mcq",
+      "question": "What was the punishment for a heretic during the Inquisitions?",
+      "options": [
+        "Burned at the stake",
+        "A fine",
+        "Becoming a priest",
+        "Exile to Rome"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Whoever opposed the Church was doomed.",
+      "category": "The Middle Ages and the Church",
+      "topic": "The Middle Ages and the Church",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 45"
+    },
+    {
+      "id": "q46",
+      "type": "mcq",
+      "question": "Joan of Arc was:",
+      "options": [
+        "A Spanish princess",
+        "An English queen",
+        "A Roman saint",
+        "A French woman who heard voices from God and led an army"
+      ],
+      "correctAnswer": 3,
+      "explanation": "She defeated the English army.",
+      "category": "The Middle Ages and the Church",
+      "topic": "The Middle Ages and the Church",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 46"
+    },
+    {
+      "id": "q47",
+      "type": "mcq",
+      "question": "Why was Joan of Arc burned?",
+      "options": [
+        "She refused to retract her claim of hearing God's voice",
+        "She lost a battle",
+        "She became a Protestant",
+        "She attacked the Pope"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Arrested by the Inquisition.",
+      "category": "The Middle Ages and the Church",
+      "topic": "The Middle Ages and the Church",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 47"
+    },
+    {
+      "id": "q48",
+      "type": "mcq",
+      "question": "The Wars of the Roses were fought between:",
+      "options": [
+        "Greeks and Romans",
+        "Yorkists and Lancastrians",
+        "England and Spain",
+        "Catholics and Protestants"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Two royal families competing for the throne.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 48"
+    },
+    {
+      "id": "q49",
+      "type": "mcq",
+      "question": "Henry IV came to power by:",
+      "options": [
+        "Deposing King Richard",
+        "Marrying Catherine",
+        "Buying the throne",
+        "Defeating the Armada"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Henry IV was Lancastrian.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 49"
+    },
+    {
+      "id": "q50",
+      "type": "mcq",
+      "question": "Who sent whom into exile?",
+      "options": [
+        "Richard sent Henry IV",
+        "Edward IV sent Henry VI",
+        "Henry IV sent Richard",
+        "Henry V sent Richard III"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Richard sent Henry IV into exile, not the opposite.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 50"
+    },
+    {
+      "id": "q51",
+      "type": "mcq",
+      "question": "Which Lancastrian king is known as a heroic knight with military skills?",
+      "options": [
+        "Henry IV",
+        "Edward IV",
+        "Henry VI",
+        "Henry V"
+      ],
+      "correctAnswer": 3,
+      "explanation": "He was highly respected.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 51"
+    },
+    {
+      "id": "q52",
+      "type": "mcq",
+      "question": "The Treaty of Troyes was an agreement between:",
+      "options": [
+        "Henry VI and Margaret",
+        "Richard III and Henry VII",
+        "Elizabeth and Philip",
+        "Henry V and Charles VI"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Marriage to Catherine; heir would rule France and England.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 52"
+    },
+    {
+      "id": "q53",
+      "type": "mcq",
+      "question": "Charles VI of France was nicknamed:",
+      "options": [
+        "Charles the Proud",
+        "Charles the Mad",
+        "Charles the Brave",
+        "Charles the Great"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The reason was his mental instability.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 53"
+    },
+    {
+      "id": "q54",
+      "type": "mcq",
+      "question": "Henry V and Charles VI:",
+      "options": [
+        "Became friends in exile",
+        "Were crowned together",
+        "Fought a duel",
+        "Both died in the same year"
+      ],
+      "correctAnswer": 3,
+      "explanation": "They both died in 1422.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 54"
+    },
+    {
+      "id": "q55",
+      "type": "mcq",
+      "question": "How old was Henry VI when he was declared king?",
+      "options": [
+        "8 years",
+        "18 years",
+        "28 years",
+        "8 months"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A regency ruled for him.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 55"
+    },
+    {
+      "id": "q56",
+      "type": "mcq",
+      "question": "Henry VI's personality was:",
+      "options": [
+        "Arrogant and oppressive",
+        "Scholarly and peaceful",
+        "Aggressive and military",
+        "Timid, shy, passive and benevolent"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Unlike his father.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 56"
+    },
+    {
+      "id": "q57",
+      "type": "mcq",
+      "question": "Henry VI was more interested in:",
+      "options": [
+        "Reforming the Church",
+        "Conquering Europe",
+        "Building the Navy",
+        "Music, art and enjoying life"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The notes call this self-indulgence.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 57"
+    },
+    {
+      "id": "q58",
+      "type": "mcq",
+      "question": "Who led the country when Henry VI became mentally ill?",
+      "options": [
+        "His wife, Margaret of Anjou",
+        "Charles VI",
+        "Richard III",
+        "Edward IV"
+      ],
+      "correctAnswer": 0,
+      "explanation": "She also led armies.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 58"
+    },
+    {
+      "id": "q59",
+      "type": "mcq",
+      "question": "Henry VI lost all lands acquired in France by:",
+      "options": [
+        "1453",
+        "1415",
+        "1558",
+        "1485"
+      ],
+      "correctAnswer": 0,
+      "explanation": "He lost France.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 59"
+    },
+    {
+      "id": "q60",
+      "type": "mcq",
+      "question": "Henry VI was deposed by:",
+      "options": [
+        "Richard III",
+        "Henry VII",
+        "Edward IV, leader of the Yorkists",
+        "Henry V"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Then imprisoned in the Tower of London.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 60"
+    },
+    {
+      "id": "q61",
+      "type": "mcq",
+      "question": "Edward IV is known for his interest in:",
+      "options": [
+        "Scholarship, translation and other cultures",
+        "Religion and saints",
+        "War and conquest",
+        "Exploration by sea"
+      ],
+      "correctAnswer": 0,
+      "explanation": "He also spent too much on statues.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 61"
+    },
+    {
+      "id": "q62",
+      "type": "mcq",
+      "question": "Who usurped the throne from Edward IV's sons?",
+      "options": [
+        "Henry VI",
+        "Their uncle Richard III",
+        "Henry IV",
+        "Edward V"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The sons were starved in the Tower of London.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 62"
+    },
+    {
+      "id": "q63",
+      "type": "mcq",
+      "question": "Who was the only English king to die in battle?",
+      "options": [
+        "Henry VI",
+        "Edward IV",
+        "Richard III",
+        "Henry V"
+      ],
+      "correctAnswer": 2,
+      "explanation": "He was killed in battle in 1485.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 63"
+    },
+    {
+      "id": "q64",
+      "type": "mcq",
+      "question": "Who defeated Richard III in 1485, ending the Yorkists?",
+      "options": [
+        "Walter Raleigh",
+        "Henry Tudor",
+        "Edward IV",
+        "Henry V"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Henry Tudor became Henry VII.",
+      "category": "England in the 15th Century",
+      "topic": "England in the 15th Century",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 64"
+    },
+    {
+      "id": "q65",
+      "type": "mcq",
+      "question": "Henry VII established his monarchy by declaring himself king by:",
+      "options": [
+        "Election",
+        "Inheritance",
+        "Marriage",
+        "Conquest"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Conquest is the right to own the lands you win.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 65"
+    },
+    {
+      "id": "q66",
+      "type": "mcq",
+      "question": "What did Henry VII do to the Yorkists?",
+      "options": [
+        "Gave them land",
+        "Arrested them and wiped them out",
+        "Sent them to France",
+        "Made them his advisers"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Anyone who supported Richard III was accused of treason.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 66"
+    },
+    {
+      "id": "q67",
+      "type": "mcq",
+      "question": "Henry VII's foreign policy was:",
+      "options": [
+        "Aggressive",
+        "Peaceful",
+        "Religious",
+        "Isolationist and hostile"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Great stability under his reign.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 67"
+    },
+    {
+      "id": "q68",
+      "type": "mcq",
+      "question": "Henry VIII was well known for his:",
+      "options": [
+        "Six marriages",
+        "Six wars",
+        "Six palaces",
+        "Six sons"
+      ],
+      "correctAnswer": 0,
+      "explanation": "He wanted a boy.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 68"
+    },
+    {
+      "id": "q69",
+      "type": "mcq",
+      "question": "Henry VIII's first wife was:",
+      "options": [
+        "Jane Seymour",
+        "Catherine of Aragon",
+        "Margaret of Anjou",
+        "Anne Boleyn"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Widow of his brother Arthur.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 69"
+    },
+    {
+      "id": "q70",
+      "type": "mcq",
+      "question": "Why did Henry VIII separate from the Roman Catholic Church?",
+      "options": [
+        "He became a Protestant monk",
+        "The Pope refused to grant his annulment",
+        "Spain invaded England",
+        "Luther ordered him to"
+      ],
+      "correctAnswer": 1,
+      "explanation": "This led to the English Reformation.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 70"
+    },
+    {
+      "id": "q71",
+      "type": "mcq",
+      "question": "After the break with Rome, Henry VIII declared himself:",
+      "options": [
+        "A saint",
+        "Emperor of Rome",
+        "Supreme Head of the Church of England",
+        "The new Pope"
+      ],
+      "correctAnswer": 2,
+      "explanation": "No Pope anymore.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 71"
+    },
+    {
+      "id": "q72",
+      "type": "mcq",
+      "question": "The Divine Right of kings means:",
+      "options": [
+        "Kings must obey the Pope",
+        "Kings are philosophers",
+        "Kings are chosen by God, so obeying them is obeying God",
+        "Kings are elected by the Senate"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The idea of royal blood comes from it.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 72"
+    },
+    {
+      "id": "q73",
+      "type": "mcq",
+      "question": "Anne Boleyn's daughter was:",
+      "options": [
+        "Mary",
+        "Elizabeth",
+        "Catherine",
+        "Jane"
+      ],
+      "correctAnswer": 1,
+      "explanation": "She became Queen Elizabeth I.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 73"
+    },
+    {
+      "id": "q74",
+      "type": "mcq",
+      "question": "Jane Seymour's child was:",
+      "options": [
+        "Arthur",
+        "Elizabeth",
+        "Mary",
+        "Edward"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Edward was the boy Henry VIII wanted so much.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 74"
+    },
+    {
+      "id": "q75",
+      "type": "mcq",
+      "question": "Protestantism was born in:",
+      "options": [
+        "Italy",
+        "England",
+        "Germany",
+        "Spain"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Germany was first to change.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 75"
+    },
+    {
+      "id": "q76",
+      "type": "mcq",
+      "question": "Who led the rise of Protestantism in Europe?",
+      "options": [
+        "Martin Luther",
+        "Francis Bacon",
+        "Henry VII",
+        "Walter Raleigh"
+      ],
+      "correctAnswer": 0,
+      "explanation": "He was a devoted Catholic first.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 76"
+    },
+    {
+      "id": "q77",
+      "type": "mcq",
+      "question": "Which was NOT a Catholic principle opposed by Luther?",
+      "options": [
+        "Papal authority",
+        "Sainthood",
+        "Belief in one God",
+        "Indulgences"
+      ],
+      "correctAnswer": 2,
+      "explanation": "He opposed papal authority, indulgences, sacraments and sainthood.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 77"
+    },
+    {
+      "id": "q78",
+      "type": "mcq",
+      "question": "In Protestantism, the Church:",
+      "options": [
+        "Is led by the Pope",
+        "Collects 10% of income",
+        "Has its own army",
+        "Does not act as a mediator between God and people"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Protestants don't believe in confessions.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 78"
+    },
+    {
+      "id": "q79",
+      "type": "mcq",
+      "question": "Why was Mary I called 'Bloody Mary'?",
+      "options": [
+        "She killed her sister",
+        "She burned about 280 Protestants",
+        "She lost the Armada",
+        "She murdered her husband"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Protestants: flee, convert or be burned.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 79"
+    },
+    {
+      "id": "q80",
+      "type": "mcq",
+      "question": "Mary I's husband was:",
+      "options": [
+        "Henry VII",
+        "Prince Philip II of Spain",
+        "Charles VI",
+        "Edward IV"
+      ],
+      "correctAnswer": 1,
+      "explanation": "She was a devoted Catholic.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 80"
+    },
+    {
+      "id": "q81",
+      "type": "mcq",
+      "question": "Elizabeth I's greatest achievement was:",
+      "options": [
+        "Bringing stability to England",
+        "Conquering France",
+        "Ending Protestantism",
+        "Building the Colosseum"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Her reign was called the Golden Age.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 81"
+    },
+    {
+      "id": "q82",
+      "type": "mcq",
+      "question": "Elizabeth I's internal threat was:",
+      "options": [
+        "The Yorkists",
+        "The Crusaders",
+        "The Senate",
+        "The fracture between Catholics and Protestants"
+      ],
+      "correctAnswer": 3,
+      "explanation": "This threat came from inside the country.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 82"
+    },
+    {
+      "id": "q83",
+      "type": "mcq",
+      "question": "Elizabeth I's external threat was:",
+      "options": [
+        "Germany",
+        "Catholic countries, especially Spain",
+        "Rome",
+        "Scotland only"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Philip of Spain wanted to invade England.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 83"
+    },
+    {
+      "id": "q84",
+      "type": "mcq",
+      "question": "Elizabeth I defeated:",
+      "options": [
+        "The Roman Senate",
+        "The Persian army",
+        "The Spanish Armada",
+        "The Crusaders"
+      ],
+      "correctAnswer": 2,
+      "explanation": "She did it with a strong navy.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 84"
+    },
+    {
+      "id": "q85",
+      "type": "mcq",
+      "question": "The Navy was assigned to:",
+      "options": [
+        "Martin Luther",
+        "Francis Bacon",
+        "Sir Walter Raleigh",
+        "Edward IV"
+      ],
+      "correctAnswer": 2,
+      "explanation": "To destroy the Armada.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 85"
+    },
+    {
+      "id": "q86",
+      "type": "mcq",
+      "question": "Which cultural symbol flourished under Elizabeth I?",
+      "options": [
+        "The Parthenon",
+        "The Globe Theatre for Shakespeare",
+        "The Colosseum",
+        "Everyman"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Her reign was the Golden Age.",
+      "category": "The Tudors and the Reformation",
+      "topic": "The Tudors and the Reformation",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 86"
+    },
+    {
+      "id": "q87",
+      "type": "mcq",
+      "question": "Around 1500 the point of reference in Europe shifted from the Church to:",
+      "options": [
+        "The Pope only",
+        "The Senate",
+        "Christianity plus science and reason",
+        "The Greek gods"
+      ],
+      "correctAnswer": 2,
+      "explanation": "This change is called Enlightenment thinking.",
+      "category": "Enlightenment and the Fall of Church Power",
+      "topic": "Enlightenment and the Fall of Church Power",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 87"
+    },
+    {
+      "id": "q88",
+      "type": "mcq",
+      "question": "Enlightenment thinking is also called:",
+      "options": [
+        "The Dark Age",
+        "The Age of Faith",
+        "The Age of Empire",
+        "The Age of Reason"
+      ],
+      "correctAnswer": 3,
+      "explanation": "It put reason and science first.",
+      "category": "Enlightenment and the Fall of Church Power",
+      "topic": "Enlightenment and the Fall of Church Power",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 88"
+    },
+    {
+      "id": "q89",
+      "type": "mcq",
+      "question": "Who is linked to scientific methodology in the notes?",
+      "options": [
+        "Francis Bacon",
+        "Henry VIII",
+        "Aristotle",
+        "Martin Luther"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Observe, question, experiment, fail, repeat.",
+      "category": "Enlightenment and the Fall of Church Power",
+      "topic": "Enlightenment and the Fall of Church Power",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 89"
+    },
+    {
+      "id": "q90",
+      "type": "mcq",
+      "question": "As science rose, religion became:",
+      "options": [
+        "Stronger and more political",
+        "The point of reference",
+        "For personal reasons only (marriage, rituals)",
+        "Illegal"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Power of religion diminished.",
+      "category": "Enlightenment and the Fall of Church Power",
+      "topic": "Enlightenment and the Fall of Church Power",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 90"
+    },
+    {
+      "id": "q91",
+      "type": "mcq",
+      "question": "Two reasons for the downfall of the Roman Catholic Church were:",
+      "options": [
+        "The Crusades and the Inquisition",
+        "The Wars of the Roses and the Armada",
+        "Stoicism and Classicism",
+        "Rise of Protestantism and rise of Enlightenment thinking"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The notes mark this one as an exam question.",
+      "category": "Enlightenment and the Fall of Church Power",
+      "topic": "Enlightenment and the Fall of Church Power",
+      "difficulty": "easy",
+      "source": "History_MCQ_Test.pdf, question 91"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "fate",
+      "definition": "What is going to happen to you, decided by the gods."
+    },
+    {
+      "term": "eloped",
+      "definition": "Ran away together in secret, for love."
+    },
+    {
+      "term": "thesis",
+      "definition": "A main idea that you argue for."
+    },
+    {
+      "term": "literary criticism",
+      "definition": "Studying and judging works of literature."
+    },
+    {
+      "term": "oppressive",
+      "definition": "Cruel and unfair to the people you rule."
+    },
+    {
+      "term": "liturgy",
+      "definition": "The prayers and ceremonies of the Church."
+    },
+    {
+      "term": "heretic",
+      "definition": "A person whose beliefs go against the Church."
+    },
+    {
+      "term": "retract",
+      "definition": "To take back something you said."
+    },
+    {
+      "term": "deposed",
+      "definition": "Removed from the throne by force.",
+      "forms": [
+        "Deposing"
+      ]
+    },
+    {
+      "term": "exile",
+      "definition": "Being forced to live outside your own country."
+    },
+    {
+      "term": "benevolent",
+      "definition": "Kind and wanting to help."
+    },
+    {
+      "term": "usurped",
+      "definition": "Took the throne without the right to it."
+    },
+    {
+      "term": "isolationist",
+      "definition": "Keeping your country away from other countries."
+    },
+    {
+      "term": "annulment",
+      "definition": "An official decision that a marriage was never valid."
+    },
+    {
+      "term": "indulgences",
+      "definition": "Papers the Church gave or sold to people to forgive their sins."
+    },
+    {
+      "term": "mediator",
+      "definition": "Someone who stands between two sides and connects them."
+    },
+    {
+      "term": "fracture",
+      "definition": "A break or split."
+    }
+  ]
+}
