@@ -1,4 +1,4 @@
-// Publishing (scripts/publish.mjs: a snapshot commit, the audio upload to Azure, the build, the push to GitHub Pages),
+// Publishing (scripts/publish.mjs: a snapshot commit, the audio upload to Azure, the build, its upload to Azure, the push to GitHub Pages),
 // one at a time, for the Publish button and for publishing on its own once generation (and its audio) is done.
 import { spawn } from 'node:child_process'
 import { HttpError, P } from './paths.ts'
@@ -23,7 +23,7 @@ export function publish(auto = false): Promise<{ url?: string }> {
     proc.stderr.on('data', (d) => (out += d))
     proc.on('error', reject)
     proc.on('close', (code) => {
-      if (code === 0) return resolve({ url: /https:\/\/\S+\.github\.io\/\S*/.exec(out)?.[0] })
+      if (code === 0) return resolve({ url: /^Published: (\S+)$/m.exec(out)?.[1] })
       const tail = out.trim().split('\n').slice(-8).join('\n')
       reject(new HttpError(500, tail || `Publishing failed (exit ${code})`))
     })

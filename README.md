@@ -3,7 +3,7 @@
 A personal exam-prep app. You drop course material in, Claude Code turns it into exams, and you practise them here.
 
 - **Local** (`npm run dev` → http://localhost:5173): create subjects, add material, generate exams, take them, and delete or restore things.
-- **GitHub Pages**: the published version for your phone, one `index.html` with every exam in it (read-only). Material and the app never leave your PC.
+- **The phone page**: the published version, one `index.html` with every exam in it (read-only), on Azure at https://examsaudio15246.blob.core.windows.net/audio/index.html and on GitHub Pages. Material and the app never leave your PC.
 
 ## Setup
 
@@ -23,6 +23,6 @@ Everything is plain files in `content/subjects/<subject>/`: `material/`, `reques
 
 ## Publish
 
-Click **Publish** in the app (or run `npm run publish`). It commits a snapshot, builds one `index.html` with all exams, force-pushes it as the only file on the `gh-pages` branch (what GitHub Pages serves), and pushes `main`. Material is gitignored: it never leaves your PC.
+Click **Publish** in the app (or run `npm run publish`). It commits a snapshot, builds one `index.html` with all exams, uploads it to Azure (always the same link), force-pushes it as the only file on the `gh-pages` branch (what GitHub Pages serves), and pushes `main`. Material is gitignored: it never leaves your PC.
 
 One-time setup on GitHub: repo **Settings → Pages → Deploy from a branch → `gh-pages` / (root)**. The page is then at `https://<user>.github.io/<repo>/`.

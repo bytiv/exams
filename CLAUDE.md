@@ -23,7 +23,7 @@ Use the `generate-exams` skill (`/generate-exams`). Its formats and rules are in
 - `npm run dev`: the local app at http://localhost:5173
 - `npm run validate [files]`: check exams
 - `npm run build`: type-check and build `dist/index.html`, one file with every exam (fails on invalid content)
-- `npm run publish`: build and push that file to the `gh-pages` branch (`-- --dry` to skip the push)
+- `npm run publish`: build that file, upload it to Azure (https://examsaudio15246.blob.core.windows.net/audio/index.html, the page the phone opens) and push it to the `gh-pages` branch (`-- --dry` to skip the push)
 
 ## Conventions
 
